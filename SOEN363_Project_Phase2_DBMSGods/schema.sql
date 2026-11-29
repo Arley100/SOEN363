@@ -176,28 +176,3 @@ CREATE TABLE DischargeRecords (
     FOREIGN KEY (admission_id) REFERENCES Admission(admission_id),
     FOREIGN KEY (discharging_physician_id) REFERENCES Staff(staff_id)
 );
--- 14. Source Systems
-CREATE TABLE SourceSystem (
-    source_system_id INTEGER PRIMARY KEY,
-    source_code CHAR(1) NOT NULL UNIQUE CHECK (source_code IN ('A', 'B', 'C', 'D')),
-    continent VARCHAR(30) NOT NULL UNIQUE,
-    file_format VARCHAR(10) NOT NULL CHECK (
-        file_format IN ('TXT', 'CSV', 'XML', 'JSON')
-    )
-);
-
--- 15. Source Identifier Mapping
-CREATE TABLE IdentifierMap (
-    entity_type VARCHAR(30) NOT NULL,
-    source_system_id INTEGER NOT NULL,
-    source_local_id VARCHAR(50) NOT NULL,
-    integrated_id VARCHAR(50) NOT NULL,
-    match_method VARCHAR(30) NOT NULL DEFAULT 'new',
-    PRIMARY KEY (
-        entity_type,
-        source_system_id,
-        source_local_id
-    ),
-    FOREIGN KEY (source_system_id)
-        REFERENCES SourceSystem(source_system_id)
-);
