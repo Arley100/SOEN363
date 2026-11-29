@@ -1,0 +1,212 @@
+{
+  "patients": {
+    "raw_file": "patients.txt",
+    "key": "patient_id",
+    "references": {},
+    "txt_to_clean_fields": {
+      "PAT_ID": "patient_id",
+      "LAST_NAME": "last_name",
+      "FIRST_NAME": "first_name",
+      "DOB": "date_of_birth",
+      "SEX": "gender",
+      "STREET_ADDRESS": "address",
+      "PHONE": "phone_number",
+      "EMERG_CONTACT": "emergency_contact_name",
+      "EMERG_PHONE": "emergency_contact_phone",
+      "VITAL_STATUS": "life_status",
+      "DEATH_DT": "date_of_death"
+    }
+  },
+  "staff": {
+    "raw_file": "staff.txt",
+    "key": "staff_id",
+    "references": {},
+    "txt_to_clean_fields": {
+      "STAFF_ID": "staff_id",
+      "LAST_NAME": "last_name",
+      "FIRST_NAME": "first_name",
+      "POSITION": "role"
+    }
+  },
+  "icd9": {
+    "raw_file": "icd9_codes.txt",
+    "key": "icd9_code",
+    "references": {},
+    "txt_to_clean_fields": {
+      "ICD9_CD": "icd9_code",
+      "SHORT_TITLE": "short_description",
+      "LONG_TITLE": "long_description"
+    }
+  },
+  "admissions": {
+    "raw_file": "admissions.txt",
+    "key": "admission_id",
+    "references": {
+      "patient_id": "patients",
+      "admitting_professional_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "ADM_ID": "admission_id",
+      "PAT_ID": "patient_id",
+      "ADMIT_DT": "admission_datetime",
+      "ADM_TYPE": "admission_type",
+      "ADM_SOURCE": "admission_source",
+      "REASON": "reason_for_visit",
+      "INSURANCE": "insurance_info",
+      "STATUS": "admission_status",
+      "CONDITION": "current_condition",
+      "ADMITTING_MD": "admitting_professional_id"
+    }
+  },
+  "triage": {
+    "raw_file": "triage.txt",
+    "key": "triage_id",
+    "references": {
+      "admission_id": "admissions",
+      "nurse_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "TRIAGE_ID": "triage_id",
+      "ADM_ID": "admission_id",
+      "RN_ID": "nurse_id",
+      "TRIAGE_DT": "assessment_datetime",
+      "BP": "blood_pressure",
+      "HR": "heart_rate",
+      "RR": "respiratory_rate",
+      "TEMP_F": "body_temperature",
+      "SPO2": "oxygen_saturation",
+      "PAIN": "pain_level",
+      "SYMPTOMS": "reported_symptoms",
+      "ALLERGIES": "known_allergies",
+      "MEDS": "current_medications",
+      "CTAS": "triage_priority_level"
+    }
+  },
+  "unit_stays": {
+    "raw_file": "unit_stays.txt",
+    "key": "stay_id",
+    "references": {
+      "admission_id": "admissions",
+      "attending_staff_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "STAY_ID": "stay_id",
+      "ADM_ID": "admission_id",
+      "ATTENDING_ID": "attending_staff_id",
+      "UNIT": "unit_type",
+      "WARD": "ward_name",
+      "ROOM": "room_number",
+      "BED": "bed_number",
+      "IN_DT": "entry_datetime",
+      "OUT_DT": "exit_datetime",
+      "TRANSFER_REASON": "transfer_reason"
+    }
+  },
+  "orders": {
+    "raw_file": "dx_orders.txt",
+    "key": "order_id",
+    "references": {
+      "admission_id": "admissions",
+      "ordering_doctor_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "ORDER_ID": "order_id",
+      "ADM_ID": "admission_id",
+      "ORDERING_MD": "ordering_doctor_id",
+      "ORDER_DT": "requested_date_time",
+      "REASON": "reason_for_examination",
+      "PRIORITY": "priority",
+      "STATUS": "order_status"
+    }
+  },
+  "exams": {
+    "raw_file": "radiology.txt",
+    "key": "exam_id",
+    "references": {
+      "order_id": "orders",
+      "technician_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "EXAM_ID": "exam_id",
+      "ORDER_ID": "order_id",
+      "TECH_ID": "technician_id",
+      "EXAM_DT": "examined_datetime",
+      "MODALITY": "examination_type",
+      "BODY_PART": "body_area",
+      "EXAM_STATUS": "exam_status",
+      "IMAGE_URL": "image_url",
+      "REPORT_TEXT": "report"
+    }
+  },
+  "procedures": {
+    "raw_file": "procedures.txt",
+    "key": "procedure_id",
+    "references": {
+      "admission_id": "admissions"
+    },
+    "txt_to_clean_fields": {
+      "PROC_ID": "procedure_id",
+      "ADM_ID": "admission_id",
+      "PROC_NAME": "procedure_name",
+      "PROC_DT": "procedure_date_time"
+    }
+  },
+  "diagnoses": {
+    "raw_file": "diagnoses.txt",
+    "key": "diagnosis_id",
+    "references": {
+      "admission_id": "admissions",
+      "icd9_code": "icd9",
+      "diagnosing_doctor_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "DX_ID": "diagnosis_id",
+      "ADM_ID": "admission_id",
+      "ICD9_CD": "icd9_code",
+      "DX_MD": "diagnosing_doctor_id",
+      "DX_DT": "diagnosis_datetime",
+      "DX_SEQ": "diagnosis_type"
+    }
+  },
+  "notes": {
+    "raw_file": "notes.txt",
+    "key": "note_id",
+    "references": {
+      "admission_id": "admissions",
+      "author_staff_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "NOTE_ID": "note_id",
+      "ADM_ID": "admission_id",
+      "AUTHOR_ID": "author_staff_id",
+      "NOTE_TYPE": "note_type",
+      "NOTE_DT": "creation_datetime",
+      "NOTE_TEXT": "note_content",
+      "PLANNED_EXAMS": "planned_examinations",
+      "SYMPTOMS": "symptoms",
+      "PHYS_EXAM": "physical_examination",
+      "FINDINGS": "initial_findings",
+      "SUSPECTED_DX": "suspected_condition",
+      "TREATMENT_PLAN": "initial_treatment_plan"
+    }
+  },
+  "discharges": {
+    "raw_file": "discharges.txt",
+    "key": "discharge_id",
+    "references": {
+      "admission_id": "admissions",
+      "discharging_physician_id": "staff"
+    },
+    "txt_to_clean_fields": {
+      "DISCH_ID": "discharge_id",
+      "ADM_ID": "admission_id",
+      "DISCH_MD": "discharging_physician_id",
+      "DISCH_DT": "discharge_datetime",
+      "DISPOSITION": "discharge_destination",
+      "DISCH_CONDITION": "condition_at_discharge",
+      "MEDS": "prescribed_medications",
+      "FOLLOWUP_INSTR": "followup_instructions",
+      "FOLLOWUP_APPT": "followup_appointments"
+    }
+  }
+}

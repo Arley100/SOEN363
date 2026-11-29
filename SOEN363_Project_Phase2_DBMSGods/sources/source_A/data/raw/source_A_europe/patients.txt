@@ -1,0 +1,327 @@
+# Source A - Dublin Community Hospital (Europe / Ireland)
+# Delimiter: '|' ; first non-comment line is the header ; one record per line
+# Timestamps: MM/DD/YYYY hh:mm AM/PM, local time Europe/Dublin ; temperature in Fahrenheit
+PAT_ID|LAST_NAME|FIRST_NAME|DOB|SEX|STREET_ADDRESS|PHONE|EMERG_CONTACT|EMERG_PHONE|VITAL_STATUS|DEATH_DT
+1|  Lavoie |abigail|03/04/2007|M|730 Maple Ave, Dublin, Ireland|+353 1 555 0250|Tyler Lavoie|+353 1 555 0113|ALIVE|
+2|Fraser|Dylan|05/03/1954|F|488 Queen St E, Cork, Ireland|+353 1 555 0081|Tyler Fraser|+353 1 555 0361|ALIVE|
+3|Campbell|Tyler|08/18/1946|F|456 King St W, Galway, Ireland|+353 1 555 0323|Nathan Campbell|+353 1 555 0046|ALIVE|
+4|Thompson|Leah|04/15/1949|M|621 Sherbrooke St, Dublin, Ireland|+353 1 555 0123|Nathan Thompson|+353 1 555 0294|ALIVE|
+5|Murphy|Jacob|02/24/1968|X|861 Queen St E, Cork, Ireland|+353 1 555 0326|Hannah Murphy|+353 1 555 0149|ALIVE|
+6|Morin|Ryan|06/07/2000|M|154 Queen St E, Galway, Ireland|+353 1 555 0463|Evan Morin|+353 1 555 0180|ALIVE|
+7|Wilson|Dylan|08/06/1957|M|29 Lakeshore Blvd, Cork, Ireland|+353 1 555 0092|Ava Wilson|+353 1 555 0505|ALIVE|
+8|White  |leah|02/04/1946|F|884 Maple Ave, Dublin, Ireland|+353 1 555 0132|Jacob White|+353 1 555 0288|ALIVE|
+9|Taylor|Emma|10/25/2017|M|907 Lakeshore Blvd, Cork, Ireland|+353 1 555 0492|Noah Taylor|+353 1 555 0195|ALIVE|
+10|Hughes|Olivia|07/18/1980|f|790 Maple Ave, Galway, Ireland|+353 1 555 0023|Owen Hughes|+353 1 555 0249|  ALIVE |
+11|Fortin|Jacob|05/02/1978|F|182 Elm Dr, Dublin, Ireland|+353 1 555 0443|Owen Fortin|+353 1 555 0201|ALIVE|
+12|Thompson|Grace|03/30/1933|F|34 Maple Ave, Galway, Ireland|+353 1 555 0053|Liam Thompson|+353 1 555 0393|ALIVE  |
+13|Kelly|Zoe|06/28/2009|M|90 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0015|Logan Kelly|+353 1 555 0040|DECEASED|04/19/2023 05:26 AM
+14|Kelly|Emma|02/01/1977|M|477 Maple Ave, Dublin, Ireland|+353 1 555 0537|Claire Kelly|+353 1 555 0369|ALIVE|
+15|Smith|Dylan|05/31/2000|F||+353 1 555 0071|Noah Smith|+353 1 555 0102|ALIVE|
+16|Tremblay|Lucas|09/05/2004|F|686 Elm Dr, Dublin, Ireland|+353 1 555 0186|Ethan Tremblay|+353 1 555 0304|ALIVE|
+17|MacDonald|Nora|11/29/1945|  M |728 Lakeshore Blvd, Galway, Ireland|+353 1 555 0289|Megan MacDonald|+353 1 555 0479|ALIVE|
+18|Gauthier|Liam|06/02/1937|f|418 Bloor St, Galway, Ireland|+353 1 555 0536|Tyler Gauthier|+353 1 555 0258|ALIVE|
+19|Anderson|Nora|04/11/1956|F|266 Queen St E, Cork, Ireland|+353 1 555 0462|Nora Anderson|+353 1 555 0527|ALIVE|
+20|Martin|Noah|12/16/1959|M|549 Lakeshore Blvd, Galway, Ireland|+353 1 555 0161||N/A|ALIVE|
+21|Tremblay|Ryan|10/12/1993|M||+353 1 555 0399|Jacob Tremblay|+353 1 555 0421|ALIVE|
+22|Bouchard|Noah|07/08/2006|M|337 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0218|Ava Bouchard|+353 1 555 0273|DECEASED|02/12/2024 03:34 AM
+23|White|Zoe|12/19/1947|F|348 Sherbrooke St, Galway, Ireland|+353 1 555 0556|Grace White|+353 1 555 0378|ALIVE|
+24|Gagnon|Megan|03/16/2009|M|25 King St W, Dublin, Ireland|+353 1 555 0360|Zoe Gagnon|+353 1 555 0297|ALIVE|
+25|Kelly|Olivia|04/28/2012|M|476 Maple Ave, Galway, Ireland|+353 1 555 0168|Olivia Kelly|+353 1 555 0498|ALIVE|
+26|White|Ethan|02/01/1957|M|453 Bloor St, Cork, Ireland|+353 1 555 0413|Claire White|+353 1 555 0321|ALIVE|
+27|WILSON|HANNAH|02/01/1933|M|456 Bloor St, Cork, Ireland|+353 1 555 0354|N/A||ALIVE|
+28|White|Olivia|07/11/2006|F|751 Elm Dr, Cork, Ireland|N/A|Mia White|+353 1 555 0552|ALIVE|
+29|gagnon|Mia  |12/22/1977|M|453 Sherbrooke St, Dublin, Ireland|+353 1 555 0083|Hannah Gagnon|+353 1 555 0212|ALIVE|
+30|Fortin|Tyler|10/13/2009|F|162 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0379|Connor Fortin|+353 1 555 0190|ALIVE|
+31|Tremblay|Chloe|03/08/2005|F|608 King St W, Dublin, Ireland|+353 1 555 0143|Olivia Tremblay|+353 1 555 0214|ALIVE|
+32|Fraser|Lucas|07/31/1948|F|157 Queen St E, Cork, Ireland|+353 1 555 0547|Nora Fraser|+353 1 555 0313|ALIVE|
+33|Smith  |  Grace |12/04/1983|M|656 Bloor St, Galway, Ireland||Claire Smith|+353 1 555 0217|ALIVE|
+34|Martin|Dylan|02/22/1997|F|617 Queen St E, Galway, Ireland|+353 1 555 0251|Jacob Martin|+353 1 555 0094|DECEASED|11/21/2023 11:15 AM
+35|Tremblay|Nathan|07/27/1936|F|805 Bloor St, Cork, Ireland||Emma Tremblay|+353 1 555 0108|ALIVE|
+36|White|Noah|03/11/1963|M|627 Sherbrooke St, Galway, Ireland|+353 1 555 0459|Nora White|+353 1 555 0263|ALIVE|
+37|Morin|Ava|09/06/1955|F|94 Elm Dr, Galway, Ireland|+353 1 555 0362|Zoe Morin|+353 1 555 0291|alive|
+38|Taylor|Tyler|02/07/2004|M|290 Maple Ave, Cork, Ireland|+353 1 555 0376|Jacob Taylor|+353 1 555 0445|ALIVE|
+39|Brown|Ethan|08/26/1939|M|261 King St W, Dublin, Ireland|+353 1 555 0436|Connor Brown|+353 1 555 0327|ALIVE|
+40|Lavoie|Emma|09/14/1992|M|243 Bloor St, Cork, Ireland|+353 1 555 0266|Jacob Lavoie|+353 1 555 0336|ALIVE|
+41|Gagnon|Dylan|09/29/1972|F|796 Bloor St, Cork, Ireland|+353 1 555 0185|Caleb Gagnon|+353 1 555 0568|ALIVE|
+42|White|Lucas|04/20/1990|M|507 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0503|N/A|N/A|ALIVE|
+43|Morin|Tyler|11/18/1994|N/A|507 Maple Ave, Galway, Ireland|+353 1 555 0103|Megan Morin|+353 1 555 0232|ALIVE|
+44|Taylor|Hannah|09/23/1968|M|530 Maple Ave, Galway, Ireland|+353 1 555 0101|Claire Taylor|+353 1 555 0179|ALIVE|
+45|Campbell|Caleb|09/02/1969|M|660 Sherbrooke St, Galway, Ireland|+353 1 555 0188|Noah Campbell|+353 1 555 0026|alive|
+46|Thompson|Jacob|03/11/1986|F|899 Elm Dr, Dublin, Ireland|+353 1 555 0159|||ALIVE|
+47|Campbell|Olivia|12/19/1958|M|771 King St W, Cork, Ireland|+353 1 555 0063|Leah Campbell|+353 1 555 0407|ALIVE|
+48|Lavoie|Evan|02/31/1970|F|99 Queen St E, Dublin, Ireland|+353 1 555 0014|Caleb Lavoie|+353 1 555 0216|ALIVE|
+49|Smith|Mia|12/26/1959|M|815 Lakeshore Blvd, Cork, Ireland|+353 1 555 0440|Zoe Smith|+353 1 555 0145|ALIVE|
+50|Smith|Zoe|12/09/2006|F|72 Bloor St, Galway, Ireland|+353 1 555 0372|Leah Smith|+353 1 555 0080|ALIVE|
+51|Gauthier|Ava|03/28/1980|M|777 Queen St E, Dublin, Ireland|+353 1 555 0525|N/A||ALIVE|
+52|Smith|Hannah|03/09/1990|M|N/A|+353 1 555 0519|Dylan Smith|+353 1 555 0333|ALIVE|
+53|MacDonald|Dylan|09/05/1940|F|774 King St W, Cork, Ireland|+353 1 555 0475|Nora MacDonald|+353 1 555 0066|ALIVE|
+54|Fortin|Ava|01/09/1968|F|801 Bloor St, Cork, Ireland|+353 1 555 0477|Claire Fortin|+353 1 555 0411|ALIVE|
+55|Bouchard|Jacob|12/30/1989|M|554 Sherbrooke St, Dublin, Ireland|+353 1 555 0055|N/A||ALIVE|
+56|Roy|Liam|11/11/1993|M||+353 1 555 0522|Noah Roy|+353 1 555 0392|ALIVE|
+57|Gauthier|Grace|06/08/1965|F|152 Bloor St, Galway, Ireland|+353 1 555 0099|Emma Gauthier|+353 1 555 0254|ALIVE|
+58|Anderson|Evan|12/05/1947|F|N/A|+353 1 555 0034|Claire Anderson|+353 1 555 0328|ALIVE|
+59|Roy|Grace|03/18/1963|M|988 Lakeshore Blvd, Galway, Ireland|+353 1 555 0382|Nathan Roy|+353 1 555 0549|ALIVE|
+60|Murphy|Evan|11/08/2016|M|191 Sherbrooke St, Cork, Ireland|+353 1 555 0191|N/A||ALIVE|
+61|Morin|Ethan|09/06/1946|M|666 Sherbrooke St, Cork, Ireland|+353 1 555 0454|Sophie Morin|+353 1 555 0039|ALIVE|
+62|Murphy|Ryan|11/18/1995|M|507 Elm Dr, Cork, Ireland|+353 1 555 0405|Olivia Murphy|+353 1 555 0345|ALIVE|
+63|Fraser|Megan|10/16/1972|M|902 Elm Dr, Cork, Ireland|+353 1 555 0415|Mia Fraser|+353 1 555 0086|ALIVE|
+64|Wilson|Ryan|07/25/2018|M|793 Maple Ave, Galway, Ireland|+353 1 555 0281|Ava Wilson|+353 1 555 0520|ALIVE|
+65|Gauthier|Ryan|11/27/1948|F|592 Bloor St, Galway, Ireland|+353 1 555 0255|Chloe Gauthier|+353 1 555 0461|ALIVE|
+66|White|Liam|08/13/1951|F|551 Sherbrooke St, Dublin, Ireland|+353 1 555 0570|Dylan White|+353 1 555 0148|ALIVE|
+67|Murphy|Mia|01/12/1958|F|663 Sherbrooke St, Galway, Ireland|+353 1 555 0338|Megan Murphy|+353 1 555 0238|DECEASED|11/20/2023 11:01 AM
+68|Brown|Emma|07/13/2005|F|899 King St W, Dublin, Ireland|+353 1 555 0554|Ryan Brown|+353 1 555 0196|ALIVE|
+69|Walsh|Ethan|11/12/1996|M|755 King St W, Cork, Ireland|+353 1 555 0488|Chloe Walsh|+353 1 555 0275|ALIVE|
+70|Taylor|Connor|04/09/1999|M|996 Lakeshore Blvd, Cork, Ireland|+353 1 555 0509|Tyler Taylor|+353 1 555 0373|ALIVE|
+71|MacDonald|Noah|08/21/1970|M|992 Maple Ave, Dublin, Ireland|+353 1 555 0221|Liam MacDonald|+353 1 555 0252|ALIVE|
+72|Smith|Olivia|07/12/1983|F|636 Lakeshore Blvd, Cork, Ireland|+353 1 555 0353|Grace Smith|+353 1 555 0220|ALIVE|
+73|White|Leah|03/31/1949|F|843 Sherbrooke St, Dublin, Ireland|+353 1 555 0183|Caleb White|+353 1 555 0426|ALIVE|
+74|Anderson|Liam|03/25/1988|F|924 Elm Dr, Cork, Ireland|+353 1 555 0510|Olivia Anderson|+353 1 555 0371|ALIVE|
+75|Walsh|Evan|11/19/2018|M|637 King St W, Galway, Ireland|+353 1 555 0009|||DECEASED|03/28/2024 08:57 PM
+76|Hughes|Sophie|09/28/1952|M|346 Bloor St, Cork, Ireland|+353 1 555 0150|Lucas Hughes|+353 1 555 0464|ALIVE|
+77|Fraser|Zoe|08/20/1991|M|825 Queen St E, Galway, Ireland|+353 1 555 0339|Olivia Fraser|+353 1 555 0561|ALIVE|
+78|Roy|Zoe|07/09/1999|F|685 King St W, Dublin, Ireland|+353 1 555 0467|Ava Roy|+353 1 555 0422|ALIVE|
+79|Gagnon|Jacob|07/01/2006|M|||Caleb Gagnon|+353 1 555 0420|ALIVE|
+80|Gauthier|Zoe|03/18/2023|F|338 Maple Ave, Dublin, Ireland|+353 1 555 0303|Tyler Gauthier|+353 1 555 0484|ALIVE|
+81|Lavoie|Mia|07/05/2008|F|198 Bloor St, Cork, Ireland|+353 1 555 0531|N/A||ALIVE|
+82|White|Ethan|10/13/2017|M|671 Elm Dr, Dublin, Ireland|+353 1 555 0481|Liam White|+353 1 555 0507|ALIVE|
+83|Anderson|Ethan|04/06/1965|M|430 King St W, Cork, Ireland|+353 1 555 0337|Ava Anderson|+353 1 555 0163|ALIVE|
+84|Morin|Lucas|06/18/1994|M|554 Queen St E, Cork, Ireland|+353 1 555 0494|Sophie Morin|+353 1 555 0386|ALIVE|
+85|Taylor|Megan|05/16/1946|F|684 Lakeshore Blvd, Cork, Ireland|+353 1 555 0119|Hannah Taylor|+353 1 555 0296|ALIVE|
+86|Morin|Tyler|03/27/2014|M|916 Sherbrooke St, Cork, Ireland|+353 1 555 0013|Abigail Morin|+353 1 555 0027|ALIVE|
+87|Roy|Dylan|03/02/1954|F|427 Queen St E, Cork, Ireland|+353 1 555 0310|Emma Roy|+353 1 555 0089|ALIVE|
+88|Kelly|Owen|08/02/1951|F|886 Bloor St, Dublin, Ireland|+353 1 555 0404|Nora Kelly|+353 1 555 0060|ALIVE|
+89|Walsh|Caleb|08/27/1932|F|354 Maple Ave, Galway, Ireland|+353 1 555 0418||N/A|  DECEASED |04/06/2024 03:25 AM
+90|Cote|Mia|09/18/1940|M|639 Elm Dr, Cork, Ireland|+353 1 555 0112|Jacob Cote|+353 1 555 0385|ALIVE|
+91|Martin|Sophie|03/20/1989|F|247 Elm Dr, Cork, Ireland|+353 1 555 0542|N/A|N/A|ALIVE|
+92|Cote|Ryan|08/16/1968|M|127 Lakeshore Blvd, Cork, Ireland|+353 1 555 0035|Dylan Cote|+353 1 555 0067|ALIVE|
+93|Lavoie  |  Sophie |07/16/1954|F|59 Maple Ave, Dublin, Ireland|+353 1 555 0546|Hannah Lavoie|+353 1 555 0253|ALIVE|
+94|Anderson|Lucas|01/12/1992|M|752 Queen St E, Galway, Ireland|+353 1 555 0260|Sophie Anderson|+353 1 555 0271|ALIVE|
+95|Fraser|Emma|07/22/1971|F|219 King St W, Galway, Ireland|+353 1 555 0176|Noah Fraser|+353 1 555 0087|ALIVE|
+96|Bouchard|Nora|04/08/1933|F|201 Queen St E, Cork, Ireland|+353 1 555 0002|Liam Bouchard|+353 1 555 0557|ALIVE|
+97|Walsh|Caleb|10/23/2004|f|497 Lakeshore Blvd, Galway, Ireland|+353 1 555 0469|Zoe Walsh|+353 1 555 0575|ALIVE|
+98|Anderson|Zoe|01/05/1987|F|852 Maple Ave, Galway, Ireland|+353 1 555 0397|Noah Anderson|+353 1 555 0325|ALIVE|
+99|Anderson|Hannah|08/05/1957|F|986 Maple Ave, Cork, Ireland|+353 1 555 0069|Caleb Anderson|+353 1 555 0274|ALIVE|
+100|Hughes|Abigail|04/17/1994|F|907 Bloor St, Galway, Ireland|+353 1 555 0029|Zoe Hughes|+353 1 555 0555|ALIVE|
+101|  Bouchard |LEAH|05/24/1975|M|912 Lakeshore Blvd, Cork, Ireland||Ethan Bouchard|+353 1 555 0025|ALIVE|
+102|Fortin|Ava|09/23/1941|F|331 Lakeshore Blvd, Cork, Ireland|+353 1 555 0003|Ryan Fortin|+353 1 555 0282|ALIVE|
+103|Fraser|Lucas|10/26/1997|F|85 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0079||N/A|ALIVE|
+104|Murphy|Tyler|10/27/1999|M|77 Lakeshore Blvd, Cork, Ireland|+353 1 555 0169|Ryan Murphy|+353 1 555 0412|ALIVE|
+105|Kelly|Nora|12/29/1995|  M |350 Lakeshore Blvd, Galway, Ireland|+353 1 555 0363|Leah Kelly|+353 1 555 0318|ALIVE|
+106|MacDonald|Jacob|06/21/2019|M|416 Queen St E, Dublin, Ireland|+353 1 555 0517|Nora MacDonald|+353 1 555 0058|ALIVE|
+107|Wilson|Nora|06/22/1976|F|23 Queen St E, Dublin, Ireland|+353 1 555 0451|||ALIVE|
+108|Anderson|Leah|11/15/1966|M|459 Queen St E, Galway, Ireland|+353 1 555 0348|Abigail Anderson|+353 1 555 0511|ALIVE|
+109|Roy  |NORA|08/26/1942|M|258 King St W, Galway, Ireland|+353 1 555 0074|||ALIVE|
+110|Roy|Liam|03/29/1977|F|206 Bloor St, Cork, Ireland|+353 1 555 0329|Tyler Roy|+353 1 555 0365|ALIVE|
+111|White|Emma|03/05/1979|M|338 Sherbrooke St, Cork, Ireland|N/A|N/A||ALIVE|
+112|THOMPSON|Jacob  |04/25/1962|F|525 Lakeshore Blvd, Galway, Ireland|+353 1 555 0007|Chloe Thompson|+353 1 555 0088|ALIVE|
+113|Cote|Noah|05/03/2000|M|358 Sherbrooke St, Cork, Ireland|+353 1 555 0107|Liam Cote|+353 1 555 0139|ALIVE|
+114|Walsh|Leah|01/12/2008|F|753 Elm Dr, Cork, Ireland|+353 1 555 0043|Logan Walsh|+353 1 555 0283|ALIVE|
+115|MacDonald|Claire|05/19/1938|M|286 Maple Ave, Galway, Ireland|+353 1 555 0016|Jacob MacDonald|+353 1 555 0171|ALIVE|
+116|Anderson|Nora|09/03/2016|M|576 Maple Ave, Cork, Ireland|+353 1 555 0452|Ryan Anderson|+353 1 555 0435|ALIVE|
+117|Gauthier|Ava|05/17/1945|M|40 Sherbrooke St, Dublin, Ireland|+353 1 555 0350|Abigail Gauthier|+353 1 555 0478|ALIVE|
+118|Fortin|Megan|02/03/2008|M|558 Bloor St, Cork, Ireland|+353 1 555 0324|Olivia Fortin|+353 1 555 0262|ALIVE|
+119|  Taylor |abigail|09/24/2013|F|613 Maple Ave, Galway, Ireland|+353 1 555 0355|Dylan Taylor|+353 1 555 0036|ALIVE|
+120|MacDonald|Lucas|02/16/1961|M|479 Queen St E, Cork, Ireland|+353 1 555 0243|||ALIVE|
+121|Lavoie|Zoe|03/01/1990|F|235 Sherbrooke St, Galway, Ireland|+353 1 555 0516|N/A|N/A|ALIVE|
+122|MacDonald|Grace|08/11/2025|M||+353 1 555 0383||N/A|ALIVE|
+123|Martin|Lucas|07/18/2001|F|653 Bloor St, Galway, Ireland|N/A|Emma Martin|+353 1 555 0558|ALIVE|
+124|Hughes|Zoe|11/04/1951|M|594 Maple Ave, Galway, Ireland||Claire Hughes|+353 1 555 0008|ALIVE|
+125|Cote|Olivia|12/10/1994|F|974 Bloor St, Dublin, Ireland|+353 1 555 0280|Hannah Cote|+353 1 555 0244|ALIVE|
+126|Morin|Hannah|06/27/2005|M|95 Elm Dr, Cork, Ireland|+353 1 555 0095|||DECEASED|04/06/2023 03:37 AM
+127|Bouchard|Chloe|05/11/1988|M|34 Maple Ave, Dublin, Ireland|+353 1 555 0370|Mia Bouchard|+353 1 555 0127|ALIVE|
+128|Bouchard|Ava|11/17/1995|M|604 Bloor St, Cork, Ireland|+353 1 555 0569|Noah Bouchard|+353 1 555 0024|ALIVE|
+129|Wilson|Ava|05/21/1954|M|127 Bloor St, Cork, Ireland|+353 1 555 0141|Ava Wilson|+353 1 555 0192|ALIVE|
+130|Roy|Abigail|03/09/1965|M|876 Bloor St, Galway, Ireland|+353 1 555 0485|Sophie Roy|+353 1 555 0019|ALIVE|
+131|Gauthier|Evan|01/09/1940|M|84 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0223|Emma Gauthier|+353 1 555 0158|ALIVE|
+132|Taylor|Claire|08/12/1937|F|293 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0465|Caleb Taylor|+353 1 555 0342|ALIVE|
+133|Taylor|Jacob|10/06/1952|M|862 King St W, Galway, Ireland|+353 1 555 0506|Mia Taylor|+353 1 555 0202|ALIVE|
+134|thompson|ZOE|05/27/1999|M|682 Sherbrooke St, Dublin, Ireland|+353 1 555 0182|N/A||ALIVE|
+135|Walsh|Nora|05/12/2016|M|688 Queen St E, Cork, Ireland|+353 1 555 0515|Noah Walsh|+353 1 555 0447|ALIVE|
+136|Kelly|Grace|03/17/1939|M|126 Elm Dr, Galway, Ireland|+353 1 555 0309|Emma Kelly|+353 1 555 0065|ALIVE|
+137|MacDonald|Mia|12/07/1987|M|378 Bloor St, Dublin, Ireland|+353 1 555 0290|Ethan MacDonald|+353 1 555 0367|ALIVE|
+138|Martin|Caleb|06/24/1974|M|532 Elm Dr, Cork, Ireland|+353 1 555 0389|Owen Martin|+353 1 555 0388|ALIVE|
+139|Martin|Leah|02/27/1971|M|523 Elm Dr, Galway, Ireland|+353 1 555 0565|Jacob Martin|+353 1 555 0476|ALIVE|
+140|Martin|Caleb|01/20/2019|M|224 Lakeshore Blvd, Cork, Ireland|+353 1 555 0458|Lucas Martin|+353 1 555 0543|ALIVE|
+141|White|Caleb|10/16/1951|F|882 Sherbrooke St, Dublin, Ireland|+353 1 555 0138|||ALIVE|
+142|Fraser|Leah|12/13/2018|M||+353 1 555 0395|Claire Fraser|+353 1 555 0319|alive|
+143|Roy|Olivia|04/25/1969|F|969 King St W, Cork, Ireland|+353 1 555 0400|Ava Roy|+353 1 555 0414|ALIVE|
+144|Gagnon|Tyler|05/28/1950|M|773 Lakeshore Blvd, Galway, Ireland|+353 1 555 0154|Lucas Gagnon|+353 1 555 0287|ALIVE|
+145|Campbell|Caleb|07/07/1987|F|888 Sherbrooke St, Galway, Ireland|+353 1 555 0030|Logan Campbell|+353 1 555 0501|ALIVE|
+146|Bouchard|Nathan|12/07/2023|F|894 Bloor St, Cork, Ireland|+353 1 555 0173|Ryan Bouchard|+353 1 555 0566|ALIVE|
+147|Bouchard|Hannah|11/17/1937|M|226 Lakeshore Blvd, Galway, Ireland|+353 1 555 0500|Lucas Bouchard|+353 1 555 0068|ALIVE|
+148|Morin|Ava|07/11/1949|M|355 King St W, Dublin, Ireland|+353 1 555 0181|N/A|N/A|ALIVE|
+149|  Tremblay |sophie|09/30/1979|M|775 Sherbrooke St, Galway, Ireland|+353 1 555 0135|Liam Tremblay|+353 1 555 0160|ALIVE|
+150|Murphy|Connor|01/27/2007|M|891 Elm Dr, Cork, Ireland|+353 1 555 0096|Sophie Murphy|+353 1 555 0472|DECEASED|05/03/2024 11:31 AM
+151|Brown|Ryan|12/23/1996|M|144 Maple Ave, Dublin, Ireland|+353 1 555 0226||N/A|ALIVE|
+152|Cote|Jacob|01/29/2003|M|647 Bloor St, Cork, Ireland|+353 1 555 0401|Zoe Cote|+353 1 555 0559|DECEASED|01/11/2025 01:47 PM
+153|Lavoie|Ava|06/29/2013|M|919 Maple Ave, Cork, Ireland|+353 1 555 0165|Leah Lavoie|+353 1 555 0364|alive|
+154|  Fraser |  Mia |05/16/1995|F|721 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0299|Dylan Fraser|+353 1 555 0208|ALIVE|
+155|MacDonald|Hannah|02/24/1964|M|94 Elm Dr, Dublin, Ireland|+353 1 555 0279|Evan MacDonald|+353 1 555 0343|ALIVE|
+156|Kelly|Mia|11/15/2012|M|8 Elm Dr, Galway, Ireland|+353 1 555 0246|Abigail Kelly|+353 1 555 0351|ALIVE|
+157|Gauthier|Jacob|06/29/1981|M|80 Queen St E, Dublin, Ireland|+353 1 555 0416|Chloe Gauthier|+353 1 555 0300|ALIVE|
+158|Murphy|Owen|04/14/1975|F|50 Bloor St, Dublin, Ireland|+353 1 555 0131|Tyler Murphy|+353 1 555 0487|ALIVE|
+159|Tremblay|Chloe|11/11/2009|M|828 King St W, Cork, Ireland|+353 1 555 0224|Megan Tremblay|+353 1 555 0075|ALIVE|
+160|Bouchard|Connor|06/09/1952|M|956 Sherbrooke St, Cork, Ireland|+353 1 555 0125|N/A||  ALIVE |
+161|MacDonald|Ava|05/17/2013|f|49 King St W, Dublin, Ireland|+353 1 555 0120|Grace MacDonald|+353 1 555 0368|DECEASED|11/28/2023 06:32 AM
+162|Taylor|Megan|07/18/1966|F|18 King St W, Dublin, Ireland|+353 1 555 0164|Mia Taylor|+353 1 555 0446|ALIVE|
+163|Cote|Zoe|09/12/1998|F|202 Maple Ave, Galway, Ireland|+353 1 555 0136|Megan Cote|+353 1 555 0278|ALIVE|
+164|Fortin|Claire|05/29/1936|F|842 King St W, Dublin, Ireland|N/A|Lucas Fortin|+353 1 555 0551|DECEASED|04/08/2024 07:43 PM
+165|  Martin |  Tyler |07/04/2008|M|179 Queen St E, Dublin, Ireland|+353 1 555 0121|N/A|N/A|ALIVE|
+166|Tremblay|Logan|04/21/1979|F|22 King St W, Galway, Ireland|+353 1 555 0130|Noah Tremblay|+353 1 555 0523|ALIVE|
+167|Wilson|Ethan|04/14/1981|M|7 King St W, Galway, Ireland|+353 1 555 0403|Dylan Wilson|+353 1 555 0502|ALIVE|
+168|Fraser|Jacob|09/18/1984|F|685 Bloor St, Galway, Ireland|+353 1 555 0526|Hannah Fraser|+353 1 555 0538|ALIVE|
+169|Hughes|Jacob|02/07/1975|F|354 Lakeshore Blvd, Galway, Ireland|+353 1 555 0225|Caleb Hughes|+353 1 555 0072|ALIVE|
+170|Cote|Chloe|07/23/2006|M|211 Queen St E, Galway, Ireland|+353 1 555 0540|Nora Cote|+353 1 555 0450|  DECEASED |03/17/2023 10:52 AM
+171|Kelly|Logan|07/01/1977|F  |273 Elm Dr, Dublin, Ireland|+353 1 555 0314|N/A|N/A|ALIVE|
+172|White|Zoe|10/18/1932|M|163 Maple Ave, Galway, Ireland|+353 1 555 0433|Mia White|+353 1 555 0312|ALIVE|
+173|Smith|Lucas|12/23/1957|F|497 Lakeshore Blvd, Galway, Ireland|+353 1 555 0344|Owen Smith|+353 1 555 0059|ALIVE|
+174|Thompson|Logan|12/28/1939|M|908 King St W, Cork, Ireland|+353 1 555 0437|Owen Thompson|+353 1 555 0194|ALIVE|
+175|Smith|Liam|04/27/1939|F|501 Maple Ave, Cork, Ireland|+353 1 555 0434|Ethan Smith|+353 1 555 0534|ALIVE|
+176|Anderson|Megan|01/22/2014|F|923 King St W, Dublin, Ireland|+353 1 555 0116|Ethan Anderson|+353 1 555 0550|ALIVE|
+177|Murphy|Claire|08/21/1960|M|313 Queen St E, Galway, Ireland|+353 1 555 0097|Liam Murphy|+353 1 555 0352|ALIVE|
+178|White|Liam|04/27/1934|F|528 King St W, Dublin, Ireland|+353 1 555 0483|||ALIVE|
+179|Martin|Owen|09/03/1936|M|535 Sherbrooke St, Cork, Ireland|+353 1 555 0236|Nathan Martin|+353 1 555 0261|ALIVE|
+180|Wilson|Tyler|04/13/1984|M|143 Bloor St, Cork, Ireland|+353 1 555 0231|Logan Wilson|+353 1 555 0205|ALIVE|
+181|Smith|Tyler|05/06/2024|M|169 Bloor St, Galway, Ireland|+353 1 555 0311|Tyler Smith|+353 1 555 0316|ALIVE|
+182|Hughes|Ethan|01/29/1951|F|816 Bloor St, Dublin, Ireland|+353 1 555 0535||N/A|ALIVE|
+183|Brown|Lucas|10/10/1965|m|603 Bloor St, Dublin, Ireland|+353 1 555 0115||N/A|ALIVE|
+184|Anderson|Owen|07/23/2019|M|162 Bloor St, Cork, Ireland||Ethan Anderson|+353 1 555 0207|ALIVE|
+185|Taylor|Noah|05/07/1965|F|529 Elm Dr, Dublin, Ireland|+353 1 555 0468|Logan Taylor|+353 1 555 0166|ALIVE|
+186|Brown|Jacob|05/27/1971|M|535 Lakeshore Blvd, Cork, Ireland|+353 1 555 0227|Jacob Brown|+353 1 555 0346|ALIVE|
+187|Roy|Evan|08/24/1988|F|511 Maple Ave, Dublin, Ireland|+353 1 555 0391|Logan Roy|+353 1 555 0215|ALIVE|
+188|Hughes|Owen|03/17/1996|M|838 Bloor St, Dublin, Ireland|+353 1 555 0442|Logan Hughes|+353 1 555 0028|ALIVE|
+189|Martin|Nathan|12/23/2001|M|862 Maple Ave, Dublin, Ireland|+353 1 555 0553|Sophie Martin|+353 1 555 0006|ALIVE|
+190|Tremblay|Sophie|03/09/1992|F||+353 1 555 0114|Ryan Tremblay|+353 1 555 0235|ALIVE|
+191|MacDonald|Nora|07/12/1949|F|466 King St W, Dublin, Ireland|+353 1 555 0512|Dylan MacDonald|+353 1 555 0056|ALIVE|
+192|Morin|Megan|03/27/1965|F|827 Lakeshore Blvd, Cork, Ireland|+353 1 555 0402|Dylan Morin|+353 1 555 0532|ALIVE|
+193|Brown|Noah|08/07/1934|M|332 Queen St E, Galway, Ireland|+353 1 555 0111|Zoe Brown|+353 1 555 0571|ALIVE|
+194|Tremblay|Evan|08/23/1944|F|734 Bloor St, Cork, Ireland|+353 1 555 0189|Megan Tremblay|+353 1 555 0146|ALIVE|
+195|Kelly|Lucas|07/26/1982|M|760 Bloor St, Dublin, Ireland|+353 1 555 0432|Noah Kelly|+353 1 555 0151|ALIVE|
+196|Murphy|Connor|07/31/1994|M|139 Elm Dr, Galway, Ireland|N/A|Leah Murphy|+353 1 555 0306|DECEASED|12/01/2023 02:59 AM
+197|Bouchard|Liam|05/15/1978|F|749 Queen St E, Dublin, Ireland|+353 1 555 0560|Nathan Bouchard|+353 1 555 0048|ALIVE|
+198|Tremblay|Megan|10/29/1933|M|592 Sherbrooke St, Dublin, Ireland|+353 1 555 0449|Tyler Tremblay|+353 1 555 0292|DECEASED|08/11/2024 12:59 PM
+199|Taylor|Abigail|07/04/1979|M|209 Lakeshore Blvd, Galway, Ireland|+353 1 555 0211|Emma Taylor|+353 1 555 0137|ALIVE|
+200|Lavoie|Liam|09/12/1948|F|568 Queen St E, Dublin, Ireland|+353 1 555 0480|Tyler Lavoie|+353 1 555 0486|ALIVE|
+201|Walsh|Claire|07/31/1968|F|230 Maple Ave, Cork, Ireland|+353 1 555 0425|Tyler Walsh|+353 1 555 0394|ALIVE|
+202|Wilson|Mia|08/12/1963|M|162 Sherbrooke St, Dublin, Ireland||Logan Wilson|+353 1 555 0493|ALIVE|
+203|MacDonald|Olivia|08/23/1956|F|454 Bloor St, Cork, Ireland|+353 1 555 0497|Megan MacDonald|+353 1 555 0052|ALIVE|
+204|MacDonald|Evan|06/01/2018|F|486 Sherbrooke St, Galway, Ireland|+353 1 555 0430|Grace MacDonald|+353 1 555 0177|ALIVE|
+205|Kelly|Ryan|05/16/1966|F|272 King St W, Dublin, Ireland|+353 1 555 0508|Sophie Kelly|+353 1 555 0495|ALIVE|
+206|Gagnon|Ryan|09/10/1967|m|120 Queen St E, Galway, Ireland|+353 1 555 0340||N/A|ALIVE|
+207|Taylor|Noah|06/06/1940|M|24 Elm Dr, Dublin, Ireland|+353 1 555 0265|Nora Taylor|+353 1 555 0245|ALIVE|
+208|Brown|Zoe|10/25/2024|  M |103 Elm Dr, Dublin, Ireland||Zoe Brown|+353 1 555 0308|ALIVE|
+209|Walsh|Lucas|02/21/1941|F|314 Elm Dr, Dublin, Ireland|+353 1 555 0129|||ALIVE|
+210|Roy|Liam|02/08/1960|M|843 Queen St E, Galway, Ireland|+353 1 555 0050|Evan Roy|+353 1 555 0341|ALIVE|
+211|Martin|Liam|08/18/1990|F|429 Queen St E, Dublin, Ireland|+353 1 555 0427|Lucas Martin|+353 1 555 0203|ALIVE|
+212|Cote|Tyler|04/14/1999|M|3 King St W, Dublin, Ireland|+353 1 555 0098|Dylan Cote|+353 1 555 0564|ALIVE|
+213|Fraser|Ethan|04/21/1999|M|919 Sherbrooke St, Galway, Ireland|+353 1 555 0018|Tyler Fraser|+353 1 555 0470|ALIVE|
+214|Wilson|Zoe|12/03/2023|M|547 King St W, Galway, Ireland|+353 1 555 0528|Ava Wilson|+353 1 555 0396|ALIVE|
+215|Bouchard|Olivia|06/03/2024|M|N/A|+353 1 555 0471|Mia Bouchard|+353 1 555 0247|ALIVE|
+216|  Thompson |evan|03/18/1984|F|982 Elm Dr, Dublin, Ireland|+353 1 555 0441|Connor Thompson|+353 1 555 0482|ALIVE|
+217|Fraser|Claire|11/03/2023|M|566 Queen St E, Cork, Ireland|+353 1 555 0020|Emma Fraser|+353 1 555 0070|ALIVE|
+218|thompson|  Ava |09/26/2006|M|36 Maple Ave, Dublin, Ireland|+353 1 555 0156|Lucas Thompson|+353 1 555 0200|ALIVE|
+219|Walsh|Connor|12/02/2006|M|650 Elm Dr, Cork, Ireland|+353 1 555 0206|Liam Walsh|+353 1 555 0491|ALIVE|
+220|Murphy|Nathan|10/20/1957|M|470 Bloor St, Dublin, Ireland|+353 1 555 0118|Ethan Murphy|+353 1 555 0174|ALIVE|
+221|Wilson|Owen|07/15/1932|M||+353 1 555 0219|Noah Wilson|+353 1 555 0038|ALIVE|
+222|Wilson|Olivia|05/21/1987|X|450 Bloor St, Cork, Ireland|+353 1 555 0105|Claire Wilson|+353 1 555 0162|  ALIVE |
+223|Bouchard|Olivia|07/23/1969|F|19 Elm Dr, Galway, Ireland|+353 1 555 0305|Lucas Bouchard|+353 1 555 0272|ALIVE|
+224|Fortin|Abigail|05/15/1937|F|352 Elm Dr, Cork, Ireland||Caleb Fortin|+353 1 555 0082|ALIVE|
+225|Tremblay|Sophie|12/12/1992|M|110 Sherbrooke St, Galway, Ireland|+353 1 555 0349|Megan Tremblay|+353 1 555 0563|ALIVE|
+226|Cote|Emma|04/10/2015|M|82 Maple Ave, Galway, Ireland|+353 1 555 0213|Zoe Cote|+353 1 555 0317|ALIVE|
+227|Fortin|Connor|07/06/1943|M|557 Elm Dr, Galway, Ireland|+353 1 555 0530|Abigail Fortin|+353 1 555 0134|ALIVE|
+228|White|Caleb|06/11/1957|M|34 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0417|Leah White|+353 1 555 0257|ALIVE|
+229|Bouchard|Hannah|09/19/2019|F|633 Bloor St, Cork, Ireland|+353 1 555 0057|Nora Bouchard|+353 1 555 0228|ALIVE|
+230|Fraser|Jacob|01/05/1992|F|N/A|+353 1 555 0322|Jacob Fraser|+353 1 555 0419|ALIVE|
+231|Smith|Chloe|10/11/2023|M|118 Elm Dr, Galway, Ireland|N/A|Chloe Smith|+353 1 555 0170|ALIVE|
+232|Smith|Nora|02/22/1950|F|872 Sherbrooke St, Galway, Ireland|+353 1 555 0012|Mia Smith|+353 1 555 0473|ALIVE|
+233|Taylor|Ava|08/08/1992|M|90 Elm Dr, Dublin, Ireland|+353 1 555 0193|Nathan Taylor|+353 1 555 0460|ALIVE|
+234|Fraser  |MIA|05/26/1987|M|309 Maple Ave, Dublin, Ireland|+353 1 555 0408|Evan Fraser|+353 1 555 0539|ALIVE|
+235|Murphy|Logan|11/12/2011|F|798 Maple Ave, Galway, Ireland|+353 1 555 0406|Megan Murphy|+353 1 555 0302|ALIVE|
+236|White|Tyler|12/29/1980|M|412 Maple Ave, Galway, Ireland|+353 1 555 0117|Connor White|+353 1 555 0264|ALIVE|
+237|Lavoie|Abigail|03/09/2024|F|306 Lakeshore Blvd, Cork, Ireland|+353 1 555 0513|Noah Lavoie|+353 1 555 0276|ALIVE|
+238|MacDonald|Owen|11/09/1956|M|997 King St W, Galway, Ireland|+353 1 555 0490|Emma MacDonald|+353 1 555 0421|ALIVE|
+239|Walsh|Evan|09/11/1947|  M |965 Maple Ave, Galway, Ireland|+353 1 555 0124|Abigail Walsh|+353 1 555 0307|ALIVE|
+240|  Morin |Hannah  |07/21/1944|M|51 Lakeshore Blvd, Cork, Ireland|+353 1 555 0144|Caleb Morin|+353 1 555 0241|ALIVE|
+241|White|Liam|11/11/1944|M|989 King St W, Galway, Ireland|+353 1 555 0293|Owen White|+353 1 555 0004|ALIVE|
+242|Fortin|Megan|03/09/2013|M|278 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0047|Connor Fortin|+353 1 555 0286|ALIVE|
+243|MacDonald|Ryan|02/02/1946|F|187 Bloor St, Cork, Ireland|+353 1 555 0444|Hannah MacDonald|+353 1 555 0204|ALIVE|
+244|Hughes|Emma|08/14/1965|F|588 Lakeshore Blvd, Galway, Ireland|+353 1 555 0573|Jacob Hughes|+353 1 555 0377|ALIVE|
+245|Wilson|Caleb|05/02/2007|M|634 Elm Dr, Cork, Ireland|N/A|Nora Wilson|+353 1 555 0390|ALIVE|
+246|Murphy|Evan|12/30/1984|M|710 Bloor St, Dublin, Ireland|+353 1 555 0100|N/A|N/A|ALIVE|
+247|Murphy|Lucas|10/26/1938|F|306 King St W, Galway, Ireland|+353 1 555 0574|Caleb Murphy|+353 1 555 0041|ALIVE|
+248|MacDonald|Claire|05/16/2003|M|985 Sherbrooke St, Galway, Ireland|N/A|Leah MacDonald|+353 1 555 0428|DECEASED|01/02/2024 09:31 PM
+249|Brown|Caleb|02/21/1980|m|N/A|+353 1 555 0541|Mia Brown|+353 1 555 0334|ALIVE|
+250|Fraser|Hannah|06/29/1950|F|399 King St W, Dublin, Ireland|+353 1 555 0380|Grace Fraser|+353 1 555 0301|  ALIVE |
+251|Smith|Ryan|04/07/1973|M||+353 1 555 0230|Olivia Smith|+353 1 555 0005|ALIVE|
+252|Hughes|Zoe|03/25/1933|F|213 Queen St E, Cork, Ireland|+353 1 555 0548|Abigail Hughes|+353 1 555 0518|ALIVE|
+253|MacDonald|Ryan|07/29/2008|F|256 Lakeshore Blvd, Cork, Ireland|+353 1 555 0335|Liam MacDonald|+353 1 555 0456|ALIVE|
+254|Cote|Ethan|02/02/1970|M|981 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0128|Evan Cote|+353 1 555 0085|ALIVE|
+255|Gauthier|Caleb|09/03/1984|F|116 Sherbrooke St, Cork, Ireland|+353 1 555 0051|Jacob Gauthier|+353 1 555 0268|ALIVE|
+256|Fraser|Lucas|01/16/1994|M|945 Elm Dr, Dublin, Ireland|+353 1 555 0044|Nathan Fraser|+353 1 555 0031|ALIVE|
+257|Martin|Megan|09/17/1978|M||+353 1 555 0381|Tyler Martin|+353 1 555 0285|ALIVE|
+258|Anderson|Dylan|09/10/1933|M|822 King St W, Dublin, Ireland|+353 1 555 0259|Megan Anderson|+353 1 555 0178|ALIVE|
+259|Hughes|Mia|12/27/1970|F|46 Elm Dr, Cork, Ireland|+353 1 555 0423|Mia Hughes|+353 1 555 0242|ALIVE|
+260|White|Lucas|06/09/1948|M|883 Lakeshore Blvd, Cork, Ireland|+353 1 555 0455|Jacob White|+353 1 555 0298|ALIVE|
+261|Smith|Jacob|06/09/1940|F|838 Elm Dr, Galway, Ireland|+353 1 555 0332|Nathan Smith|+353 1 555 0199|ALIVE|
+262|Anderson|Liam|02/19/1946|F|483 Bloor St, Galway, Ireland|+353 1 555 0545|Dylan Anderson|+353 1 555 0167|ALIVE|
+263|ROY|Ava  |03/20/1944|F|369 Queen St E, Cork, Ireland|+353 1 555 0240||N/A|ALIVE|
+264|Tremblay|Nora|07/14/1970|M|837 Sherbrooke St, Dublin, Ireland|+353 1 555 0064|Connor Tremblay|+353 1 555 0429|DECEASED|08/20/2023 12:59 AM
+265|Lavoie|Dylan|11/23/1987|M|150 King St W, Dublin, Ireland|+353 1 555 0438|Ava Lavoie|+353 1 555 0358|ALIVE|
+266|Walsh|Olivia||M|588 Elm Dr, Dublin, Ireland|+353 1 555 0018|Dylan Walsh|+353 1 555 0093|ALIVE|
+267|Gauthier|Mia|01/14/1955|F|225 Sherbrooke St, Dublin, Ireland|+353 1 555 0032|Connor Gauthier|+353 1 555 0090|ALIVE|
+268|Anderson|Sophie|03/07/1992|F|118 Elm Dr, Galway, Ireland|+353 1 555 0209|Megan Anderson|+353 1 555 0140|ALIVE|
+269|Fraser|Lucas|05/31/2016|F|232 Lakeshore Blvd, Galway, Ireland|+353 1 555 0078|Connor Fraser|+353 1 555 0489|ALIVE|
+270|Tremblay|Ava|09/04/2006|F|831 Sherbrooke St, Dublin, Ireland|+353 1 555 0409|Caleb Tremblay|+353 1 555 0010|ALIVE|
+271|White|Hannah|05/17/2000|F|778 Maple Ave, Cork, Ireland|+353 1 555 0122|Nora White|+353 1 555 0175|ALIVE|
+272|Thompson|Liam|12/24/1963|M|412 Elm Dr, Cork, Ireland|+353 1 555 0091|Hannah Thompson|+353 1 555 0277|ALIVE|
+273|Hughes|Ryan|03/26/2007|F|721 Elm Dr, Galway, Ireland|+353 1 555 0229|Dylan Hughes|+353 1 555 0073|ALIVE|
+274|Walsh|Leah|10/06/1996|F|879 Elm Dr, Dublin, Ireland|+353 1 555 0097|Tyler Walsh|+353 1 555 0359|ALIVE|
+275|Roy|Noah|03/26/1936|F|278 Bloor St, Dublin, Ireland|+353 1 555 0457|Lucas Roy|+353 1 555 0142|ALIVE|
+276|Wilson|Leah|01/16/1951|M||+353 1 555 0133|Jacob Wilson|+353 1 555 0011|ALIVE|
+277|Kelly|Jacob|12/01/1969|M|876 Sherbrooke St, Dublin, Ireland|+353 1 555 0374|Tyler Kelly|+353 1 555 0398|ALIVE|
+278|Kelly|Liam|08/08/2000|M|401 Queen St E, Dublin, Ireland|+353 1 555 0320|Ryan Kelly|+353 1 555 0037|ALIVE|
+279|Smith|Lucas|06/26/1938|F|371 King St W, Galway, Ireland|+353 1 555 0248|Olivia Smith|+353 1 555 0375|ALIVE|
+280|Campbell|Emma|02/03/1961|F|330 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0077|N/A||ALIVE|
+281|Lavoie|Evan|12/11/1970|M|443 Sherbrooke St, Cork, Ireland|+353 1 555 0514|Hannah Lavoie|+353 1 555 0524|ALIVE|
+282|GAUTHIER|Ava  |12/23/1938|M|588 Elm Dr, Dublin, Ireland|+353 1 555 0155|Evan Gauthier|+353 1 555 0431|ALIVE|
+283|Lavoie|Emma|04/18/1990|M||+353 1 555 0356|Nora Lavoie|+353 1 555 0474|ALIVE|
+284|Martin|Ryan|07/19/2000|M|505 Sherbrooke St, Galway, Ireland|+353 1 555 0022|Grace Martin|+353 1 555 0198|ALIVE|
+285|White|Nora|12/26/1990|F|871 Elm Dr, Cork, Ireland|+353 1 555 0222|Logan White|+353 1 555 0084|ALIVE|
+286|Roy|Owen|04/26/1998|M|536 Maple Ave, Cork, Ireland|+353 1 555 0366|Noah Roy|+353 1 555 0021|ALIVE|
+287|Roy|Abigail|05/07/1942|F|573 King St W, Galway, Ireland|+353 1 555 0153|Chloe Roy|+353 1 555 0267|ALIVE|
+288|Gauthier|Nora|05/21/2008|F|91 Lakeshore Blvd, Cork, Ireland|+353 1 555 0104|Owen Gauthier|+353 1 555 0410|ALIVE|
+289|Fraser|Noah|07/25/1938|M|211 Queen St E, Dublin, Ireland|+353 1 555 0562|Caleb Fraser|+353 1 555 0357|ALIVE|
+290|Gagnon|Jacob|05/16/1961|F|4 Elm Dr, Dublin, Ireland|+353 1 555 0239|Nathan Gagnon|+353 1 555 0152|ALIVE|
+291|Martin|Nathan|12/25/1986|F|785 Maple Ave, Cork, Ireland|+353 1 555 0187|Sophie Martin|+353 1 555 0295|ALIVE|
+292|Thompson|Emma|04/27/1954|M  |730 Queen St E, Galway, Ireland|+353 1 555 0054|Noah Thompson|+353 1 555 0049|ALIVE|
+293|Campbell|Logan|03/11/1986|M|721 King St W, Dublin, Ireland|+353 1 555 0147|Liam Campbell|+353 1 555 0061|ALIVE|
+294|Gagnon|Mia|12/03/1950|F|786 Sherbrooke St, Cork, Ireland|+353 1 555 0315|Chloe Gagnon|+353 1 555 0017|ALIVE|
+295|Smith|Sophie|06/12/1961|M|948 Queen St E, Dublin, Ireland|+353 1 555 0567|Dylan Smith|+353 1 555 0101|ALIVE|
+296|  Taylor |nora|04/26/1985|F|126 Elm Dr, Cork, Ireland|+353 1 555 0572|Lucas Taylor|+353 1 555 0033|ALIVE|
+297|  Martin |HANNAH|08/17/1955|F|595 King St W, Dublin, Ireland|+353 1 555 0453|Hannah Martin|+353 1 555 0504|ALIVE|
+298|Taylor|Grace|10/03/2002|F|144 Queen St E, Galway, Ireland|+353 1 555 0330|Olivia Taylor|+353 1 555 0533|ALIVE|
+299|Gauthier|Mia|11/20/1944|F|693 Bloor St, Cork, Ireland|+353 1 555 0106|Emma Gauthier|+353 1 555 0042|ALIVE|
+300|Gauthier|Logan|03/31/1946|F|317 Sherbrooke St, Dublin, Ireland|+353 1 555 0521|Nora Gauthier|+353 1 555 0496|ALIVE|
+301|Thompson|Nathan|09/20/1949|F|595 Maple Ave, Dublin, Ireland|+353 1 555 0529|Zoe Thompson|+353 1 555 0001|ALIVE|
+302|Thompson|Dylan|03/24/2017|F|761 Lakeshore Blvd, Cork, Ireland|+353 1 555 0062|Grace Thompson|+353 1 555 0237|ALIVE|
+303|Roy|Ryan|06/30/1933|F|683 Elm Dr, Cork, Ireland|+353 1 555 0172|Dylan Roy|+353 1 555 0544|ALIVE|
+304|Lavoie|Logan|04/28/1950|F|324 Bloor St, Galway, Ireland|+353 1 555 0233|Caleb Lavoie|+353 1 555 0210|alive|
+305|Murphy|Hannah|05/05/1935|F|144 Lakeshore Blvd, Dublin, Ireland|+353 1 555 0270|Claire Murphy|+353 1 555 0439|  ALIVE |
+306|Thompson|Nathan|11/28/1946|F|286 Queen St E, Dublin, Ireland|+353 1 555 0197|Dylan Thompson|+353 1 555 0466|ALIVE|
+307|Kelly|Connor|09/19/1992|F|76 Bloor St, Cork, Ireland|+353 1 555 0076|Olivia Kelly|+353 1 555 0109|ALIVE|
+308|Fortin|Grace|09/04/1975|F|568 Lakeshore Blvd, Cork, Ireland|+353 1 555 0126|Logan Fortin|+353 1 555 0110|ALIVE|
+309|WALSH|MIA|02/06/1935|F|985 King St W, Dublin, Ireland|+353 1 555 0269|Lucas Walsh|+353 1 555 0384|ALIVE|
+310|White|Emma|12/12/1945|M|863 Bloor St, Dublin, Ireland|+353 1 555 0284|Megan White|+353 1 555 0234|ALIVE|
+311|Gagnon|Ethan|08/31/1991|F|556 Queen St E, Dublin, Ireland|+353 1 555 0045|Nathan Gagnon|+353 1 555 0347|ALIVE  |
+312|Tremblay|Grace|04/01/1940|F|742 Bloor St, Galway, Ireland|+353 1 555 0424|Ethan Tremblay|+353 1 555 0387|ALIVE|
+313|Anderson  |liam|10/04/2011|F|881 Bloor St, Dublin, Ireland|+353 1 555 0256|Owen Anderson|+353 1 555 0157|ALIVE|
+314|Fortin|Nathan|11/18/1976|M|481 Sherbrooke St, Dublin, Ireland|+353 1 555 0184|Tyler Fortin|+353 1 555 0448|ALIVE|
+315|Ito|Haruto|02/07/1945|F|206 Maple Ave, Galway, Ireland|+353 1 555 0499|Ava Ito|+353 1 555 0331|ALIVE|
+316|ANDERSON|nora|04/11/1956|F|266 Queen St E, Cork, Ireland|+353 1 555 0462|Nora Anderson|+353 1 555 0527|ALIVE|
+317|  Walsh |  Caleb |08/27/1932|F|354 Maple Ave, Galway, Ireland|+353 1 555 0418|N/A|N/A|DECEASED|04/06/2024 03:25 AM
+318|  MacDonald |AVA|05/17/2013|F|49 King St W, Dublin, Ireland|+353 1 555 0120|Grace MacDonald|+353 1 555 0368|DECEASED|11/28/2023 06:32 AM
+319|ROY|LIAM|02/08/1960|M|843 Queen St E, Galway, Ireland|+353 1 555 0050|Evan Roy|+353 1 555 0341|ALIVE|
+320|  Wilson |Zoe  |12/03/2023|M|547 King St W, Galway, Ireland|+353 1 555 0528|Ava Wilson|+353 1 555 0396|ALIVE|
+321|SMITH|  Sophie |06/12/1961|M|948 Queen St E, Dublin, Ireland|+353 1 555 0567|Dylan Smith|+353 1 555 0101|ALIVE|
+230|Fraser|Jacob|01/05/1992|F||+353 1 555 0322|Jacob Fraser|+353 1 555 0419|ALIVE|
+241|White|Liam|11/11/1944|M|989 King St W, Galway, Ireland|+353 1 555 0293|Owen White|+353 1 555 0004|ALIVE|

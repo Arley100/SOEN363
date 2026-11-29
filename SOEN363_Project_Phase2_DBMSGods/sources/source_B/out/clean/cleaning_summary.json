@@ -1,0 +1,114 @@
+{
+  "per_table": {
+    "patients": {
+      "raw_rows": 717,
+      "clean_rows": 679,
+      "quarantine_rows": 38,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "exact_duplicate": 7,
+        "clean": 679,
+        "missing_required": 14,
+        "invalid_date": 7,
+        "duplicate_entity": 10
+      }
+    },
+    "admissions": {
+      "raw_rows": 1015,
+      "clean_rows": 933,
+      "quarantine_rows": 82,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "exact_duplicate": 15,
+        "clean": 933,
+        "missing_required": 9,
+        "cascade_parent_quarantined": 25,
+        "broken_reference": 15,
+        "invalid_date": 18
+      }
+    },
+    "triage": {
+      "raw_rows": 1000,
+      "clean_rows": 884,
+      "quarantine_rows": 116,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "broken_reference": 10,
+        "clean": 884,
+        "FIELD_out_of_range_nulled": 24,
+        "chronology_error": 15,
+        "cascade_parent_quarantined": 82,
+        "missing_required": 9
+      }
+    },
+    "unit_stays": {
+      "raw_rows": 1734,
+      "clean_rows": 1518,
+      "quarantine_rows": 216,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "clean": 1518,
+        "chronology_error": 34,
+        "cascade_parent_quarantined": 150,
+        "missing_required": 15,
+        "broken_reference": 17
+      }
+    },
+    "diagnoses": {
+      "raw_rows": 1867,
+      "clean_rows": 1635,
+      "quarantine_rows": 232,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "chronology_error": 19,
+        "cascade_parent_quarantined": 149,
+        "broken_reference": 19,
+        "code_outside_dictionary": 1,
+        "clean": 1635,
+        "missing_primary_diagnosis": 44
+      }
+    },
+    "discharges": {
+      "raw_rows": 970,
+      "clean_rows": 858,
+      "quarantine_rows": 112,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "clean": 858,
+        "cascade_parent_quarantined": 77,
+        "chronology_error": 18,
+        "missing_required": 7,
+        "inconsistent_status": 10
+      }
+    },
+    "staff": {
+      "raw_rows": 60,
+      "clean_rows": 60,
+      "quarantine_rows": 0,
+      "reconciliation_gap": 0,
+      "by_rule": {
+        "clean": 60
+      }
+    }
+  },
+  "quarantine_by_rule": {
+    "broken_reference": 61,
+    "cascade_parent_quarantined": 483,
+    "chronology_error": 86,
+    "code_outside_dictionary": 1,
+    "duplicate_entity": 10,
+    "exact_duplicate": 22,
+    "inconsistent_status": 10,
+    "invalid_date": 25,
+    "missing_primary_diagnosis": 44,
+    "missing_required": 54
+  },
+  "total_log_entries": 10823,
+  "config": {
+    "source_system": "CityHospitalEHR",
+    "continent": "North America",
+    "tz_assumption": "Eastern Standard Time (UTC-5). Z/UTC suffix on adm_ts stripped; treated as local time (assumed erroneous data-entry artefact).",
+    "icd9_note": "486.0 excluded from valid set: ICD-9 code 486 has no .0 subcategory. Full ICD-9 dictionary check pending team delivery.",
+    "ambiguous_dates_note": "7 birth_dates flagged in manifest as MM/DD cannot be auto-detected without an external reference (both parts \u226412 is indistinguishable from valid DD/MM). These rows remain in clean output with DD/MM interpretation. Manual review against review_patients.csv recommended."
+  }
+}

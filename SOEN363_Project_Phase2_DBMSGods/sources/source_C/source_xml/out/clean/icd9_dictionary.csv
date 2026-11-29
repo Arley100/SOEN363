@@ -1,0 +1,43 @@
+icd9_code,short_description,long_description,disease_category
+011.90,Pulmonary TB NOS-unspec,"Pulmonary tuberculosis, unspecified, unspecified",Infectious and parasitic diseases
+038.9,Septicemia NOS,Unspecified septicemia,Infectious and parasitic diseases
+042,Human immuno virus dis,Human immunodeficiency virus [HIV] disease,Infectious and parasitic diseases
+084.6,Malaria NOS,"Malaria, unspecified",Infectious and parasitic diseases
+250.00,DMII wo cmp nt st uncntr,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled","Endocrine, nutritional and metabolic diseases"
+250.13,DMI ketoacd uncontrold,"Diabetes with ketoacidosis, type I [juvenile type], uncontrolled","Endocrine, nutritional and metabolic diseases"
+272.4,Hyperlipidemia NEC/NOS,Other and unspecified hyperlipidemia,"Endocrine, nutritional and metabolic diseases"
+276.51,Dehydration,Dehydration,"Endocrine, nutritional and metabolic diseases"
+278.00,Obesity NOS,"Obesity, unspecified","Endocrine, nutritional and metabolic diseases"
+285.9,Anemia NOS,"Anemia, unspecified",Diseases of the blood
+303.90,Alcoh dep NEC/NOS-unspec,"Other and unspecified alcohol dependence, unspecified",Mental disorders
+305.1,Tobacco use disorder,Tobacco use disorder,Mental disorders
+366.9,Cataract NOS,Unspecified cataract,Nervous system and sense organs
+401.9,Hypertension NOS,Unspecified essential hypertension,Circulatory system
+410.71,"Subendo infarct, initial","Subendocardial infarction, initial episode of care",Circulatory system
+410.91,"AMI NOS, initial","Acute myocardial infarction of unspecified site, initial episode of care",Circulatory system
+411.1,Intermed coronary synd,Intermediate coronary syndrome,Circulatory system
+414.01,Crnry athrscl natve vssl,Coronary atherosclerosis of native coronary artery,Circulatory system
+427.31,Atrial fibrillation,Atrial fibrillation,Circulatory system
+428.0,CHF NOS,"Congestive heart failure, unspecified",Circulatory system
+434.91,Crbl art ocl NOS w infrc,"Cerebral artery occlusion, unspecified with cerebral infarction",Circulatory system
+436,Cva,"Acute, but ill-defined, cerebrovascular disease",Circulatory system
+481,Pneumococcal pneumonia,Pneumococcal pneumonia [Streptococcus pneumoniae pneumonia],Respiratory system
+486,"Pneumonia, organism NOS","Pneumonia, organism unspecified",Respiratory system
+491.21,Obs chr bronc w(ac) exac,Obstructive chronic bronchitis with (acute) exacerbation,Respiratory system
+493.92,Asthma NOS w (ac) exac,"Asthma, unspecified type, with (acute) exacerbation",Respiratory system
+540.9,Acute appendicitis NOS,Acute appendicitis without mention of peritonitis,Digestive system
+550.90,Unilat inguinal hernia,"Inguinal hernia, without mention of obstruction or gangrene, unilateral or unspecified (not specified as recurrent)",Digestive system
+558.9,Noninf gastroenterit NEC,Other and unspecified noninfectious gastroenteritis and colitis,Digestive system
+574.00,Cholelith w ac cholecyst,"Calculus of gallbladder with acute cholecystitis, without mention of obstruction",Digestive system
+584.9,Acute kidney failure NOS,"Acute kidney failure, unspecified",Genitourinary system
+585.9,Chronic kidney dis NOS,"Chronic kidney disease, unspecified",Genitourinary system
+599.0,Urin tract infection NOS,"Urinary tract infection, site not specified",Genitourinary system
+715.15,Loc prim osteoart-pelvis,"Osteoarthrosis, localized, primary, pelvic region and thigh",Musculoskeletal system
+715.16,Loc prim osteoart-l/leg,"Osteoarthrosis, localized, primary, lower leg",Musculoskeletal system
+724.2,Lumbago,Lumbago,Musculoskeletal system
+820.8,Fx neck of femur NOS-cl,Closed fracture of unspecified part of neck of femur,Injury and poisoning
+821.01,Fx femur shaft-closed,Closed fracture of shaft of femur,Injury and poisoning
+850.11,Concus-brief coma <31 mn,"Concussion, with loss of consciousness of 30 minutes or less",Injury and poisoning
+995.91,Sepsis,Sepsis,Injury and poisoning
+E812.0,Mv collision NOS-driver,Other motor vehicle traffic accident involving collision with motor vehicle injuring driver of motor vehicle other than motorcycle,External causes of injury (E codes)
+V30.00,Single lb in-hosp w/o cs,"Single liveborn, born in hospital, delivered without mention of cesarean section",Supplementary factors (V codes)

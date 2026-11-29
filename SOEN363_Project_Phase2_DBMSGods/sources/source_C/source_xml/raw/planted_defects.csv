@@ -1,0 +1,652 @@
+file,entity,record_id,field,defect_type,description
+hospital_records.xml,patient,P0521,@patientNo,duplicate_entity,"Same person as P0304 (same name, DOB, sex) registered twice (address abbreviated); admission A00830 filed under the duplicate"
+hospital_records.xml,patient,P0522,@patientNo,duplicate_entity,"Same person as P0303 (same name, DOB, sex) registered twice (cell missing); admission A00792 filed under the duplicate"
+hospital_records.xml,patient,P0523,@patientNo,duplicate_entity,"Same person as P0372 (same name, DOB, sex) registered twice (name upper-case); admission A00786 filed under the duplicate"
+hospital_records.xml,patient,P0524,@patientNo,duplicate_entity,"Same person as P0493 (same name, DOB, sex) registered twice (name upper-case); admission A00137 filed under the duplicate"
+hospital_records.xml,patient,P0525,@patientNo,duplicate_entity,"Same person as P0008 (same name, DOB, sex) registered twice (cell missing); admission A00599 filed under the duplicate"
+hospital_records.xml,patient,P0526,@patientNo,duplicate_entity,"Same person as P0039 (same name, DOB, sex) registered twice (name upper-case); admission A00609 filed under the duplicate"
+hospital_records.xml,patient,P0527,@patientNo,duplicate_entity,"Same person as P0146 (same name, DOB, sex) registered twice (name upper-case); admission A00840 filed under the duplicate"
+hospital_records.xml,patient,P0528,@patientNo,duplicate_entity,"Same person as P0414 (same name, DOB, sex) registered twice (cell missing); admission A00809 filed under the duplicate"
+hospital_records.xml,patient,P0529,@patientNo,duplicate_entity,"Same person as P0198 (same name, DOB, sex) registered twice (address abbreviated); admission A00649 filed under the duplicate"
+hospital_records.xml,patient,P0530,@patientNo,duplicate_entity,"Same person as P0097 (same name, DOB, sex) registered twice (name upper-case); admission A00468 filed under the duplicate"
+hospital_records.xml,patient,P0250,Name,same_name_different_person,"Renamed from 'Puleng Pillay' to share the name of P0440; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0384,Name,same_name_different_person,"Renamed from 'Tariq Maseko' to share the name of P0309; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0258,Name,same_name_different_person,"Renamed from 'Lucky Maluleke' to share the name of P0105; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0266,Name,same_name_different_person,"Renamed from 'Peter du Plessis' to share the name of P0005; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0510,Name,same_name_different_person,"Renamed from 'Ashwin Khumalo' to share the name of P0128; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0062,Name,same_name_different_person,"Renamed from 'Pieter Hendricks' to share the name of P0382; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0236,Name,same_name_different_person,"Renamed from 'Pieter Coetzee' to share the name of P0372; different DOB and contact details, so a different person"
+hospital_records.xml,patient,P0445,@patientNo,malformed_record,patientNo attribute removed (record has no ID)
+hospital_records.xml,patient,P0354,@patientNo,malformed_record,patientNo attribute removed (record has no ID)
+hospital_records.xml,patient,P0484,@patientNo,malformed_record,patientNo attribute removed (record has no ID)
+hospital_records.xml,admission,A00793,@admissionNo,malformed_record,"admissionNo typed as 'A0O793' (letter O, not zero); notes for this admission no longer match"
+hospital_records.xml,admission,A00151,@admissionNo,malformed_record,"admissionNo typed as 'A0O151' (letter O, not zero); notes for this admission no longer match"
+hospital_records.xml,admission,A00098,@admissionNo,malformed_record,"admissionNo typed as 'A0O098' (letter O, not zero); notes for this admission no longer match"
+hospital_records.xml,dx,D00392,@dxNo,malformed_record,dxNo attribute removed (record has no ID)
+hospital_records.xml,dx,D00107,@dxNo,malformed_record,dxNo attribute removed (record has no ID)
+clinical_notes.xml,note,N00408,@noteNo,malformed_record,noteNo is not a valid identifier ('N-?')
+clinical_notes.xml,note,N00481,@noteNo,malformed_record,noteNo is not a valid identifier ('N-?')
+hospital_records.xml,admission,A00524,@ref,inconsistent_reference,Admission nested under P0134 but ref says P0343
+hospital_records.xml,admission,A00659,@ref,inconsistent_reference,Admission nested under P0448 but ref says P0187
+hospital_records.xml,admission,A00469,@ref,inconsistent_reference,Admission nested under P0172 but ref says P0276
+hospital_records.xml,admission,A00721,@ref,inconsistent_reference,Admission nested under P0227 but ref says P0344
+hospital_records.xml,admission,A00382,@ref,inconsistent_reference,Admission nested under P0178 but ref says P0494
+hospital_records.xml,admission,A00455,@ref,inconsistent_reference,Admission nested under P0152 but ref says P0067
+hospital_records.xml,admission,A00134,@ref,inconsistent_reference,Admission nested under P0254 but ref says P0297
+hospital_records.xml,admission,A00503,@ref,inconsistent_reference,Admission nested under P0160 but ref says P0126
+hospital_records.xml,admission,A00157,@ref,inconsistent_reference,Admission nested under P0416 but ref says P0184
+hospital_records.xml,admission,A00486,@ref,inconsistent_reference,Admission nested under P0208 but ref says P0164
+hospital_records.xml,patient,P0444,BirthDate,missing_required,'2003/05/05' -> 'N/A'
+hospital_records.xml,patient,P0462,BirthDate,missing_required,'1982/07/30' -> <element missing>
+hospital_records.xml,patient,P0496,BirthDate,missing_required,'1990/08/14' -> ''
+hospital_records.xml,patient,P0098,BirthDate,missing_required,'1972/09/12' -> <element missing>
+hospital_records.xml,patient,P0241,Sex,missing_required,'Female' -> '-'
+hospital_records.xml,patient,P0058,Sex,missing_required,'M' -> ''
+hospital_records.xml,patient,P0248,Sex,missing_required,'M' -> ''
+hospital_records.xml,patient,P0142,Name/Surname,missing_required,'Motaung' -> 'Unknown'
+hospital_records.xml,patient,P0515,Name/Surname,missing_required,'Mathebula' -> ''
+hospital_records.xml,patient,P0281,Name/Surname,missing_required,'Petersen' -> 'N/A'
+hospital_records.xml,admission,A00506,AdmitDT,missing_required,'2023/04/29 08:47' -> ''
+hospital_records.xml,admission,A00696,AdmitDT,missing_required,'2024/04/05 18:04' -> 'N/A'
+hospital_records.xml,admission,A00289,AdmitDT,missing_required,'2022/04/24 05:08' -> ''
+hospital_records.xml,admission,A00088,AdmitDT,missing_required,'2021/05/21 09:53' -> 'Unknown'
+hospital_records.xml,admission,A00399,Category,missing_required,'Urgent' -> '-'
+hospital_records.xml,admission,A00054,Category,missing_required,'Casualty' -> 'N/A'
+hospital_records.xml,admission,A00822,Category,missing_required,'Casualty' -> <element missing>
+hospital_records.xml,admission,A00845,Category,missing_required,'Casualty' -> ''
+hospital_records.xml,triage,T00203,SATS,missing_required,'Orange' -> ''
+hospital_records.xml,triage,T00123,SATS,missing_required,'Orange' -> '-'
+hospital_records.xml,triage,T00599,SATS,missing_required,'Orange' -> '-'
+hospital_records.xml,triage,T00064,SATS,missing_required,'Green' -> <element missing>
+hospital_records.xml,triage,T00071,SATS,missing_required,'Yellow' -> 'N/A'
+hospital_records.xml,stay,W00508,InDT,missing_required,'2022/03/03 13:17' -> '-'
+hospital_records.xml,stay,W01478,InDT,missing_required,'2024/06/09 07:56' -> '-'
+hospital_records.xml,stay,W00750,InDT,missing_required,'2022/09/25 14:19' -> <element missing>
+hospital_records.xml,stay,W01082,InDT,missing_required,'2023/06/07 20:21' -> 'N/A'
+hospital_records.xml,stay,W00342,Unit,missing_required,'Casualty' -> 'N/A'
+hospital_records.xml,stay,W00619,Unit,missing_required,'Casualty' -> ''
+hospital_records.xml,stay,W00777,Unit,missing_required,'Casualty' -> 'Unknown'
+hospital_records.xml,stay,W01356,Unit,missing_required,'Surgical Ward' -> 'Unknown'
+hospital_records.xml,dx,D00201,Code,missing_required,'427.31' -> <element missing>
+hospital_records.xml,dx,D01115,Code,missing_required,'558.9' -> 'N/A'
+hospital_records.xml,dx,D00642,Code,missing_required,'540.9' -> 'N/A'
+hospital_records.xml,dx,D01306,Code,missing_required,'305.1' -> 'Unknown'
+hospital_records.xml,dx,D00188,Code,missing_required,'011.90' -> '-'
+hospital_records.xml,dx,D00675,Code,missing_required,'276.51' -> 'Unknown'
+hospital_records.xml,dx,D00729,@kind,missing_required,'Additional' -> 'N/A'
+hospital_records.xml,dx,D00678,@kind,missing_required,'Principal' -> 'Unknown'
+hospital_records.xml,dx,D00018,@kind,missing_required,'Principal' -> 'Unknown'
+hospital_records.xml,imaging,I00083,PerformedDT,missing_required,'2021/09/06 05:56' -> 'Unknown'
+hospital_records.xml,imaging,I00308,PerformedDT,missing_required,'2023/05/29 19:54' -> <element missing>
+hospital_records.xml,imaging,I00296,PerformedDT,missing_required,'2023/05/02 10:56' -> 'Unknown'
+hospital_records.xml,imaging,I00206,Modality,missing_required,'CT Coronary Angiography' -> ''
+hospital_records.xml,imaging,I00163,Modality,missing_required,'Abdominal Ultrasound' -> <element missing>
+hospital_records.xml,proc,OP0148,ProcName,missing_required,"'Open reduction of fracture with internal fixation, femur' -> <element missing>"
+hospital_records.xml,proc,OP0274,ProcName,missing_required,'Total knee replacement' -> ''
+hospital_records.xml,proc,OP0211,ProcDT,missing_required,'2023/11/01 13:33' -> <element missing>
+hospital_records.xml,proc,OP0137,ProcDT,missing_required,'2022/10/25 05:03' -> '-'
+hospital_records.xml,discharge,X00349,DischargeDT,missing_required,'2022/09/03 04:16' -> 'Unknown'
+hospital_records.xml,discharge,X00087,DischargeDT,missing_required,'2021/06/01 02:47' -> 'N/A'
+hospital_records.xml,discharge,X00197,DischargeDT,missing_required,'2021/12/18 23:04' -> '-'
+hospital_records.xml,discharge,X00644,Destination,missing_required,'Transfer Out' -> 'Unknown'
+hospital_records.xml,discharge,X00115,Destination,missing_required,'Transfer Out' -> 'Unknown'
+hospital_records.xml,discharge,X00569,Destination,missing_required,'Home' -> '-'
+clinical_notes.xml,note,N00550,Type,missing_required,'Discharge Summary' -> 'N/A'
+clinical_notes.xml,note,N00712,Type,missing_required,'Discharge Summary' -> 'N/A'
+clinical_notes.xml,note,N00851,Type,missing_required,'Discharge Summary' -> ''
+clinical_notes.xml,note,N00255,@admission,broken_reference,A00253 -> A08908 (no such admission)
+clinical_notes.xml,note,N00260,@admission,broken_reference,A00256 -> A08240 (no such admission)
+clinical_notes.xml,note,N00152,@admission,broken_reference,A00153 -> A02677 (no such admission)
+clinical_notes.xml,note,N00333,@admission,broken_reference,A00319 -> A08830 (no such admission)
+clinical_notes.xml,note,N00380,@admission,broken_reference,A00370 -> A05107 (no such admission)
+clinical_notes.xml,note,N00464,@admission,broken_reference,A00437 -> A09469 (no such admission)
+clinical_notes.xml,note,N00760,@admission,broken_reference,A00701 -> A06915 (no such admission)
+clinical_notes.xml,note,N00641,@admission,broken_reference,A00588 -> A02197 (no such admission)
+clinical_notes.xml,note,N00065,@admission,broken_reference,A00065 -> A02320 (no such admission)
+clinical_notes.xml,note,N00017,@admission,broken_reference,A00021 -> A02043 (no such admission)
+clinical_notes.xml,note,N00834,@admission,broken_reference,A00772 -> A03683 (no such admission)
+clinical_notes.xml,note,N00678,@admission,broken_reference,A00620 -> A03112 (no such admission)
+hospital_records.xml,dx,D00499,@doctor,broken_reference,S014 -> S907 (no such staff member)
+hospital_records.xml,dx,D00613,@doctor,broken_reference,S036 -> S924 (no such staff member)
+hospital_records.xml,dx,D00731,@doctor,broken_reference,S009 -> S921 (no such staff member)
+hospital_records.xml,dx,D00713,@doctor,broken_reference,S001 -> S906 (no such staff member)
+hospital_records.xml,dx,D00231,@doctor,broken_reference,S012 -> S976 (no such staff member)
+hospital_records.xml,dx,D00130,@doctor,broken_reference,S004 -> S925 (no such staff member)
+hospital_records.xml,dx,D00380,@doctor,broken_reference,S006 -> S996 (no such staff member)
+hospital_records.xml,dx,D00673,@doctor,broken_reference,S023 -> S966 (no such staff member)
+hospital_records.xml,triage,T00191,@nurse,broken_reference,S055 -> S940 (no such staff member)
+hospital_records.xml,triage,T00010,@nurse,broken_reference,S040 -> S947 (no such staff member)
+hospital_records.xml,triage,T00404,@nurse,broken_reference,S039 -> S955 (no such staff member)
+hospital_records.xml,triage,T00377,@nurse,broken_reference,S040 -> S964 (no such staff member)
+hospital_records.xml,triage,T00512,@nurse,broken_reference,S045 -> S905 (no such staff member)
+hospital_records.xml,triage,T00627,@nurse,broken_reference,S047 -> S987 (no such staff member)
+hospital_records.xml,stay,W00804,@doctor,broken_reference,S016 -> S961 (no such staff member)
+hospital_records.xml,stay,W00831,@doctor,broken_reference,S017 -> S972 (no such staff member)
+hospital_records.xml,stay,W00426,@doctor,broken_reference,S032 -> S949 (no such staff member)
+hospital_records.xml,stay,W00742,@doctor,broken_reference,S016 -> S990 (no such staff member)
+hospital_records.xml,stay,W00547,@doctor,broken_reference,S003 -> S924 (no such staff member)
+hospital_records.xml,imaging,I00459,@radiographer,broken_reference,S064 -> S920 (no such staff member)
+hospital_records.xml,imaging,I00237,@radiographer,broken_reference,S062 -> S975 (no such staff member)
+hospital_records.xml,imaging,I00388,@radiographer,broken_reference,S062 -> S922 (no such staff member)
+hospital_records.xml,imaging,I00414,@radiographer,broken_reference,S065 -> S907 (no such staff member)
+hospital_records.xml,discharge,X00196,@doctor,broken_reference,S017 -> S905 (no such staff member)
+hospital_records.xml,discharge,X00015,@doctor,broken_reference,S017 -> S918 (no such staff member)
+hospital_records.xml,discharge,X00333,@doctor,broken_reference,S027 -> S997 (no such staff member)
+hospital_records.xml,discharge,X00669,@doctor,broken_reference,S026 -> S931 (no such staff member)
+hospital_records.xml,discharge,X00256,@doctor,broken_reference,S029 -> S945 (no such staff member)
+hospital_records.xml,stay,W00943,InDT/OutDT,chronology_error,entry and exit swapped (exit 2023/02/19 14:30 before entry 2023/02/27 14:06)
+hospital_records.xml,stay,W00160,InDT/OutDT,chronology_error,entry and exit swapped (exit 2021/05/16 14:51 before entry 2021/05/22 14:45)
+hospital_records.xml,stay,W00530,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/03/18 09:39 before entry 2022/03/18 12:24)
+hospital_records.xml,stay,W00216,InDT/OutDT,chronology_error,entry and exit swapped (exit 2021/07/07 14:22 before entry 2021/07/07 22:14)
+hospital_records.xml,stay,W00477,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/02/12 00:50 before entry 2022/02/12 03:44)
+hospital_records.xml,stay,W01264,InDT/OutDT,chronology_error,entry and exit swapped (exit 2023/11/21 00:10 before entry 2023/11/24 21:06)
+hospital_records.xml,stay,W01009,InDT/OutDT,chronology_error,entry and exit swapped (exit 2023/04/24 14:48 before entry 2023/04/25 01:13)
+hospital_records.xml,stay,W00500,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/02/26 02:51 before entry 2022/02/26 15:08)
+hospital_records.xml,stay,W00983,InDT/OutDT,chronology_error,entry and exit swapped (exit 2023/04/03 14:11 before entry 2023/04/04 03:37)
+hospital_records.xml,stay,W00869,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/12/30 06:36 before entry 2023/01/03 11:52)
+hospital_records.xml,stay,W01566,InDT/OutDT,chronology_error,entry and exit swapped (exit 2024/09/22 08:04 before entry 2024/09/25 00:12)
+hospital_records.xml,stay,W00707,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/08/30 21:07 before entry 2022/09/03 04:16)
+hospital_records.xml,stay,W00575,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/04/21 19:59 before entry 2022/04/22 02:10)
+hospital_records.xml,stay,W00427,InDT/OutDT,chronology_error,entry and exit swapped (exit 2022/01/07 09:09 before entry 2022/01/07 13:10)
+hospital_records.xml,stay,W00237,InDT/OutDT,chronology_error,entry and exit swapped (exit 2021/07/16 17:14 before entry 2021/07/21 01:58)
+hospital_records.xml,discharge,X00707,DischargeDT,chronology_error,2024/05/07 05:52 -> 2024/04/26 11:59: discharge before admission
+hospital_records.xml,discharge,X00553,DischargeDT,chronology_error,2023/07/18 23:07 -> 2023/07/06 19:40: discharge before admission
+hospital_records.xml,discharge,X00691,DischargeDT,chronology_error,2024/04/08 19:31 -> 2024/03/30 17:15: discharge before admission
+hospital_records.xml,discharge,X00732,DischargeDT,chronology_error,2024/06/16 12:45 -> 2024/06/04 00:34: discharge before admission
+hospital_records.xml,discharge,X00748,DischargeDT,chronology_error,2024/08/02 14:05 -> 2024/07/30 23:45: discharge before admission
+hospital_records.xml,discharge,X00125,DischargeDT,chronology_error,2021/08/19 02:48 -> 2021/08/13 21:46: discharge before admission
+hospital_records.xml,discharge,X00775,DischargeDT,chronology_error,2024/09/26 17:47 -> 2024/09/17 13:59: discharge before admission
+hospital_records.xml,discharge,X00291,DischargeDT,chronology_error,2022/05/06 11:01 -> 2022/04/29 04:32: discharge before admission
+hospital_records.xml,imaging,I00269,PerformedDT,chronology_error,2023/02/20 16:30 -> 2023/02/20 13:23: performed before it was requested
+hospital_records.xml,imaging,I00475,PerformedDT,chronology_error,2025/01/23 18:10 -> 2025/01/23 10:11: performed before it was requested
+hospital_records.xml,imaging,I00287,PerformedDT,chronology_error,2023/04/19 23:12 -> 2023/04/19 14:07: performed before it was requested
+hospital_records.xml,imaging,I00006,PerformedDT,chronology_error,2021/01/21 07:30 -> 2021/01/21 01:03: performed before it was requested
+hospital_records.xml,imaging,I00165,PerformedDT,chronology_error,2022/04/06 09:51 -> 2022/04/06 00:43: performed before it was requested
+hospital_records.xml,imaging,I00190,PerformedDT,chronology_error,2022/07/18 14:52 -> 2022/07/18 08:48: performed before it was requested
+hospital_records.xml,imaging,I00326,PerformedDT,chronology_error,2023/07/20 08:06 -> 2023/07/20 02:12: performed before it was requested
+hospital_records.xml,imaging,I00481,PerformedDT,chronology_error,2025/01/29 19:17 -> 2025/01/29 16:20: performed before it was requested
+hospital_records.xml,imaging,I00182,PerformedDT,chronology_error,2022/05/17 21:18 -> 2022/05/20 21:35: performed after discharge
+hospital_records.xml,imaging,I00030,PerformedDT,chronology_error,2021/04/03 02:52 -> 2021/04/08 15:59: performed after discharge
+hospital_records.xml,imaging,I00430,PerformedDT,chronology_error,2024/07/02 03:00 -> 2024/07/05 01:21: performed after discharge
+hospital_records.xml,imaging,I00304,PerformedDT,chronology_error,2023/05/23 18:40 -> 2023/05/27 16:35: performed after discharge
+hospital_records.xml,imaging,I00315,PerformedDT,chronology_error,2023/06/04 11:22 -> 2023/06/13 23:04: performed after discharge
+hospital_records.xml,imaging,I00186,PerformedDT,chronology_error,2022/06/18 10:57 -> 2022/06/23 08:45: performed after discharge
+hospital_records.xml,proc,OP0097,ProcDT,chronology_error,2022/04/12 00:29 -> 2022/04/08 18:43: procedure before admission
+hospital_records.xml,proc,OP0224,ProcDT,chronology_error,2023/12/14 17:17 -> 2023/12/11 07:00: procedure before admission
+hospital_records.xml,proc,OP0112,ProcDT,chronology_error,2022/07/13 17:55 -> 2022/07/05 10:48: procedure before admission
+hospital_records.xml,proc,OP0086,ProcDT,chronology_error,2022/03/07 19:43 -> 2022/03/05 13:50: procedure before admission
+hospital_records.xml,proc,OP0004,ProcDT,chronology_error,2021/01/24 08:00 -> 2021/01/21 01:41: procedure before admission
+hospital_records.xml,proc,OP0053,ProcDT,chronology_error,2021/09/18 04:27 -> 2021/09/13 19:47: procedure before admission
+hospital_records.xml,proc,OP0020,ProcDT,chronology_error,2021/03/29 19:40 -> 2021/04/06 20:46: procedure after discharge
+hospital_records.xml,proc,OP0165,ProcDT,chronology_error,2023/02/26 00:57 -> 2023/03/03 22:15: procedure after discharge
+hospital_records.xml,proc,OP0205,ProcDT,chronology_error,2023/10/08 22:02 -> 2023/10/14 19:47: procedure after discharge
+hospital_records.xml,proc,OP0258,ProcDT,chronology_error,2024/08/28 04:22 -> 2024/08/31 13:21: procedure after discharge
+hospital_records.xml,proc,OP0070,ProcDT,chronology_error,2021/12/25 21:52 -> 2022/01/02 04:50: procedure after discharge
+hospital_records.xml,triage,T00176,AssessedDT,chronology_error,2022/02/03 21:54 -> 2022/02/02 21:54: triage one day before admission
+hospital_records.xml,triage,T00225,AssessedDT,chronology_error,2022/05/02 00:17 -> 2022/05/01 00:17: triage one day before admission
+hospital_records.xml,triage,T00487,AssessedDT,chronology_error,2023/10/28 11:52 -> 2023/10/27 11:52: triage one day before admission
+hospital_records.xml,triage,T00164,AssessedDT,chronology_error,2022/01/15 08:00 -> 2022/01/14 08:00: triage one day before admission
+hospital_records.xml,triage,T00091,AssessedDT,chronology_error,2021/08/10 22:29 -> 2021/08/09 22:29: triage one day before admission
+hospital_records.xml,triage,T00296,AssessedDT,chronology_error,2022/10/22 17:51 -> 2022/10/21 17:51: triage one day before admission
+hospital_records.xml,dx,D00482,DxDT,chronology_error,2022/03/30 17:51 -> 2022/04/12 13:09: diagnosis after discharge
+hospital_records.xml,dx,D00953,DxDT,chronology_error,2023/07/03 04:10 -> 2023/07/16 15:46: diagnosis after discharge
+hospital_records.xml,dx,D00815,DxDT,chronology_error,2023/02/19 15:55 -> 2023/03/21 02:52: diagnosis after discharge
+hospital_records.xml,dx,D00446,DxDT,chronology_error,2022/03/09 00:29 -> 2022/03/14 12:01: diagnosis after discharge
+hospital_records.xml,dx,D00340,DxDT,chronology_error,2021/12/05 12:58 -> 2021/12/12 11:11: diagnosis after discharge
+hospital_records.xml,dx,D00520,DxDT,chronology_error,2022/05/07 08:18 -> 2022/05/15 15:28: diagnosis after discharge
+hospital_records.xml,dx,D00703,DxDT,chronology_error,2022/11/15 23:16 -> 2022/11/24 05:01: diagnosis after discharge
+hospital_records.xml,dx,D00756,DxDT,chronology_error,2022/12/26 05:11 -> 2023/01/12 12:51: diagnosis after discharge
+hospital_records.xml,patient,P0447,BirthDate,chronology_error,1964/07/27 -> 2024/01/25: birth date after first admission
+hospital_records.xml,patient,P0003,BirthDate,chronology_error,1994/08/15 -> 2022/05/23: birth date after first admission
+hospital_records.xml,patient,P0017,BirthDate,chronology_error,1983/05/11 -> 2022/05/01: birth date after first admission
+hospital_records.xml,patient,P0147,BirthDate,chronology_error,1963/02/02 -> 2022/11/15: birth date after first admission
+hospital_records.xml,admission,A00715,Status,status_discharge_mismatch,'Discharged' -> 'Admitted' although a discharge record exists
+hospital_records.xml,admission,A00127,Status,status_discharge_mismatch,'Discharged' -> 'Admitted' although a discharge record exists
+hospital_records.xml,admission,A00164,Status,status_discharge_mismatch,'Discharged' -> 'Admitted' although a discharge record exists
+hospital_records.xml,admission,A00405,Status,status_discharge_mismatch,'Discharged' -> 'Admitted' although a discharge record exists
+hospital_records.xml,admission,A00691,Status,status_discharge_mismatch,'Discharged' -> 'Admitted' although a discharge record exists
+hospital_records.xml,admission,A00128,Discharge,status_discharge_mismatch,Status 'Discharged' but discharge record X00128 removed
+hospital_records.xml,admission,A00179,Discharge,status_discharge_mismatch,Status 'Discharged' but discharge record X00179 removed
+hospital_records.xml,admission,A00325,Discharge,status_discharge_mismatch,Status 'Discharged' but discharge record X00320 removed
+hospital_records.xml,admission,A00142,Discharge,status_discharge_mismatch,Status 'Discharged' but discharge record X00142 removed
+hospital_records.xml,admission,A00059,Discharge,status_discharge_mismatch,Status 'Discharged' but discharge record X00055 removed
+hospital_records.xml,admission,A00113,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00199 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00004,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00006 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00168,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00296 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00573,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01001 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00228,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00396 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00092,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00160 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00023,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00041 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00764,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01313 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00319,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00557 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00579,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01007 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00692,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01195 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00264,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00462 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00050,Dx/@kind,missing_primary_diagnosis,primary diagnosis D00086 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00729,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01253 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,admission,A00648,Dx/@kind,missing_primary_diagnosis,primary diagnosis D01122 relabelled 'Principal' -> 'Additional'
+hospital_records.xml,order,R00091,RequestedDT,ambiguous_date,2021/09/03 17:47 written as 03/09/2021 17:47 (day/month order unclear)
+hospital_records.xml,admission,A00299,AdmitDT,ambiguous_date,2022/05/10 09:41 written as 10/05/2022 09:41 (day/month order unclear)
+hospital_records.xml,order,R00002,RequestedDT,ambiguous_date,2021/01/08 13:24 written as 08/01/2021 13:24 (day/month order unclear)
+hospital_records.xml,dx,D00125,DxDT,ambiguous_date,2021/05/01 23:27 written as 01/05/2021 23:27 (day/month order unclear)
+hospital_records.xml,order,R00083,RequestedDT,ambiguous_date,2021/08/03 10:20 written as 03/08/2021 10:20 (day/month order unclear)
+clinical_notes.xml,note,N00790,WrittenDT,ambiguous_date,2024/06/11 00:12 written as 11/06/2024 00:12 (day/month order unclear)
+clinical_notes.xml,note,N00889,WrittenDT,ambiguous_date,2025/01/02 09:47 written as 02/01/2025 09:47 (day/month order unclear)
+hospital_records.xml,imaging,I00101,PerformedDT,ambiguous_date,2021/11/09 01:30 written as 09/11/2021 01:30 (day/month order unclear)
+hospital_records.xml,dx,D01008,DxDT,ambiguous_date,2023/09/01 10:13 written as 01/09/2023 10:13 (day/month order unclear)
+hospital_records.xml,order,R00359,RequestedDT,ambiguous_date,2023/08/03 01:27 written as 03/08/2023 01:27 (day/month order unclear)
+hospital_records.xml,imaging,I00466,PerformedDT,ambiguous_date,2025/01/03 22:24 written as 03/01/2025 22:24 (day/month order unclear)
+hospital_records.xml,order,R00299,RequestedDT,ambiguous_date,2023/03/01 00:12 written as 01/03/2023 00:12 (day/month order unclear)
+hospital_records.xml,triage,T00041,AssessedDT,ambiguous_date,2021/04/12 19:22 written as 12/04/2021 19:22 (day/month order unclear)
+clinical_notes.xml,note,N00135,WrittenDT,ambiguous_date,2021/09/02 21:21 written as 02/09/2021 21:21 (day/month order unclear)
+hospital_records.xml,triage,T00013,AssessedDT,ambiguous_date,2021/02/07 01:11 written as 07/02/2021 01:11 (day/month order unclear)
+hospital_records.xml,stay,W01154,InDT,ambiguous_date,2023/08/12 20:07 written as 12/08/2023 20:07 (day/month order unclear)
+hospital_records.xml,dx,D01097,DxDT,ambiguous_date,2023/12/06 12:00 written as 06/12/2023 12:00 (day/month order unclear)
+hospital_records.xml,patient,P0407,BirthDate,ambiguous_date,1970/04/01 written as 01/04/1970 (day/month order unclear)
+hospital_records.xml,patient,P0177,BirthDate,ambiguous_date,1984/12/02 written as 02/12/1984 (day/month order unclear)
+hospital_records.xml,patient,P0105,BirthDate,ambiguous_date,2005/06/09 written as 09/06/2005 (day/month order unclear)
+hospital_records.xml,imaging,I00214,PerformedDT,date_format_variant,"2022/09/20 16:20 written as 2022-09-20T16:20 (other format, unambiguous)"
+hospital_records.xml,admission,A00273,AdmitDT,date_format_variant,"2022/03/30 10:55 written as 2022-03-30T10:55 (other format, unambiguous)"
+hospital_records.xml,dx,D00908,DxDT,date_format_variant,"2023/05/27 15:42 written as 2023-05-27T15:42 (other format, unambiguous)"
+hospital_records.xml,stay,W00029,InDT,date_format_variant,"2021/01/29 11:06 written as 29/01/2021 11:06 (other format, unambiguous)"
+hospital_records.xml,stay,W01699,InDT,date_format_variant,"2025/01/23 11:27 written as 2025-01-23T11:27 (other format, unambiguous)"
+hospital_records.xml,proc,OP0244,ProcDT,date_format_variant,"2024/05/15 16:10 written as 2024-05-15T16:10 (other format, unambiguous)"
+hospital_records.xml,proc,OP0062,ProcDT,date_format_variant,"2021/11/16 08:18 written as 16/11/2021 08:18 (other format, unambiguous)"
+hospital_records.xml,order,R00311,RequestedDT,date_format_variant,"2023/04/18 21:21 written as 18 Apr 2023 21:21 (other format, unambiguous)"
+hospital_records.xml,triage,T00504,AssessedDT,date_format_variant,"2023/12/14 00:16 written as 14/12/2023 00:16 (other format, unambiguous)"
+hospital_records.xml,imaging,I00391,PerformedDT,date_format_variant,"2024/02/24 10:33 written as 2024-02-24T10:33 (other format, unambiguous)"
+hospital_records.xml,dx,D00600,DxDT,date_format_variant,"2022/08/28 02:30 written as 28/08/2022 02:30 (other format, unambiguous)"
+hospital_records.xml,order,R00168,RequestedDT,date_format_variant,"2022/03/16 13:39 written as 16/03/2022 13:39 (other format, unambiguous)"
+hospital_records.xml,proc,OP0051,ProcDT,date_format_variant,"2021/09/15 13:33 written as 2021-09-15T13:33 (other format, unambiguous)"
+hospital_records.xml,admission,A00476,AdmitDT,date_format_variant,"2023/03/13 13:43 written as 13 Mar 2023 13:43 (other format, unambiguous)"
+hospital_records.xml,imaging,I00248,PerformedDT,date_format_variant,"2022/12/22 10:41 written as 22 Dec 2022 10:41 (other format, unambiguous)"
+hospital_records.xml,stay,W00967,InDT,invalid_date,2023/03/14 02:03 -> 2023/13/14 02:03 (impossible date/time)
+clinical_notes.xml,note,N00482,WrittenDT,invalid_date,2023/02/03 06:22 -> 2023/13/03 06:22 (impossible date/time)
+hospital_records.xml,dx,D00527,DxDT,invalid_date,2022/05/12 08:47 -> 0000/00/00 00:00 (impossible date/time)
+hospital_records.xml,imaging,I00157,PerformedDT,invalid_date,2022/03/24 08:48 -> 2022/03/24 25:48 (impossible date/time)
+hospital_records.xml,proc,OP0111,ProcDT,invalid_date,2022/07/09 03:36 -> 2022/13/09 03:36 (impossible date/time)
+hospital_records.xml,stay,W00302,InDT,invalid_date,2021/09/24 13:33 -> 0000/00/00 00:00 (impossible date/time)
+hospital_records.xml,stay,W00343,InDT,invalid_date,2021/10/25 15:21 -> 2021/13/25 15:21 (impossible date/time)
+hospital_records.xml,admission,A00515,AdmitDT,invalid_date,2023/05/22 09:40 -> 2023/02/30 09:40 (impossible date/time)
+hospital_records.xml,imaging,I00002,PerformedDT,invalid_date,2021/01/08 18:47 -> 2021/13/08 18:47 (impossible date/time)
+clinical_notes.xml,note,N00849,WrittenDT,invalid_date,2024/10/14 05:18 -> 2024/13/14 05:18 (impossible date/time)
+hospital_records.xml,triage,T00406,AssessedDT,timezone_utc,2023/05/23 06:21 SAST written in UTC as 2023/05/23 04:21 UTC
+hospital_records.xml,dx,D01020,DxDT,timezone_utc,2023/09/19 01:01 SAST written in UTC as 2023/09/18 23:01 +00:00
+hospital_records.xml,order,R00525,RequestedDT,timezone_utc,2025/01/30 06:19 SAST written in UTC as 2025/01/30 04:19Z
+hospital_records.xml,triage,T00265,AssessedDT,timezone_utc,2022/08/24 21:57 SAST written in UTC as 2022/08/24 19:57Z
+hospital_records.xml,triage,T00525,AssessedDT,timezone_utc,2024/02/08 21:58 SAST written in UTC as 2024/02/08 19:58 UTC
+hospital_records.xml,stay,W01684,InDT,timezone_utc,2025/01/21 06:12 SAST written in UTC as 2025/01/21 04:12Z
+hospital_records.xml,triage,T00079,AssessedDT,timezone_utc,2021/07/09 00:33 SAST written in UTC as 2021/07/08 22:33 UTC
+hospital_records.xml,imaging,I00153,PerformedDT,timezone_utc,2022/03/20 00:25 SAST written in UTC as 2022/03/19 22:25 +00:00
+hospital_records.xml,imaging,I00230,PerformedDT,timezone_utc,2022/11/16 03:33 SAST written in UTC as 2022/11/16 01:33 +00:00
+clinical_notes.xml,note,N00182,WrittenDT,timezone_utc,2021/11/11 00:51 SAST written in UTC as 2021/11/10 22:51 UTC
+hospital_records.xml,triage,T00049,TempC,invalid_numeric,38.5 -> 3.7
+hospital_records.xml,triage,T00495,RespRate,invalid_numeric,24 -> 300
+hospital_records.xml,triage,T00651,SpO2,invalid_numeric,94 -> -5
+hospital_records.xml,triage,T00254,RespRate,invalid_numeric,23 -> 300
+hospital_records.xml,triage,T00545,TempC,invalid_numeric,37.9 -> 0.0
+hospital_records.xml,triage,T00647,RespRate,invalid_numeric,31 -> 300
+hospital_records.xml,triage,T00142,TempC,invalid_numeric,39.1 -> 0.0
+hospital_records.xml,triage,T00472,RespRate,invalid_numeric,26 -> 300
+hospital_records.xml,triage,T00188,TempC,invalid_numeric,38.7 -> 3.7
+hospital_records.xml,triage,T00633,RespRate,invalid_numeric,28 -> 300
+hospital_records.xml,triage,T00625,Pulse,invalid_numeric,120 -> 0
+hospital_records.xml,triage,T00015,RespRate,invalid_numeric,22 -> 0
+hospital_records.xml,triage,T00426,TempC,invalid_numeric,39.5 -> 373
+hospital_records.xml,triage,T00572,RespRate,invalid_numeric,21 -> 300
+hospital_records.xml,triage,T00125,Pulse,invalid_numeric,111 -> 999
+hospital_records.xml,triage,T00282,TempC,invalid_numeric,36.6 -> 373
+hospital_records.xml,triage,T00148,SpO2,invalid_numeric,90 -> 150
+hospital_records.xml,triage,T00161,Pulse,invalid_numeric,94 -> 999
+hospital_records.xml,triage,T00300,BP,invalid_numeric,121/80 -> 80/120/60
+hospital_records.xml,triage,T00450,RespRate,invalid_numeric,20 -> 0
+hospital_records.xml,triage,T00325,Pulse,invalid_numeric,121 -> 1200
+hospital_records.xml,triage,T00150,Pulse,invalid_numeric,105 -> 1200
+hospital_records.xml,triage,T00577,BP,invalid_numeric,133/91 -> 120/
+hospital_records.xml,triage,T00304,TempC,invalid_numeric,38.5 -> 0.0
+hospital_records.xml,triage,T00531,SpO2,invalid_numeric,88 -> -5
+hospital_records.xml,triage,T00511,RespRate,invalid_numeric,12 -> 0
+hospital_records.xml,triage,T00077,Pain,invalid_numeric,0 -> ten
+hospital_records.xml,triage,T00131,Pain,invalid_numeric,2 -> -1
+hospital_records.xml,triage,T00017,SpO2,invalid_numeric,92 -> 150
+hospital_records.xml,triage,T00321,TempC,invalid_numeric,37.3 -> 373
+hospital_records.xml,triage,T00154,TempC,wrong_unit,37.8 C recorded in Fahrenheit as 100.0
+hospital_records.xml,triage,T00629,TempC,wrong_unit,39.0 C recorded in Fahrenheit as 102.2
+hospital_records.xml,triage,T00141,TempC,wrong_unit,38.1 C recorded in Fahrenheit as 100.6
+hospital_records.xml,triage,T00312,TempC,unit_in_value,37.5 written with unit text as '37.5°C'
+hospital_records.xml,triage,T00496,TempC,wrong_unit,37.1 C recorded in Fahrenheit as 98.8
+hospital_records.xml,triage,T00661,TempC,unit_in_value,39.4 written with unit text as '39.4degC'
+hospital_records.xml,triage,T00324,TempC,wrong_unit,38.8 C recorded in Fahrenheit as 101.8
+hospital_records.xml,triage,T00263,TempC,wrong_unit,39.4 C recorded in Fahrenheit as 102.9
+hospital_records.xml,triage,T00609,TempC,wrong_unit,39.8 C recorded in Fahrenheit as 103.6
+hospital_records.xml,triage,T00200,TempC,unit_in_value,38.5 written with unit text as '38.5°C'
+hospital_records.xml,triage,T00297,TempC,unit_in_value,38.3 written with unit text as '38.3°C'
+hospital_records.xml,triage,T00523,TempC,unit_in_value,37.0 written with unit text as '37.0°C'
+hospital_records.xml,triage,T00481,TempC,wrong_unit,38.4 C recorded in Fahrenheit as 101.1
+hospital_records.xml,triage,T00501,TempC,unit_in_value,38.0 written with unit text as '38.0degC'
+hospital_records.xml,triage,T00055,TempC,wrong_unit,39.2 C recorded in Fahrenheit as 102.6
+hospital_records.xml,triage,T00587,TempC,wrong_unit,38.7 C recorded in Fahrenheit as 101.7
+hospital_records.xml,triage,T00448,TempC,unit_in_value,38.7 written with unit text as '38.7°C'
+hospital_records.xml,triage,T00284,TempC,unit_in_value,38.7 written with unit text as '38.7°C'
+hospital_records.xml,triage,T00409,TempC,wrong_unit,38.2 C recorded in Fahrenheit as 100.8
+hospital_records.xml,triage,T00052,TempC,wrong_unit,38.2 C recorded in Fahrenheit as 100.8
+hospital_records.xml,dx,D01402,Code,icd9_format,042 -> 42 (leading zero lost)
+hospital_records.xml,dx,D00394,Code,icd9_format,084.6 -> 84.6 (leading zero lost)
+hospital_records.xml,dx,D00020,Code,icd9_format,011.90 -> 11.90 (leading zero lost)
+hospital_records.xml,dx,D00187,Code,icd9_format,084.6 -> 84.6 (leading zero lost)
+hospital_records.xml,dx,D00791,Code,icd9_format,011.90 -> 11.90 (leading zero lost)
+hospital_records.xml,dx,D01293,Code,icd9_format,042 -> 42 (leading zero lost)
+hospital_records.xml,dx,D00115,Code,icd9_format,084.6 -> 84.6 (leading zero lost)
+hospital_records.xml,dx,D00307,Code,icd9_format,042 -> 42 (leading zero lost)
+hospital_records.xml,dx,D00212,Code,icd9_format,724.2 -> 7242 (dot missing)
+hospital_records.xml,dx,D00480,Code,icd9_format,250.00 -> 25000 (dot missing)
+hospital_records.xml,dx,D00353,Code,icd9_format,599.0 -> 5990 (dot missing)
+hospital_records.xml,dx,D00902,Code,icd9_format,250.13 -> 25013 (dot missing)
+hospital_records.xml,dx,D00091,Code,icd9_format,715.16 -> 71516 (dot missing)
+hospital_records.xml,dx,D01229,Code,icd9_format,540.9 -> 5409 (dot missing)
+hospital_records.xml,dx,D00316,Code,icd9_format,820.8 -> 8208 (dot missing)
+hospital_records.xml,dx,D00893,Code,icd9_format,491.21 -> 49121 (dot missing)
+hospital_records.xml,dx,D01050,Code,icd9_format,428.0 -> 4280 (dot missing)
+hospital_records.xml,dx,D00433,Code,icd9_format,276.51 -> 27651 (dot missing)
+hospital_records.xml,dx,D01006,Code,icd9_format,V30.00 -> V3000 (dot missing)
+hospital_records.xml,dx,D01427,Code,icd9_format,011.90 -> 01190 (dot missing)
+hospital_records.xml,dx,D01112,Code,icd9_format,'084.6' -> ' 084.6 '
+hospital_records.xml,dx,D01186,Code,icd9_format,'599.0' -> '599.0 '
+hospital_records.xml,dx,D01308,Code,icd9_format,'366.9' -> 'ICD9:366.9'
+hospital_records.xml,dx,D00603,Code,icd9_format,'427.31' -> 'ICD9:427.31'
+hospital_records.xml,dx,D00083,Code,icd9_format,'428.0' -> ' 428.0 '
+hospital_records.xml,dx,D01032,Code,icd9_format,'585.9' -> 'ICD9:585.9'
+hospital_records.xml,dx,D00625,Code,icd9_format,'486' -> 'ICD9:486'
+hospital_records.xml,dx,D01275,Code,icd9_format,'401.9' -> 'ICD9:401.9'
+hospital_records.xml,dx,D00242,Code,icd9_format,'599.0' -> 'ICD9:599.0'
+hospital_records.xml,dx,D00683,Code,icd9_format,'481' -> ' 481 '
+hospital_records.xml,dx,D00026,Code,icd9_not_in_dictionary,715.16 -> 999.99 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01333,Code,icd9_not_in_dictionary,011.90 -> 042.1 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01461,Code,icd9_not_in_dictionary,584.9 -> 999.99 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00660,Code,icd9_not_in_dictionary,434.91 -> 123.45 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00944,Code,icd9_not_in_dictionary,250.13 -> 250.9 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00900,Code,icd9_not_in_dictionary,250.00 -> 411.9 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00758,Code,icd9_not_in_dictionary,272.4 -> 777.7 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01414,Code,icd9_not_in_dictionary,250.00 -> 250.9 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01434,Code,icd9_not_in_dictionary,995.91 -> 042.1 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00213,Code,icd9_not_in_dictionary,599.0 -> 777.7 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01014,Code,icd9_not_in_dictionary,427.31 -> 777.7 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00159,Code,icd9_not_in_dictionary,486 -> 486.0 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00555,Code,icd9_not_in_dictionary,V30.00 -> 777.7 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D00765,Code,icd9_not_in_dictionary,436 -> 042.1 (not a valid ICD-9-CM code)
+hospital_records.xml,dx,D01155,Code,icd9_not_in_dictionary,491.21 -> 486.0 (not a valid ICD-9-CM code)
+hospital_records.xml,admission,A00798,Category,text_format,'Day Clinic' -> 'dAY CLINIC'
+hospital_records.xml,admission,A00272,Category,text_format,'Booked' -> 'Booked   '
+hospital_records.xml,admission,A00819,Category,text_format,'Booked' -> ' Booked'
+hospital_records.xml,admission,A00318,Category,text_format,'Neonatal' -> ' Neonatal'
+hospital_records.xml,admission,A00744,Category,text_format,'Casualty' -> 'casualty'
+hospital_records.xml,admission,A00554,Category,text_format,'Casualty' -> '  Casualty '
+hospital_records.xml,admission,A00827,Category,text_format,'Casualty' -> 'cASUALTY'
+hospital_records.xml,admission,A00307,Category,text_format,'Casualty' -> '  Casualty '
+hospital_records.xml,admission,A00601,Category,text_format,'Casualty' -> ' Casualty'
+hospital_records.xml,admission,A00700,Category,text_format,'Day Clinic' -> 'DAY CLINIC'
+hospital_records.xml,admission,A00152,Category,text_format,'Casualty' -> 'casualty'
+hospital_records.xml,admission,A00641,Category,text_format,'Casualty' -> ' Casualty'
+hospital_records.xml,admission,A00757,Category,text_format,'Elective' -> 'ELECTIVE'
+hospital_records.xml,admission,A00502,Category,text_format,'Booked' -> ' Booked'
+hospital_records.xml,admission,A00546,Category,text_format,'Casualty' -> 'casualty'
+hospital_records.xml,admission,A00736,Category,text_format,'Urgent' -> 'uRGENT'
+hospital_records.xml,admission,A00500,Category,text_format,'Emergency' -> 'EMERGENCY'
+hospital_records.xml,admission,A00683,Category,text_format,'Casualty' -> 'CASUALTY'
+hospital_records.xml,admission,A00341,Category,text_format,'Casualty' -> 'Casualty   '
+hospital_records.xml,admission,A00189,Category,text_format,'Urgent' -> '  Urgent '
+hospital_records.xml,admission,A00725,Category,text_format,'Neonatal' -> 'neonatal'
+hospital_records.xml,admission,A00644,Category,text_format,'Casualty' -> '  Casualty '
+hospital_records.xml,admission,A00297,Category,text_format,'Casualty' -> 'cASUALTY'
+hospital_records.xml,admission,A00222,Category,text_format,'Day Clinic' -> 'DAY CLINIC'
+hospital_records.xml,admission,A00178,Category,text_format,'Casualty' -> 'casualty'
+hospital_records.xml,stay,W00717,Unit,text_format,'Casualty' -> 'cASUALTY'
+hospital_records.xml,stay,W00715,Unit,text_format,'CCU' -> 'ccu'
+hospital_records.xml,stay,W00766,Unit,text_format,'Trauma Unit' -> 'trauma unit'
+hospital_records.xml,stay,W01283,Unit,text_format,'Cardiac ICU' -> 'CARDIAC ICU'
+hospital_records.xml,stay,W00220,Unit,text_format,'Medical Ward' -> 'Medical  Ward'
+hospital_records.xml,stay,W01366,Unit,text_format,'Casualty' -> 'CASUALTY'
+hospital_records.xml,stay,W00679,Unit,text_format,'Surgical Ward' -> 'sURGICAL WARD'
+hospital_records.xml,stay,W00293,Unit,text_format,'ICU' -> 'icu'
+hospital_records.xml,stay,W00651,Unit,text_format,'ICU' -> 'ICU   '
+hospital_records.xml,stay,W01168,Unit,text_format,'ICU' -> 'ICU   '
+hospital_records.xml,stay,W00087,Unit,text_format,'Casualty' -> 'CASUALTY'
+hospital_records.xml,stay,W00418,Unit,text_format,'Casualty' -> 'casualty'
+hospital_records.xml,stay,W00789,Unit,text_format,'Medical Ward' -> 'Medical Ward   '
+hospital_records.xml,stay,W00618,Unit,text_format,'Medical Ward' -> 'Medical  Ward'
+hospital_records.xml,stay,W00435,Unit,text_format,'Medical Ward' -> 'mEDICAL WARD'
+hospital_records.xml,stay,W00998,Unit,text_format,'ICU' -> 'ICU   '
+hospital_records.xml,stay,W00487,Unit,text_format,'ICU' -> 'icu'
+hospital_records.xml,stay,W01541,Unit,text_format,'Casualty' -> 'Casualty   '
+hospital_records.xml,stay,W00131,Unit,text_format,'Medical Ward' -> 'Medical Ward   '
+hospital_records.xml,stay,W00042,Unit,text_format,'Casualty' -> '  Casualty '
+hospital_records.xml,stay,W00977,Unit,text_format,'Casualty' -> 'cASUALTY'
+hospital_records.xml,stay,W01365,Unit,text_format,'Medical Ward' -> 'Medical  Ward'
+hospital_records.xml,stay,W00702,Unit,text_format,'Casualty' -> '  Casualty '
+hospital_records.xml,stay,W00024,Unit,text_format,'Casualty' -> 'Casualty   '
+hospital_records.xml,stay,W00966,Unit,text_format,'Casualty' -> 'cASUALTY'
+hospital_records.xml,triage,T00044,SATS,text_format,'Yellow' -> 'yellow'
+hospital_records.xml,triage,T00083,SATS,text_format,'Orange' -> 'Orange   '
+hospital_records.xml,triage,T00650,SATS,text_format,'Orange' -> ' Orange'
+hospital_records.xml,triage,T00272,SATS,text_format,'Yellow' -> 'Yellow   '
+hospital_records.xml,triage,T00408,SATS,text_format,'Orange' -> 'orange'
+hospital_records.xml,triage,T00027,SATS,text_format,'Orange' -> ' Orange'
+hospital_records.xml,triage,T00614,SATS,text_format,'Red' -> ' Red'
+hospital_records.xml,triage,T00169,SATS,text_format,'Orange' -> ' Orange'
+hospital_records.xml,triage,T00624,SATS,text_format,'Yellow' -> '  Yellow '
+hospital_records.xml,triage,T00493,SATS,text_format,'Yellow' -> 'Yellow   '
+hospital_records.xml,triage,T00287,SATS,text_format,'Orange' -> 'oRANGE'
+hospital_records.xml,triage,T00217,SATS,text_format,'Red' -> 'RED'
+hospital_records.xml,triage,T00194,SATS,text_format,'Orange' -> 'Orange   '
+hospital_records.xml,triage,T00534,SATS,text_format,'Red' -> ' Red'
+hospital_records.xml,triage,T00562,SATS,text_format,'Orange' -> ' Orange'
+hospital_records.xml,triage,T00369,SATS,text_format,'Orange' -> 'ORANGE'
+hospital_records.xml,triage,T00248,SATS,text_format,'Yellow' -> 'YELLOW'
+hospital_records.xml,triage,T00655,SATS,text_format,'Green' -> 'gREEN'
+hospital_records.xml,triage,T00330,SATS,text_format,'Orange' -> 'oRANGE'
+hospital_records.xml,triage,T00343,SATS,text_format,'Red' -> 'red'
+hospital_records.xml,discharge,X00679,Destination,text_format,'Home' -> 'hOME'
+hospital_records.xml,discharge,X00187,Destination,text_format,'Home' -> ' Home'
+hospital_records.xml,discharge,X00526,Destination,text_format,'Home' -> 'HOME'
+hospital_records.xml,discharge,X00025,Destination,text_format,'Home' -> 'hOME'
+hospital_records.xml,discharge,X00639,Destination,text_format,'Home' -> '  Home '
+hospital_records.xml,discharge,X00458,Destination,text_format,'Home' -> 'home'
+hospital_records.xml,discharge,X00779,Destination,text_format,'Home' -> 'hOME'
+hospital_records.xml,discharge,X00380,Destination,text_format,'Rehab Facility' -> 'Rehab  Facility'
+hospital_records.xml,discharge,X00212,Destination,text_format,'Home' -> 'Home   '
+hospital_records.xml,discharge,X00672,Destination,text_format,'Home' -> '  Home '
+hospital_records.xml,discharge,X00004,Destination,text_format,'Home' -> '  Home '
+hospital_records.xml,discharge,X00640,Destination,text_format,'Rehab Facility' -> 'Rehab  Facility'
+hospital_records.xml,admission,A00025,Status,text_format,'Discharged' -> 'DISCHARGED'
+hospital_records.xml,admission,A00713,Status,text_format,'Discharged' -> ' Discharged'
+hospital_records.xml,admission,A00741,Status,text_format,'Discharged' -> 'dISCHARGED'
+hospital_records.xml,admission,A00102,Status,text_format,'Discharged' -> 'discharged'
+hospital_records.xml,admission,A00707,Status,text_format,'Discharged' -> 'dISCHARGED'
+hospital_records.xml,admission,A00799,Status,text_format,'Discharged' -> '  Discharged '
+hospital_records.xml,admission,A00020,Status,text_format,'Discharged' -> 'DISCHARGED'
+hospital_records.xml,admission,A00205,Status,text_format,'Discharged' -> '  Discharged '
+hospital_records.xml,admission,A00055,Status,text_format,'Discharged' -> 'dISCHARGED'
+hospital_records.xml,admission,A00767,Status,text_format,'Discharged' -> 'dISCHARGED'
+hospital_records.xml,dx,D00579,@kind,text_format,'Principal' -> 'pRINCIPAL'
+hospital_records.xml,dx,D00535,@kind,text_format,'Principal' -> ' Principal'
+hospital_records.xml,dx,D01320,@kind,text_format,'Principal' -> 'pRINCIPAL'
+hospital_records.xml,dx,D00285,@kind,text_format,'Principal' -> 'Principal   '
+hospital_records.xml,dx,D00248,@kind,text_format,'Principal' -> ' Principal'
+hospital_records.xml,dx,D01065,@kind,text_format,'Principal' -> 'pRINCIPAL'
+hospital_records.xml,dx,D00809,@kind,text_format,'Additional' -> '  Additional '
+hospital_records.xml,dx,D00005,@kind,text_format,'Additional' -> 'ADDITIONAL'
+hospital_records.xml,dx,D00920,@kind,text_format,'Secondary' -> 'Secondary   '
+hospital_records.xml,dx,D00508,@kind,text_format,'Principal' -> 'Principal   '
+hospital_records.xml,patient,P0325,Sex,text_format,'F' -> '  F '
+hospital_records.xml,patient,P0041,Sex,text_format,'F' -> 'F   '
+hospital_records.xml,patient,P0342,Sex,text_format,'F' -> 'f'
+hospital_records.xml,patient,P0465,Sex,text_format,'F' -> 'f'
+hospital_records.xml,patient,P0305,Sex,text_format,'Female' -> 'FEMALE'
+hospital_records.xml,patient,P0337,Sex,text_format,'F' -> 'f'
+hospital_records.xml,patient,P0306,Sex,text_format,'F' -> ' F'
+hospital_records.xml,patient,P0391,Sex,text_format,'M' -> 'M   '
+hospital_records.xml,patient,P0206,Sex,text_format,'F' -> '  F '
+hospital_records.xml,patient,P0406,Sex,text_format,'F' -> ' F'
+hospital_records.xml,patient,P0278,Name/Given,text_format,'Given' -> 'GIVEN'
+hospital_records.xml,patient,P0087,Name/Given,text_format,'Lucky' -> ' Lucky'
+hospital_records.xml,patient,P0099,Name/Given,text_format,'Chantelle' -> ' Chantelle'
+hospital_records.xml,patient,P0189,Name/Given,text_format,'Tshepo' -> 'tshepo'
+hospital_records.xml,patient,P0275,Name/Given,text_format,'Fatima' -> '  Fatima '
+hospital_records.xml,patient,P0055,Name/Given,text_format,'Tshepo' -> '  Tshepo '
+hospital_records.xml,patient,P0468,Name/Given,text_format,'Vusi' -> 'vUSI'
+hospital_records.xml,patient,P0207,Name/Given,text_format,'Thabo' -> 'Thabo   '
+hospital_records.xml,patient,P0518,Name/Given,text_format,'Ravi' -> 'rAVI'
+hospital_records.xml,patient,P0072,Name/Given,text_format,'Patience' -> 'pATIENCE'
+hospital_records.xml,patient,P0451,Name/Surname,text_format,'Smith' -> 'sMITH'
+hospital_records.xml,patient,P0060,Name/Surname,text_format,'Shabalala' -> 'SHABALALA'
+hospital_records.xml,patient,P0252,Name/Surname,text_format,'Mahlangu' -> 'mahlangu'
+hospital_records.xml,patient,P0110,Name/Surname,text_format,'Adams' -> ' Adams'
+hospital_records.xml,patient,P0199,Name/Surname,text_format,'Mathebula' -> 'mATHEBULA'
+hospital_records.xml,patient,P0439,Name/Surname,text_format,'Motaung' -> '  Motaung '
+hospital_records.xml,patient,P0158,Name/Surname,text_format,'Mazibuko' -> '  Mazibuko '
+hospital_records.xml,patient,P0211,Name/Surname,text_format,'Molefe' -> '  Molefe '
+hospital_records.xml,patient,P0277,Name/Surname,text_format,'Mazibuko' -> 'MAZIBUKO'
+hospital_records.xml,patient,P0442,Name/Surname,text_format,'Moloi' -> 'moloi'
+clinical_notes.xml,note,N00406,Type,text_format,'Ward Round' -> '  Ward Round '
+clinical_notes.xml,note,N00091,Type,text_format,'Progress' -> 'progress'
+clinical_notes.xml,note,N00090,Type,text_format,'Discharge Summary' -> 'DISCHARGE SUMMARY'
+clinical_notes.xml,note,N00762,Type,text_format,'Casualty Assessment' -> '  Casualty Assessment '
+clinical_notes.xml,note,N00362,Type,text_format,'Discharge Summary' -> 'Discharge  Summary'
+clinical_notes.xml,note,N00649,Type,text_format,'Progress' -> ' Progress'
+clinical_notes.xml,note,N00804,Type,text_format,'Discharge Summary' -> 'dISCHARGE SUMMARY'
+clinical_notes.xml,note,N00596,Type,text_format,'Discharge Summary' -> 'Discharge Summary   '
+hospital_records.xml,imaging,I00456,Modality,text_format,'X-Ray Knee' -> 'X-Ray  Knee'
+hospital_records.xml,imaging,I00479,Modality,text_format,'CT Abdomen' -> 'cT ABDOMEN'
+hospital_records.xml,imaging,I00437,Modality,text_format,'CT Head' -> 'CT  Head'
+hospital_records.xml,imaging,I00049,Modality,text_format,'Portable Chest X-Ray' -> 'portable chest x-ray'
+hospital_records.xml,imaging,I00075,Modality,text_format,'Abdominal Ultrasound' -> 'abdominal ultrasound'
+hospital_records.xml,order,R00345,@priority,text_format,'Routine' -> ' Routine'
+hospital_records.xml,order,R00333,@priority,text_format,'STAT' -> 'sTAT'
+hospital_records.xml,order,R00391,@priority,text_format,'Routine' -> 'ROUTINE'
+hospital_records.xml,order,R00480,@priority,text_format,'Urgent' -> ' Urgent'
+hospital_records.xml,order,R00460,@priority,text_format,'Urgent' -> 'uRGENT'
+hospital_records.xml,patient,P0210,Contact/Address,missing_optional,"'3742 Jacaranda Crescent, Mamelodi, Johannesburg, 0122' -> '-'"
+hospital_records.xml,patient,P0490,Contact/Address,missing_optional,"'3552 Umthombo Street, Kempton Park, Johannesburg, 1619' -> '  '"
+hospital_records.xml,patient,P0280,Contact/Address,missing_optional,"'2951 Church Street, Germiston, Johannesburg, 1401' -> '  '"
+hospital_records.xml,patient,P0428,Contact/Address,missing_optional,"'2563 Jan Smuts Avenue, Diepsloot, Johannesburg, 2189' -> 'N/A'"
+hospital_records.xml,patient,P0168,Contact/Address,missing_optional,"'1498 Klipspruit Valley Road, Germiston, Johannesburg, 1401' -> '  '"
+hospital_records.xml,patient,P0159,Contact/Address,missing_optional,"'1715 Jacaranda Crescent, Roodepoort, Johannesburg, 1724' -> 'Unknown'"
+hospital_records.xml,patient,P0476,Contact/Cell,missing_optional,'+27 76 555 1037' -> 'N/A'
+hospital_records.xml,patient,P0424,Contact/Cell,missing_optional,'+27 72 555 5607' -> 'N/A'
+hospital_records.xml,patient,P0204,Contact/Cell,missing_optional,'+27 73 555 9001' -> ''
+hospital_records.xml,patient,P0270,Contact/Cell,missing_optional,'+27 78 555 7543' -> '  '
+hospital_records.xml,patient,P0509,Contact/Cell,missing_optional,'+27 82 555 0776' -> <element missing>
+hospital_records.xml,patient,P0090,Contact/Cell,missing_optional,'+27 76 555 8260' -> 'Unknown'
+hospital_records.xml,patient,P0417,NextOfKin/@cell,missing_optional,'+27 81 555 2907' -> '-'
+hospital_records.xml,patient,P0083,NextOfKin/@cell,missing_optional,'+27 60 555 6068' -> <element missing>
+hospital_records.xml,patient,P0033,NextOfKin/@cell,missing_optional,'+27 82 555 1860' -> '-'
+hospital_records.xml,patient,P0190,NextOfKin/@cell,missing_optional,'+27 82 555 1552' -> '-'
+hospital_records.xml,admission,A00058,MedicalAid,missing_optional,'Jacaranda Health Plan' -> <element missing>
+hospital_records.xml,admission,A00775,MedicalAid,missing_optional,'Karoo Care Fund' -> 'N/A'
+hospital_records.xml,admission,A00283,MedicalAid,missing_optional,'Ubuntu Health Scheme' -> '  '
+hospital_records.xml,admission,A00848,MedicalAid,missing_optional,'None - state patient' -> ''
+hospital_records.xml,admission,A00419,MedicalAid,missing_optional,'None - state patient' -> '-'
+hospital_records.xml,admission,A00212,MedicalAid,missing_optional,'Ubuntu Health Scheme' -> '  '
+hospital_records.xml,admission,A00545,Complaint,missing_optional,'Upper right abdominal pain after meals' -> ''
+hospital_records.xml,admission,A00671,Complaint,missing_optional,'Chest tightness and shortness of breath' -> 'Unknown'
+hospital_records.xml,admission,A00384,Complaint,missing_optional,'Upper right abdominal pain after meals' -> <element missing>
+hospital_records.xml,admission,A00784,Complaint,missing_optional,'Excessive thirst and confusion' -> '-'
+hospital_records.xml,triage,T00418,Allergies,missing_optional,'NKDA' -> '-'
+hospital_records.xml,triage,T00394,Allergies,missing_optional,'NKDA' -> 'Unknown'
+hospital_records.xml,triage,T00529,Allergies,missing_optional,'Sulfa drugs' -> '-'
+hospital_records.xml,triage,T00207,Allergies,missing_optional,'Penicillin' -> 'Unknown'
+hospital_records.xml,triage,T00008,Allergies,missing_optional,'NKDA' -> '  '
+hospital_records.xml,triage,T00371,CurrentMeds,missing_optional,'Enalapril 10mg OD' -> '-'
+hospital_records.xml,triage,T00440,CurrentMeds,missing_optional,'Salbutamol inhaler PRN' -> '-'
+hospital_records.xml,triage,T00518,CurrentMeds,missing_optional,'Simvastatin 20mg nocte' -> 'Unknown'
+hospital_records.xml,triage,T00201,CurrentMeds,missing_optional,'Simvastatin 20mg nocte' -> ''
+hospital_records.xml,triage,T00552,Pulse,missing_optional,'105' -> 'N/A'
+hospital_records.xml,triage,T00078,Pulse,missing_optional,'113' -> '  '
+hospital_records.xml,triage,T00479,Pulse,missing_optional,'86' -> 'Unknown'
+hospital_records.xml,stay,W00114,Ward,missing_optional,'ICU Level 5' -> 'N/A'
+hospital_records.xml,stay,W01089,Ward,missing_optional,'Ward 21 (Medical)' -> ''
+hospital_records.xml,stay,W00858,Ward,missing_optional,'Ward 9 (Surgical)' -> <element missing>
+hospital_records.xml,stay,W00212,Ward,missing_optional,'Casualty Majors' -> ''
+hospital_records.xml,stay,W01460,Bed,missing_optional,'B5' -> <element missing>
+hospital_records.xml,stay,W00041,Bed,missing_optional,'B6' -> '-'
+hospital_records.xml,stay,W01004,Bed,missing_optional,'3' -> 'Unknown'
+hospital_records.xml,stay,W00315,Bed,missing_optional,'B2' -> ''
+hospital_records.xml,imaging,I00234,Report,missing_optional,'Fracture of the femoral neck.' -> '  '
+hospital_records.xml,imaging,I00280,Report,missing_optional,'No acute abnormality detected.' -> ''
+hospital_records.xml,imaging,I00192,Report,missing_optional,"'Upper lobe cavitation, consistent with pulmonary tuberculosis.' -> 'Unknown'"
+hospital_records.xml,imaging,I00114,Report,missing_optional,'No acute abnormality detected.' -> <element missing>
+hospital_records.xml,discharge,X00647,FollowUp,missing_optional,'GP follow-up in 1 week' -> ''
+hospital_records.xml,discharge,X00314,FollowUp,missing_optional,'Return to clinic in 2 weeks' -> '-'
+hospital_records.xml,discharge,X00354,FollowUp,missing_optional,'GP follow-up in 1 week' -> <element missing>
+hospital_records.xml,discharge,X00588,FollowUp,missing_optional,'Return if symptoms worsen' -> <element missing>
+hospital_records.xml,order,R00153,Reason,missing_optional,'CT Head: query intracranial bleed' -> 'Unknown'
+hospital_records.xml,order,R00315,Reason,missing_optional,'Abdominal Ultrasound: query appendicitis' -> '-'
+hospital_records.xml,order,R00066,Reason,missing_optional,'X-Ray Knee: query pre-operative assessment' -> '-'
+clinical_notes.xml,note,N00713,Text,missing_optional,"'Admitted with excessive thirst and confusion. Final diagnosis: Diabetes with ketoacidosis, type I [juvenile type], uncontrolled. Symptoms resolved.' -> '  '"
+clinical_notes.xml,note,N00325,Text,missing_optional,"'Admitted with chronic hip pain, booked for surgery. Final diagnosis: Osteoarthrosis, localized, primary, pelvic region and thigh. Uncomplicated post-operative recovery.' -> 'N/A'"
+clinical_notes.xml,note,N00467,Text,missing_optional,"'Comfortable overnight, vitals stable. Continue current management.' -> 'Unknown'"
+hospital_records.xml,patient,P0094,(whole record),exact_duplicate,patient record repeated
+hospital_records.xml,patient,P0195,(whole record),exact_duplicate,patient record repeated
+hospital_records.xml,patient,P0025,(whole record),exact_duplicate,patient record repeated
+hospital_records.xml,patient,P0512,(whole record),exact_duplicate,patient record repeated
+hospital_records.xml,admission,A00688,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,triage,T00544,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,stay,W01393,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,stay,W01394,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,dx,D01190,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,dx,D01192,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,order,R00437,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,imaging,I00400,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,discharge,X00687,(whole record),exact_duplicate,repeated as part of duplicated admission A00688
+hospital_records.xml,admission,A00459,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,triage,T00359,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,stay,W00925,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,stay,W00926,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,stay,W00934,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,dx,D00803,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,discharge,X00460,(whole record),exact_duplicate,repeated as part of duplicated admission A00459
+hospital_records.xml,admission,A00622,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,triage,T00492,(whole record),exact_duplicate,repeated as part of duplicated admission A00622
+hospital_records.xml,stay,W01261,(whole record),exact_duplicate,repeated as part of duplicated admission A00622
+hospital_records.xml,stay,W01262,(whole record),exact_duplicate,repeated as part of duplicated admission A00622
+hospital_records.xml,dx,D01081,(whole record),exact_duplicate,repeated as part of duplicated admission A00622
+hospital_records.xml,discharge,X00621,(whole record),exact_duplicate,repeated as part of duplicated admission A00622
+hospital_records.xml,admission,A00301,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,triage,T00231,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,stay,W00601,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,stay,W00602,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,dx,D00529,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,dx,D00531,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,order,R00198,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,imaging,I00181,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,discharge,X00302,(whole record),exact_duplicate,repeated as part of duplicated admission A00301
+hospital_records.xml,admission,A00329,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,stay,W00659,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,stay,W00660,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,dx,D00571,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,dx,D00578,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,order,R00211,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,imaging,I00194,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,discharge,X00328,(whole record),exact_duplicate,repeated as part of duplicated admission A00329
+hospital_records.xml,admission,A00183,(whole record),exact_duplicate,admission repeated with all nested records
+hospital_records.xml,triage,T00138,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,stay,W00370,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,stay,W00371,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,dx,D00322,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,order,R00119,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,imaging,I00106,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,proc,OP0064,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,discharge,X00180,(whole record),exact_duplicate,repeated as part of duplicated admission A00183
+hospital_records.xml,dx,D01411,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D00706,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D01284,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D00714,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D01095,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D01182,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D00771,(whole record),exact_duplicate,diagnosis repeated
+hospital_records.xml,dx,D00608,(whole record),exact_duplicate,diagnosis repeated
+clinical_notes.xml,note,N00256,(whole record),exact_duplicate,note repeated
+clinical_notes.xml,note,N00158,(whole record),exact_duplicate,note repeated
+clinical_notes.xml,note,N00862,(whole record),exact_duplicate,note repeated
+clinical_notes.xml,note,N00072,(whole record),exact_duplicate,note repeated
+clinical_notes.xml,note,N00240,(whole record),exact_duplicate,note repeated
