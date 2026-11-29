@@ -1,0 +1,12 @@
+entity,records,missing_ids,duplicate_ids
+patients,500,0,0
+staff,70,0,0
+admissions,741,0,0
+triage,570,0,0
+unit_stays,1489,0,0
+diagnostic_requests,433,0,0
+imaging,376,0,0
+procedures,235,0,0
+diagnoses,1260,0,0
+clinical_notes,777,0,0
+discharges,716,0,0

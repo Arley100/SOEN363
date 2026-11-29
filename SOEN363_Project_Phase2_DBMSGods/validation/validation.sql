@@ -84,16 +84,12 @@ LEFT JOIN DischargeRecords dr
 WHERE re.examined_datetime < a.admission_datetime
    OR re.examined_datetime > dr.discharge_datetime;
 
--- 8. Source A admission statuses that disagree with the discharge records
+-- 8. Admission statuses that disagree with discharge records
 SELECT a.admission_id, a.admission_status, dr.discharge_id
 FROM Admission a
-INNER JOIN IdentifierMap m
-    ON m.entity_type = 'Admission' AND m.integrated_id = CAST(a.admission_id AS TEXT)
-INNER JOIN SourceSystem s ON s.source_system_id = m.source_system_id
 LEFT JOIN DischargeRecords dr ON dr.admission_id = a.admission_id
-WHERE s.source_code = 'A'
-  AND (a.admission_status NOT IN ('Completed', 'Active')
-       OR (a.admission_status = 'Active' AND dr.discharge_id IS NOT NULL));
+WHERE a.admission_status NOT IN ('Completed', 'Active')
+   OR (a.admission_status = 'Active' AND dr.discharge_id IS NOT NULL);
 
 -- 9. Dictionary entries without a usable ICD-9 code
 SELECT icd9_code, short_description

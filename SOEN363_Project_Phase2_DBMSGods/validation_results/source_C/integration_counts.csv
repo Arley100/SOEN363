@@ -1,0 +1,13 @@
+entity,cleaned_records,prepared_records
+patients,500,500
+staff,70,70
+admissions,741,741
+triage,570,570
+unit_stays,1489,1489
+orders,433,433
+exams,376,376
+procedures,235,235
+diagnoses,1260,1260
+notes,777,777
+discharges,716,716
+icd9,42,42

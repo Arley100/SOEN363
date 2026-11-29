@@ -7,6 +7,7 @@ import pandas as pd
 # Find the project folder from this script's location
 PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 
+# Validate Source A and the shared database
 def validate_source_a(connection, source_data):
     # Read the SQL checks and keep the results as evidence
     with open(os.path.join(PROJECT_FOLDER, "validation", "validation.sql"), encoding="utf-8") as file:
@@ -209,6 +210,7 @@ def validate_source_a(connection, source_data):
         print("\nSome checks failed. Review the saved results.")
     return all_passed
 
+# Run the script and handle database errors
 def main():
     database = os.path.join(PROJECT_FOLDER, "hospital_integrated.db")
     if not os.path.isfile(database):

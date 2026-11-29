@@ -27,6 +27,7 @@ CATEGORIES = {
     ('unit_stays','unit_type'): {'Ward':'General Ward','Emergency Dept':'ED','ICU':'ICU','CCU':'CCU','MICU':'ICU','SICU':'ICU'},
     ('triage','triage_priority_level'): {'GREEN':'Low','YELLOW':'Medium','ORANGE':'High','RED':'Emergency'}
 }
+# Read and standardize the cleaned CSV exports
 def prepare_source_b():
     folder = PROJECT_FOLDER / 'sources/source_B/out/clean'
     results = PROJECT_FOLDER / 'validation_results/source_B'
@@ -46,6 +47,7 @@ def prepare_source_b():
     for entity, columns in FIELDS.items():
         frame = pd.read_csv(folder / (entity + '.csv'), dtype=str, keep_default_na=False)
         input_counts[entity] = len(frame)
+        # Keep blank cells missing instead of copying a preceding value
         frame = frame.where(frame.ne(''), None).rename(columns=columns)
         frame['source_local_id'] = frame['source_id']
         frames[entity] = frame
@@ -90,6 +92,7 @@ def prepare_source_b():
     # Read official dictionary titles from the CMS reference already supplied with Source C
     reference = PROJECT_FOLDER / 'sources/source_C/reference/icd9_cms_v32'
     titles = {}
+    # Build a title lookup from each official reference file
     for kind in ['SHORT','LONG']:
         entries = {}
         with open(reference / ('CMS32_DESC_' + kind + '_DX.txt'), encoding='cp1252') as file:
@@ -124,6 +127,7 @@ def prepare_source_b():
     primary_ids = frames['diagnoses'].loc[frames['diagnoses']['diagnosis_type'].eq('Primary'), 'admission_id']
     missing = admissions['admission_status'].eq('Completed') & (~admissions['admission_id'].isin(primary_ids) | ~admissions['admission_id'].isin(frames['discharges']['admission_id']))
     reject('admissions', missing, 'Completed admission lacks an accepted primary diagnosis or discharge')
+    # Remove remaining children of admissions excluded in the previous step
     for entity in staff_fields:
         reject(entity, ~frames[entity]['admission_id'].isin(frames['admissions']['admission_id']), 'Admission quarantined during integration')
 
@@ -141,6 +145,7 @@ def prepare_source_b():
         key = code.replace('.', '')
         dictionary.append({'source_local_id':code,'icd9_code':code,'short_description':titles['SHORT'][key],'long_description':titles['LONG'][key],'disease_category':None})
     entities = {}
+    # Convert each accepted table to records and retain SQL NULL values
     for entity, frame in frames.items():
         entities[entity] = frame.astype(object).where(pd.notna(frame), None).to_dict('records')
     entities['icd9'] = dictionary
@@ -148,6 +153,7 @@ def prepare_source_b():
     aliases = aliases.loc[aliases['surviving_pat_no'].isin(kept) & aliases['original_pat_no'].ne(aliases['surviving_pat_no'])]
     pd.DataFrame(quarantine, columns=['entity','source_local_id','reason','record']).to_csv(results / 'integration_quarantine.csv', index=False)
     summary = []
+    # Account for every cleaned input row as accepted or quarantined
     for entity in FIELDS:
         rejected = sum(row['entity'] == entity for row in quarantine)
         summary.append({'entity':entity,'input_records':input_counts[entity],'accepted_records':len(entities[entity]),'quarantined_records':rejected,'reconciled':input_counts[entity] == len(entities[entity]) + rejected})
@@ -163,6 +169,7 @@ TABLES = [
     ('diagnoses','Diagnosis','Diagnosis','diagnosis_id'),
     ('discharges','DischargeRecords','DischargeRecords','discharge_id')
 ]
+# Validate Source B and the shared database
 def validate_source_b(connection, source_data, aliases):
     results = PROJECT_FOLDER / 'validation_results/source_B'
     source_id = connection.execute("SELECT source_system_id FROM SourceSystem WHERE source_code='B'").fetchone()[0]
@@ -203,6 +210,7 @@ def validate_source_b(connection, source_data, aliases):
     passed = passed and len(clinical) == 10
     print('Source B validation:', 'PASS' if passed else 'FAIL')
     return passed
+# Look up integrated identifiers
 def read_ids(connection, source_id, entity_type):
     # Read the original and integrated IDs for one parent entity
     rows = connection.execute("""
@@ -216,6 +224,7 @@ def read_ids(connection, source_id, entity_type):
         identifiers[local_id] = int(integrated_id)
     return identifiers
 
+# Save source identifier mappings
 def save_mapping(connection, source_id, entity_type, local_id, integrated_id, method):
     # Keep the source identifier beside the ID assigned in the shared database
     connection.execute("""
@@ -226,6 +235,7 @@ def save_mapping(connection, source_id, entity_type, local_id, integrated_id, me
         VALUES (?, ?, ?, ?, ?);
     """, (entity_type, source_id, str(local_id), str(integrated_id), method))
 
+# Load patients, staff and ICD-9 entries
 def load_parents(connection, source_id, source_data):
     patients = pd.DataFrame(source_data["entities"]["patients"])
     staff = pd.DataFrame(source_data["entities"]["staff"])
@@ -345,6 +355,7 @@ def load_parents(connection, source_id, source_data):
         save_mapping(connection, source_id, "ICD9_Dictionary",
                          row["source_local_id"], row["icd9_code"], "code_standardization")
 
+# Load admissions with their parent references
 def load_admissions(connection, source_id, source_data):
     admissions = pd.DataFrame(source_data["entities"]["admissions"])
 
@@ -443,6 +454,7 @@ def load_admissions(connection, source_id, source_data):
         save_mapping(connection, source_id, "Admission",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load diagnoses and discharge records
 def load_diagnoses_discharges(connection, source_id, source_data):
     diagnoses = pd.DataFrame(source_data["entities"]["diagnoses"])
     discharges = pd.DataFrame(source_data["entities"]["discharges"])
@@ -568,6 +580,7 @@ def load_diagnoses_discharges(connection, source_id, source_data):
         save_mapping(connection, source_id, "DischargeRecords",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load triage assessments and unit stays
 def load_triage_stays(connection, source_id, source_data):
     triage = pd.DataFrame(source_data["entities"]["triage"])
     stays = pd.DataFrame(source_data["entities"]["unit_stays"])
@@ -704,6 +717,7 @@ def load_triage_stays(connection, source_id, source_data):
         # Link the original unit stay ID to its new ID
         save_mapping(connection, source_id, "UnitStays",
                          row["source_local_id"], str(integrated_id), "new")
+# Run the script and handle database errors
 def main():
     data, aliases = prepare_source_b()
     database = PROJECT_FOLDER / 'hospital_integrated.db'

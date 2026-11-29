@@ -7,6 +7,7 @@ import pandas as pd
 # Find the project folder from this script's location
 PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 
+# Look up integrated identifiers
 def read_ids(connection, source_id, entity_type):
     # Read the original and integrated IDs for one parent entity
     rows = connection.execute("""
@@ -20,6 +21,7 @@ def read_ids(connection, source_id, entity_type):
         identifiers[local_id] = int(integrated_id)
     return identifiers
 
+# Save source identifier mappings
 def save_mapping(connection, source_id, entity_type, local_id, integrated_id, method):
     # Keep the source identifier beside the ID assigned in the shared database
     connection.execute("""
@@ -30,6 +32,7 @@ def save_mapping(connection, source_id, entity_type, local_id, integrated_id, me
         VALUES (?, ?, ?, ?, ?);
     """, (entity_type, source_id, str(local_id), str(integrated_id), method))
 
+# Load patients, staff and ICD-9 entries
 def load_parents(connection, source_id, source_data):
     patients = pd.DataFrame(source_data["entities"]["patients"])
     staff = pd.DataFrame(source_data["entities"]["staff"])
@@ -149,6 +152,7 @@ def load_parents(connection, source_id, source_data):
         save_mapping(connection, source_id, "ICD9_Dictionary",
                          row["source_local_id"], row["icd9_code"], "code_standardization")
 
+# Load admissions with their parent references
 def load_admissions(connection, source_id, source_data):
     admissions = pd.DataFrame(source_data["entities"]["admissions"])
 
@@ -247,6 +251,7 @@ def load_admissions(connection, source_id, source_data):
         save_mapping(connection, source_id, "Admission",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load orders and examinations
 def load_examinations(connection, source_id, source_data):
     orders = pd.DataFrame(source_data["entities"]["orders"])
     exams = pd.DataFrame(source_data["entities"]["exams"])
@@ -370,6 +375,7 @@ def load_examinations(connection, source_id, source_data):
         save_mapping(connection, source_id, "RadiologyExamination",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load diagnoses and discharge records
 def load_diagnoses_discharges(connection, source_id, source_data):
     diagnoses = pd.DataFrame(source_data["entities"]["diagnoses"])
     discharges = pd.DataFrame(source_data["entities"]["discharges"])
@@ -495,6 +501,7 @@ def load_diagnoses_discharges(connection, source_id, source_data):
         save_mapping(connection, source_id, "DischargeRecords",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load triage assessments and unit stays
 def load_triage_stays(connection, source_id, source_data):
     triage = pd.DataFrame(source_data["entities"]["triage"])
     stays = pd.DataFrame(source_data["entities"]["unit_stays"])
@@ -632,6 +639,7 @@ def load_triage_stays(connection, source_id, source_data):
         save_mapping(connection, source_id, "UnitStays",
                          row["source_local_id"], str(integrated_id), "new")
 
+# Load clinical notes and surgical procedures
 def load_notes_procedures(connection, source_id, source_data):
     notes = pd.DataFrame(source_data["entities"]["notes"])
     procedures = pd.DataFrame(source_data["entities"]["procedures"])
@@ -751,6 +759,7 @@ def load_notes_procedures(connection, source_id, source_data):
         # Link the original procedure ID to its new ID
         save_mapping(connection, source_id, "SurgicalProcedures",
                          row["source_local_id"], str(integrated_id), "new")
+# Validate Source A and the shared database
 def validate_source_a(connection, source_data):
     # Read the SQL checks and keep the results as evidence
     with open(os.path.join(PROJECT_FOLDER, "validation", "validation.sql"), encoding="utf-8") as file:
@@ -952,6 +961,7 @@ def validate_source_a(connection, source_data):
     else:
         print("\nSome checks failed. Review the saved results.")
     return all_passed
+# Run the script and handle database errors
 def main():
     os.chdir(PROJECT_FOLDER)
     if not os.path.isfile("hospital_integrated.db"):
