@@ -1,0 +1,1191 @@
+# Source A - Dublin Community Hospital (Europe / Ireland)
+# Delimiter: '|' ; first non-comment line is the header ; one record per line
+# Timestamps: MM/DD/YYYY hh:mm AM/PM, local time Europe/Dublin ; temperature in Fahrenheit
+STAY_ID|ADM_ID|ATTENDING_ID|UNIT|WARD|ROOM|BED|IN_DT|OUT_DT|TRANSFER_REASON
+5000|1000|29|WARD|Medicine 5C|210|A|07/19/2023 11:34 PM|07/23/2023 11:14 PM|Direct admission
+5001|1001|53|WARD|Medicine 5C|441|C|12/22/2023 01:53 PM|12/22/2023 05:13 PM|Pre-operative preparation
+5002|1001|40|CCU|Coronary Care|257|C|12/22/2023 05:13 PM|01/02/2024 03:54 AM|Post-operative monitoring
+5003|1001|38|ICU|Intensive Care|112|C|01/02/2024 03:54 AM|01/04/2024 11:15 PM|Specialty transfer
+5004|1001|41|WARD|Medicine 5C|428|D|01/04/2024 11:15 PM|01/07/2024 11:11 AM|Step-down to ward
+5005|1002|56|WARD|Surgery 3A|401|D|01/09/2024 06:52 PM|01/14/2024 08:32 AM|Direct admission
+5006|1003|49|ED|Emergency|199|D|09/26/2023 12:34 PM|09/26/2023 09:04 PM|Initial emergency assessment
+5007|1003|45|WARD|Medicine 5C|164|D|09/26/2023 09:04 PM|10/03/2023 01:28 PM|Step-down to ward
+5008|1004|32|ED|Emergency|487|A|10/24/2023 12:43 AM|10/24/2023 08:46 AM|Initial emergency assessment
+5009|1004|40|WARD|Orthopedics 2|326|A|10/24/2023 08:46 AM|10/26/2023 04:27 AM|Step-down to ward
+5010|1005|38|WARD|Orthopedics 2|183|C|02/27/2024 07:55 AM|03/05/2024 06:10 AM|Direct admission
+5011|1006|54|ED|Emergency|143|B|10/04/2023 04:39 PM|10/05/2023 01:06 AM|Initial emergency assessment
+5012|1006|50|WARD|Surgery 3A|352|C|10/05/2023 01:06 AM|10/09/2023 07:35 PM|Step-down to ward
+5013|1007|48|WARD|Orthopedics 2|281|B|01/26/2023 11:57 AM|01/29/2023 03:22 PM|Direct admission
+5014|1008|41|ED|Emergency|142|D|10/23/2025 04:40 AM|10/23/2025 09:55 AM|Initial emergency assessment
+5015|1008|50|CCU|Coronary Care|454|A|10/23/2025 09:55 AM|11/01/2025 08:43 AM|Clinical deterioration
+5016|1008|35|WARD|Medicine 4B|191|B|11/01/2025 08:43 AM||Step-down to ward
+5017|1009|56|WARD|Surgery 3A|161|D|11/22/2023 11:32 PM|11/24/2023 01:40 AM|Direct admission
+5018|1010|34|WARD|Orthopedics 2|201|C|02/28/2024 05:32 AM|03/02/2024 12:50 AM|Direct admission
+5019|1011|46|WARD|Surgery 3A|203|C|08/08/2024 03:18 AM|08/08/2024 09:10 AM|Pre-operative preparation
+5020|1011|29|ICU|Intensive Care|159|B|08/08/2024 09:10 AM|08/11/2024 06:50 PM|Post-operative monitoring
+5021|1011|51|WARD|Medicine 5C|498|A|08/11/2024 06:50 PM|08/17/2024 03:07 AM|Step-down to ward
+5022|1012|54|ED|Emergency|316|B|05/30/2024 07:11 AM|05/30/2024 03:58 PM|Initial emergency assessment
+5023|1012|49|ICU|Intensive Care|368|A|05/30/2024 03:58 PM|06/04/2024 03:48 PM|Clinical deterioration
+5024|1012|40|WARD|Medicine 5C|114|B|06/04/2024 03:48 PM|06/08/2024 03:22 AM|Step-down to ward
+5025|1013|39|ED|Emergency|115|B|10/23/2023 11:52 AM|10/23/2023 02:25 PM|Initial emergency assessment
+5026|1013|50|WARD|Surgery 3A|319|B|10/23/2023 02:25 PM|10/23/2023 06:14 PM|Pre-operative preparation
+5027|1013|31|ICU|Intensive Care|275|C|10/23/2023 06:14 PM|10/25/2023 06:50 PM|Clinical deterioration
+5028|1013|51|WARD|Surgery 3A|367|C|10/25/2023 06:50 PM|10/30/2023 11:39 AM|Step-down to ward
+5029|1014|44|ED|Emergency|173|B|09/10/2023 01:12 AM|09/10/2023 04:58 AM|Initial emergency assessment
+5030|1014|40|CCU|Coronary Care|166|D|09/10/2023 04:58 AM|09/13/2023 09:32 PM|Clinical deterioration
+5031|1014|49|WARD|Orthopedics 2|344|A|09/13/2023 09:32 PM|09/20/2023 07:19 PM|Step-down to ward
+5032|1015|48|WARD|Orthopedics 2|148|D|01/13/2024 10:58 AM|01/13/2024 03:27 PM|Pre-operative preparation
+5033|1015|44|ICU|Intensive Care|217|B|01/13/2024 03:27 PM|01/15/2024 03:24 PM|Post-operative monitoring
+5034|1015|52|WARD|Medicine 4B|143|C|01/15/2024 03:24 PM|01/21/2024 02:56 PM|Step-down to ward
+5035|1016|29|WARD|Medicine 5C|277|C|09/19/2023 04:20 PM|09/25/2023 05:30 AM|Direct admission
+5036|1017|35|WARD|Orthopedics 2|389|C|11/16/2023 10:34 AM|11/18/2023 10:44 PM|Direct admission
+5037|1018|54|ED|Emergency|189|C|04/15/2023 04:26 AM|04/15/2023 01:10 PM|Initial emergency assessment
+5038|1018|51|CCU|Coronary Care|123|A|04/15/2023 01:10 PM|04/19/2023 05:26 AM|Clinical deterioration
+5039|1019|32|WARD|Medicine 5C|148|A|04/01/2024 03:34 AM|04/01/2024 08:25 AM|Day unit
+5040|1020|52|ED|Emergency|182|B|10/02/2023 12:28 PM|10/02/2023 03:51 PM|Initial emergency assessment
+5041|1020|51|ICU|Intensive Care|497|C|10/02/2023 03:51 PM|10/12/2023 08:42 AM|Clinical deterioration
+5042|1020|54|WARD|Medicine 5C|397|A|10/12/2023 08:42 AM|10/13/2023 05:40 PM|Step-down to ward
+5043|1021|39|WARD|Surgery 3A|397|C|02/09/2024 10:44 PM|02/10/2024 01:24 AM|Pre-operative preparation
+5044|1021|47|CCU|Coronary Care|423|C|02/10/2024 01:24 AM|02/21/2024 10:40 PM|Post-operative monitoring
+5045|1021|42|WARD|Medicine 5C|286|B|02/21/2024 10:40 PM|02/25/2024 03:26 AM|Step-down to ward
+5046|1022|45|WARD|Orthopedics 2|452|A|01/05/2023 11:21 AM|01/07/2023 07:09 AM|Direct admission
+5047|1023|31|ED|Emergency|257|D|06/18/2023 02:28 AM|06/18/2023 04:29 AM|Initial emergency assessment
+5048|1023|47|WARD|Orthopedics 2|248|D|06/18/2023 04:29 AM|06/18/2023 07:04 AM|Pre-operative preparation
+5049|1023|46|CCU|Coronary Care|168|B|06/18/2023 07:04 AM|06/23/2023 05:50 AM|Post-operative monitoring
+5050|1023|50|WARD|Medicine 5C|156|A|06/23/2023 05:50 AM|06/28/2023 12:23 AM|Step-down to ward
+5051|1024|33|ED|Emergency|222|A|08/10/2023 05:43 PM|08/10/2023 10:23 PM|Initial emergency assessment
+5052|1024|32|WARD|Surgery 3A|341|D|08/10/2023 10:23 PM|08/12/2023 12:51 PM|Step-down to ward
+5053|1025|29|ED|Emergency|335|C|03/30/2023 12:15 PM|03/30/2023 08:48 PM|Initial emergency assessment
+5054|1025|35|WARD|Surgery 3A|472|A|03/30/2023 08:48 PM|04/05/2023 07:56 PM|Step-down to ward
+5055|1026|48|WARD|Orthopedics 2|401|A|12/06/2023 06:32 PM|12/06/2023 08:45 PM|Pre-operative preparation
+5056|1026|41|CCU|Coronary Care|308|B|12/06/2023 08:45 PM|12/12/2023 01:01 PM|Post-operative monitoring
+5057|1026|43|WARD|Orthopedics 2|486|C|12/12/2023 01:01 PM|12/16/2023 05:04 AM|Step-down to ward
+5058|1027|55|WARD|Medicine 5C|293|A|09/27/2023 11:36 AM|10/04/2023 03:03 AM|Direct admission
+5059|1028|45|ED|Emergency|167|D|05/29/2023 11:22 AM|05/29/2023 03:44 PM|Initial emergency assessment
+5060|1028|32|WARD|Medicine 4B|326|C|05/29/2023 03:44 PM|05/31/2023 11:02 PM|Step-down to ward
+5061|1029|34|ED|Emergency|182|A|02/07/2024 11:41 PM|02/08/2024 03:06 AM|Initial emergency assessment
+5062|1029|56|ICU|Intensive Care|330|C|02/08/2024 03:06 AM|02/12/2024 03:34 AM|Clinical deterioration
+5063|1030|41|ED|Emergency|449|A|09/28/2023 06:25 PM|09/28/2023 09:34 PM|Initial emergency assessment
+5064|1030|51|ICU|Intensive Care|176|B|09/28/2023 09:34 PM|09/30/2023 09:45 AM|Clinical deterioration
+5065|1030|38|WARD|Surgery 3A|447|D|09/30/2023 09:45 AM|10/02/2023 11:41 PM|Step-down to ward
+5066|1031|54|WARD|Orthopedics 2|271|B|02/26/2024 06:22 AM|02/29/2024 01:42 AM|Direct admission
+5067|1032|43|ED|Emergency|107|B|01/04/2023 03:03 PM|01/04/2023 06:04 PM|Initial emergency assessment
+5068|1032|48|ward|Medicine 5C|124|C|01/04/2023 06:04 PM|01/07/2023 06:57 PM|Step-down to ward
+5069|1033|51|ED|Emergency|499|B|04/09/2023 04:22 PM|04/10/2023 01:17 AM|Initial emergency assessment
+5070|1033|54|WARD|Surgery 3A|400|D|04/10/2023 01:17 AM|04/16/2023 06:28 AM|Step-down to ward
+5071|1034|55|ED|Emergency|259|C|08/10/2023 02:29 AM|08/10/2023 05:39 AM|Initial emergency assessment
+5072|1034|51|WARD|Orthopedics 2|239|A|08/10/2023 05:39 AM|08/17/2023 02:46 AM|Step-down to ward
+5073|1035|41|WARD|Medicine 4B|199|C|10/31/2023 05:08 PM|11/05/2023 09:42 PM|Direct admission
+5074|1036|43|WARD|Medicine 5C|254|D|12/18/2023 07:40 AM|12/18/2023 04:24 PM|Day unit
+5075|1037|53|ED|Emergency|417|B|08/21/2023 01:30 AM|08/21/2023 04:53 AM|Initial emergency assessment
+5076|1037|38|WARD|Surgery 3A|466|B|08/21/2023 04:53 AM|08/28/2023 04:39 AM|Step-down to ward
+5077|1038|53|ED|Emergency|424|C|01/08/2023 06:25 AM|01/08/2023 01:23 PM|Initial emergency assessment
+5078|1038|48|WARD|Orthopedics 2|390|D|01/08/2023 01:23 PM|01/12/2023 06:10 AM|Step-down to ward
+5079|1039|46|ED|Emergency|223|C|10/16/2025 06:42 AM|10/16/2025 10:56 AM|Initial emergency assessment
+5080|1039|45|WARD|Medicine 5C|429|C|10/16/2025 10:56 AM|10/16/2025 01:32 PM|Pre-operative preparation
+5081|1039|45|CCU|Coronary Care|444|A|10/16/2025 01:32 PM|10/18/2025 01:24 PM|Clinical deterioration
+5082|1039|34|WARD|Medicine 5C|114|D|10/18/2025 01:24 PM||Step-down to ward
+5083|1040|40|ED|Emergency|409|B|02/05/2023 03:56 AM|02/05/2023 08:48 AM|Initial emergency assessment
+5084|1040|38|WARD|Surgery 3A|315|C|02/05/2023 08:48 AM|02/08/2023 05:11 AM|Step-down to ward
+5085|1041|53|WARD|Medicine 5C|104|B|05/05/2023 12:15 AM|05/08/2023 06:21 PM|Direct admission
+5086|1042|30|WARD|Medicine 5C|237|B|04/04/2023 10:58 PM|04/05/2023 05:22 AM|Pre-operative preparation
+5087|1042|54|ICU|Intensive Care|421|A|04/05/2023 05:22 AM|04/08/2023 03:43 PM|Post-operative monitoring
+5088|1042|29|WARD|Medicine 4B|380|D|04/08/2023 03:43 PM|04/14/2023 11:42 AM|Step-down to ward
+5089|1043|39|ED|Emergency|320|B|05/12/2023 06:18 PM|05/13/2023 03:04 AM|Initial emergency assessment
+5090|1043|31|WARD|Medicine 5C|481|B|05/13/2023 03:04 AM|05/17/2023 08:59 AM|Step-down to ward
+5091|1044|53|ED|Emergency|268|C|09/18/2023 03:59 PM|09/19/2023 12:23 AM|Initial emergency assessment
+5092|1044|55|ICU|Intensive Care|276|A|09/19/2023 12:23 AM|10/01/2023 12:09 PM|Clinical deterioration
+5093|1044|47|WARD|Orthopedics 2|343|A|10/01/2023 12:09 PM|10/05/2023 03:21 AM|Step-down to ward
+5094|1045|33|ED|Emergency|355|B|06/14/2023 07:54 AM|06/14/2023 03:42 PM|Initial emergency assessment
+5095|1045|45|CCU|Coronary Care|138|C|06/14/2023 03:42 PM|06/17/2023 03:59 AM|Clinical deterioration
+5096|1045|53|WARD|Medicine 4B|322|A|06/17/2023 03:59 AM|06/22/2023 07:43 PM|Step-down to ward
+5097|1046|52|WARD|Orthopedics 2|280|D|07/19/2023 03:51 PM|07/21/2023 08:48 AM|Direct admission
+5098|1047|39|ED|Emergency|481|C|09/22/2023 06:31 PM|09/23/2023 03:20 AM|Initial emergency assessment
+5099|1047|29|WARD|Orthopedics 2|302|A|09/23/2023 03:20 AM|09/29/2023 05:43 PM|Step-down to ward
+5100|1048|43|WARD|Surgery 3A|158|C|10/19/2023 07:48 PM|10/20/2023 03:42 AM|Day unit
+5101|1049|48|CCU|Coronary Care|217|B|05/31/2024 08:17 PM|06/04/2024 07:43 PM|Clinical deterioration
+5102|1049|49|WARD|Medicine 5C|181|D|06/04/2024 07:43 PM|06/08/2024 04:11 AM|Step-down to ward
+5103|1050|53|ED|Emergency|455|C|10/04/2024 07:14 PM|10/05/2024 03:42 AM|Initial emergency assessment
+5104|1050|48|CCU|Coronary Care|191|A|10/05/2024 03:42 AM|10/07/2024 12:48 AM|Clinical deterioration
+5105|1050|34|WARD|Medicine 4B|172|B|10/07/2024 12:48 AM|10/08/2024 05:09 PM|Step-down to ward
+5106|1051|32|ED|Emergency|261|D|10/29/2025 11:59 PM|10/30/2025 03:42 AM|Initial emergency assessment
+5107|1051|41|ICU|Intensive Care|309|C|10/30/2025 03:42 AM|11/03/2025 06:24 AM|Clinical deterioration
+5108|1051|36|WARD|Orthopedics 2|227|B|11/03/2025 06:24 AM||Step-down to ward
+5109|1052|29|ED|Emergency|237|D|06/30/2023 07:46 AM|06/30/2023 01:32 PM|Initial emergency assessment
+5110|1052|42|CCU|Coronary Care|132|A|06/30/2023 01:32 PM|07/05/2023 04:37 PM|Clinical deterioration
+5111|1052|30|WARD|Orthopedics 2|149|C|07/05/2023 04:37 PM|07/08/2023 07:47 PM|Step-down to ward
+5112|1053|52|ED|Emergency|330|A|10/12/2023 06:29 AM|10/12/2023 01:56 PM|Initial emergency assessment
+5113|1053|35|WARD|Orthopedics 2|169|B|10/12/2023 01:56 PM|10/16/2023 09:11 AM|Step-down to ward
+5114|1054|54|ED|Emergency|208|A|12/18/2023 12:37 PM|12/18/2023 07:24 PM|Initial emergency assessment
+5115|1054|49|WARD|Surgery 3A|132|B|12/18/2023 07:24 PM|12/21/2023 11:55 PM|Step-down to ward
+5116|1055|32|ED|Emergency|436|C|01/25/2024 10:29 PM|01/26/2024 05:34 AM|Initial emergency assessment
+5117|1055|35|ICU|Intensive Care|369|C|01/26/2024 05:34 AM|01/30/2024 11:53 PM|Clinical deterioration
+5118|1055|47|CCU|Coronary Care|153|A|01/30/2024 11:53 PM|02/01/2024 09:12 AM|Specialty transfer
+5119|1055|37|WARD|Medicine 4B|409|D|02/01/2024 09:12 AM|01/31/2024 04:12 PM|Step-down to ward
+5120|1056|36|ED|Emergency|212|A|11/13/2023 06:50 AM|11/13/2023 09:54 AM|Initial emergency assessment
+5121|1056|48|ICU|Intensive Care|334|D|11/13/2023 09:54 AM|11/21/2023 11:15 AM|Clinical deterioration
+5122|1057|33|ED|Emergency|443|B|09/04/2023 10:15 PM|09/05/2023 03:59 AM|Initial emergency assessment
+5123|1057|33|WARD|Surgery 3A|470|A|09/05/2023 03:59 AM|09/07/2023 01:21 PM|Step-down to ward
+5124|1058|42|WARD|Medicine 5C|490|C|01/28/2024 04:10 AM|01/28/2024 07:57 AM|Pre-operative preparation
+5125|1058|40|ICU|Intensive Care|338|C|01/28/2024 07:57 AM|02/07/2024 03:19 PM|Post-operative monitoring
+5126|1058|35|WARD|Orthopedics 2|346|A|02/07/2024 03:19 PM|02/14/2024 08:41 AM|Step-down to ward
+5127|1059|49|ED|Emergency|389|B|03/06/2024 09:26 PM|03/07/2024 04:50 AM|Initial emergency assessment
+5128|1059|53|WARD|Medicine 5C|312|B|03/07/2024 04:50 AM|03/10/2024 07:28 PM|Step-down to ward
+5129|1060|34|ED|Emergency|351|B|07/05/2024 01:37 PM|07/05/2024 06:38 PM|Initial emergency assessment
+5130|1060|52|WARD|Surgery 3A|122|C|07/05/2024 06:38 PM|07/08/2024 03:15 AM|Step-down to ward
+5131|1061|53|WARD|Medicine 5C|464|A|10/11/2023 02:45 AM|10/11/2023 07:12 AM|Pre-operative preparation
+5132|1061|49|ICU|Intensive Care|215|B|10/11/2023 07:12 AM|10/24/2023 06:10 AM|Post-operative monitoring
+5133|1061|52|WARD|Medicine 4B|114|D|10/24/2023 06:10 AM|10/30/2023 04:15 PM|Step-down to ward
+5134|1062|34|ED|Emergency|303|D|03/11/2024 11:55 PM|03/12/2024 05:20 AM|Initial emergency assessment
+5135|1062|33|WARD|Surgery 3A|283|D|03/12/2024 05:20 AM|03/13/2024 09:13 AM|Step-down to ward
+5136|1063|53|ED|Emergency|119|B|03/24/2023 02:45 PM|03/24/2023 10:52 PM|Initial emergency assessment
+5137|1063|46|WARD|Medicine 4B|120|A|03/24/2023 10:52 PM|03/26/2023 06:10 AM|Step-down to ward
+5138|1064|44|WARD|Surgery 3A|451|D|08/24/2023 07:39 AM|08/28/2023 09:18 PM|Direct admission
+5139|1065|40|WARD|Orthopedics 2|471|C|11/03/2023 08:54 AM|11/10/2023 08:45 AM|Direct admission
+5140|1066|54|WARD|Medicine 4B|278|A|01/31/2024 09:54 AM|02/04/2024 12:52 AM|Direct admission
+5141|1067|29|WARD|Orthopedics 2|146|C|07/10/2024 04:45 AM|07/14/2024 09:57 AM|Direct admission
+5142|1068|39|ED|Emergency|377|D|08/07/2024 11:32 AM|08/07/2024 07:39 PM|Initial emergency assessment
+5143|1068|30|WARD|Orthopedics 2|256|B|08/07/2024 07:39 PM|08/13/2024 11:59 AM|Step-down to ward
+5144|1069|29|ED|Emergency|439|B|12/30/2023 04:24 AM|12/30/2023 09:00 AM|Initial emergency assessment
+5145|1069|41|WARD|Surgery 3A|106|D|12/30/2023 09:00 AM|01/05/2024 09:33 AM|Step-down to ward
+5146|1070|40|WARD|Orthopedics 2|360|C|01/22/2023 09:33 PM|01/23/2023 05:45 AM|Day unit
+5147|1071|47|WARD|Medicine 4B|437|D|12/21/2023 01:03 PM|12/26/2023 06:16 PM|Direct admission
+5148|1072|37|ED|Emergency|221|C|06/05/2024 05:00 AM|06/05/2024 01:21 PM|Initial emergency assessment
+5149|1072|29|  ICU |Intensive Care|467|B|06/05/2024 01:21 PM|06/09/2024 05:33 PM|Clinical deterioration
+5150|1072|39|CCU|Coronary Care|307|D|06/09/2024 05:33 PM|06/12/2024 12:22 AM|Specialty transfer
+5151|1072|52|WARD|Medicine 4B|262|D|06/12/2024 12:22 AM|06/17/2024 06:43 PM|Step-down to ward
+5152|1073|41|ED|Emergency|187|C|08/08/2024 01:52 PM|08/08/2024 03:53 PM|Initial emergency assessment
+5153|1073|39|WARD|Surgery 3A|466|B|08/08/2024 03:53 PM|08/08/2024 05:22 PM|Pre-operative preparation
+5154|1073|55|CCU|Coronary Care|189|D|08/08/2024 05:22 PM|08/12/2024 07:44 AM|Post-operative monitoring
+5155|1073|38|WARD|Surgery 3A|389|B|08/12/2024 07:44 AM|08/18/2024 04:01 AM|Step-down to ward
+5156|1074|46|ED|Emergency|104|D|01/25/2023 02:43 AM|01/25/2023 08:30 AM|Initial emergency assessment
+5157|1074|36|WARD|Surgery 3A|322|C|01/25/2023 08:30 AM|01/26/2023 01:07 PM|Step-down to ward
+5158|1075|30|ED|Emergency|266|B|03/14/2023 03:06 PM|03/14/2023 05:08 PM|Initial emergency assessment
+5159|1075|50|WARD|Surgery 3A|483|D|03/14/2023 05:08 PM|03/16/2023 11:36 PM|Step-down to ward
+5160|1076|41|ED|Emergency|457|D|10/27/2025 11:00 AM|10/27/2025 04:08 PM|Initial emergency assessment
+5161|1076|39|WARD|Medicine 4B|111|A|10/27/2025 04:08 PM||Step-down to ward
+5162|1077|35|WARD|Medicine 5C|147|A|05/29/2023 12:55 PM|05/29/2023 03:54 PM|Pre-operative preparation
+5163|1077|40|ICU|Intensive Care|332|C|05/29/2023 03:54 PM|06/10/2023 12:49 AM|Post-operative monitoring
+5164|1077|51|WARD|Medicine 4B|201|B|06/10/2023 12:49 AM|06/16/2023 03:58 PM|Step-down to ward
+5165|1078|34|ED|Emergency|286|C|06/29/2023 02:03 PM|06/29/2023 04:45 PM|Initial emergency assessment
+5166|1078|39|WARD|Medicine 4B|279|C|06/29/2023 04:45 PM|07/03/2023 08:36 PM|Step-down to ward
+5167|1079|38|ED|Emergency|203|B|11/25/2023 09:40 PM|11/26/2023 05:37 AM|Initial emergency assessment
+5168|1079|53|ICU|Intensive Care|316|B|11/26/2023 05:37 AM|11/30/2023 10:41 AM|Clinical deterioration
+5169|1079|45|CCU|Coronary Care|451|D|11/30/2023 10:41 AM|12/02/2023 06:59 PM|Specialty transfer
+5170|1079|46|WARD|Medicine 5C|451|C|12/02/2023 06:59 PM|12/06/2023 07:28 PM|Step-down to ward
+5171|1080|55|ED|Emergency|452|A|10/23/2025 11:05 PM|10/24/2025 07:00 AM|Initial emergency assessment
+5172|1080|30|WARD|Medicine 5C|419|B|10/24/2025 07:00 AM||Step-down to ward
+5173|1081|53|WARD|Orthopedics 2|374|C|03/08/2024 10:05 AM|03/13/2024 12:43 PM|Direct admission
+5174|1082|47|WARD|Medicine 4B|385|B|03/31/2024 10:16 AM|04/05/2024 01:50 AM|Direct admission
+5175|1083|39|WARD|Medicine 5C|329|D|07/24/2024 05:46 AM|07/27/2024 05:23 AM|Direct admission
+5176|1084|45|ED|Emergency|253|B|02/28/2024 12:53 AM|02/28/2024 07:50 AM|Initial emergency assessment
+5177|1084|48|CCU|Coronary Care|356|A|02/28/2024 07:50 AM|02/29/2024 10:04 PM|Clinical deterioration
+5178|1084|41|WARD|Surgery 3A|400|D|02/29/2024 10:04 PM|03/04/2024 03:46 PM|Step-down to ward
+5179|1085|42|WARD|Surgery 3A|275|C|03/30/2023 02:42 AM|04/03/2023 01:36 AM|Direct admission
+5180|1086|35|ED|Emergency|236|D|09/07/2023 08:15 AM|09/07/2023 02:06 PM|Initial emergency assessment
+5181|1087|45|ED|Emergency|349|A|02/20/2024 05:04 PM|02/21/2024 12:42 AM|Initial emergency assessment
+5182|1087|36|ICU|Intensive Care|317|C|02/21/2024 12:42 AM|02/23/2024 01:47 PM|Clinical deterioration
+5183|1087|32|WARD|Surgery 3A|355|C|02/23/2024 01:47 PM|02/26/2024 11:17 PM|Step-down to ward
+5184|1088|42|WARD|Surgery 3A|168|C|07/22/2024 08:44 AM|07/22/2024 01:55 PM|Pre-operative preparation
+5185|1088|52|CCU|Coronary Care|217|B|07/22/2024 01:55 PM|07/28/2024 12:30 AM|Post-operative monitoring
+5186|1088|33|ICU|Intensive Care|166|C|07/28/2024 12:30 AM|07/29/2024 07:07 AM|Specialty transfer
+5187|1088|51|WARD|Medicine 5C|437|B|07/29/2024 07:07 AM|08/02/2024 09:40 PM|Step-down to ward
+5188|1089|46|WARD|Medicine 4B|282|D|12/28/2024 02:45 AM|12/31/2024 07:37 PM|Direct admission
+5189|1090|46|WARD|Medicine 5C|363|D|04/29/2025 12:57 PM|05/04/2025 12:40 AM|Direct admission
+5190|1091|37|WARD|Medicine 5C|264|C|07/20/2025 08:55 PM|07/21/2025 01:50 AM|Pre-operative preparation
+5191|1091|37|ICU|Intensive Care|301|A|07/21/2025 01:50 AM|07/31/2025 04:37 AM|Post-operative monitoring
+5192|1091|56|WARD|Medicine 5C|165|D|07/31/2025 04:37 AM|08/03/2025 06:55 AM|Step-down to ward
+5193|1092|40|WARD|Orthopedics 2|218|B|11/02/2023 02:48 AM|11/03/2023 02:46 PM|Direct admission
+5194|1093|44|ED|Emergency|102|C|04/03/2024 05:36 PM|04/04/2024 12:00 AM|Initial emergency assessment
+5195|1093|54|ICU|Intensive Care|184|C|04/04/2024 12:00 AM|04/05/2024 01:43 AM|Clinical deterioration
+5196|1093|56|WARD|Surgery 3A|417|C|04/05/2024 01:43 AM|04/09/2024 02:19 PM|Step-down to ward
+5197|1094|45|ED|Emergency|323|D|10/28/2025 06:01 AM|10/28/2025 10:49 AM|Initial emergency assessment
+5198|1094|48|WARD|Orthopedics 2|283|D|10/28/2025 10:49 AM||Step-down to ward
+5199|1095|54|WARD|Orthopedics 2|459|B|07/06/2023 09:01 PM|07/07/2023 03:20 AM|Day unit
+5200|1096|49|WARD|Orthopedics 2|294|D|04/06/2024 10:30 PM|04/12/2024 05:00 PM|Direct admission
+5201|1097|37|WARD|Medicine 4B|271|A|05/16/2024 04:37 PM|05/22/2024 03:57 PM|Direct admission
+5202|1098|35|WARD|Orthopedics 2|196|B|07/23/2024 05:23 AM|07/28/2024 01:56 AM|Direct admission
+5203|1099|44|ED|Emergency|364|B|12/13/2024 09:49 AM|12/13/2024 04:48 PM|Initial emergency assessment
+5204|1099|54|WARD|Surgery 3A|299|C|12/13/2024 04:48 PM|12/18/2024 06:22 AM|Step-down to ward
+5205|1100|37|ED  |Emergency|106|A|02/08/2025 06:08 PM|02/08/2025 08:08 PM|Initial emergency assessment
+5206|1100|56|WARD|Surgery 3A|121|C|02/08/2025 08:08 PM|02/13/2025 11:06 PM|Step-down to ward
+5207|1101|46|WARD|Medicine 4B|415|C|07/17/2025 11:51 AM|07/17/2025 08:42 PM|Day unit
+5208|1102|39|ED|Emergency|215|A|04/09/2024 03:38 AM|04/09/2024 12:17 PM|Initial emergency assessment
+5209|1102|36|WARD|Surgery 3A|498|B|04/09/2024 12:17 PM|04/14/2024 07:48 AM|Step-down to ward
+5210|1103|42|ED|Emergency|444|A|07/17/2024 08:19 AM|07/17/2024 02:01 PM|Initial emergency assessment
+5211|1103|35|ICU|Intensive Care|385|A|07/17/2024 02:01 PM|07/23/2024 12:14 PM|Clinical deterioration
+5212|1103|55|WARD|Medicine 4B|473|D|07/23/2024 12:14 PM|07/27/2024 10:51 PM|Step-down to ward
+5213|1104|50|ED|Emergency|428|A|07/03/2024 05:55 AM|07/03/2024 12:25 PM|Initial emergency assessment
+5214|1104|52|WARD|Surgery 3A|356|D|07/03/2024 12:25 PM|07/09/2024 01:30 PM|Step-down to ward
+5215|1105|43|WARD|Medicine 4B|218|A|07/28/2024 10:39 AM|08/04/2024 06:02 AM|Direct admission
+5216|1106|55|ED|Emergency|272|C|07/14/2023 04:39 AM|07/14/2023 06:44 AM|Initial emergency assessment
+5217|1106|55|WARD|Surgery 3A|470|C|07/14/2023 06:44 AM|07/19/2023 08:58 AM|Step-down to ward
+5218|1107|46|ED|Emergency|184|D|11/21/2023 03:33 PM|11/21/2023 06:01 PM|Initial emergency assessment
+5219|1107|38|WARD|Orthopedics 2|457|A|11/21/2023 06:01 PM|11/21/2023 07:53 PM|Pre-operative preparation
+5220|1107|36|CCU|Coronary Care|472|A|11/21/2023 07:53 PM|11/23/2023 12:42 AM|Clinical deterioration
+5221|1107|47|WARD|Medicine 5C|311|A|11/23/2023 12:42 AM|11/24/2023 11:15 AM|Step-down to ward
+5222|1108|37|ED|Emergency|343|D|04/22/2024 12:14 PM|04/22/2024 06:12 PM|Initial emergency assessment
+5223|1108|44|WARD|Orthopedics 2|172|C|04/22/2024 06:12 PM|04/24/2024 03:17 AM|Step-down to ward
+5224|1109|37|ED|Emergency|283|B|02/03/2023 09:44 AM|02/03/2023 01:28 PM|Initial emergency assessment
+5225|1109|47|ICU|Intensive Care|379|A|02/03/2023 01:28 PM|02/05/2023 04:48 PM|Clinical deterioration
+5226|1109|50|WARD|Medicine 4B|346|A|02/05/2023 04:48 PM|02/12/2023 12:59 AM|Step-down to ward
+5227|999169|37|  WARD |Surgery 3A|106|C|07/05/2023 07:52 PM|07/05/2023 11:07 PM|Pre-operative preparation
+5228|1110|50|ICU|Intensive Care|481|C|07/05/2023 11:07 PM|07/10/2023 04:12 PM|Post-operative monitoring
+5229|1110|53|WARD|Medicine 5C|485|C|07/10/2023 04:12 PM|07/17/2023 10:20 AM|Step-down to ward
+5230|1111|43|WARD|Medicine 4B|137|B|12/10/2023 02:04 PM|12/14/2023 07:12 PM|Direct admission
+5231|1112|29|  WARD |Medicine 5C|100|C|08/11/2024 10:50 AM|08/15/2024 03:37 PM|Direct admission
+5232|1113|39|ED|Emergency|248|D|10/26/2024 07:02 AM|10/26/2024 02:24 PM|Initial emergency assessment
+5233|1113|40|WARD|Medicine 4B|448|B|10/26/2024 02:24 PM|10/27/2024 04:10 PM|Step-down to ward
+5234|1114|37|WARD|Orthopedics 2|224|D|01/20/2025 04:34 PM|01/20/2025 11:29 PM|Pre-operative preparation
+5235|1114|31|ICU|Intensive Care|439|C|01/20/2025 11:29 PM|01/23/2025 10:01 PM|Post-operative monitoring
+5236|1114|43|WARD|Medicine 5C|313|D|01/23/2025 10:01 PM|01/29/2025 10:30 AM|Step-down to ward
+5237|1115|31|ED|Emergency|172|A|05/30/2025 05:04 PM|05/30/2025 08:19 PM|Initial emergency assessment
+5238|1115|29|  WARD |Medicine 5C|413|D|05/30/2025 08:19 PM|06/04/2025 02:00 AM|Step-down to ward
+5239|1116|38|ED|Emergency|111|C|05/17/2024 09:27 AM|05/17/2024 06:12 PM|Initial emergency assessment
+5240|1116|30|  WARD |Surgery 3A|300|B|05/17/2024 06:12 PM|05/17/2024 07:26 PM|Pre-operative preparation
+5241|1116|33|CCU|Coronary Care|256|D|05/17/2024 07:26 PM|05/30/2024 10:46 AM|Clinical deterioration
+5242|1116|44|WARD|Medicine 4B|247|B|05/30/2024 10:46 AM|06/02/2024 10:02 AM|Step-down to ward
+5243|1117|40|ED|Emergency|186|B|01/03/2024 09:56 PM|01/04/2024 02:09 AM|Initial emergency assessment
+5244|1117|50|WARD|Surgery 3A|168|B|01/04/2024 02:09 AM|01/08/2024 05:00 AM|Step-down to ward
+5245|1118|56|ED|Emergency|393|B|01/25/2023 10:46 PM|01/26/2023 07:10 AM|Initial emergency assessment
+5246|1118|30|WARD|Orthopedics 2|155|D|01/26/2023 07:10 AM|01/28/2023 02:13 PM|Step-down to ward
+5247|1119|56|WARD|Medicine 4B|464|A|02/20/2023 02:30 AM|02/20/2023 06:10 AM|Day unit
+5248|1120|51|ward|Medicine 5C|133|A|07/23/2023 01:09 AM|07/24/2023 02:04 AM|Direct admission
+5249|1121|33|ED|Emergency|293|B|11/09/2023 12:12 AM|11/09/2023 03:07 AM|Initial emergency assessment
+5250|1121|34|WARD|Orthopedics 2|472|D|11/09/2023 03:07 AM|11/09/2023 04:19 AM|Pre-operative preparation
+5251|1121|37|CCU|Coronary Care|322|A|11/09/2023 04:19 AM|11/20/2023 11:01 AM|Clinical deterioration
+5252|1122|52|ED|Emergency|350|A|01/03/2024 06:27 AM|01/03/2024 01:28 PM|Initial emergency assessment
+5253|1122|45|WARD|Medicine 4B|413|A|01/03/2024 01:28 PM|01/06/2024 04:09 AM|Step-down to ward
+5254|1123|49|ED|Emergency|109|C|01/28/2024 01:10 AM|01/28/2024 04:42 AM|Initial emergency assessment
+5255|1123|52|WARD|Medicine 4B|155|C|01/28/2024 04:42 AM|02/03/2024 11:56 PM|Step-down to ward
+5256|1124|47|WARD|Medicine 4B|383|C|05/07/2024 11:33 AM|05/07/2024 04:06 PM|Pre-operative preparation
+5257|1124|35|ICU|Intensive Care|168|A|05/07/2024 04:06 PM|05/11/2024 06:30 PM|Post-operative monitoring
+5258|1124|33|WARD|Orthopedics 2|310|A|05/11/2024 06:30 PM|05/18/2024 12:47 PM|Step-down to ward
+5259|1125|40|ED|Emergency|401|C|08/14/2024 01:13 AM|08/14/2024 05:24 AM|Initial emergency assessment
+5260|1126|36|WARD|Orthopedics 2|117|C|12/25/2024 07:46 PM|12/31/2024 12:41 PM|Direct admission
+5261|1127|55|WARD|Orthopedics 2|286|C|09/16/2023 05:33 AM|09/21/2023 02:59 AM|Direct admission
+5262|1128|36|WARD|Surgery 3A|188|D|12/28/2023 02:17 AM|12/28/2023 05:54 AM|Pre-operative preparation
+5263|1128|48|ICU|Intensive Care|189|C|12/28/2023 05:54 AM|01/03/2024 03:17 AM|Post-operative monitoring
+5264|1128|37|WARD|Medicine 4B|297|C|01/03/2024 03:17 AM|01/09/2024 12:15 PM|Step-down to ward
+5265|1129|33|WARD|Orthopedics 2|191|A|03/11/2024 07:22 PM|03/17/2024 07:08 PM|Direct admission
+5266|1130|30|WARD|Medicine 5C|361|B|04/11/2024 07:15 PM|04/15/2024 02:12 AM|Direct admission
+5267|1131|46|ED|Emergency|214|B|06/22/2024 12:54 PM|06/22/2024 06:05 PM|Initial emergency assessment
+5268|1131|47|ICU|Intensive Care|423|A|06/22/2024 06:05 PM|06/27/2024 06:45 PM|Clinical deterioration
+5269|1131|29|WARD|Surgery 3A|471|A|06/27/2024 06:45 PM|07/02/2024 03:21 PM|Step-down to ward
+5270|1132|55|WARD|Medicine 5C|341|A|09/07/2024 09:06 PM|09/12/2024 11:13 PM|Direct admission
+5271|1133|45|WARD|Medicine 5C|197|A|11/07/2024 04:22 AM|11/07/2024 09:45 AM|Pre-operative preparation
+5272|1133|48|ICU|Intensive Care|136|B|11/07/2024 09:45 AM|11/10/2024 07:39 PM|Post-operative monitoring
+5273|1133|49|WARD|Medicine 5C|122|B|11/10/2024 07:39 PM|11/14/2024 02:06 AM|Step-down to ward
+5274|1134|56|WARD|Orthopedics 2|442|A|06/08/2023 11:00 PM|06/09/2023 12:36 AM|Pre-operative preparation
+5275|1134|34|CCU|Coronary Care|168|B|06/09/2023 12:36 AM|06/18/2023 12:49 AM|Post-operative monitoring
+5276|1134|38|WARD|Medicine 4B|324|A|06/18/2023 12:49 AM|06/22/2023 05:41 AM|Step-down to ward
+5277|1135|52|WARD|Orthopedics 2|197|C|10/30/2023 10:23 AM|10/30/2023 12:05 PM|Pre-operative preparation
+5278|1135|44|CCU|Coronary Care|490|C|10/30/2023 12:05 PM|11/01/2023 07:21 AM|Clinical deterioration
+5279|1135|43|WARD|Medicine 4B|255|A|11/01/2023 07:21 AM|11/08/2023 08:15 AM|Step-down to ward
+5280|1136|49|ED|Emergency|330|A|05/25/2024 08:54 PM|05/26/2024 12:05 AM|Initial emergency assessment
+5281|1136|53|WARD|Medicine 4B|134|A|05/26/2024 12:05 AM|05/30/2024 08:50 PM|Step-down to ward
+5282|1137|56|WARD|Surgery 3A|267|B|07/03/2024 05:51 PM|07/09/2024 09:41 PM|Direct admission
+5283|1138|37|WARD|Medicine 4B|249|D|02/18/2023 10:48 PM|02/24/2023 08:40 PM|Direct admission
+5284|1139|36|ED|Emergency|176|A|05/08/2023 10:58 PM|05/09/2023 04:55 AM|Initial emergency assessment
+5285|1139|52|ICU|Intensive Care|305|C|05/09/2023 04:55 AM|05/10/2023 11:08 PM|Clinical deterioration
+5286|1139|34|WARD|Surgery 3A|341|C|05/10/2023 11:08 PM|05/14/2023 01:28 PM|Step-down to ward
+5287|1140|39|ED|Emergency|276|D|07/22/2023 01:44 PM|07/22/2023 04:36 PM|Initial emergency assessment
+5288|1141|30|ED|Emergency|116|B|08/25/2023 10:46 AM|08/25/2023 01:15 PM|Initial emergency assessment
+5289|1141|45|WARD|Surgery 3A|382|C|08/25/2023 01:15 PM|08/30/2023 08:25 AM|Step-down to ward
+5290|1142|46|WARD|Medicine 5C|447|D|01/01/2024 03:34 PM|01/01/2024 07:19 PM|Pre-operative preparation
+5291|1142|40|ICU|Intensive Care|487|D|01/01/2024 07:19 PM|01/04/2024 04:02 PM|Post-operative monitoring
+5292|1142|37|WARD|Orthopedics 2|245|C|01/04/2024 04:02 PM|01/11/2024 10:16 AM|Step-down to ward
+5293|1143|45|ED|Emergency|269|B|03/01/2024 10:25 AM|03/01/2024 04:16 PM|Initial emergency assessment
+5294|1143|34|CCU|Coronary Care|498|C|03/01/2024 04:16 PM|03/05/2024 09:13 PM|Clinical deterioration
+5295|1143|41|WARD|Surgery 3A|160|B|03/05/2024 09:13 PM|03/11/2024 10:16 AM|Step-down to ward
+5296|1144|45|WARD|Orthopedics 2|122|C|06/07/2023 07:49 PM|06/07/2023 10:39 PM|Pre-operative preparation
+5297|1144|56|ICU|Intensive Care|269|D|06/07/2023 10:39 PM|06/12/2023 07:38 AM|Post-operative monitoring
+5298|1144|50|WARD|Medicine 5C|498|A|06/12/2023 07:38 AM|06/18/2023 05:29 PM|Step-down to ward
+5299|1145|55|ED|Emergency|383|A|11/12/2023 03:07 AM|11/12/2023 09:13 AM|Initial emergency assessment
+5300|1146|37|ED|Emergency|489|D|03/25/2024 03:55 PM|03/25/2024 09:34 PM|Initial emergency assessment
+5301|1146|35|CCU|Coronary Care|196|B|03/25/2024 09:34 PM|03/28/2024 08:57 PM|Clinical deterioration
+5302|1147|39|WARD|Orthopedics 2|244|B|08/22/2023 10:05 PM|08/28/2023 07:53 AM|Direct admission
+5303|1148|48|ED|Emergency|439|A|09/06/2023 09:35 PM|09/07/2023 12:19 AM|Initial emergency assessment
+5304|1148|52|ICU|Intensive Care|189|C|09/07/2023 12:19 AM|09/08/2023 05:57 AM|Clinical deterioration
+5305|1148|53|CCU|Coronary Care|187|B|09/08/2023 05:57 AM|09/09/2023 05:11 PM|Specialty transfer
+5306|1148|30|WARD|Medicine 4B|251|B|09/09/2023 05:11 PM|09/11/2023 10:38 PM|Step-down to ward
+5307|1149|45|ED|Emergency|315|D|04/13/2024 12:36 AM|04/13/2024 08:28 AM|Initial emergency assessment
+5308|1149|39|CCU|Coronary Care|435|A|04/13/2024 08:28 AM|04/14/2024 10:52 PM|Clinical deterioration
+5309|1149|53|WARD|Surgery 3A|299|A|04/14/2024 10:52 PM|04/19/2024 05:55 AM|Step-down to ward
+5310|1150|35|ED|Emergency|344|B|05/23/2024 07:52 PM|05/23/2024 11:39 PM|Initial emergency assessment
+5311|1150|37|ccu|Coronary Care|240|A|05/23/2024 11:39 PM|05/31/2024 11:28 PM|Clinical deterioration
+5312|1150|38|WARD|Orthopedics 2|229|A|05/31/2024 11:28 PM|06/04/2024 12:35 PM|Step-down to ward
+5313|1151|39|ED|Emergency|487|D|07/21/2023 01:36 AM|07/21/2023 10:35 AM|Initial emergency assessment
+5314|1151|37|WARD|Medicine 5C|347|C|07/21/2023 10:35 AM|07/27/2023 02:14 PM|Step-down to ward
+5315|1152|56|ward|Surgery 3A|346|C|11/26/2023 07:47 PM|11/26/2023 10:51 PM|Pre-operative preparation
+5316|1152|45|ICU|Intensive Care|308|C|11/26/2023 10:51 PM|11/30/2023 01:31 PM|Post-operative monitoring
+5317|1152|30|WARD|Surgery 3A|338|D|11/30/2023 01:31 PM|12/06/2023 03:22 PM|Step-down to ward
+5318|1153|41|WARD|Surgery 3A|288|B|02/09/2024 01:17 AM|02/09/2024 09:24 AM|Day unit
+5319|1154|48|WARD|Surgery 3A|461|B|03/21/2024 09:28 AM|03/21/2024 03:13 PM|Day unit
+5320|1155|51|ward|Nursery|411|C|03/18/2023 03:37 PM|03/21/2023 02:11 AM|Direct admission
+5321|1156|53|WARD|Orthopedics 2|466|A|01/11/2024 08:26 PM|01/13/2024 04:30 AM|Direct admission
+5322|1157|36|WARD|Orthopedics 2|446|C|12/17/2023 04:45 AM|12/17/2023 09:26 AM|Day unit
+5323|1158|34|WARD|Medicine 4B|349|D|05/24/2024 11:26 PM|05/29/2024 06:35 PM|Direct admission
+5324|1159|44|ED|Emergency|129|B|10/19/2025 05:39 AM|10/19/2025 11:27 AM|Initial emergency assessment
+5325|1159|48|WARD|Orthopedics 2|261|B|10/19/2025 11:27 AM||Step-down to ward
+5326|1160|50|ED|Emergency|466|B|03/18/2024 09:02 AM|03/18/2024 04:35 PM|Initial emergency assessment
+5327|1160|46|WARD|Medicine 4B|125|B|03/18/2024 04:35 PM|03/22/2024 05:44 AM|Step-down to ward
+5328|1161|31|WARD|Medicine 4B|151|D|03/22/2024 07:14 AM|03/22/2024 11:00 AM|Pre-operative preparation
+5329|1161|53|ICU|Intensive Care|420|A|03/22/2024 11:00 AM|03/27/2024 02:12 PM|Post-operative monitoring
+5330|1161|38|CCU|Coronary Care|438|D|03/27/2024 02:12 PM|03/30/2024 11:33 AM|Specialty transfer
+5331|1161|45|WARD|Medicine 5C|262|D|03/30/2024 11:33 AM|04/03/2024 10:09 PM|Step-down to ward
+5332|1162|31|ED|Emergency|483|C|07/08/2024 10:39 PM|07/09/2024 01:58 AM|Initial emergency assessment
+5333|1162|56|WARD|Medicine 5C|253|D|07/09/2024 01:58 AM|07/15/2024 11:46 AM|Step-down to ward
+5334|1163|39|ED|Emergency|419|A|08/07/2024 08:26 AM|08/07/2024 03:13 PM|Initial emergency assessment
+5335|1163|46|ICU|Intensive Care|158|B|08/07/2024 03:13 PM|08/12/2024 11:50 PM|Clinical deterioration
+5336|1163|56|WARD|Medicine 4B|229|C|08/12/2024 11:50 PM|08/14/2024 10:50 AM|Step-down to ward
+5337|1164|44|ED|Emergency|388|C|12/25/2024 09:02 PM|12/26/2024 12:35 AM|Initial emergency assessment
+5338|1164|45|WARD|Medicine 4B|474|A|12/26/2024 12:35 AM|12/29/2024 02:10 PM|Step-down to ward
+5339|1165|43|WARD|Medicine 4B|152|A|03/08/2024 02:24 PM|03/09/2024 10:52 PM|Direct admission
+5340|1166|41|WARD|Orthopedics 2|413|B|06/09/2024 05:35 AM|06/08/2024 10:35 PM|Direct admission
+5341|1167|40|WARD|Medicine 5C|175|D|09/15/2023 08:39 PM|09/18/2023 12:56 PM|Direct admission
+5342|1168|30|ED|Emergency|236|B|05/12/2024 07:13 AM|05/12/2024 12:25 PM|Initial emergency assessment
+5343|1168|52|ICU  |Intensive Care|432|B|05/12/2024 12:25 PM|05/25/2024 03:18 PM|Clinical deterioration
+5344|1168|50|WARD|Medicine 4B|472|A|05/25/2024 03:18 PM|06/01/2024 01:45 AM|Step-down to ward
+5345|1169|48|WARD|Medicine 4B|130|C|10/16/2024 11:21 PM|10/17/2024 05:29 AM|Day unit
+5346|1170|33|WARD|Surgery 3A|217|C|03/15/2025 11:11 PM|03/17/2025 09:03 AM|Direct admission
+5347|1171|51|ED|Emergency|244|D|04/16/2025 10:43 AM|04/16/2025 12:48 PM|Initial emergency assessment
+5348|1171|46|WARD|Surgery 3A|314|B|04/16/2025 12:48 PM|04/22/2025 07:01 PM|Step-down to ward
+5349|1172|43|ED|Emergency|227|A|08/20/2023 03:52 AM|08/20/2023 09:00 AM|Initial emergency assessment
+5350|1172|31|WARD|Surgery 3A|256|D|08/20/2023 09:00 AM|08/23/2023 06:53 AM|Step-down to ward
+5351|1173|42|ED|Emergency|411|A|04/03/2024 08:04 AM|04/03/2024 02:30 PM|Initial emergency assessment
+5352|1173|55|CCU|Coronary Care|238|A|04/03/2024 02:30 PM|04/06/2024 03:25 AM|Clinical deterioration
+5353|1174|42|ED|Emergency|211|C|12/22/2023 02:38 AM|12/22/2023 05:09 AM|Initial emergency assessment
+5354|1174|32|ICU|Intensive Care|406|B|12/22/2023 05:09 AM|12/26/2023 01:33 PM|Clinical deterioration
+5355|1174|51|WARD|Medicine 5C|181|B|12/26/2023 01:33 PM|01/01/2024 03:38 AM|Step-down to ward
+5356|1175|55|WARD|Medicine 5C|124|B|07/03/2023 04:43 AM|07/03/2023 11:47 AM|Day unit
+5357|1176|52|WARD|Surgery 3A|249|C|07/24/2023 09:09 PM|07/25/2023 04:49 AM|Day unit
+5358|1177|45|ED|Emergency|279|A|11/01/2023 10:41 AM|11/01/2023 07:10 PM|Initial emergency assessment
+5359|1177|49|CCU|Coronary Care|328|A|11/01/2023 07:10 PM|11/09/2023 02:20 PM|Clinical deterioration
+5360|1177|51|ICU|Intensive Care|327|D|11/09/2023 02:20 PM|11/10/2023 07:29 PM|Specialty transfer
+5361|1177|33|WARD|Surgery 3A|336|B|11/10/2023 07:29 PM|11/14/2023 07:18 PM|Step-down to ward
+5362|1178|55|WARD|Surgery 3A|310|D|11/30/2023 10:23 AM|11/30/2023 01:31 PM|Pre-operative preparation
+5363|1178|42|ICU|Intensive Care|278|A|11/30/2023 01:31 PM|12/02/2023 12:35 AM|Post-operative monitoring
+5364|1178|36|WARD|Surgery 3A|116|C|12/02/2023 12:35 AM|12/06/2023 05:12 PM|Step-down to ward
+5365|1179|48|ED|Emergency|330|C|03/03/2024 04:30 PM|03/03/2024 07:23 PM|Initial emergency assessment
+5366|1179|49|CCU|Coronary Care|389|C|03/03/2024 07:23 PM|03/08/2024 03:28 PM|Clinical deterioration
+5367|1179|45|ICU|Intensive Care|210|D|03/08/2024 03:28 PM|03/12/2024 02:27 PM|Specialty transfer
+5368|1179|45|WARD|Orthopedics 2|494|B|03/12/2024 02:27 PM|03/17/2024 12:00 AM|Step-down to ward
+5369|1180|40|WARD|Medicine 5C|330|B|10/27/2025 09:46 PM||Direct admission
+5370|1181|35|ED|Emergency|273|A|08/10/2023 04:39 PM|08/10/2023 07:19 PM|Initial emergency assessment
+5371|1181|42|ICU|Intensive Care|473|C|08/10/2023 07:19 PM|08/20/2023 03:09 AM|Clinical deterioration
+5372|1181|33|WARD|Orthopedics 2|496|B|08/20/2023 03:09 AM|08/25/2023 08:43 PM|Step-down to ward
+5373|1182|39|WARD|Surgery 3A|422|D|10/27/2025 07:15 AM||Direct admission
+5374|1183|44|ED|Emergency|212|D|04/04/2024 10:54 PM|04/05/2024 03:48 AM|Initial emergency assessment
+5375|1183|40|WARD|Medicine 4B|382|A|04/05/2024 03:48 AM|04/06/2024 09:26 AM|Step-down to ward
+5376|1184|38|WARD|Medicine 4B|198|D|03/09/2023 12:59 PM|03/09/2023 09:28 PM|Day unit
+5377|1185|32|WARD|Orthopedics 2|333|D|06/16/2024 12:07 PM|06/18/2024 07:41 PM|Direct admission
+5378|1186|51|WARD|Orthopedics 2|410|C|01/27/2023 11:41 AM|02/01/2023 06:11 AM|Direct admission
+5379|1187|56|WARD|Surgery 3A|165|B|12/19/2023 09:01 AM|12/19/2023 03:10 PM|Pre-operative preparation
+5380|1187|44|ICU|Intensive Care|121|B|12/19/2023 03:10 PM|12/24/2023 06:37 AM|Post-operative monitoring
+5381|1187|47|WARD|Orthopedics 2|404|B|12/24/2023 06:37 AM|12/29/2023 08:53 PM|Step-down to ward
+5382|1188|45|WARD|Medicine 4B|194|D|12/27/2023 02:14 AM|12/27/2023 10:42 AM|Day unit
+5383|1189|54|WARD|Medicine 5C|345|C|04/12/2024 07:41 PM|04/16/2024 01:39 AM|Direct admission
+5384|1190|42|ED|Emergency|442|C|10/11/2023 06:56 AM|10/11/2023 12:44 PM|Initial emergency assessment
+5385|1190|47|WARD|Surgery 3A|326|B|10/11/2023 12:44 PM|10/16/2023 01:43 AM|Step-down to ward
+5386|1191|30|ED|Emergency|290|D|03/12/2024 12:17 AM|03/12/2024 06:47 AM|Initial emergency assessment
+5387|1191|40|WARD|Orthopedics 2|322|A|03/12/2024 06:47 AM|03/13/2024 07:10 PM|Step-down to ward
+5388|1192|52|WARD|Medicine 4B|298|D|07/28/2024 01:51 AM|08/02/2024 08:30 AM|Direct admission
+5389|1193|36|WARD|Medicine 4B|358|A|11/17/2024 03:41 PM|11/24/2024 02:49 AM|Direct admission
+5390|1194|52|WARD|Medicine 5C|346|C|02/25/2025 06:41 AM|02/28/2025 11:43 PM|Direct admission
+5391|1195|29|WARD|Surgery 3A|265|D|04/15/2023 07:42 PM|04/19/2023 08:26 AM|Direct admission
+5392|1196|44|WARD|Medicine 5C|215|A|09/19/2023 11:54 AM|09/25/2023 02:11 PM|Direct admission
+5393|1197|29|WARD|Medicine 5C|216|A|04/16/2023 05:48 AM|04/19/2023 11:42 PM|Direct admission
+5394|1198|33|WARD|Medicine 4B|256|B|03/09/2023 12:29 PM|03/09/2023 04:16 PM|Pre-operative preparation
+5395|1198|52|CCU|Coronary Care|291|C|03/09/2023 04:16 PM|03/13/2023 05:21 PM|Post-operative monitoring
+5396|1198|46|ICU|Intensive Care|329|C|03/13/2023 05:21 PM|03/17/2023 07:33 AM|Specialty transfer
+5397|1198|36|WARD|Orthopedics 2|404|D|03/17/2023 07:33 AM|03/18/2023 04:10 PM|Step-down to ward
+5398|1199|54|WARD|Medicine 5C|320|A|05/09/2024 06:34 AM|05/09/2024 11:00 AM|Pre-operative preparation
+5399|1199|38|ICU|Intensive Care|320|C|05/09/2024 11:00 AM|05/15/2024 12:27 AM|Post-operative monitoring
+5400|1199|32|WARD|Orthopedics 2|265|A|05/15/2024 12:27 AM|05/20/2024 01:12 AM|Step-down to ward
+5401|1200|32|ED|Emergency|443|A|11/15/2023 03:13 PM|11/15/2023 07:09 PM|Initial emergency assessment
+5402|1200|54|WARD|Orthopedics 2|115|A|11/15/2023 07:09 PM|11/21/2023 03:09 PM|Step-down to ward
+5403|1201|49|ED|Emergency|291|D|02/27/2024 12:03 AM|02/27/2024 06:22 AM|Initial emergency assessment
+5404|1201|31|ICU|Intensive Care|345|D|02/27/2024 06:22 AM|03/01/2024 11:17 AM|Clinical deterioration
+5405|1201|30|CCU|Coronary Care|172|A|03/01/2024 11:17 AM|03/05/2024 06:35 AM|Specialty transfer
+5406|1201|31|WARD|Surgery 3A|351|A|03/05/2024 06:35 AM|03/11/2024 06:54 AM|Step-down to ward
+5407|1202|36|ED|Emergency|405|C|05/15/2024 05:47 PM|05/16/2024 01:36 AM|Initial emergency assessment
+5408|1202|39|WARD|Orthopedics 2|323|A|05/16/2024 01:36 AM|05/16/2024 03:18 AM|Pre-operative preparation
+5409|1202|36|CCU  |Coronary Care|374|B|05/16/2024 03:18 AM|05/24/2024 06:27 PM|Clinical deterioration
+5410|1202|47|WARD|Surgery 3A|483|C|05/24/2024 06:27 PM|05/28/2024 10:43 PM|Step-down to ward
+5411|1203|32|WARD|Medicine 5C|475|B|10/03/2024 01:46 PM|10/08/2024 03:02 PM|Direct admission
+5412|1204|39|WARD|Medicine 5C|291|B|11/21/2024 06:59 AM|11/27/2024 08:41 AM|Direct admission
+5413|1205|52|ED|Emergency|162|D|05/18/2023 08:36 AM|05/18/2023 02:45 PM|Initial emergency assessment
+5414|1205|49|WARD|Orthopedics 2|137|C|05/18/2023 02:45 PM|05/23/2023 02:52 PM|Step-down to ward
+5415|1206|49|ED|Emergency|189|B|10/31/2023 07:28 AM|10/31/2023 03:52 PM|Initial emergency assessment
+5416|1206|36|CCU|Coronary Care|436|A|10/31/2023 03:52 PM|11/13/2023 07:28 AM|Clinical deterioration
+5417|1206|48|WARD|Medicine 4B|459|A|11/13/2023 07:28 AM|11/17/2023 02:02 AM|Step-down to ward
+5418|1207|43|ED  |Emergency|136|B|01/17/2024 09:00 AM|01/17/2024 11:44 AM|Initial emergency assessment
+5419|1207|33|WARD|Medicine 4B|282|D|01/17/2024 11:44 AM|01/22/2024 11:59 AM|Step-down to ward
+5420|1208|43|WARD|Medicine 4B|409|A|06/21/2024 02:41 AM|06/22/2024 10:49 PM|Direct admission
+5421|1209|54|ED|Emergency|405|D|01/07/2024 03:38 AM|01/07/2024 08:58 AM|Initial emergency assessment
+5422|1209|39|WARD|Orthopedics 2|292|D|01/07/2024 08:58 AM|01/12/2024 08:54 AM|Step-down to ward
+5423|1210|52|WARD|Orthopedics 2|272|C|06/20/2024 07:28 PM|06/27/2024 07:18 AM|Direct admission
+5424|1211|37|ED|Emergency|394|A|11/05/2024 11:32 AM|11/05/2024 04:21 PM|Initial emergency assessment
+5425|1211|31|WARD|Surgery 3A|380|A|11/05/2024 04:21 PM|11/05/2024 06:04 PM|Pre-operative preparation
+5426|1211|30|CCU|Coronary Care|299|D|11/05/2024 06:04 PM|11/09/2024 12:33 AM|Clinical deterioration
+5427|1211|53|WARD|Medicine 5C|438|C|11/09/2024 12:33 AM|11/12/2024 10:49 PM|Step-down to ward
+5428|1212|34|WARD|Medicine 5C|398|C|02/21/2023 10:26 AM|02/28/2023 09:21 AM|Direct admission
+5429|1213|48|WARD|Medicine 4B|456|A|06/28/2024 05:30 AM|07/03/2024 03:27 AM|Direct admission
+5430|1214|47|WARD|Medicine 4B|282|D|04/27/2023 08:00 AM|04/27/2023 03:46 PM|Day unit
+5431|1215|56|WARD|Orthopedics 2|371|A|06/02/2024 11:12 PM|06/03/2024 06:02 AM|Pre-operative preparation
+5432|1215|31|ICU|Intensive Care|398|B|06/03/2024 06:02 AM|06/07/2024 11:51 PM|Post-operative monitoring
+5433|1215|42|  WARD |Surgery 3A|159|D|06/07/2024 11:51 PM|06/14/2024 04:02 AM|Step-down to ward
+5434|1216|41|WARD|Orthopedics 2|116|D|10/01/2024 12:05 PM|10/03/2024 10:03 PM|Direct admission
+5435|1217|29|WARD|Orthopedics 2|271|D|04/09/2023 06:59 PM|04/15/2023 01:35 PM|Direct admission
+5436|1218|47|WARD|Surgery 3A|218|B|07/13/2023 09:32 PM|07/19/2023 04:16 PM|Direct admission
+5437|1219|50|  WARD |Surgery 3A|227|A|05/08/2023 05:20 PM|05/15/2023 07:42 AM|Direct admission
+5438|1220|47|ED|Emergency|390|B|12/24/2023 06:14 PM|12/24/2023 08:20 PM|Initial emergency assessment
+5439|1220|53|ICU|Intensive Care|467|A|12/24/2023 08:20 PM|12/27/2023 11:30 PM|Clinical deterioration
+5440|1220|48|CCU|Coronary Care|419|D|12/27/2023 11:30 PM|12/30/2023 10:24 AM|Specialty transfer
+5441|1220|40|WARD|Surgery 3A|214|A|12/30/2023 10:24 AM|01/03/2024 07:03 AM|Step-down to ward
+5442|1221|52|ED|Emergency|197|D|02/08/2024 04:32 PM|02/09/2024 01:23 AM|Initial emergency assessment
+5443|1221|32|WARD|Medicine 5C|312|B|02/09/2024 01:23 AM|02/13/2024 10:01 PM|Step-down to ward
+5444|1222|35|ED|Emergency|411|B|06/24/2024 08:58 AM|06/24/2024 03:13 PM|Initial emergency assessment
+5445|1222|32|WARD|Medicine 4B|465|B|06/24/2024 03:13 PM|06/28/2024 08:11 PM|Step-down to ward
+5446|1223|38|ED|Emergency|491|B|11/13/2024 10:57 AM|11/13/2024 02:55 PM|Initial emergency assessment
+5447|1223|36|WARD|Medicine 5C|452|A|11/13/2024 02:55 PM|11/13/2024 05:44 PM|Pre-operative preparation
+5448|1223|52|CCU|Coronary Care|495|D|11/13/2024 05:44 PM|11/16/2024 10:22 PM|Clinical deterioration
+5449|1223|42|WARD|Orthopedics 2|270|A|11/16/2024 10:22 PM|11/20/2024 02:36 AM|Step-down to ward
+5450|1224|41|WARD|Orthopedics 2|377|D|02/11/2025 07:41 AM|02/11/2025 12:57 PM|Pre-operative preparation
+5451|1224|50|ICU|Intensive Care|356|D|02/11/2025 12:57 PM|02/15/2025 06:23 PM|Post-operative monitoring
+5452|1224|37|CCU|Coronary Care|485|B|02/15/2025 06:23 PM|02/19/2025 03:35 PM|Specialty transfer
+5453|1224|50|WARD|Medicine 4B|442|A|02/19/2025 03:35 PM|02/25/2025 05:14 PM|Step-down to ward
+5454|1225|52|WARD|Surgery 3A|422|D|08/15/2024 05:51 AM|08/19/2024 09:57 AM|Direct admission
+5455|1226|50|WARD|Medicine 4B|308|C|06/28/2024 08:08 AM|06/30/2024 01:42 PM|Direct admission
+5456|1227|47|WARD|Medicine 4B|189|B|09/08/2024 01:58 AM|09/12/2024 05:55 AM|Direct admission
+5457|1228|40|ED|Emergency|369|D|10/18/2025 09:25 PM|10/19/2025 12:24 AM|Initial emergency assessment
+5458|1228|54|WARD|Surgery 3A|303|A|10/19/2025 12:24 AM||Step-down to ward
+5459|1229|30|WARD|Medicine 5C|419|C|12/31/2023 01:25 PM|12/31/2023 06:35 PM|Pre-operative preparation
+5460|1229|30|ICU|Intensive Care|162|C|12/31/2023 06:35 PM|01/03/2024 07:48 PM|Post-operative monitoring
+5461|1229|55|CCU|Coronary Care|325|B|01/03/2024 07:48 PM|01/07/2024 12:38 PM|Specialty transfer
+5462|1229|48|WARD|Medicine 4B|133|C|01/07/2024 12:38 PM|01/10/2024 07:27 PM|Step-down to ward
+5463|1230|52|ED|Emergency|359|B|04/11/2024 08:22 AM|04/11/2024 11:17 AM|Initial emergency assessment
+5464|1230|38|WARD|Surgery 3A|107|D|04/11/2024 11:17 AM|04/13/2024 08:53 AM|Step-down to ward
+5465|1231|48|ED|Emergency|217|B|07/09/2024 05:15 AM|07/09/2024 08:53 AM|Initial emergency assessment
+5466|1231|36|WARD|Surgery 3A|404|C|07/09/2024 08:53 AM|07/11/2024 02:40 PM|Step-down to ward
+5467|1232|30|WARD|Medicine 5C|119|D|05/08/2023 11:37 AM|05/11/2023 08:14 PM|Direct admission
+5468|1233|37|WARD|Nursery|283|C|08/11/2025 09:35 AM|08/14/2025 12:41 AM|Direct admission
+5469|1234|56|WARD|Orthopedics 2|409|D|02/28/2024 03:44 AM|03/03/2024 08:27 AM|Direct admission
+5470|1235|37|ED|Emergency|218|A|04/06/2023 04:07 PM|04/06/2023 09:01 PM|Initial emergency assessment
+5471|1235|49|ICU|Intensive Care|134|B|04/06/2023 09:01 PM|04/16/2023 06:24 PM|Clinical deterioration
+5472|1235|52|WARD|Medicine 5C|423|D|04/16/2023 06:24 PM|04/17/2023 08:40 PM|Step-down to ward
+5473|1236|45|WARD|Surgery 3A|456|C|07/25/2023 12:06 AM|07/29/2023 06:27 PM|Direct admission
+5474|1237|51|ED|Emergency|222|B|04/04/2023 02:48 PM|04/04/2023 10:40 PM|Initial emergency assessment
+5475|1237|55|ICU|Intensive Care|107|D|04/04/2023 10:40 PM|04/06/2023 03:37 AM|Clinical deterioration
+5476|1238|37|ED|Emergency|479|D|05/15/2023 12:13 PM|05/15/2023 04:57 PM|Initial emergency assessment
+5477|1238|49|WARD|Medicine 5C|405|D|05/15/2023 04:57 PM|05/19/2023 11:39 AM|Step-down to ward
+5478|1239|46|WARD|Surgery 3A|281|D|06/26/2023 07:49 AM|06/29/2023 05:46 PM|Direct admission
+5479|1240|31|ED|Emergency|260|D|01/03/2023 09:35 AM|01/03/2023 05:30 PM|Initial emergency assessment
+5480|1240|53|WARD|Orthopedics 2|157|A|01/03/2023 05:30 PM|01/10/2023 04:13 AM|Step-down to ward
+5481|1241|52|ED|Emergency|329|C|01/29/2023 10:41 PM|01/30/2023 03:36 AM|Initial emergency assessment
+5482|1241|32|WARD|Medicine 4B|230|B|01/30/2023 03:36 AM|02/06/2023 01:37 AM|Step-down to ward
+5483|1242|43|WARD|Medicine 4B|296|A|05/31/2023 03:33 AM|05/31/2023 07:45 AM|Day unit
+5484|1243|50|ED|Emergency|125|D|08/21/2023 07:20 PM|08/22/2023 12:33 AM|Initial emergency assessment
+5485|1244|47|ed|Emergency|420|C|09/11/2023 09:28 AM|09/11/2023 03:32 PM|Initial emergency assessment
+5486|1244|30|ICU|Intensive Care|199|A|09/11/2023 03:32 PM|09/19/2023 01:48 PM|Clinical deterioration
+5487|1244|56|WARD|Orthopedics 2|382|D|09/19/2023 01:48 PM|09/25/2023 06:23 PM|Step-down to ward
+5488|1245|30|WARD|Medicine 5C|391|C|05/03/2024 05:26 PM|05/04/2024 12:11 AM|Pre-operative preparation
+5489|1245|47|ICU|Intensive Care|178|D|05/04/2024 12:11 AM|05/07/2024 10:33 PM|Post-operative monitoring
+5490|1245|44|WARD|Surgery 3A|143|D|05/07/2024 10:33 PM|05/09/2024 07:15 PM|Step-down to ward
+5491|1246|33|ED|Emergency|391|D|05/03/2023 07:39 PM|05/04/2023 01:38 AM|Initial emergency assessment
+5492|1246|54|WARD|Surgery 3A|207|D|05/04/2023 01:38 AM|05/06/2023 03:30 AM|Step-down to ward
+5493|1247|35|WARD|Orthopedics 2|170|D|06/04/2024 10:36 PM|06/05/2024 05:37 AM|Day unit
+5494|1248|42|ED|Emergency|368|B|02/21/2023 02:35 AM|02/21/2023 07:21 AM|Initial emergency assessment
+5495|1248|53|WARD|Surgery 3A|498|A|02/21/2023 07:21 AM|02/26/2023 04:08 PM|Step-down to ward
+5496|1249|31|WARD|Medicine 5C|379|D|05/30/2023 07:01 PM|05/30/2023 10:12 PM|Day unit
+5497|1250|33|WARD|Orthopedics 2|144|D|11/29/2023 01:44 AM|12/03/2023 04:20 AM|Direct admission
+5498|1251|46|WARD|Orthopedics 2|154|B|01/31/2023 05:10 AM|02/07/2023 02:02 AM|Direct admission
+5499|1252|49|WARD|Medicine 4B|292|B|04/07/2023 09:42 AM|04/09/2023 07:25 AM|Direct admission
+5500|1253|31|WARD|Surgery 3A|138|D|03/25/2024 02:39 PM|03/25/2024 08:43 PM|Pre-operative preparation
+5501|1253|55|ICU|Intensive Care|258|B|03/25/2024 08:43 PM|03/26/2024 11:30 PM|Post-operative monitoring
+5502|1253|46|CCU|Coronary Care|122|C|03/26/2024 11:30 PM|03/28/2024 11:51 AM|Specialty transfer
+5503|1253|34|WARD|Surgery 3A|156|C|03/28/2024 11:51 AM|04/04/2024 02:01 AM|Step-down to ward
+5504|1254|45|WARD|Medicine 4B|461|A|06/04/2023 06:53 PM|06/05/2023 12:59 AM|Day unit
+5505|1255|47|ED|Emergency|130|C|08/19/2023 06:09 AM|08/19/2023 10:55 AM|Initial emergency assessment
+5506|1255|53|ICU|Intensive Care|210|B|08/19/2023 10:55 AM|08/25/2023 06:13 AM|Clinical deterioration
+5507|1255|38|WARD|Medicine 5C|130|D|08/25/2023 06:13 AM|08/30/2023 07:49 PM|Step-down to ward
+5508|1256|54|ED|Emergency|167|A|10/26/2025 03:32 AM|10/26/2025 12:15 PM|Initial emergency assessment
+5509|1256|46|ICU|Intensive Care|144|A|10/26/2025 12:15 PM|11/06/2025 06:40 AM|Clinical deterioration
+5510|1256|39|WARD|Medicine 5C|129|C|11/06/2025 06:40 AM||Step-down to ward
+5511|1257|50|WARD|Surgery 3A|115|C|01/28/2024 07:38 PM|01/30/2024 03:15 AM|Direct admission
+5512|1258|42|WARD|Medicine 4B|404|A|07/04/2023 01:36 PM|07/10/2023 06:37 AM|Direct admission
+5513|1259|53|WARD|Medicine 5C|119|A|08/01/2024 04:16 PM|08/04/2024 08:34 AM|Direct admission
+5514|1260|35|ED|Emergency|353|A|05/10/2023 03:42 AM|05/10/2023 07:43 AM|Initial emergency assessment
+5515|1260|51|CCU|Coronary Care|275|A|05/10/2023 07:43 AM|05/11/2023 10:00 AM|Clinical deterioration
+5516|1260|52|WARD|Medicine 4B|226|C|05/11/2023 10:00 AM|05/12/2023 03:48 PM|Step-down to ward
+5517|1261|51|ED|Emergency|281|A|01/26/2024 10:18 AM|01/26/2024 01:36 PM|Initial emergency assessment
+5518|1261|31|WARD|Medicine 4B|493|D|01/26/2024 01:36 PM|02/02/2024 06:21 AM|Step-down to ward
+5519|1262|44|ED|Emergency|157|B|07/05/2024 08:46 AM|07/05/2024 04:54 PM|Initial emergency assessment
+5520|1262|53|CCU|Coronary Care|315|A|07/05/2024 04:54 PM|07/08/2024 05:37 PM|Clinical deterioration
+5521|1262|37|WARD|Surgery 3A|429|B|07/08/2024 05:37 PM|07/11/2024 03:50 AM|Step-down to ward
+5522|1263|40|ED|Emergency|198|A|10/04/2024 12:27 PM|10/04/2024 03:28 PM|Initial emergency assessment
+5523|1263|49|WARD|Orthopedics 2|194|D|10/04/2024 03:28 PM|10/07/2024 04:54 PM|Step-down to ward
+5524|1264|44|ED|Emergency|162|D|11/25/2024 04:42 PM|11/26/2024 12:24 AM|Initial emergency assessment
+5525|1264|47|WARD|Orthopedics 2|284|A|11/26/2024 12:24 AM|12/02/2024 09:13 AM|Step-down to ward
+5526|1265|47|WARD|Surgery 3A|275|D|03/08/2025 11:23 PM|03/09/2025 03:53 AM|Day unit
+5527|1266|48|WARD|Surgery 3A|262|C|03/03/2024 12:13 AM|03/03/2024 03:26 AM|Pre-operative preparation
+5528|1266|46|ICU|Intensive Care|351|B|03/03/2024 03:26 AM|03/06/2024 07:29 PM|Post-operative monitoring
+5529|1266|38|WARD|Orthopedics 2|427|B|03/06/2024 07:29 PM|03/09/2024 03:34 AM|Step-down to ward
+5530|1267|30|WARD|Medicine 4B|157|A|04/24/2024 01:01 PM|04/27/2024 01:48 AM|Direct admission
+5531|1268|36|ED|Emergency|220|B|07/29/2024 07:17 PM|07/30/2024 01:40 AM|Initial emergency assessment
+5532|1268|33|WARD|Orthopedics 2|454|C|07/30/2024 01:40 AM|07/31/2024 08:51 AM|Step-down to ward
+5533|1269|41|ED|Emergency|398|D|10/16/2025 12:55 PM|10/16/2025 06:42 PM|Initial emergency assessment
+5534|1269|32|WARD|Medicine 5C|268|A|10/16/2025 06:42 PM||Step-down to ward
+5535|1270|56|ED|Emergency|309|C|02/08/2023 06:05 AM|02/08/2023 09:49 AM|Initial emergency assessment
+5536|1270|36|WARD|Medicine 5C|442|C|02/08/2023 09:49 AM|02/14/2023 11:07 PM|Step-down to ward
+5537|1271|40|ED|Emergency|388|C|10/16/2025 01:42 PM|10/16/2025 05:14 PM|Initial emergency assessment
+5538|1271|42|ICU|Intensive Care|454|C|10/16/2025 05:14 PM|10/29/2025 03:49 AM|Clinical deterioration
+5539|1271|39|CCU|Coronary Care|230|C|10/29/2025 03:49 AM|10/31/2025 11:17 AM|Specialty transfer
+5540|1271|41|WARD|Orthopedics 2|286|C|10/31/2025 11:17 AM||Step-down to ward
+5541|1272|52|ED|Emergency|342|C|02/13/2024 04:02 AM|02/13/2024 07:45 AM|Initial emergency assessment
+5542|1272|31|WARD|Orthopedics 2|394|D|02/13/2024 07:45 AM|02/19/2024 06:30 PM|Step-down to ward
+5543|1273|50|WARD|Medicine 5C|295|D|04/09/2024 10:52 AM|04/13/2024 10:30 AM|Direct admission
+5544|1274|51|ED|Emergency|358|C|07/05/2023 06:53 AM|07/05/2023 03:41 PM|Initial emergency assessment
+5545|1274|40|WARD|Surgery 3A|266|C|07/05/2023 03:41 PM|07/05/2023 06:45 PM|Pre-operative preparation
+5546|1274|47|ICU|Intensive Care|302|C|07/05/2023 06:45 PM|07/07/2023 12:46 PM|Post-operative monitoring
+5547|1274|40|WARD|Medicine 4B|278|D|07/07/2023 12:46 PM|07/12/2023 06:51 PM|Step-down to ward
+5548|1275|35|WARD|Nursery|465|A|12/07/2023 06:39 PM|12/10/2023 02:11 PM|Direct admission
+5549|1276|43|ED|Emergency|308|B|03/06/2024 09:47 PM|03/07/2024 12:50 AM|Initial emergency assessment
+5550|1276|39|WARD|Medicine 5C|423|D|03/07/2024 12:50 AM|03/10/2024 05:04 PM|Step-down to ward
+5551|1277|34|ED|Emergency|196|C|08/07/2024 09:42 PM|08/08/2024 12:34 AM|Initial emergency assessment
+5552|1277|46|WARD|Surgery 3A|106|B|08/08/2024 12:34 AM|08/11/2024 03:18 AM|Step-down to ward
+5553|1278|38|ED|Emergency|190|B|05/13/2023 05:16 PM|05/13/2023 10:55 PM|Initial emergency assessment
+5554|1278|35|WARD|Surgery 3A|489|D|05/13/2023 10:55 PM|05/18/2023 10:04 PM|Step-down to ward
+5555|1279|33|WARD|Medicine 5C|139|D|12/09/2023 01:22 AM|12/09/2023 07:33 AM|Day unit
+5556|1280|37|ED|Emergency|129|C|02/16/2024 07:35 PM|02/16/2024 10:21 PM|Initial emergency assessment
+5557|1280|47|ICU|Intensive Care|406|D|02/16/2024 10:21 PM|02/20/2024 12:43 AM|Clinical deterioration
+5558|1280|35|WARD|Orthopedics 2|121|A|02/20/2024 12:43 AM|02/23/2024 09:16 PM|Step-down to ward
+5559|1281|49|ED|Emergency|496|A|06/11/2023 11:31 AM|06/11/2023 06:09 PM|Initial emergency assessment
+5560|1281|44|WARD|Orthopedics 2|281|D|06/11/2023 06:09 PM|06/17/2023 09:31 AM|Step-down to ward
+5561|1282|46|ED|Emergency|245|C|11/07/2023 02:31 PM|11/07/2023 04:35 PM|Initial emergency assessment
+5562|1282|33|WARD|Medicine 4B|398|A|11/07/2023 04:35 PM|11/07/2023 07:21 PM|Pre-operative preparation
+5563|1282|31|CCU|Coronary Care|402|D|11/07/2023 07:21 PM|11/09/2023 03:17 AM|Clinical deterioration
+5564|1282|29|ICU|Intensive Care|444|B|11/09/2023 03:17 AM|11/11/2023 01:41 AM|Specialty transfer
+5565|1282|40|WARD|Medicine 5C|287|D|11/11/2023 01:41 AM|11/17/2023 05:19 PM|Step-down to ward
+5566|1283|44|WARD|Orthopedics 2|368|D|12/06/2023 03:27 PM|12/11/2023 09:00 PM|Direct admission
+5567|1284|32|WARD|Orthopedics 2|174|A|02/17/2024 09:50 AM|02/24/2024 08:55 AM|Direct admission
+5568|1285|30|ED|Emergency|442|C|04/27/2024 09:00 PM|04/28/2024 12:47 AM|Initial emergency assessment
+5569|1285|47|ICU|Intensive Care|334|D|04/28/2024 12:47 AM|05/03/2024 11:31 AM|Clinical deterioration
+5570|1286|40|ED|Emergency|436|B|12/06/2023 12:45 AM|12/06/2023 08:06 AM|Initial emergency assessment
+5571|1286|31|WARD|Orthopedics 2|374|B|12/06/2023 08:06 AM|12/07/2023 10:49 AM|Step-down to ward
+5572|1287|45|ED|Emergency|253|B|06/05/2024 08:50 AM|06/05/2024 05:43 PM|Initial emergency assessment
+5573|1287|43|WARD|Surgery 3A|405|B|06/05/2024 05:43 PM|06/11/2024 06:15 PM|Step-down to ward
+5574|1288|37|ED|Emergency|303|D|09/09/2024 07:03 PM|09/09/2024 09:28 PM|Initial emergency assessment
+5575|1288|50|WARD|Medicine 4B|480|D|09/09/2024 09:28 PM|09/11/2024 04:34 PM|Step-down to ward
+5576|1289|32|ED|Emergency|427|C|12/26/2024 02:30 PM|12/26/2024 09:18 PM|Initial emergency assessment
+5577|1289|49|CCU|Coronary Care|172|D|12/26/2024 09:18 PM|01/09/2025 02:23 PM|Clinical deterioration
+5578|1289|40|ICU|Intensive Care|132|B|01/09/2025 02:23 PM|01/11/2025 01:47 PM|Specialty transfer
+5579|1290|54|WARD|Medicine 5C|419|A|06/05/2023 08:36 AM|06/10/2023 05:29 AM|Direct admission
+5580|1291|32|ED|Emergency|140|D|10/16/2025 05:21 PM|10/16/2025 07:54 PM|Initial emergency assessment
+5581|1291|41|WARD|Medicine 4B|237|C|10/16/2025 07:54 PM||Step-down to ward
+5582|1292|44|WARD|Medicine 4B|175|B|02/06/2024 03:45 PM|02/11/2024 02:31 PM|Direct admission
+5583|1293|38|ED|Emergency|280|A|06/20/2024 08:43 AM|06/20/2024 04:47 PM|Initial emergency assessment
+5584|1293|34|WARD|Surgery 3A|488|A|06/20/2024 04:47 PM|06/26/2024 11:01 PM|Step-down to ward
+5585|1294|41|WARD|Surgery 3A|313|A|12/10/2023 05:19 AM|12/15/2023 06:34 PM|Direct admission
+5586|1295|38|ED|Emergency|446|B|03/03/2024 12:00 AM|03/03/2024 02:49 AM|Initial emergency assessment
+5587|1295|45|WARD|Surgery 3A|437|A|03/03/2024 02:49 AM|03/07/2024 10:58 PM|Step-down to ward
+5588|1296|47|WARD|Surgery 3A|435|A|06/11/2024 10:44 PM|06/17/2024 08:48 PM|Direct admission
+5589|1297|50|WARD|Medicine 4B|260|B|11/13/2024 01:37 PM|11/13/2024 07:55 PM|Day unit
+5590|1298|56|WARD|Medicine 4B|101|C|03/29/2023 12:57 AM|04/02/2023 06:34 AM|Direct admission
+5591|1299|31|WARD|Surgery 3A|373|C|08/15/2024 03:20 PM|08/19/2024 01:52 AM|Direct admission
+5592|1300|34|WARD|Medicine 4B|122|D|05/14/2024 11:58 AM|05/21/2024 02:28 AM|Direct admission
+5593|1301|56|ED|Emergency|381|C|07/12/2024 05:25 PM|07/13/2024 12:27 AM|Initial emergency assessment
+5594|1301|38|WARD|Medicine 4B|238|A|07/13/2024 12:27 AM|07/18/2024 05:19 AM|Step-down to ward
+5595|1302|34|WARD|Surgery 3A|154|C|12/01/2024 11:03 AM|12/03/2024 12:07 PM|Direct admission
+5596|1303|44|ED|Emergency|434|B|01/31/2025 01:18 AM|01/31/2025 06:30 AM|Initial emergency assessment
+5597|1303|50|ICU|Intensive Care|126|A|01/31/2025 06:30 AM|02/05/2025 11:31 PM|Clinical deterioration
+5598|1303|56|WARD|Medicine 5C|162|C|02/05/2025 11:31 PM|02/09/2025 09:05 AM|Step-down to ward
+5599|1304|47|WARD|Surgery 3A|173|B|04/20/2024 04:52 AM|04/24/2024 05:23 AM|Direct admission
+5600|1305|37|WARD|Medicine 4B|291|D|06/11/2024 11:15 AM|06/13/2024 08:26 AM|Direct admission
+5601|1306|50|WARD|Orthopedics 2|376|D|09/14/2023 12:32 AM|09/19/2023 09:12 AM|Direct admission
+5602|1307|38|ED|Emergency|253|A|11/26/2023 06:03 PM|11/27/2023 01:08 AM|Initial emergency assessment
+5603|1307|33|ICU|Intensive Care|449|D|11/27/2023 01:08 AM|11/28/2023 06:32 AM|Clinical deterioration
+5604|1308|30|ED|Emergency|266|C|03/18/2024 07:06 AM|03/18/2024 03:55 PM|Initial emergency assessment
+5605|1308|55|WARD|Surgery 3A|102|C|03/18/2024 03:55 PM|03/25/2024 08:19 AM|Step-down to ward
+5606|1309|45|ED  |Emergency|178|D|02/14/2023 01:44 PM|02/14/2023 07:27 PM|Initial emergency assessment
+5607|1309|50|WARD|Surgery 3A|330|C|02/14/2023 07:27 PM|02/17/2023 07:47 AM|Step-down to ward
+5608|1310|42|WARD|Medicine 4B|436|B|04/29/2023 11:04 AM|05/03/2023 01:18 PM|Direct admission
+5609|1311|46|ED|Emergency|470|D|09/06/2023 10:44 AM|09/06/2023 06:52 PM|Initial emergency assessment
+5610|1311|36|WARD|Surgery 3A|299|C|09/06/2023 06:52 PM|09/11/2023 09:50 PM|Step-down to ward
+5611|1312|45|WARD|Medicine 5C|248|D|10/11/2023 05:21 PM|10/11/2023 10:55 PM|Pre-operative preparation
+5612|1312|42|ICU|Intensive Care|192|C|10/11/2023 10:55 PM|10/17/2023 07:58 AM|Post-operative monitoring
+5613|1312|51|WARD|Orthopedics 2|216|B|10/17/2023 07:58 AM|10/23/2023 07:40 AM|Step-down to ward
+5614|1313|36|ED|Emergency|208|D|03/26/2024 10:11 PM|03/27/2024 02:19 AM|Initial emergency assessment
+5615|1313|32|CCU|Coronary Care|492|A|03/27/2024 02:19 AM|04/08/2024 07:43 PM|Clinical deterioration
+5616|1314|54|WARD|Medicine 4B|115|A|02/25/2024 07:43 PM|02/28/2024 08:42 PM|Direct admission
+5617|1315|40|ED|Emergency|483|A|04/22/2024 10:05 PM|04/23/2024 02:41 AM|Initial emergency assessment
+5618|1316|38|WARD|Surgery 3A|423|A|12/31/2023 05:58 PM|01/06/2024 10:53 AM|Direct admission
+5619|1317|38|ED|Emergency|150|C|05/21/2024 05:04 AM|05/21/2024 12:41 PM|Initial emergency assessment
+5620|1317|34|WARD|Medicine 5C|394|A|05/21/2024 12:41 PM|05/23/2024 10:14 AM|Step-down to ward
+5621|1318|53|WARD|Surgery 3A|384|A|08/22/2024 07:47 PM|08/23/2024 01:45 AM|Pre-operative preparation
+5622|1318|34|ICU|Intensive Care|133|D|08/23/2024 01:45 AM|08/25/2024 10:36 PM|Post-operative monitoring
+5623|1318|49|WARD|Surgery 3A|460|D|08/25/2024 10:36 PM|08/31/2024 12:33 AM|Step-down to ward
+5624|1319|55|ED|Emergency|257|A|03/28/2023 01:57 AM|03/28/2023 05:08 AM|Initial emergency assessment
+5625|1320|55|WARD|Orthopedics 2|485|A|06/05/2023 07:21 AM|06/05/2023 11:05 AM|Day unit
+5626|1321|32|WARD|Medicine 4B|215|C|08/26/2023 03:12 PM|09/01/2023 01:04 AM|Direct admission
+5627|1322|54|ED|Emergency|102|C|12/09/2023 06:30 PM|12/10/2023 01:14 AM|Initial emergency assessment
+5628|1322|49|WARD|Surgery 3A|226|A|12/10/2023 01:14 AM|12/13/2023 01:16 PM|Step-down to ward
+5629|1323|45|WARD|Medicine 5C|409|D|01/31/2024 11:51 AM|02/06/2024 01:56 PM|Direct admission
+5630|1324|55|ED|Emergency|424|D|05/15/2024 02:27 AM|05/15/2024 06:54 AM|Initial emergency assessment
+5631|1324|50|CCU|Coronary Care|159|B|05/15/2024 06:54 AM|05/25/2024 05:41 PM|Clinical deterioration
+5632|1324|42|WARD|Medicine 4B|343|C|05/25/2024 05:41 PM|05/30/2024 02:58 PM|Step-down to ward
+5633|1325|51|ED|Emergency|140|A|03/11/2023 04:53 PM|03/11/2023 11:28 PM|Initial emergency assessment
+5634|1325|43|ICU|Intensive Care|165|D|03/11/2023 11:28 PM|03/17/2023 10:52 AM|Clinical deterioration
+5635|1326|33|WARD|Orthopedics 2|465|D|10/26/2023 12:25 PM|11/01/2023 09:18 PM|Direct admission
+5636|1327|49|WARD|Medicine 5C|223|B|03/28/2024 04:36 AM|03/28/2024 11:24 AM|Day unit
+5637|1328|42|WARD|Medicine 4B|384|D|01/23/2024 08:22 PM|01/27/2024 02:03 AM|Direct admission
+5638|1329|42|ED|Emergency|473|C|02/28/2024 06:53 PM|02/28/2024 11:50 PM|Initial emergency assessment
+5639|1329|50|WARD|Surgery 3A|153|D|02/28/2024 11:50 PM|03/04/2024 12:54 PM|Step-down to ward
+5640|1330|32|ED|Emergency|128|B|07/11/2024 01:45 AM|07/11/2024 08:40 AM|Initial emergency assessment
+5641|1330|55|WARD|Surgery 3A|268|B|07/11/2024 08:40 AM|07/17/2024 03:02 AM|Step-down to ward
+5642|1331|32|WARD|Surgery 3A|341|A|08/25/2024 06:06 AM|08/29/2024 02:34 PM|Direct admission
+5643|1332|45|WARD|Surgery 3A|461|D|12/28/2024 12:49 PM|12/28/2024 04:21 PM|Pre-operative preparation
+5644|1332|49|ICU|Intensive Care|447|A|12/28/2024 04:21 PM|01/03/2025 02:05 PM|Post-operative monitoring
+5645|1332|44|WARD|Medicine 5C|167|D|01/03/2025 02:05 PM|01/05/2025 12:42 PM|Step-down to ward
+5646|1333|49|ED|Emergency|397|C|06/27/2024 03:29 AM|06/27/2024 06:36 AM|Initial emergency assessment
+5647|1333|53|ICU|Intensive Care|204|D|06/27/2024 06:36 AM|06/29/2024 08:34 PM|Clinical deterioration
+5648|1333|42|WARD|Medicine 4B|236|C|06/29/2024 08:34 PM|07/04/2024 05:47 PM|Step-down to ward
+5649|1334|35|WARD|Orthopedics 2|188|A|11/08/2024 08:45 AM|11/11/2024 02:55 AM|Direct admission
+5650|1335|41|ED|Emergency|496|A|04/27/2023 01:33 PM|04/27/2023 08:11 PM|Initial emergency assessment
+5651|1335|52|WARD|Orthopedics 2|342|B|04/27/2023 08:11 PM|04/30/2023 02:51 AM|Step-down to ward
+5652|1336|29|ED|Emergency|280|D|07/25/2023 11:07 PM|07/26/2023 04:48 AM|Initial emergency assessment
+5653|1336|56|WARD|Orthopedics 2|148|A|07/26/2023 04:48 AM|07/27/2023 12:41 PM|Step-down to ward
+5654|1337|45|WARD|Orthopedics 2|203|B|04/25/2023 06:35 AM|04/30/2023 02:56 PM|Direct admission
+5655|1338|29|ED|Emergency|157|A|07/14/2023 03:17 AM|07/14/2023 10:20 AM|Initial emergency assessment
+5656|1338|47|WARD|Medicine 4B|220|D|07/14/2023 10:20 AM|07/19/2023 05:08 AM|Step-down to ward
+5657|1339|56|ed|Emergency|385|D|01/26/2024 09:34 AM|01/26/2024 06:28 PM|Initial emergency assessment
+5658|1339|43|WARD|Orthopedics 2|231|A|01/26/2024 06:28 PM|01/31/2024 01:54 PM|Step-down to ward
+5659|1340|44|ED  |Emergency|110|B|05/17/2024 11:00 AM|05/17/2024 05:06 PM|Initial emergency assessment
+5660|1340|43|ICU|Intensive Care|227|A|05/17/2024 05:06 PM|05/19/2024 06:44 PM|Clinical deterioration
+5661|1340|37|WARD|Orthopedics 2|188|C|05/19/2024 06:44 PM|05/25/2024 02:42 PM|Step-down to ward
+5662|1341|54|ED|Emergency|115|C|09/11/2024 11:31 PM|09/12/2024 06:13 AM|Initial emergency assessment
+5663|1341|29|WARD|Medicine 4B|246|C|09/12/2024 06:13 AM|09/18/2024 08:51 PM|Step-down to ward
+5664|1342|36|WARD|Orthopedics 2|491|B|10/23/2024 07:11 AM|10/23/2024 01:36 PM|Pre-operative preparation
+5665|1342|44|ICU|Intensive Care|209|B|10/23/2024 01:36 PM|10/26/2024 11:10 PM|Post-operative monitoring
+5666|1342|37|WARD|Medicine 4B|288|B|10/26/2024 11:10 PM|10/29/2024 10:29 AM|Step-down to ward
+5667|1343|54|ED|Emergency|195|C|12/31/2024 12:12 AM|12/31/2024 04:18 AM|Initial emergency assessment
+5668|1344|33|WARD|Orthopedics 2|342|B|02/17/2025 08:45 PM|02/17/2025 09:41 PM|Pre-operative preparation
+5669|1344|33|CCU|Coronary Care|390|C|02/17/2025 09:41 PM|02/25/2025 04:27 PM|Clinical deterioration
+5670|1344|52|WARD|Orthopedics 2|284|D|02/25/2025 04:27 PM|02/27/2025 01:40 AM|Step-down to ward
+5671|1345|34|ED|Emergency|271|D|09/23/2023 07:24 AM|09/23/2023 10:11 AM|Initial emergency assessment
+5672|1345|51|ICU|Intensive Care|166|A|09/23/2023 10:11 AM|09/25/2023 12:04 AM|Clinical deterioration
+5673|1345|51|WARD|Orthopedics 2|326|A|09/25/2023 12:04 AM|09/26/2023 08:45 AM|Step-down to ward
+5674|1346|29|ED|Emergency|151|D|06/14/2024 04:41 PM|06/14/2024 11:04 PM|Initial emergency assessment
+5675|1346|54|WARD|Orthopedics 2|291|C|06/14/2024 11:04 PM|06/19/2024 01:21 AM|Step-down to ward
+5676|1347|36|ED|Emergency|475|C|10/08/2024 06:26 AM|10/08/2024 01:00 PM|Initial emergency assessment
+5677|1347|46|WARD|Surgery 3A|302|C|10/08/2024 01:00 PM|10/14/2024 12:46 PM|Step-down to ward
+5678|1348|34|ED|Emergency|435|D|11/01/2023 06:23 PM|11/01/2023 10:58 PM|Initial emergency assessment
+5679|1348|932|WARD|Orthopedics 2|172|A|11/01/2023 10:58 PM|11/06/2023 08:37 AM|Step-down to ward
+5680|1349|56|CCU|Coronary Care|307|B|04/05/2024 06:53 PM|04/09/2024 01:59 PM|Clinical deterioration
+5681|1349|47|ICU|Intensive Care|129|C|04/09/2024 01:59 PM|04/12/2024 04:27 AM|Specialty transfer
+5682|1349|31|WARD|Medicine 5C|225|B|04/12/2024 04:27 AM|04/17/2024 02:04 AM|Step-down to ward
+5683|1350|53|WARD|Medicine 4B|118|C|09/15/2024 09:51 AM|09/22/2024 09:36 AM|Direct admission
+5684|1351|49|WARD|Surgery 3A|438|A|12/14/2024 06:09 PM|12/14/2024 11:12 PM|Day unit
+5685|1352|29|WARD|Nursery|221|A|05/07/2024 02:29 AM|05/08/2024 06:56 PM|Direct admission
+5686|1353|46|ED|Emergency|305|A|12/04/2023 03:44 PM|12/04/2023 05:56 PM|Initial emergency assessment
+5687|1353|30|WARD|Medicine 5C|216|D|12/04/2023 05:56 PM|12/08/2023 05:12 PM|Step-down to ward
+5688|1354|47|WARD|Medicine 4B|226|D|03/16/2024 08:34 AM|03/22/2024 12:12 AM|Direct admission
+5689|1355|46|WARD|Orthopedics 2|403|C|08/29/2024 10:24 AM|09/02/2024 10:02 AM|Direct admission
+5690|1356|34|ED|Emergency|220|B|06/19/2024 10:44 AM|06/19/2024 01:14 PM|Initial emergency assessment
+5691|1356|34|ICU|Intensive Care|272|C|06/19/2024 01:14 PM|06/25/2024 12:54 PM|Clinical deterioration
+5692|1356|46|CCU|Coronary Care|276|C|06/25/2024 12:54 PM|06/26/2024 05:13 PM|Specialty transfer
+5693|1356|40|WARD|Orthopedics 2|116|B|06/26/2024 05:13 PM|07/03/2024 04:47 PM|Step-down to ward
+5694|1357|54|WARD|Surgery 3A|453|D|07/11/2024 08:46 AM|07/11/2024 05:01 PM|Day unit
+5695|1358|51|ED|Emergency|470|A|03/11/2024 06:48 PM|03/12/2024 01:32 AM|Initial emergency assessment
+5696|1358|37|CCU|Coronary Care|229|D|03/12/2024 01:32 AM|03/15/2024 12:06 PM|Clinical deterioration
+5697|1358|33|ICU|Intensive Care|193|C|03/15/2024 12:06 PM|03/17/2024 08:49 PM|Specialty transfer
+5698|1358|32|WARD|Medicine 4B|455|D|03/17/2024 08:49 PM|03/24/2024 11:42 AM|Step-down to ward
+5699|1359|41|WARD|Orthopedics 2|194|A|07/10/2024 02:50 AM|07/14/2024 12:23 AM|Direct admission
+5700|1360|44|WARD|Medicine 5C|212|B|08/27/2024 02:02 PM|09/01/2024 10:43 AM|Direct admission
+5701|1361|29|ED|Emergency|404|C|12/31/2023 12:13 PM|12/31/2023 04:45 PM|Initial emergency assessment
+5702|1361|44|WARD|Orthopedics 2|126|A|12/31/2023 04:45 PM|01/07/2024 04:42 PM|Step-down to ward
+5703|1362|37|ED|Emergency|475|C|06/25/2024 08:32 AM|06/25/2024 12:58 PM|Initial emergency assessment
+5704|1362|47|WARD|Medicine 5C|432|A|06/25/2024 12:58 PM|06/30/2024 02:31 AM|Step-down to ward
+5705|1363|54|ED|Emergency|114|D|08/27/2024 12:29 PM|08/27/2024 03:28 PM|Initial emergency assessment
+5706|1363|31|ICU|Intensive Care|112|B|08/27/2024 03:28 PM|09/01/2024 06:46 AM|Clinical deterioration
+5707|1363|38|CCU|Coronary Care|146|C|09/01/2024 06:46 AM|09/02/2024 12:22 PM|Specialty transfer
+5708|1363|42|WARD|Orthopedics 2|368|B|09/02/2024 12:22 PM|09/08/2024 07:36 AM|Step-down to ward
+5709|1364|44|ward|Orthopedics 2|147|A|11/02/2023 05:44 PM|11/06/2023 06:11 PM|Direct admission
+5710|1365|50|WARD|Medicine 5C|438|B|04/17/2023 04:33 AM|04/17/2023 10:56 AM|Pre-operative preparation
+5711|1365|50|ICU|Intensive Care|245|C|04/17/2023 10:56 AM|04/20/2023 03:44 AM|Post-operative monitoring
+5712|1365|38|WARD|Orthopedics 2|115|A|04/20/2023 03:44 AM|04/21/2023 11:20 AM|Step-down to ward
+5713|1366|32|ED|Emergency|247|A|05/05/2024 03:06 AM|05/05/2024 08:49 AM|Initial emergency assessment
+5714|1366|54|WARD|Orthopedics 2|316|B|05/05/2024 08:49 AM|05/12/2024 04:39 AM|Step-down to ward
+5715|1367|51|ED|Emergency|368|B|07/07/2024 11:38 AM|07/07/2024 06:22 PM|Initial emergency assessment
+5716|1367|36|ICU|Intensive Care|252|B|07/07/2024 06:22 PM|07/13/2024 07:18 AM|Clinical deterioration
+5717|1367|50|CCU|Coronary Care|466|A|07/13/2024 07:18 AM|07/15/2024 03:50 PM|Specialty transfer
+5718|1367|54|WARD|Medicine 5C|453|C|07/15/2024 03:50 PM|07/17/2024 12:02 PM|Step-down to ward
+5719|1368|30|ED|Emergency|456|D|07/11/2024 05:23 PM|07/11/2024 11:04 PM|Initial emergency assessment
+5720|1368|43|WARD|Medicine 5C|174|B|07/11/2024 11:04 PM|07/18/2024 07:29 AM|Step-down to ward
+5721|1369|39|ED|Emergency|263|B|12/24/2024 01:05 PM|12/24/2024 03:58 PM|Initial emergency assessment
+5722|1369|40|WARD|Medicine 4B|466|A|12/24/2024 03:58 PM|12/31/2024 01:03 AM|Step-down to ward
+5723|1370|44|ED|Emergency|391|A|10/14/2023 08:36 AM|10/14/2023 05:17 PM|Initial emergency assessment
+5724|1370|45|WARD|Medicine 4B|285|C|10/14/2023 05:17 PM|10/17/2023 01:41 AM|Step-down to ward
+5725|1371|30|WARD|Orthopedics 2|430|B|10/16/2023 02:01 AM|10/17/2023 01:20 PM|Direct admission
+5726|1372|51|WARD|Medicine 4B|495|D|09/22/2023 05:47 PM|09/25/2023 03:53 AM|Direct admission
+5727|1373|49|CCU|Coronary Care|415|A|12/11/2023 07:42 AM|12/13/2023 03:04 AM|Clinical deterioration
+5728|1373|29|WARD|Medicine 5C|158|D|12/13/2023 03:04 AM|12/18/2023 07:41 PM|Step-down to ward
+5729|1374|56|WARD|Orthopedics 2|398|C|01/16/2024 10:38 AM|01/18/2024 03:49 AM|Direct admission
+5730|1375|30|ED|Emergency|356|D|06/05/2024 02:01 PM|06/05/2024 05:11 PM|Initial emergency assessment
+5731|1375|38|CCU|Coronary Care|377|B|06/05/2024 05:11 PM|06/06/2024 10:14 PM|Clinical deterioration
+5732|1375|41|WARD|Surgery 3A|170|B|06/06/2024 10:14 PM|06/08/2024 04:59 PM|Step-down to ward
+5733|1376|50|ED|Emergency|125|A|09/29/2024 05:02 AM|09/29/2024 01:24 PM|Initial emergency assessment
+5734|1376|45|ICU|Intensive Care|486|D|09/29/2024 01:24 PM|10/13/2024 11:18 AM|Clinical deterioration
+5735|1376|49|WARD|Medicine 5C|184|D|10/13/2024 11:18 AM|10/16/2024 01:11 PM|Step-down to ward
+5736|1377|37|ED|Emergency|197|B|07/07/2023 09:51 AM|07/07/2023 12:47 PM|Initial emergency assessment
+5737|1377|39|WARD|Medicine 5C|222|A|07/07/2023 12:47 PM|07/10/2023 02:02 PM|Step-down to ward
+5738|1378|29|ED|Emergency|265|D|11/23/2023 06:43 AM|11/23/2023 10:32 AM|Initial emergency assessment
+5739|1378|43|WARD|Medicine 5C|361|D|11/23/2023 10:32 AM|11/23/2023 12:02 PM|Pre-operative preparation
+5740|1378|48|CCU|Coronary Care|305|A|11/23/2023 12:02 PM|11/26/2023 07:23 AM|Clinical deterioration
+5741|1378|51|WARD|Medicine 4B|154|B|11/26/2023 07:23 AM|11/28/2023 02:58 PM|Step-down to ward
+5742|1379|49|ED|Emergency|340|D|04/20/2024 04:27 PM|04/20/2024 09:39 PM|Initial emergency assessment
+5743|1379|35|WARD|Orthopedics 2|407|B|04/20/2024 09:39 PM|04/23/2024 05:24 AM|Step-down to ward
+5744|1380|52|ED|Emergency|238|D|11/26/2023 04:40 PM|11/27/2023 12:49 AM|Initial emergency assessment
+5745|1380|29|ICU|Intensive Care|420|B|11/27/2023 12:49 AM|12/01/2023 02:59 AM|Clinical deterioration
+5746|1381|40|WARD|Surgery 3A|364|B|05/04/2023 04:17 PM|05/08/2023 05:02 AM|Direct admission
+5747|1382|29|ED|Emergency|415|B|06/04/2024 04:39 AM|06/04/2024 09:26 AM|Initial emergency assessment
+5748|1382|32|ICU|Intensive Care|366|A|06/04/2024 09:26 AM|06/05/2024 09:20 PM|Clinical deterioration
+5749|1382|38|WARD|Medicine 4B|315|A|06/05/2024 09:20 PM|06/08/2024 10:14 AM|Step-down to ward
+5750|1383|29|ED|Emergency|258|A|08/07/2024 11:01 AM|08/07/2024 06:48 PM|Initial emergency assessment
+5751|1383|39|CCU|Coronary Care|101|B|08/07/2024 06:48 PM|08/11/2024 12:59 PM|Clinical deterioration
+5752|1384|42|ED|Emergency|473|B|04/14/2023 12:04 PM|04/14/2023 08:06 PM|Initial emergency assessment
+5753|1384|36|WARD|Medicine 5C|359|D|04/14/2023 08:06 PM|04/19/2023 04:31 PM|Step-down to ward
+5754|1385|53|ED|Emergency|196|A|08/03/2023 09:20 AM|08/03/2023 11:30 AM|Initial emergency assessment
+5755|1385|40|WARD|Medicine 4B|224|C|08/03/2023 11:30 AM|08/09/2023 06:13 PM|Step-down to ward
+5756|1386|53|ED|Emergency|393|A|10/05/2023 04:10 PM|10/05/2023 06:57 PM|Initial emergency assessment
+5757|1386|55|WARD|Orthopedics 2|484|C|10/05/2023 06:57 PM|10/09/2023 05:09 PM|Step-down to ward
+5758|1387|35|WARD|Medicine 5C|268|B|07/07/2024 12:22 AM|07/07/2024 07:11 AM|Day unit
+5759|1388|49|WARD|Orthopedics 2|446|A|09/05/2024 02:10 PM|09/08/2024 09:42 PM|Direct admission
+5760|1389|46|ED|Emergency|477|B|11/27/2024 10:03 PM|11/28/2024 04:27 AM|Initial emergency assessment
+5761|1389|31|WARD|Medicine 5C|168|B|11/28/2024 04:27 AM|11/30/2024 09:20 AM|Step-down to ward
+5762|1390|45|WARD|Medicine 5C|447|C|07/22/2023 08:19 PM|07/24/2023 09:29 AM|Direct admission
+5763|1391|31|WARD|Orthopedics 2|122|A|01/27/2023 02:45 AM|01/29/2023 10:24 AM|Direct admission
+5764|1392|54|ED|Emergency|315|A|05/03/2023 02:09 PM|05/03/2023 04:44 PM|Initial emergency assessment
+5765|1392|44|WARD|Orthopedics 2|497|A|05/03/2023 04:44 PM|05/08/2023 08:58 PM|Step-down to ward
+5766|1393|40|ED|Emergency|259|D|08/23/2023 12:13 AM|08/23/2023 02:30 AM|Initial emergency assessment
+5767|1393|56|WARD|Medicine 4B|497|A|08/23/2023 02:30 AM|08/27/2023 11:31 AM|Step-down to ward
+5768|1394|40|ED|Emergency|316|D|10/22/2023 02:16 PM|10/22/2023 06:36 PM|Initial emergency assessment
+5769|1394|39|WARD  |Orthopedics 2|459|A|10/22/2023 06:36 PM|10/25/2023 04:53 PM|Step-down to ward
+5770|1395|52|WARD|Surgery 3A|115|B|12/06/2023 11:53 PM|12/12/2023 06:42 AM|Direct admission
+5771|1396|34|WARD|Medicine 5C|306|D|01/13/2024 04:33 PM|01/13/2024 09:41 PM|Day unit
+5772|1397|50|  ED |Emergency|360|B|06/16/2024 10:33 PM|06/17/2024 05:08 AM|Initial emergency assessment
+5773|1397|52|ICU|Intensive Care|379|D|06/17/2024 05:08 AM|06/25/2024 02:28 PM|Clinical deterioration
+5774|1397|30|WARD|Orthopedics 2|204|B|06/25/2024 02:28 PM|06/27/2024 02:36 AM|Step-down to ward
+5775|1398|36|ED|Emergency|424|D|11/01/2024 08:57 PM|11/02/2024 02:09 AM|Initial emergency assessment
+5776|1398|46|WARD|Medicine 4B|477|B|11/02/2024 02:09 AM|11/04/2024 03:08 PM|Step-down to ward
+5777|1399|39|ED|Emergency|394|D|03/02/2025 01:41 AM|03/02/2025 09:50 AM|Initial emergency assessment
+5778|1399|43|ICU|Intensive Care|473|C|03/02/2025 09:50 AM|03/12/2025 01:29 AM|Clinical deterioration
+5779|1399|54|WARD|Medicine 4B|487|D|03/12/2025 01:29 AM|03/16/2025 07:16 PM|Step-down to ward
+5780|1400|48|WARD|Medicine 4B|347|B|07/08/2025 10:08 PM|07/12/2025 10:07 PM|Direct admission
+5781|1401|41|CCU|Coronary Care|400|B|09/12/2023 06:34 PM|09/22/2023 07:32 PM|Clinical deterioration
+5782|1401|35|WARD|Medicine 4B|476|C|09/22/2023 07:32 PM|09/27/2023 10:09 PM|Step-down to ward
+5783|1402|54|ED|Emergency|106|A|11/06/2023 04:06 PM|11/06/2023 06:46 PM|Initial emergency assessment
+5784|1402|44|WARD|Medicine 4B|326|D|11/06/2023 06:46 PM|11/10/2023 01:59 AM|Step-down to ward
+5785|1403|36|ED|Emergency|268|C|04/06/2024 01:17 PM|04/06/2024 03:22 PM|Initial emergency assessment
+5786|1403|38|WARD|Surgery 3A|309|C|04/06/2024 03:22 PM|04/12/2024 02:25 PM|Step-down to ward
+5787|1404|29|ED|Emergency|100|B|07/15/2024 01:49 AM|07/15/2024 10:05 AM|Initial emergency assessment
+5788|1404|40|ICU|Intensive Care|323|D|07/15/2024 10:05 AM|07/20/2024 01:06 AM|Clinical deterioration
+5789|1404|50|WARD|Orthopedics 2|200|A|07/20/2024 01:06 AM|07/21/2024 09:36 PM|Step-down to ward
+5790|1405|47|ED|Emergency|122|B|08/26/2023 11:43 PM|08/27/2023 03:21 AM|Initial emergency assessment
+5791|1405|34|WARD|Surgery 3A|401|D|08/27/2023 03:21 AM|09/01/2023 06:59 PM|Step-down to ward
+5792|1406|44|WARD|Nursery|496|B|10/25/2024 07:05 PM|10/27/2024 06:47 PM|Direct admission
+5793|1407|44|ED|Emergency|206|B|05/15/2023 01:08 AM|05/15/2023 09:43 AM|Initial emergency assessment
+5794|1407|48|WARD|Orthopedics 2|482|C|05/15/2023 09:43 AM|05/19/2023 05:06 PM|Step-down to ward
+5795|1408|45|ED|Emergency|211|D|01/26/2024 09:26 AM|01/26/2024 04:48 PM|Initial emergency assessment
+5796|1408|40|WARD|Orthopedics 2|367|B|01/26/2024 04:48 PM|01/31/2024 05:10 AM|Step-down to ward
+5797|1409|46|ED|Emergency|398|D|09/06/2023 11:07 PM|09/07/2023 02:05 AM|Initial emergency assessment
+5798|1410|46|ED|Emergency|122|B|10/20/2023 10:45 PM|10/21/2023 04:56 AM|Initial emergency assessment
+5799|1410|31|WARD  |Medicine 5C|279|B|10/21/2023 04:56 AM|10/26/2023 10:01 PM|Step-down to ward
+5800|1411|41|WARD|Surgery 3A|487|D|10/19/2023 05:31 AM|10/19/2023 01:38 PM|Day unit
+5801|1412|54|ED|Emergency|103|C|12/29/2023 07:21 PM|12/30/2023 12:54 AM|Initial emergency assessment
+5802|1412|44|WARD|Surgery 3A|475|C|12/30/2023 12:54 AM|01/01/2024 10:04 AM|Step-down to ward
+5803|1413|56|WARD|Surgery 3A|354|D|07/27/2024 03:12 PM|07/27/2024 08:15 PM|Day unit
+5804|1414|44|WARD|Medicine 4B|196|D|11/09/2024 12:18 AM|11/09/2024 08:02 AM|Day unit
+5805|1415|37|ED|Emergency|249|C|01/14/2025 02:02 AM|01/14/2025 08:09 AM|Initial emergency assessment
+5806|1415|47|WARD|Surgery 3A|468|B|01/14/2025 08:09 AM|01/17/2025 04:52 AM|Step-down to ward
+5807|1416|51|ED|Emergency|177|D|05/30/2025 04:37 PM|05/30/2025 07:40 PM|Initial emergency assessment
+5808|1416|50|WARD|Surgery 3A|331|A|05/30/2025 07:40 PM|06/05/2025 09:54 AM|Step-down to ward
+5809|1417|43|WARD|Nursery|299|A|12/03/2023 06:42 PM|12/07/2023 11:24 AM|Direct admission
+5810|1418|48|WARD|Nursery|205|A|06/03/2024 05:09 AM|06/06/2024 11:11 PM|Direct admission
+5811|1419|41|ED|Emergency|238|B|11/30/2023 07:51 PM|11/30/2023 10:55 PM|Initial emergency assessment
+5812|1419|36|WARD|Surgery 3A|424|A|11/30/2023 10:55 PM|12/07/2023 12:27 PM|Step-down to ward
+5813|1420|52|WARD|Medicine 5C|395|B|03/31/2024 08:19 AM|03/31/2024 01:14 PM|Day unit
+5814|1421|42|ED|Emergency|409|D|06/02/2024 01:45 PM|06/02/2024 04:00 PM|Initial emergency assessment
+5815|1421|37|WARD|Orthopedics 2|408|B|06/02/2024 04:00 PM|06/05/2024 05:21 AM|Step-down to ward
+5816|1422|43|WARD|Nursery|236|D|11/03/2023 05:45 AM|11/07/2023 04:48 AM|Direct admission
+5817|1423|36|ED|Emergency|190|C|03/12/2023 02:29 AM|03/12/2023 07:33 AM|Initial emergency assessment
+5818|1424|32|WARD|Medicine 4B|110|C|08/13/2023 06:27 AM|08/16/2023 02:44 AM|Direct admission
+5819|1425|44|WARD|Surgery 3A|218|B|01/11/2024 10:55 PM|01/12/2024 03:31 AM|Day unit
+5820|1426|30|ED|Emergency|426|A|02/02/2024 10:36 PM|02/03/2024 03:25 AM|Initial emergency assessment
+5821|1426|49|ICU|Intensive Care|419|A|02/03/2024 03:25 AM|02/17/2024 03:24 AM|Clinical deterioration
+5822|1426|33|CCU|Coronary Care|474|A|02/17/2024 03:24 AM|02/19/2024 04:29 AM|Specialty transfer
+5823|1426|45|WARD|Orthopedics 2|447|D|02/19/2024 04:29 AM|02/21/2024 03:09 AM|Step-down to ward
+5824|1427|39|WARD|Medicine 5C|294|C|04/19/2024 07:13 PM|04/25/2024 03:19 AM|Direct admission
+5825|1428|31|ED|Emergency|394|D|07/30/2023 03:06 AM|07/30/2023 09:56 AM|Initial emergency assessment
+5826|1428|35|CCU|Coronary Care|349|D|07/30/2023 09:56 AM|08/11/2023 05:54 PM|Clinical deterioration
+5827|1428|55|WARD|Orthopedics 2|305|D|08/11/2023 05:54 PM|08/17/2023 07:15 AM|Step-down to ward
+5828|1429|35|WARD|Medicine 5C|387|D|10/12/2023 12:59 PM|10/18/2023 09:30 AM|Direct admission
+5829|1430|56|ED|Emergency|415|A|01/08/2023 10:58 PM|01/09/2023 07:40 AM|Initial emergency assessment
+5830|1430|51|ICU|Intensive Care|308|D|01/09/2023 07:40 AM|01/14/2023 04:01 PM|Clinical deterioration
+5831|1430|46|WARD|Surgery 3A|264|A|01/14/2023 04:01 PM|01/18/2023 06:01 PM|Step-down to ward
+5832|1431|41|ED|Emergency|294|B|03/23/2023 08:26 AM|03/23/2023 05:03 PM|Initial emergency assessment
+5833|1431|30|ICU|Intensive Care|151|B|03/23/2023 05:03 PM|03/24/2023 07:36 PM|Clinical deterioration
+5834|1431|50|WARD|Medicine 4B|170|C|03/24/2023 07:36 PM|03/26/2023 07:48 AM|Step-down to ward
+5835|1432|32|WARD|Surgery 3A|417|D|04/13/2023 03:46 PM|04/20/2023 11:07 AM|Direct admission
+5836|1433|47|ED|Emergency|130|A|07/03/2023 04:15 AM|07/03/2023 12:36 PM|Initial emergency assessment
+5837|1433|32|WARD|Orthopedics 2|475|A|07/03/2023 12:36 PM|07/08/2023 04:57 PM|Step-down to ward
+5838|1434|39|WARD|Medicine 4B|216|B|07/07/2024 01:27 AM|07/10/2024 07:25 PM|Direct admission
+5839|1435|45|WARD|Surgery 3A|304|B|11/20/2024 05:54 PM|11/25/2024 03:26 AM|Direct admission
+5840|1436|56|ED|Emergency|311|D|10/16/2025 02:53 PM|10/16/2025 11:21 PM|Initial emergency assessment
+5841|1436|47|WARD|Medicine 5C|417|A|10/16/2025 11:21 PM|10/17/2025 01:33 AM|Pre-operative preparation
+5842|1436|51|ICU|Intensive Care|437|C|10/17/2025 01:33 AM|10/19/2025 10:13 PM|Clinical deterioration
+5843|1436|47|WARD|Medicine 5C|309|D|10/19/2025 10:13 PM||Step-down to ward
+5844|1437|35|WARD|Surgery 3A|121|D|10/28/2023 07:22 PM|11/03/2023 09:50 PM|Direct admission
+5845|1438|43|WARD|Medicine 4B|378|B|02/13/2024 03:54 AM|02/15/2024 07:26 PM|Direct admission
+5846|1439|53|WARD|Medicine 4B|297|B|03/15/2024 03:12 AM|03/19/2024 10:33 AM|Direct admission
+5847|1440|49|ED|Emergency|207|A|10/25/2025 07:37 AM|10/25/2025 12:57 PM|Initial emergency assessment
+5848|1440|48|ICU|Intensive Care|173|B|10/25/2025 12:57 PM|10/31/2025 08:48 AM|Clinical deterioration
+5849|1440|50|  WARD |Orthopedics 2|355|A|10/31/2025 08:48 AM||Step-down to ward
+5850|1441|31|ED|Emergency|402|A|06/22/2024 10:50 AM|06/22/2024 04:54 PM|Initial emergency assessment
+5851|1441|39|WARD|Orthopedics 2|384|D|06/22/2024 04:54 PM|06/22/2024 07:14 PM|Pre-operative preparation
+5852|1441|55|CCU|Coronary Care|106|B|06/22/2024 07:14 PM|06/25/2024 06:58 AM|Post-operative monitoring
+5853|1441|45|WARD|Surgery 3A|452|D|06/25/2024 06:58 AM|06/28/2024 07:11 AM|Step-down to ward
+5854|1442|54|ED|Emergency|473|B|08/07/2024 10:24 PM|08/08/2024 03:36 AM|Initial emergency assessment
+5855|1442|48|WARD|Medicine 4B|226|D|08/08/2024 03:36 AM|08/10/2024 09:20 PM|Step-down to ward
+5856|1443|51|ED|Emergency|183|A|04/28/2024 10:39 AM|04/28/2024 03:20 PM|Initial emergency assessment
+5857|1443|45|WARD|Medicine 5C|215|A|04/28/2024 03:20 PM|05/05/2024 11:53 AM|Step-down to ward
+5858|1444|53|WARD|Medicine 4B|488|B|06/29/2024 01:14 PM|07/01/2024 08:59 PM|Direct admission
+5859|1445|48|ED|Emergency|335|A|09/10/2024 11:33 PM|09/11/2024 08:11 AM|Initial emergency assessment
+5860|1445|44|WARD|Medicine 5C|259|D|09/11/2024 08:11 AM|09/14/2024 01:19 PM|Step-down to ward
+5861|1446|43|WARD|Medicine 5C|227|B|11/26/2024 09:13 PM|11/27/2024 02:45 AM|Pre-operative preparation
+5862|1446|33|ICU|Intensive Care|206|A|11/27/2024 02:45 AM|11/28/2024 12:53 AM|Post-operative monitoring
+5863|1446|38|WARD|Medicine 5C|377|A|11/28/2024 12:53 AM|12/02/2024 11:51 AM|Step-down to ward
+5864|1447|44|ED|Emergency|399|C|03/06/2025 10:14 PM|03/07/2025 04:52 AM|Initial emergency assessment
+5865|1447|50|WARD|Orthopedics 2|472|D|03/07/2025 04:52 AM|03/08/2025 07:01 PM|Step-down to ward
+5866|1448|50|ED|Emergency|433|B|03/23/2023 03:42 AM|03/23/2023 11:31 AM|Initial emergency assessment
+5867|1448|53|WARD|Orthopedics 2|281|A|03/23/2023 11:31 AM|03/29/2023 08:47 AM|Step-down to ward
+5868|1449|32|WARD|Orthopedics 2|297|C|08/09/2023 05:12 PM|08/14/2023 12:22 AM|Direct admission
+5869|1450|51|ED|Emergency|456|B|09/20/2023 01:42 PM|09/20/2023 05:29 PM|Initial emergency assessment
+5870|1450|37|WARD|Surgery 3A|302|C|09/20/2023 05:29 PM|09/21/2023 05:59 PM|Step-down to ward
+5871|1451|31|WARD|Medicine 4B|158|B|10/28/2023 10:47 AM|11/01/2023 11:42 PM|Direct admission
+5872|1452|45|ED|Emergency|160|B|10/22/2023 08:08 PM|10/23/2023 05:00 AM|Initial emergency assessment
+5873|1452|42|WARD|Orthopedics 2|434|D|10/23/2023 05:00 AM|10/29/2023 02:59 PM|Step-down to ward
+5874|1453|56|WARD|Medicine 5C|174|D|02/11/2024 05:16 PM|02/15/2024 02:53 AM|Direct admission
+5875|1454|31|WARD|Nursery|211|A|10/12/2023 01:08 AM|10/13/2023 08:13 AM|Direct admission
+5876|1455|44|ED|Emergency|198|B|10/06/2023 07:42 AM|10/06/2023 01:08 PM|Initial emergency assessment
+5877|1455|49|WARD  |Orthopedics 2|138|A|10/06/2023 01:08 PM|10/11/2023 12:21 AM|Step-down to ward
+5878|1456|54|ED|Emergency|486|A|11/20/2023 11:13 AM|11/20/2023 03:20 PM|Initial emergency assessment
+5879|1456|52|WARD|Medicine 5C|190|D|11/20/2023 03:20 PM|11/26/2023 10:38 AM|Step-down to ward
+5880|1457|55|WARD|Surgery 3A|145|A|02/22/2023 07:18 PM|02/23/2023 01:34 AM|Pre-operative preparation
+5881|1457|54|  ICU |Intensive Care|101|D|02/23/2023 01:34 AM|02/27/2023 01:28 AM|Post-operative monitoring
+5882|1457|55|WARD|Orthopedics 2|337|D|02/27/2023 01:28 AM|03/03/2023 10:46 PM|Step-down to ward
+5883|1458|39|WARD|Medicine 5C|198|D|06/07/2024 01:40 PM|06/11/2024 08:13 AM|Direct admission
+5884|1459|41|ED|Emergency|169|C|10/10/2023 03:56 AM|10/10/2023 11:04 AM|Initial emergency assessment
+5885|1460|47|ED|Emergency|188|C|03/06/2024 09:51 PM|03/07/2024 02:16 AM|Initial emergency assessment
+5886|1460|53|WARD|Orthopedics 2|331|B|03/07/2024 02:16 AM|03/07/2024 06:02 AM|Pre-operative preparation
+5887|1460|42|ICU|Intensive Care|140|A|03/07/2024 06:02 AM|03/17/2024 09:19 PM|Clinical deterioration
+5888|1460|47|WARD|Orthopedics 2|253|C|03/17/2024 09:19 PM|03/22/2024 11:30 PM|Step-down to ward
+5889|1461|34|ED|Emergency|289|C|04/22/2023 10:36 AM|04/22/2023 01:15 PM|Initial emergency assessment
+5890|1461|45|WARD|Medicine 5C|328|B|04/22/2023 01:15 PM|04/24/2023 08:53 PM|Step-down to ward
+5891|1462|42|WARD|Nursery|286|C|03/09/2024 11:46 AM|03/12/2024 03:15 PM|Direct admission
+5892|1463|44|ED|Emergency|489|C|03/28/2023 08:22 PM|03/29/2023 01:38 AM|Initial emergency assessment
+5893|1463|45|WARD|Medicine 4B|349|B|03/29/2023 01:38 AM|03/29/2023 04:28 AM|Pre-operative preparation
+5894|1463|50|ICU|Intensive Care|435|B|03/29/2023 04:28 AM|04/01/2023 01:37 AM|Clinical deterioration
+5895|1463|55|WARD|Medicine 5C|488|A|04/01/2023 01:37 AM|04/07/2023 11:49 PM|Step-down to ward
+5896|1464|33|WARD|Medicine 4B|488|D|08/20/2023 04:42 PM|08/22/2023 06:50 PM|Direct admission
+5897|1465|36|WARD|Orthopedics 2|433|D|09/17/2023 05:04 AM|09/17/2023 10:46 AM|Pre-operative preparation
+5898|1465|29|ICU|Intensive Care|127|D|09/17/2023 10:46 AM|09/19/2023 11:26 PM|Post-operative monitoring
+5899|1465|40|WARD|Medicine 4B|446|A|09/19/2023 11:26 PM|09/24/2023 10:28 AM|Step-down to ward
+5900|1466|31|ED|Emergency|178|A|11/04/2023 02:43 AM|11/04/2023 10:02 AM|Initial emergency assessment
+5901|1466|36|WARD|Surgery 3A|125|D|11/04/2023 10:02 AM|11/04/2023 12:58 PM|Pre-operative preparation
+5902|1466|30|CCU|Coronary Care|328|C|11/04/2023 12:58 PM|11/17/2023 07:22 AM|Post-operative monitoring
+5903|1466|53|WARD|Medicine 4B|338|B|11/17/2023 07:22 AM|11/21/2023 12:57 AM|Step-down to ward
+5904|1467|54|WARD|Surgery 3A|491|D|12/26/2023 07:48 AM|12/26/2023 04:05 PM|Day unit
+5905|1468|37|WARD|Surgery 3A|470|C|05/31/2024 08:18 PM|06/07/2024 09:38 AM|Direct admission
+5906|1469|29|ED|Emergency|146|C|03/21/2024 06:40 AM|03/21/2024 12:21 PM|Initial emergency assessment
+5907|1469|41|ICU|Intensive Care|307|A|03/21/2024 12:21 PM|03/24/2024 04:10 PM|Clinical deterioration
+5908|1469|34|WARD|Orthopedics 2|315|D|03/24/2024 04:10 PM|03/31/2024 07:34 AM|Step-down to ward
+5909|1470|55|WARD|Surgery 3A|383|B|04/16/2024 07:31 AM|04/16/2024 01:47 PM|Pre-operative preparation
+5910|1470|55|ICU|Intensive Care|205|B|04/16/2024 01:47 PM|04/19/2024 06:09 PM|Post-operative monitoring
+5911|1470|45|WARD|Medicine 5C|442|A|04/19/2024 06:09 PM|04/25/2024 02:51 AM|Step-down to ward
+5912|1471|54|ED|Emergency|242|A|05/23/2024 09:30 AM|05/23/2024 01:37 PM|Initial emergency assessment
+5913|1471|54|ICU|Intensive Care|223|D|05/23/2024 01:37 PM|05/26/2024 11:52 AM|Clinical deterioration
+5914|1471|36|WARD|Orthopedics 2|233|D|05/26/2024 11:52 AM|05/28/2024 09:34 AM|Step-down to ward
+5915|1472|38|WARD|Medicine 5C|221|D|09/22/2024 04:49 PM|09/25/2024 01:21 PM|Direct admission
+5916|1473|29|ED|Emergency|271|A|12/01/2024 01:26 AM|12/01/2024 08:32 AM|Initial emergency assessment
+5917|1473|31|WARD|Medicine 4B|340|B|12/01/2024 08:32 AM|12/02/2024 09:23 PM|Step-down to ward
+5918|1474|33|WARD|Medicine 5C|168|B|01/13/2023 02:02 PM|01/13/2023 06:39 PM|Pre-operative preparation
+5919|1474|48|ICU|Intensive Care|129|B|01/13/2023 06:39 PM|01/17/2023 10:05 PM|Post-operative monitoring
+5920|1474|42|WARD|Medicine 5C|299|C|01/17/2023 10:05 PM|01/24/2023 08:36 PM|Step-down to ward
+5921|1475|56|ED|Emergency|398|A|04/02/2023 02:48 PM|04/02/2023 05:14 PM|Initial emergency assessment
+5922|1476|37|ED|Emergency|391|C|06/10/2023 05:47 PM|06/11/2023 02:28 AM|Initial emergency assessment
+5923|1476|40|ICU|Intensive Care|416|C|06/11/2023 02:28 AM|06/12/2023 08:40 PM|Clinical deterioration
+5924|1476|29|WARD|Surgery 3A|413|B|06/12/2023 08:40 PM|06/17/2023 10:28 PM|Step-down to ward
+5925|1477|38|WARD|Medicine 5C|272|C|06/03/2023 09:54 AM|06/03/2023 03:05 PM|Pre-operative preparation
+5926|1477|30|ICU|Intensive Care|445|C|06/03/2023 03:05 PM|06/13/2023 11:49 AM|Post-operative monitoring
+5927|1477|49|WARD|Surgery 3A|107|D|06/13/2023 11:49 AM|06/15/2023 07:09 AM|Step-down to ward
+5928|1478|36|ED|Emergency|381|D|08/22/2023 09:16 AM|08/22/2023 05:43 PM|Initial emergency assessment
+5929|1478|50|CCU|Coronary Care|421|A|08/22/2023 05:43 PM|08/26/2023 04:24 AM|Clinical deterioration
+5930|1478|43|WARD|Orthopedics 2|237|C|08/26/2023 04:24 AM|08/29/2023 05:06 PM|Step-down to ward
+5931|1479|52|WARD|Orthopedics 2|151|B|12/01/2023 05:40 PM|12/01/2023 11:57 PM|Pre-operative preparation
+5932|1479|49|ICU|Intensive Care|233|B|12/01/2023 11:57 PM|12/13/2023 01:08 AM|Post-operative monitoring
+5933|1479|52|WARD|Medicine 5C|168|A|12/13/2023 01:08 AM|12/17/2023 12:05 AM|Step-down to ward
+5934|1480|50|WARD|Orthopedics 2|359|B|03/31/2024 11:24 AM|03/31/2024 05:28 PM|Day unit
+5935|1481|43|ED|Emergency|354|A|05/07/2024 03:37 AM|05/07/2024 07:13 AM|Initial emergency assessment
+5936|1481|49|WARD|Medicine 4B|162|D|05/07/2024 07:13 AM|05/10/2024 10:15 AM|Step-down to ward
+5937|1482|53|ED|Emergency|225|C|06/22/2023 10:47 PM|06/23/2023 03:24 AM|Initial emergency assessment
+5938|1482|34|CCU|Coronary Care|216|C|06/23/2023 03:24 AM|06/27/2023 12:36 PM|Clinical deterioration
+5939|1482|48|ICU|Intensive Care|427|C|06/27/2023 12:36 PM|06/29/2023 10:08 PM|Specialty transfer
+5940|1482|44|WARD|Medicine 5C|264|D|06/29/2023 10:08 PM|07/04/2023 08:20 PM|Step-down to ward
+5941|1483|34|ED|Emergency|263|D|03/13/2023 07:42 PM|03/14/2023 04:34 AM|Initial emergency assessment
+5942|1483|34|WARD|Medicine 5C|349|A|03/14/2023 04:34 AM|03/15/2023 08:22 PM|Step-down to ward
+5943|1484|43|ED|Emergency|116|B|05/01/2024 11:45 PM|05/02/2024 02:32 AM|Initial emergency assessment
+5944|1484|48|WARD|Orthopedics 2|186|B|05/02/2024 02:32 AM|05/04/2024 04:23 AM|Step-down to ward
+5945|1485|46|WARD|Orthopedics 2|476|D|09/29/2024 04:19 PM|09/29/2024 08:23 PM|Pre-operative preparation
+5946|1485|48|ICU|Intensive Care|406|B|09/29/2024 08:23 PM|10/07/2024 12:08 PM|Post-operative monitoring
+5947|1485|31|WARD|Medicine 4B|273|A|10/07/2024 12:08 PM|10/12/2024 03:13 PM|Step-down to ward
+5948|1486|38|ED|Emergency|356|D|03/14/2025 06:02 PM|03/15/2025 12:57 AM|Initial emergency assessment
+5949|1486|50|ward|Medicine 4B|258|A|03/15/2025 12:57 AM|03/19/2025 06:53 PM|Step-down to ward
+5950|1487|42|ED|Emergency|389|A|02/24/2024 03:54 PM|02/24/2024 06:00 PM|Initial emergency assessment
+5951|1487|32|WARD|Orthopedics 2|183|A|02/24/2024 06:00 PM|02/28/2024 02:37 PM|Step-down to ward
+5952|1488|45|WARD|Medicine 5C|494|B|04/30/2024 04:29 PM|05/04/2024 03:48 AM|Direct admission
+5953|1489|35|WARD|Surgery 3A|477|B|08/13/2024 01:51 PM|08/18/2024 11:49 AM|Direct admission
+5954|1490|31|ED|Emergency|133|A|07/18/2023 11:52 AM|07/18/2023 08:20 PM|Initial emergency assessment
+5955|1490|46|WARD|Medicine 5C|396|C|07/18/2023 08:20 PM|07/23/2023 01:32 AM|Step-down to ward
+5956|1491|35|ED|Emergency|299|D|12/29/2023 10:16 PM|12/30/2023 01:16 AM|Initial emergency assessment
+5957|1491|32|ICU|Intensive Care|446|A|12/30/2023 01:16 AM|01/02/2024 09:31 PM|Clinical deterioration
+5958|1492|29|WARD|Medicine 4B|400|D|06/14/2024 06:48 AM|06/15/2024 07:38 PM|Direct admission
+5959|1493|35|WARD|Surgery 3A|389|B|06/19/2023 09:06 PM|06/26/2023 11:33 AM|Direct admission
+5960|1494|40|ED|Emergency|383|A|11/07/2023 11:31 AM|11/07/2023 03:11 PM|Initial emergency assessment
+5961|1494|31|WARD|Orthopedics 2|293|A|11/07/2023 03:11 PM|11/07/2023 04:26 PM|Pre-operative preparation
+5962|1494|32|ICU|Intensive Care|154|A|11/07/2023 04:26 PM|11/18/2023 09:35 AM|Post-operative monitoring
+5963|1494|31|WARD|Orthopedics 2|192|A|11/18/2023 09:35 AM|11/22/2023 05:32 PM|Step-down to ward
+5964|1495|44|WARD|Orthopedics 2|327|C|06/30/2024 11:50 PM|07/01/2024 03:18 AM|Day unit
+5965|1496|56|ED|Emergency|376|D|12/26/2023 07:24 PM|12/26/2023 11:06 PM|Initial emergency assessment
+5966|1496|53|WARD|Orthopedics 2|218|D|12/26/2023 11:06 PM|12/30/2023 01:20 PM|Step-down to ward
+5967|1497|53|ED|Emergency|273|A|03/20/2024 08:37 AM|03/20/2024 03:30 PM|Initial emergency assessment
+5968|1497|40|ICU|Intensive Care|470|A|03/20/2024 03:30 PM|03/31/2024 08:34 PM|Clinical deterioration
+5969|1497|45|WARD|Surgery 3A|453|A|03/31/2024 08:34 PM|04/02/2024 10:18 AM|Step-down to ward
+5970|1498|53|ED|Emergency|214|A|08/02/2024 07:44 PM|08/02/2024 10:43 PM|Initial emergency assessment
+5971|1498|56|ICU|Intensive Care|370|A|08/02/2024 10:43 PM|08/07/2024 08:31 AM|Clinical deterioration
+5972|1498|56|WARD|Orthopedics 2|204|C|08/07/2024 08:31 AM|08/10/2024 02:19 PM|Step-down to ward
+5973|1499|30|WARD|Medicine 5C|343|C|01/20/2024 02:25 AM|01/23/2024 02:34 PM|Direct admission
+5974|1500|49|ED|Emergency|495|C|05/02/2024 10:23 AM|05/02/2024 06:39 PM|Initial emergency assessment
+5975|1500|50|CCU|Coronary Care|183|C|05/02/2024 06:39 PM|05/07/2024 02:04 AM|Clinical deterioration
+5976|1500|46|WARD|Medicine 4B|414|A|05/07/2024 02:04 AM|05/12/2024 04:49 PM|Step-down to ward
+5977|1501|35|ED|Emergency|286|D|05/27/2024 09:30 PM|05/28/2024 05:41 AM|Initial emergency assessment
+5978|1501|30|WARD|Orthopedics 2|271|D|05/28/2024 05:41 AM|05/31/2024 02:06 PM|Step-down to ward
+5979|1502|30|WARD|Medicine 5C|259|B|09/14/2024 05:11 AM|09/17/2024 09:34 AM|Direct admission
+5980|1503|44|WARD|Surgery 3A|472|D|07/27/2024 03:22 PM|07/30/2024 06:35 AM|Direct admission
+5981|1504|51|WARD|Medicine 5C|106|B|10/23/2024 03:38 PM|10/28/2024 12:18 PM|Direct admission
+5982|1505|47|WARD|Medicine 5C|188|C|11/17/2024 02:00 AM|11/17/2024 05:35 AM|Pre-operative preparation
+5983|1505|29|CCU|Coronary Care|180|B|11/17/2024 05:35 AM|11/27/2024 06:45 PM|Post-operative monitoring
+5984|1505|44|WARD|Medicine 5C|217|C|11/27/2024 06:45 PM|12/03/2024 11:44 AM|Step-down to ward
+5985|1506|52|ED|Emergency|385|C|02/07/2025 03:43 AM|02/07/2025 06:31 AM|Initial emergency assessment
+5986|1506|56|WARD|Surgery 3A|198|C|02/07/2025 06:31 AM|02/08/2025 05:32 PM|Step-down to ward
+5987|1507|35|WARD|Surgery 3A|494|D|06/02/2023 10:50 PM|06/04/2023 12:36 PM|Direct admission
+5988|1508|52|ED|Emergency|472|C|09/25/2023 10:32 PM|09/26/2023 07:25 AM|Initial emergency assessment
+5989|1508|50|WARD|Medicine 5C|224|A|09/26/2023 07:25 AM|09/29/2023 06:18 AM|Step-down to ward
+5990|1509|43|WARD|Medicine 4B|389|D|12/14/2023 08:40 PM|12/21/2023 06:19 AM|Direct admission
+5991|1510|37|WARD|Surgery 3A|248|D|05/06/2024 08:35 PM|05/08/2024 03:57 PM|Direct admission
+5992|1511|44|ED|Emergency|464|D|10/07/2024 04:14 AM|10/07/2024 06:15 AM|Initial emergency assessment
+5993|1511|35|WARD|Medicine 5C|325|C|10/07/2024 06:15 AM|10/11/2024 11:09 PM|Step-down to ward
+5994|1512|44|WARD|Medicine 5C|324|C|06/22/2024 03:48 PM|06/27/2024 05:19 PM|Direct admission
+5995|1513|36|WARD|Medicine 4B|464|B|07/18/2024 02:08 AM|07/24/2024 10:02 AM|Direct admission
+5996|1514|55|WARD|Medicine 4B|129|B|10/26/2024 03:45 AM|10/27/2024 04:41 AM|Direct admission
+5997|1515|53|WARD|Medicine 5C|163|C|01/21/2024 07:37 AM|01/21/2024 02:13 PM|Pre-operative preparation
+5998|1515|43|ICU|Intensive Care|345|C|01/21/2024 02:13 PM|01/24/2024 06:36 PM|Post-operative monitoring
+5999|1515|53|WARD|Surgery 3A|415|D|01/24/2024 06:36 PM|01/29/2024 06:47 PM|Step-down to ward
+6000|1516|40|ED|Emergency|482|C|04/10/2023 01:10 PM|04/10/2023 09:45 PM|Initial emergency assessment
+6001|1516|40|WARD|Medicine 5C|427|C|04/10/2023 09:45 PM|04/14/2023 02:55 PM|Step-down to ward
+6002|1517|38|ED|Emergency|273|C|09/08/2023 05:49 PM|09/08/2023 11:40 PM|Initial emergency assessment
+6003|1517|44|WARD|Surgery 3A|121|B|09/08/2023 11:40 PM|09/10/2023 07:43 AM|Step-down to ward
+6004|1518|31|WARD|Medicine 4B|336|B|01/08/2023 04:28 AM|01/10/2023 02:54 PM|Direct admission
+6005|1519|56|ED|Emergency|405|C|03/24/2023 05:47 PM|03/24/2023 09:01 PM|Initial emergency assessment
+6006|1519|55|WARD|Medicine 5C|466|A|03/24/2023 09:01 PM|03/31/2023 04:05 AM|Step-down to ward
+6007|1520|31|WARD|Orthopedics 2|235|D|07/30/2023 07:35 PM|08/04/2023 04:28 AM|Direct admission
+6008|1521|30|WARD|Surgery 3A|314|B|08/19/2023 02:14 PM|08/19/2023 05:00 PM|Pre-operative preparation
+6009|1521|48|ICU|Intensive Care|163|A|08/19/2023 05:00 PM|08/24/2023 06:50 AM|Post-operative monitoring
+6010|1521|53|CCU|Coronary Care|434|D|08/24/2023 06:50 AM|08/25/2023 10:12 AM|Specialty transfer
+6011|1521|53|WARD|Medicine 4B|279|C|08/25/2023 10:12 AM|08/31/2023 07:33 PM|Step-down to ward
+6012|1522|54|WARD|Orthopedics 2|170|A|09/24/2023 03:51 AM|09/28/2023 12:26 PM|Direct admission
+6013|1523|43|ed|Emergency|239|C|08/04/2023 10:49 PM|08/05/2023 02:42 AM|Initial emergency assessment
+6014|1523|53|ICU|Intensive Care|398|C|08/05/2023 02:42 AM|08/18/2023 08:29 PM|Clinical deterioration
+6015|1523|55|CCU|Coronary Care|245|C|08/18/2023 08:29 PM|08/20/2023 12:59 AM|Specialty transfer
+6016|1524|34|ED|Emergency|325|B|06/10/2024 05:15 PM|06/11/2024 02:14 AM|Initial emergency assessment
+6017|1524|32|CCU|Coronary Care|394|B|06/11/2024 02:14 AM|06/23/2024 03:17 AM|Clinical deterioration
+6018|1524|47|WARD|Surgery 3A|124|B|06/23/2024 03:17 AM|06/25/2024 01:57 AM|Step-down to ward
+6019|1525|41|WARD|Orthopedics 2|322|A|05/29/2023 10:05 PM|05/30/2023 04:32 AM|Day unit
+6020|1526|43|WARD|Orthopedics 2|275|C|01/01/2023 06:51 AM|01/03/2023 07:57 PM|Direct admission
+6021|1527|37|WARD|Surgery 3A|281|D|01/27/2023 06:29 AM|01/27/2023 10:36 AM|Pre-operative preparation
+6022|1527|33|ICU|Intensive Care|394|C|01/27/2023 10:36 AM|02/02/2023 08:33 AM|Post-operative monitoring
+6023|1527|35|WARD|Orthopedics 2|390|B|02/02/2023 08:33 AM|02/06/2023 11:38 PM|Step-down to ward
+6024|1528|46|WARD|Medicine 4B|323|A|01/25/2024 11:04 PM|02/01/2024 07:33 PM|Direct admission
+6025|1529|49|WARD|Medicine 5C|110|C|05/20/2024 01:06 AM|05/20/2024 04:24 AM|Pre-operative preparation
+6026|1529|35|CCU|Coronary Care|176|B|05/20/2024 04:24 AM|05/29/2024 07:19 PM|Post-operative monitoring
+6027|1529|47|WARD|Medicine 4B|353|D|05/29/2024 07:19 PM|06/04/2024 07:37 PM|Step-down to ward
+6028|1530|47|ED|Emergency|223|A|03/01/2024 10:49 PM|03/02/2024 03:15 AM|Initial emergency assessment
+6029|1531|30|ED|Emergency|360|C|06/19/2024 07:16 PM|06/19/2024 11:46 PM|Initial emergency assessment
+6030|1531|40|WARD|Medicine 4B|389|A|06/19/2024 11:46 PM|06/26/2024 01:19 AM|Step-down to ward
+6031|1532|37|ED|Emergency|113|D|06/01/2024 06:43 AM|06/01/2024 02:20 PM|Initial emergency assessment
+6032|1532|41|WARD|Orthopedics 2|279|B|06/01/2024 02:20 PM|06/05/2024 06:38 PM|Step-down to ward
+6033|1533|51|ward|Medicine 5C|187|C|06/22/2024 10:46 PM|06/25/2024 11:43 PM|Direct admission
+6034|1534|52|ED|Emergency|456|C|04/20/2024 12:49 PM|04/20/2024 03:08 PM|Initial emergency assessment
+6035|1534|33|WARD|Surgery 3A|181|C|04/20/2024 03:08 PM|04/23/2024 07:04 AM|Step-down to ward
+6036|1535|40|ED|Emergency|385|C|07/04/2023 08:23 AM|07/04/2023 11:13 AM|Initial emergency assessment
+6037|1535|41|WARD|Orthopedics 2|406|D|07/04/2023 11:13 AM|07/06/2023 02:42 AM|Step-down to ward
+6038|1536|43|ED|Emergency|497|A|09/19/2023 11:52 AM|09/19/2023 05:40 PM|Initial emergency assessment
+6039|1536|36|CCU|Coronary Care|379|D|09/19/2023 05:40 PM|09/21/2023 10:55 PM|Clinical deterioration
+6040|1536|46|WARD|Medicine 5C|121|D|09/21/2023 10:55 PM|09/24/2023 02:56 AM|Step-down to ward
+6041|1537|39|WARD|Medicine 5C|291|A|02/21/2024 08:22 PM|02/22/2024 03:15 AM|Day unit
+6042|1538|31|WARD|Medicine 4B|197|A|07/22/2024 12:34 PM|07/22/2024 06:10 PM|Pre-operative preparation
+6043|1538|43|ICU|Intensive Care|237|D|07/22/2024 06:10 PM|07/24/2024 10:17 PM|Post-operative monitoring
+6044|1538|47|WARD|Medicine 5C|383|D|07/24/2024 10:17 PM|07/28/2024 05:18 PM|Step-down to ward
+6045|1539|38|WARD|Medicine 5C|275|C|12/14/2023 06:07 AM|12/14/2023 11:38 AM|Day unit
+6046|1540|43|ED|Emergency|408|D|02/04/2023 12:27 PM|02/04/2023 06:25 PM|Initial emergency assessment
+6047|1540|49|WARD|Surgery 3A|455|C|02/04/2023 06:25 PM|02/09/2023 08:44 PM|Step-down to ward
+6048|1541|54|WARD|Surgery 3A|338|B|05/09/2023 12:58 PM|05/09/2023 05:12 PM|Day unit
+6049|1542|47|WARD|Orthopedics 2|137|C|02/12/2023 10:00 AM|02/13/2023 09:54 PM|Direct admission
+6050|1543|46|WARD|Medicine 4B|459|A|03/12/2023 09:02 PM|03/13/2023 02:04 AM|Day unit
+6051|1544|33|WARD|Surgery 3A|150|B|04/10/2023 10:35 PM|04/15/2023 08:08 AM|Direct admission
+6052|1545|35|ED|Emergency|260|A|08/20/2023 07:59 AM|08/20/2023 03:03 PM|Initial emergency assessment
+6053|1545|33|WARD|Medicine 4B|117|D|08/20/2023 03:03 PM|08/25/2023 05:27 AM|Step-down to ward
+6054|1546|36|WARD|Medicine 5C|154|B|10/26/2023 12:40 PM|10/26/2023 07:13 PM|Pre-operative preparation
+6055|1546|51|ICU|Intensive Care|289|A|10/26/2023 07:13 PM|11/09/2023 09:08 AM|Post-operative monitoring
+6056|1546|55|WARD|Surgery 3A|232|B|11/09/2023 09:08 AM|11/11/2023 04:07 PM|Step-down to ward
+6057|1547|42|ED|Emergency|228|C|04/13/2024 12:12 AM|04/13/2024 03:18 AM|Initial emergency assessment
+6058|1547|38|WARD|Medicine 4B|254|C|04/13/2024 03:18 AM|04/17/2024 07:30 AM|Step-down to ward
+6059|1548|33|ED|Emergency|358|D|06/16/2024 11:59 PM|06/17/2024 05:19 AM|Initial emergency assessment
+6060|1548|42|WARD|Surgery 3A|359|D|06/17/2024 05:19 AM|06/20/2024 10:01 AM|Step-down to ward
+6061|1549|29|ED|Emergency|460|C|02/01/2024 07:09 PM|02/01/2024 10:22 PM|Initial emergency assessment
+6062|1549|47|WARD|Orthopedics 2|239|C|02/01/2024 10:22 PM|02/05/2024 10:43 AM|Step-down to ward
+6063|1550|54|ED|Emergency|376|C|05/11/2024 10:02 PM|05/12/2024 12:03 AM|Initial emergency assessment
+6064|1550|52|WARD|Medicine 4B|168|D|05/12/2024 12:03 AM|05/13/2024 02:07 AM|Step-down to ward
+6065|1551|51|ED|Emergency|353|A|08/17/2023 05:57 AM|08/17/2023 08:16 AM|Initial emergency assessment
+6066|1552|51|WARD|Orthopedics 2|322|A|12/07/2023 01:00 PM|12/12/2023 08:53 AM|Direct admission
+6067|1553|31|ED|Emergency|191|D|04/13/2024 09:37 PM|04/14/2024 05:14 AM|Initial emergency assessment
+6068|1553|41|ICU|Intensive Care|365|A|04/14/2024 05:14 AM|04/28/2024 02:36 AM|Clinical deterioration
+6069|1553|34|WARD|Medicine 5C|305|D|04/28/2024 02:36 AM|05/01/2024 03:09 AM|Step-down to ward
+6070|1554|50|WARD|Surgery 3A|483|D|06/19/2024 06:10 AM|06/22/2024 08:55 AM|Direct admission
+6071|1555|39|ED|Emergency|438|D|09/04/2024 10:58 AM|09/04/2024 07:34 PM|Initial emergency assessment
+6072|1555|52|WARD|Orthopedics 2|454|A|09/04/2024 07:34 PM|09/06/2024 07:09 PM|Step-down to ward
+6073|1556|39|WARD|Orthopedics 2|125|C|12/30/2024 05:46 PM|01/04/2025 02:54 AM|Direct admission
+6074|1557|44|ED|Emergency|393|D|02/06/2023 10:34 PM|02/07/2023 05:27 AM|Initial emergency assessment
+6075|1557|31|WARD|Surgery 3A|379|D|02/07/2023 05:27 AM|02/08/2023 05:31 PM|Step-down to ward
+6076|1558|51|WARD|Medicine 4B|110|A|07/16/2023 10:31 PM|07/17/2023 01:07 AM|Pre-operative preparation
+6077|1558|46|ICU|Intensive Care|280|C|07/17/2023 01:07 AM|07/15/2023 09:07 PM|Post-operative monitoring
+6078|1558|38|WARD|Medicine 4B|156|D|07/22/2023 07:29 PM|07/26/2023 05:36 PM|Step-down to ward
+6079|1559|47|ED|Emergency|216|D|09/30/2023 09:09 AM|09/30/2023 01:36 PM|Initial emergency assessment
+6080|1559|44|WARD|Surgery 3A|143|A|09/30/2023 01:36 PM|09/30/2023 03:15 PM|Pre-operative preparation
+6081|1559|41|CCU|Coronary Care|480|A|09/30/2023 03:15 PM|10/12/2023 05:47 PM|Post-operative monitoring
+6082|1559|47|ICU|Intensive Care|275|D|10/12/2023 05:47 PM|10/16/2023 05:05 AM|Specialty transfer
+6083|1559|48|WARD|Medicine 5C|230|D|10/16/2023 05:05 AM|10/21/2023 01:56 PM|Step-down to ward
+6084|1560|31|WARD|Medicine 4B|336|B|02/06/2024 07:17 AM|02/07/2024 03:31 PM|Direct admission
+6085|1561|35|WARD|Medicine 5C|498|C|02/28/2024 06:23 PM|02/28/2024 08:58 PM|Pre-operative preparation
+6086|1561|34|CCU|Coronary Care|132|B|02/28/2024 08:58 PM|03/05/2024 04:02 AM|Post-operative monitoring
+6087|1561|40|WARD|Surgery 3A|318|B|03/05/2024 04:02 AM|03/09/2024 09:24 PM|Step-down to ward
+6088|1562|46|WARD|Surgery 3A|414|D|05/19/2024 07:24 AM|05/19/2024 01:25 PM|Day unit
+6089|1563|34|WARD|Orthopedics 2|219|B|07/10/2024 10:10 AM|07/14/2024 03:01 PM|Direct admission
+6090|1564|29|WARD|Medicine 5C|175|A|03/24/2023 02:38 PM|03/24/2023 07:34 PM|Day unit
+6091|1565|37|WARD|Surgery 3A|128|C|07/31/2023 11:56 PM|08/04/2023 07:18 AM|Direct admission
+6092|1566|37|WARD|Surgery 3A|452|D|08/21/2023 02:45 PM|08/21/2023 05:46 PM|Day unit
+6093|1567|50|WARD|Orthopedics 2|249|D|09/06/2023 09:45 PM|09/08/2023 12:18 AM|Direct admission
+6094|1568|36|ED|Emergency|211|D|08/09/2023 12:41 PM|08/09/2023 03:23 PM|Initial emergency assessment
+6095|1568|38|WARD|Medicine 5C|135|C|08/09/2023 03:23 PM|08/09/2023 04:32 PM|Pre-operative preparation
+6096|1568|43|CCU|Coronary Care|247|C|08/09/2023 04:32 PM|08/13/2023 07:22 PM|Post-operative monitoring
+6097|1568|54|ICU|Intensive Care|441|A|08/13/2023 07:22 PM|08/16/2023 12:27 AM|Specialty transfer
+6098|1568|56|WARD|Surgery 3A|204|D|08/16/2023 12:27 AM|08/17/2023 11:09 AM|Step-down to ward
+6099|1569|31|WARD|Medicine 5C|480|B|09/23/2023 10:06 PM|09/24/2023 05:47 AM|Day unit
+6100|1570|33|ED|Emergency|286|B|11/25/2023 10:04 PM|11/26/2023 03:05 AM|Initial emergency assessment
+6101|1570|36|ICU|Intensive Care|216|A|11/26/2023 03:05 AM|11/27/2023 05:30 PM|Clinical deterioration
+6102|1570|55|WARD|Medicine 4B|410|D|11/27/2023 05:30 PM|11/30/2023 01:53 AM|Step-down to ward
+6103|1571|35|ED|Emergency|193|D|07/05/2023 12:33 PM|07/05/2023 04:42 PM|Initial emergency assessment
+6104|1572|41|ED|Emergency|291|D|09/07/2023 09:22 PM|09/08/2023 02:06 AM|Initial emergency assessment
+6105|1573|50|WARD|Orthopedics 2|349|A|11/20/2023 05:54 AM|11/20/2023 09:49 AM|Day unit
+6106|1574|34|ED|Emergency|202|B|12/03/2023 01:19 AM|12/03/2023 04:55 AM|Initial emergency assessment
+6107|1575|38|WARD|Surgery 3A|192|A|05/08/2024 10:47 PM|05/10/2024 04:46 PM|Direct admission
+6108|1576|36|ED|Emergency|347|D|09/15/2024 06:51 AM|09/15/2024 10:28 AM|Initial emergency assessment
+6109|1576|36|ICU|Intensive Care|433|C|09/15/2024 10:28 AM|09/17/2024 09:50 AM|Clinical deterioration
+6110|1576|46|CCU|Coronary Care|323|A|09/17/2024 09:50 AM|09/20/2024 05:33 PM|Specialty transfer
+6111|1576|31|WARD|Orthopedics 2|426|B|09/20/2024 05:33 PM|09/25/2024 01:41 PM|Step-down to ward
+6112|1577|54|WARD|Medicine 4B|243|A|01/28/2025 10:43 PM|02/04/2025 04:16 PM|Direct admission
+6113|1578|51|ED|Emergency|424|A|06/06/2025 04:15 AM|06/06/2025 01:02 PM|Initial emergency assessment
+6114|1578|29|ICU|Intensive Care|433|D|06/06/2025 01:02 PM|06/10/2025 03:45 AM|Clinical deterioration
+6115|1578|32|WARD|Orthopedics 2|407|D|06/10/2025 03:45 AM|06/15/2025 11:24 AM|Step-down to ward
+6116|1579|44|ED|Emergency|305|D|07/02/2025 10:42 AM|07/02/2025 03:49 PM|Initial emergency assessment
+6117|1579|35|WARD|Medicine 4B|279|C|07/02/2025 03:49 PM|07/07/2025 11:30 PM|Step-down to ward
+6118|1580|50|WARD|Orthopedics 2|303|B|05/29/2023 11:33 AM|05/29/2023 02:04 PM|Pre-operative preparation
+6119|1580|40|CCU|Coronary Care|237|D|05/29/2023 02:04 PM|06/06/2023 05:41 PM|Post-operative monitoring
+6120|1580|52|WARD|Orthopedics 2|238|A|06/06/2023 05:41 PM|06/11/2023 11:41 AM|Step-down to ward
+6121|1581|51|WARD|Surgery 3A|192|D|08/11/2023 10:37 PM|08/12/2023 03:07 AM|Pre-operative preparation
+6122|1581|49|ICU|Intensive Care|163|A|08/12/2023 03:07 AM|08/13/2023 04:40 PM|Post-operative monitoring
+6123|1581|949|WARD|Orthopedics 2|259|D|08/13/2023 04:40 PM|08/16/2023 06:15 AM|Step-down to ward
+6124|1582|34|ED|Emergency|230|D|12/19/2023 02:56 PM|12/19/2023 08:48 PM|Initial emergency assessment
+6125|1583|29|WARD|Orthopedics 2|385|D|01/01/2024 11:43 PM|01/08/2024 08:45 PM|Direct admission
+6126|1584|50|WARD|Surgery 3A|376|A|05/22/2024 03:21 PM|05/22/2024 07:30 PM|Pre-operative preparation
+6127|1584|34|ICU|Intensive Care|446|C|05/22/2024 07:30 PM|05/28/2024 12:52 AM|Post-operative monitoring
+6128|1584|52|WARD|Orthopedics 2|335|C|05/28/2024 12:52 AM|05/30/2024 08:11 AM|Step-down to ward
+6129|1585|53|ED|Emergency|130|A|05/25/2024 02:15 AM|05/25/2024 10:33 AM|Initial emergency assessment
+6130|1585|36|CCU|Coronary Care|435|B|05/25/2024 10:33 AM|05/27/2024 01:18 AM|Clinical deterioration
+6131|1585|44|WARD|Medicine 5C|256|C|05/27/2024 01:18 AM|05/29/2024 04:01 AM|Step-down to ward
+6132|1586|55|ED|Emergency|424|D|08/10/2024 05:40 AM|08/10/2024 10:14 AM|Initial emergency assessment
+6133|1586|55|WARD|Surgery 3A|360|D|08/10/2024 10:14 AM|08/12/2024 09:48 AM|Step-down to ward
+6134|1587|38|WARD  |Medicine 5C|321|A|03/14/2023 05:08 PM|03/14/2023 10:07 PM|Day unit
+6135|1588|51|WARD|Medicine 4B|388|B|07/20/2024 04:05 PM|07/20/2024 09:51 PM|Day unit
+6136|1589|51|WARD|Medicine 5C|354|D|01/18/2024 07:36 PM|01/18/2024 11:33 PM|Day unit
+6137|1590|39|ED|Emergency|173|D|04/19/2024 09:32 PM|04/20/2024 02:48 AM|Initial emergency assessment
+6138|1590|55|ICU|Intensive Care|112|C|04/20/2024 02:48 AM|04/25/2024 12:34 AM|Clinical deterioration
+6139|1590|44|WARD|Medicine 4B|291|C|04/25/2024 12:34 AM|04/26/2024 01:45 PM|Step-down to ward
+6140|1591|39|WARD|Orthopedics 2|443|C|09/13/2023 06:04 PM|09/15/2023 10:14 AM|Direct admission
+6141|1592|41|WARD|Medicine 5C|402|B|10/11/2023 06:57 AM|10/11/2023 02:29 PM|Day unit
+6142|1593|55|WARD|Medicine 4B|396|D|04/23/2024 11:27 AM|04/30/2024 06:37 AM|Direct admission
+6143|1594|45|ED|Emergency|472|A|07/05/2024 03:28 AM|07/05/2024 09:27 AM|Initial emergency assessment
+6144|1594|38|WARD|Medicine 5C|439|D|07/05/2024 09:27 AM|07/10/2024 03:09 AM|Step-down to ward
+6145|1595|36|ED|Emergency|102|D|08/02/2024 07:20 PM|08/02/2024 11:38 PM|Initial emergency assessment
+6146|1595|52|CCU|Coronary Care|344|B|08/02/2024 11:38 PM|08/15/2024 04:18 AM|Clinical deterioration
+6147|1595|50|WARD|Orthopedics 2|182|B|08/15/2024 04:18 AM|08/22/2024 12:03 AM|Step-down to ward
+6148|1596|56|ED|Emergency|183|A|10/01/2023 05:44 AM|10/01/2023 09:46 AM|Initial emergency assessment
+6149|1597|46|WARD|Medicine 5C|471|B|02/27/2024 02:52 AM|02/29/2024 03:43 AM|Direct admission
+6150|1598|54|ED|Emergency|152|B|07/19/2024 08:23 PM|07/19/2024 11:53 PM|Initial emergency assessment
+6151|1598|44|ICU|Intensive Care|388|C|07/19/2024 11:53 PM|07/25/2024 08:47 PM|Clinical deterioration
+6152|1598|31|WARD|Orthopedics 2|469|D|07/25/2024 08:47 PM|08/01/2024 03:51 AM|Step-down to ward
+6153|1599|49|ED|Emergency|484|C|09/04/2024 12:11 PM|09/04/2024 07:13 PM|Initial emergency assessment
+6154|1600|35|WARD|Surgery 3A|482|A|10/07/2024 05:36 AM|10/14/2024 01:11 AM|Direct admission
+6155|1601|33|WARD|Surgery 3A|438|A|11/02/2024 03:13 PM|11/07/2024 02:21 AM|Direct admission
+6156|1602|54|WARD|Medicine 4B|376|B|04/22/2023 12:17 AM|04/26/2023 08:36 AM|Direct admission
+6157|1603|41|WARD|Medicine 4B|486|B|05/17/2023 10:12 PM|05/18/2023 04:06 AM|Pre-operative preparation
+6158|1603|36|ICU|Intensive Care|332|C|05/18/2023 04:06 AM|05/19/2023 05:21 AM|Post-operative monitoring
+6159|1603|51|WARD|Medicine 4B|100|B|05/19/2023 05:21 AM|05/21/2023 12:30 AM|Step-down to ward
+6160|1604|37|WARD|Medicine 4B|190|C|06/08/2023 04:26 PM|06/11/2023 05:45 PM|Direct admission
+6161|1605|37|ED|Emergency|204|B|08/08/2023 08:11 AM|08/08/2023 01:31 PM|Initial emergency assessment
+6162|1605|46|CCU|Coronary Care|306|D|08/08/2023 01:31 PM|08/10/2023 06:40 AM|Clinical deterioration
+6163|1605|39|WARD|Surgery 3A|459|D|08/10/2023 06:40 AM|08/12/2023 05:54 AM|Step-down to ward
+6164|1606|39|ED|Emergency|325|D|05/27/2023 09:44 AM|05/27/2023 12:53 PM|Initial emergency assessment
+6165|1606|34|WARD|Surgery 3A|231|A|05/27/2023 12:53 PM|05/30/2023 09:52 AM|Step-down to ward
+6166|1607|56|WARD|Medicine 4B|233|B|09/16/2023 01:05 AM|09/18/2023 05:58 PM|Direct admission
+6167|1608|54|ED|Emergency|353|B|04/11/2023 05:20 PM|04/11/2023 11:53 PM|Initial emergency assessment
+6168|1608|49|WARD|Orthopedics 2|278|B|04/11/2023 11:53 PM|04/16/2023 08:44 PM|Step-down to ward
+6169|1609|32|ward|Medicine 5C|310|A|07/03/2023 12:25 AM|07/07/2023 10:03 AM|Direct admission
+6170|1610|40|WARD|Orthopedics 2|102|C|05/07/2023 11:28 PM|05/08/2023 07:37 AM|Day unit
+6171|1611|45|WARD|Medicine 4B|107|C|06/14/2023 11:01 AM|06/16/2023 03:57 PM|Direct admission
+6172|1612|50|WARD|Medicine 4B|265|A|04/08/2023 11:57 PM|04/15/2023 06:21 PM|Direct admission
+6173|1613|55|WARD|Medicine 5C|347|D|01/20/2023 07:21 PM|01/27/2023 04:51 AM|Direct admission
+6174|1614|48|WARD|Medicine 4B|374|C|04/13/2023 04:23 PM|04/16/2023 07:13 AM|Direct admission
+6175|1615|53|ED|Emergency|479|D|08/15/2023 01:26 PM|08/15/2023 06:11 PM|Initial emergency assessment
+6176|1616|46|ED|Emergency|283|B|11/21/2023 05:32 PM|11/22/2023 02:30 AM|Initial emergency assessment
+6177|1616|54|WARD|Surgery 3A|326|C|11/22/2023 02:30 AM|11/24/2023 02:32 PM|Step-down to ward
+6178|1617|34|ED|Emergency|260|D|08/11/2023 01:07 AM|08/11/2023 09:09 AM|Initial emergency assessment
+6179|1617|50|ICU|Intensive Care|101|A|08/11/2023 09:09 AM|08/14/2023 12:53 AM|Clinical deterioration
+6180|1617|34|WARD|Orthopedics 2|366|D|08/14/2023 12:53 AM|08/19/2023 04:49 PM|Step-down to ward
+6181|1618|38|WARD|Surgery 3A|402|A|09/11/2023 02:43 AM|09/16/2023 12:38 PM|Direct admission
+6182|1619|42|ED|Emergency|234|D|07/20/2023 11:51 PM|07/21/2023 05:06 AM|Initial emergency assessment
+6183|1620|51|ED|Emergency|266|A|03/08/2023 11:21 AM|03/08/2023 04:32 PM|Initial emergency assessment
+6184|1620|43|WARD|Medicine 5C|374|D|03/08/2023 04:32 PM|03/15/2023 08:52 AM|Step-down to ward
+6185|1621|33|ED|Emergency|437|A|06/05/2023 06:26 PM|06/06/2023 02:39 AM|Initial emergency assessment
+6186|1622|39|WARD|Medicine 4B|346|D|10/12/2024 05:45 PM|10/12/2024 10:05 PM|Day unit

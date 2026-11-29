@@ -1,0 +1,138 @@
+{
+  "LABEL_CASE_OR_WHITESPACE": [
+    [
+      "staff",
+      "role",
+      "RN  ",
+      "Nurse"
+    ],
+    [
+      "staff",
+      "role",
+      "  RN ",
+      "Nurse"
+    ],
+    [
+      "staff",
+      "role",
+      "MD  ",
+      "Physician"
+    ]
+  ],
+  "NAME_CASE_OR_WHITESPACE": [
+    [
+      "staff",
+      "last_name",
+      "Thompson  ",
+      "Thompson"
+    ],
+    [
+      "staff",
+      "last_name",
+      "fraser",
+      "Fraser"
+    ],
+    [
+      "staff",
+      "last_name",
+      "White  ",
+      "White"
+    ]
+  ],
+  "ICD9_CODE_REFORMATTED": [
+    [
+      "icd9",
+      "icd9_code",
+      "00845",
+      "008.45"
+    ],
+    [
+      "icd9",
+      "icd9_code",
+      "0389",
+      "038.9"
+    ],
+    [
+      "icd9",
+      "icd9_code",
+      "07054",
+      "070.54"
+    ]
+  ],
+  "ICD9_DESCRIPTION_MISMATCH_REFERENCE_USED": [
+    [
+      "icd9",
+      "long_description",
+      "Influenza with pneumonia",
+      "Pneumonia, organism unspecified"
+    ]
+  ],
+  "GENDER_MISSING_SET_UNKNOWN": [
+    [
+      "patients",
+      "gender",
+      "N/A",
+      "Unknown"
+    ]
+  ],
+  "TEMPERATURE_F_TO_C": [
+    [
+      "triage",
+      "body_temperature",
+      "99.3",
+      37.4
+    ],
+    [
+      "triage",
+      "body_temperature",
+      "98.2",
+      36.8
+    ],
+    [
+      "triage",
+      "body_temperature",
+      "99.9",
+      37.7
+    ]
+  ],
+  "INVALID_NUMERIC": [
+    [
+      "triage",
+      "heart_rate",
+      "'abc'",
+      null
+    ],
+    [
+      "triage",
+      "respiratory_rate",
+      "'150'",
+      null
+    ],
+    [
+      "triage",
+      "oxygen_saturation",
+      "'-5'",
+      null
+    ]
+  ],
+  "TIMEZONE_LOCAL_TO_UTC": [
+    [
+      "discharges",
+      "discharge_datetime",
+      "03/12/2023 07:33 AM",
+      "2023-03-12 07:33:00"
+    ],
+    [
+      "unit_stays",
+      "exit_datetime",
+      "03/12/2023 07:33 AM",
+      "2023-03-12 07:33:00"
+    ],
+    [
+      "diagnoses",
+      "diagnosis_datetime",
+      "03/12/2023 07:33 AM",
+      "2023-03-12 07:33:00"
+    ]
+  ]
+}

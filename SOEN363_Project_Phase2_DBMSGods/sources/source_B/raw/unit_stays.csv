@@ -1,0 +1,1735 @@
+stay_no,adm_no,physician_code,unit,ward,room,bed,in_ts,out_ts,move_reason
+1,1,17,Ward,Medical Ward 2,R301,B12,01/01/2019 04:36,04/01/2019 11:15,N/A
+2,2,23,Emergency Dept,Emergency Department,R214,B8,03/01/2019 21:39,04/01/2019 15:14,N/A
+3,2,17,Ward,Respiratory Ward 3,R476,B10,04/01/2019 15:14,10/01/2019 03:14,Bed availability
+4,3,21,Emergency Dept,Emergency Department,R455,B7,04/01/2019 03:19,05/01/2019 00:51,N/A
+5,3,26,ICU,Intensive Care,R300,B9,05/01/2019 00:51,10/01/2019 02:01,Escalation of care
+6,3,9,Ward,Surgical Ward 4,R193,B9,10/01/2019 02:01,16/01/2019 19:36,Step-down after improvement
+7,4,2,Emergency Dept,Emergency Department,R100,B3,04/01/2019 04:33,04/01/2019 13:50,N/A
+8,4,16,Ward,Cardiology Ward 1,R130,B12,04/01/2019 13:50,07/01/2019 11:33,Escalation of care
+9,5,17,Ward  ,Cardiology Ward 1,R415,B6,09/01/2019 03:32,11/01/2019 23:58,N/A
+10,6,19,Emergency Dept,Emergency Department,R212,B7,11/01/2019 19:51,12/01/2019 08:03,N/A
+11,6,18,Ward,Medical Ward 2,R245,B5,12/01/2019 08:03,16/01/2019 03:41,Escalation of care
+12,7,16,Ward,Cardiology Ward 1,R290,B11,13/01/2019 01:30,16/01/2019 06:09,N/A
+13,8,18,Ward,Surgical Ward 4,R447,B10,14/01/2019 21:49,17/01/2019 21:34,N/A
+14,9,14,Emergency Dept,Emergency Department,R466,B8,15/01/2019 14:34,16/01/2019 10:12,N/A
+15,9,2,Ward,Cardiology Ward 1,R150,B9,16/01/2019 10:12,22/01/2019 13:30,Escalation of care
+16,10,23,Emergency Dept,Emergency Department,R364,B8,15/01/2019 17:31,16/01/2019 15:17,N/A
+17,10,5,CCU,Coronary Care,R488,B9,16/01/2019 15:17,21/01/2019 17:46,Step-down after improvement
+18,10,13,Ward,Medical Ward 2,R320,B10,21/01/2019 17:46,28/01/2019 13:07,Bed availability
+19,11,8,Ward,Surgical Ward 4,R190,B3,17/01/2019 03:15,20/01/2019 09:09,N/A
+20,12,24,Emergency Dept,Emergency Department,R260,B4,18/01/2019 03:50,18/01/2019 13:54,N/A
+21,12,8,Ward,Surgical Ward 4,R277,B12,18/01/2019 13:54,21/01/2019 17:27,Specialist care required
+22,13,5,Ward,Cardiology Ward 1,R196,B2,18/01/2019 09:53,19/01/2019 19:49,N/A
+23,14,9,Ward,Cardiology Ward 1,R482,B10,18/01/2019 11:26,21/01/2019 23:14,N/A
+24,15,9,Emergency Dept,Emergency Department,R486,B11,21/01/2019 14:12,22/01/2019 02:41,N/A
+25,15,17,MICU,Medical ICU,R426,B3,22/01/2019 02:41,25/01/2019 00:59,Specialist care required
+26,15,8,Ward,Respiratory Ward 3,R209,B11,25/01/2019 00:59,28/01/2019 22:45,Bed availability
+27,16,21,Ward,Surgical Ward 4,R359,B8,23/01/2019 05:06,25/01/2019 06:25,N/A
+28,17,22,Ward,Respiratory Ward 3,R250,B1,23/01/2019 19:50,26/01/2019 04:10,N/A
+29,18,26,Emergency Dept,Emergency Department,R250,B4,24/01/2019 00:33,24/01/2019 16:06,N/A
+30,18,3,MICU,Medical ICU,R211,B6,24/01/2019 16:06,28/01/2019 07:35,Escalation of care
+31,18,13,Ward,Respiratory Ward 3,R261,B9,28/01/2019 07:35,02/02/2019 04:14,Specialist care required
+32,19,8,Emergency Dept,Emergency Department,R379,B5,27/01/2019 12:08,28/01/2019 10:51,N/A
+33,19,18,Ward,Surgical Ward 4,R112,B4,28/01/2019 10:51,04/02/2019 13:21,Escalation of care
+34,20,23,Ward,Surgical Ward 4,R401,B7,31/01/2019 00:30,03/02/2019 05:06,N/A
+35,21,19,Ward,Surgical Ward 4,R370,B10,01/02/2019 02:18,03/02/2019 00:56,N/A
+36,22,16,Emergency Dept,Emergency Department,R128,B9,05/02/2019 13:13,06/02/2019 15:52,N/A
+37,22,9,Ward,Respiratory Ward 3,R357,B11,06/02/2019 15:52,14/02/2019 23:46,Bed availability
+38,23,9,Emergency Dept,Emergency Department,R466,B2,12/02/2019 02:26,13/02/2019 04:33,N/A
+39,23,14,Ward,Surgical Ward 4,R368,B12,13/02/2019 04:33,21/02/2019 08:33,Escalation of care
+40,24,10,Ward,Respiratory Ward 3,R400,B9,12/02/2019 23:02,18/02/2019 13:20,N/A
+41,25,20,Emergency Dept,Emergency Department,R250,B4,13/02/2019 06:00,13/02/2019 20:43,N/A
+42,25,7,MICU,Medical ICU,R446,B4,13/02/2019 20:43,17/02/2019 07:34,Escalation of care
+43,25,11,Ward,Medical Ward 2,R278,B7,17/02/2019 07:34,21/02/2019 22:03,Escalation of care
+44,26,20,Ward,Cardiology Ward 1,R374,B2,14/02/2019 14:49,20/02/2019 03:49,N/A
+45,27,27,Emergency Dept,Emergency Department,R372,B7,16/02/2019 13:43,17/02/2019 15:48,N/A
+46,27,2,Ward,Respiratory Ward 3,R326,B7,17/02/2019 15:48,25/02/2019 19:26,Step-down after improvement
+47,28,24,Ward,Surgical Ward 4,R355,B6,18/02/2019 15:04,20/02/2019 03:51,N/A
+48,29,16,Emergency Dept,Emergency Department,R141,B11,19/02/2019 06:24,20/02/2019 16:19,N/A
+49,29,18,SICU,Surgical ICU,R186,B5,20/02/2019 16:19,18/02/2019 17:19,Escalation of care
+50,29,13,Ward,Surgical Ward 4,R376,B4,28/02/2019 15:06,11/03/2019 05:29,Bed availability
+51,30,18,Emergency Dept,Emergency Department,R496,B1,19/02/2019 10:31,19/02/2019 22:50,N/A
+52,30,23,Ward,Cardiology Ward 1,R364,B8,19/02/2019 22:50,23/02/2019 19:14,Specialist care required
+53,31,27,Emergency Dept,Emergency Department,R335,B8,21/02/2019 14:24,22/02/2019 12:44,N/A
+54,31,24,Ward,Respiratory Ward 3,R319,B4,22/02/2019 12:44,01/03/2019 12:15,Specialist care required
+55,32,12,Ward,Surgical Ward 4,R467,B12,22/02/2019 17:51,26/02/2019 16:28,N/A
+56,33,2,Ward,Respiratory Ward 3,R407,B3,26/02/2019 16:19,02/03/2019 07:12,N/A
+57,34,14,Emergency Dept,Emergency Department,R121,B8,27/02/2019 14:16,28/02/2019 07:38,N/A
+58,34,3,Ward,Cardiology Ward 1,R385,B3,28/02/2019 07:38,05/03/2019 17:56,Specialist care required
+59,35,20,Emergency Dept,Emergency Department,R421,B5,01/03/2019 12:00,02/03/2019 13:21,N/A
+60,35,6,Ward,Medical Ward 2,R243,B9,02/03/2019 13:21,10/03/2019 11:36,Escalation of care
+61,36,3,Emergency Dept,Emergency Department,R430,B5,06/03/2019 19:23,07/03/2019 13:06,N/A
+62,36,21,Ward,Surgical Ward 4,R221,B10,07/03/2019 13:06,13/03/2019 02:01,Escalation of care
+63,37,14,Emergency Dept,Emergency Department,R311,B1,07/03/2019 01:52,07/03/2019 10:17,N/A
+64,37,22,Ward,Medical Ward 2,R366,B7,07/03/2019 10:17,10/03/2019 01:29,Step-down after improvement
+65,38,12,Emergency Dept,Emergency Department,R310,B11,11/03/2019 13:30,12/03/2019 04:13,N/A
+66,38,19,MICU,Medical ICU,R222,B5,12/03/2019 04:13,15/03/2019 15:02,Escalation of care
+67,38,2,Ward,Medical Ward 2,R185,B12,15/03/2019 15:02,20/03/2019 05:28,Specialist care required
+68,39,2,Ward,Respiratory Ward 3,R489,B10,12/03/2019 08:35,17/03/2019 00:50,N/A
+69,40,14,Emergency Dept,Emergency Department,R218,B10,19/03/2019 13:43,20/03/2019 04:20,N/A
+70,40,16,ICU,Intensive Care,R351,B8,20/03/2019 04:20,23/03/2019 14:35,Escalation of care
+71,40,20,Ward,Surgical Ward 4,R153,B5,23/03/2019 14:35,28/03/2019 04:16,Bed availability
+72,41,19,Emergency Dept,Emergency Department,R215,B7,21/03/2019 03:49,21/03/2019 20:05,N/A
+73,41,15,SICU,Surgical ICU,R280,B12,21/03/2019 20:05,21/03/2019 15:05,Bed availability
+74,41,19,Ward,Medical Ward 2,R329,B9,25/03/2019 15:38,30/03/2019 17:43,Step-down after improvement
+75,42,9,Emergency Dept,Emergency Department,R356,B1,24/03/2019 21:08,25/03/2019 11:55,N/A
+76,42,4,Ward,Respiratory Ward 3,R123,B11,25/03/2019 11:55,30/03/2019 02:50,Escalation of care
+77,43,6,Ward,Surgical Ward 4,R315,B11,27/03/2019 06:23,28/03/2019 09:33,N/A
+78,44,3,Emergency Dept,Emergency Department,R336,B4,28/03/2019 16:46,29/03/2019 16:38,N/A
+79,44,11,Ward,Medical Ward 2,R145,B7,29/03/2019 16:38,06/04/2019 03:44,Step-down after improvement
+80,45,7,Emergency Dept,Emergency Department,R290,B7,01/04/2019 02:00,01/04/2019 21:31,N/A
+81,45,27,Ward,Surgical Ward 4,R355,B4,01/04/2019 21:31,,Specialist care required
+82,46,19,Emergency Dept,Emergency Department,R357,B6,06/04/2019 15:43,07/04/2019 09:40,N/A
+83,46,5,Ward,Cardiology Ward 1,R461,B7,07/04/2019 09:40,06/04/2019 13:40,Bed availability
+84,47,17,Emergency Dept,Emergency Department,R126,B3,09/04/2019 01:26,09/04/2019 14:44,N/A
+85,47,18,Ward,Cardiology Ward 1,R423,B5,09/04/2019 14:44,13/04/2019 18:33,Step-down after improvement
+86,48,2,Emergency Dept,Emergency Department,R285,B3,09/04/2019 03:40,09/04/2019 19:13,N/A
+87,48,2,ICU,Intensive Care,R234,B9,09/04/2019 19:13,13/04/2019 10:42,Specialist care required
+88,48,1,Ward,Respiratory Ward 3,R192,B2,13/04/2019 10:42,18/04/2019 07:23,Specialist care required
+89,49,6,Ward,Surgical Ward 4,R303,B11,19/04/2019 03:23,22/04/2019 12:01,N/A
+90,50,2,Emergency Dept,Emergency Department,R118,B7,20/04/2019 21:30,21/04/2019 17:09,N/A
+91,50,26,Ward,Respiratory Ward 3,R284,B10,21/04/2019 17:09,27/04/2019 20:37,Step-down after improvement
+92,51,14,Ward,Cardiology Ward 1,R104,B5,21/04/2019 19:56,24/04/2019 06:21,N/A
+93,52,23,Emergency Dept,Emergency Department,R111,B8,23/04/2019 00:24,24/04/2019 02:55,N/A
+94,52,4,Ward,Surgical Ward 4,R303,B8,24/04/2019 02:55,02/05/2019 09:55,Bed availability
+95,53,12,Ward,Medical Ward 2,R449,B1,23/04/2019 05:53,25/04/2019 21:29,N/A
+96,54,2,Emergency Dept,Emergency Department,R126,B11,23/04/2019 06:35,23/04/2019 22:09,N/A
+97,54,15,Ward,Medical Ward 2,R108,B1,23/04/2019 22:09,28/04/2019 18:57,Bed availability
+98,55,16,Emergency Dept,Emergency Department,R140,B4,23/04/2019 18:27,24/04/2019 18:33,N/A
+99,55,22,ICU,Intensive Care,R393,B1,24/04/2019 18:33,30/04/2019 10:07,Step-down after improvement
+100,55,5,Ward,Cardiology Ward 1,R326,B2,30/04/2019 10:07,07/05/2019 22:54,Escalation of care
+101,56,26,Ward,Respiratory Ward 3,R149,B4,24/04/2019 12:40,26/04/2019 21:06,N/A
+102,57,19,Emergency Dept,Emergency Department,R196,B7,27/04/2019 23:28,28/04/2019 11:31,N/A
+103,57,27,Ward,Cardiology Ward 1,R488,B12,28/04/2019 11:31,02/05/2019 05:57,Bed availability
+104,58,16,Ward,Respiratory Ward 3,R406,B1,28/04/2019 02:33,30/04/2019 06:28,N/A
+105,59,22,Emergency Dept,Emergency Department,R376,B9,28/04/2019 05:04,28/04/2019 19:34,N/A
+106,59,6,Ward,Cardiology Ward 1,R193,B2,28/04/2019 19:34,03/05/2019 08:20,Specialist care required
+107,60,26,Ward,Respiratory Ward 3,R144,B3,29/04/2019 10:47,02/05/2019 16:25,N/A
+108,61,23,Ward,Respiratory Ward 3,R230,B7,01/05/2019 13:00,06/05/2019 04:05,N/A
+109,62,3,Emergency Dept,Emergency Department,R415,B1,03/05/2019 12:04,04/05/2019 01:36,N/A
+110,62,15,Ward,Cardiology Ward 1,R393,B8,04/05/2019 01:36,08/05/2019 07:12,Bed availability
+111,63,22,Emergency Dept,Emergency Department,R193,B10,06/05/2019 08:08,07/05/2019 01:46,N/A
+112,63,17,ICU,Intensive Care,R446,B2,07/05/2019 01:46,11/05/2019 05:01,Step-down after improvement
+113,63,8,Ward,Cardiology Ward 1,R434,B12,11/05/2019 05:01,16/05/2019 17:23,Specialist care required
+114,64,9,Emergency Dept,Emergency Department,R333,B5,08/05/2019 13:31,09/05/2019 02:01,N/A
+115,64,24,Ward,Medical Ward 2,R107,B6,09/05/2019 02:01,12/05/2019 23:46,Specialist care required
+116,65,2,Ward,Medical Ward 2,R405,B8,10/05/2019 11:47,13/05/2019 08:57,N/A
+117,66,9,Emergency Dept,Emergency Department,R153,B8,11/05/2019 02:07,11/05/2019 15:12,N/A
+118,66,6,Ward,Medical Ward 2,R488,B4,11/05/2019 15:12,15/05/2019 17:20,Escalation of care
+119,67,19,Ward,Medical Ward 2,R495,B10,13/05/2019 09:37,18/05/2019 05:13,N/A
+120,68,20,Ward,Respiratory Ward 3,R321,B3,13/05/2019 12:57,16/05/2019 16:20,N/A
+121,69,19,Ward  ,Respiratory Ward 3,R409,B10,14/05/2019 00:50,15/05/2019 06:12,N/A
+122,70,16,Ward,Cardiology Ward 1,R252,B8,20/05/2019 09:57,24/05/2019 15:29,N/A
+123,71,6,Emergency Dept,Emergency Department,R217,B5,23/05/2019 05:40,24/05/2019 02:39,N/A
+124,71,24,ICU,Intensive Care,R139,B1,24/05/2019 02:39,29/05/2019 00:43,Bed availability
+125,71,10,Ward,Respiratory Ward 3,R100,B11,29/05/2019 00:43,04/06/2019 14:10,Step-down after improvement
+126,72,1,Emergency Dept,Emergency Department,R323,B4,26/05/2019 02:47,26/05/2019 14:32,N/A
+127,72,18,WARD,Medical Ward 2,R455,B8,26/05/2019 14:32,30/05/2019 06:47,Specialist care required
+128,73,13,Emergency Dept,Emergency Department,R378,B11,29/05/2019 01:35,27/05/2019 16:35,N/A
+129,73,27,CCU,Coronary Care,R249,B9,29/05/2019 16:57,02/06/2019 07:25,Step-down after improvement
+130,73,6,Ward,Respiratory Ward 3,R181,B10,02/06/2019 07:25,07/06/2019 02:43,Step-down after improvement
+131,74,15,Ward,Respiratory Ward 3,R354,B10,29/05/2019 08:46,31/05/2019 04:06,N/A
+132,75,1,Emergency Dept,Emergency Department,R196,B8,31/05/2019 12:44,31/05/2019 22:19,N/A
+133,75,28,Ward,Respiratory Ward 3,R437,B11,31/05/2019 22:19,03/06/2019 22:16,Bed availability
+134,76,7,Ward,Respiratory Ward 3,R370,B1,31/05/2019 20:41,31/05/2019 15:41,N/A
+135,77,14,Emergency Dept,Emergency Department,R352,B3,01/06/2019 15:22,02/06/2019 07:29,N/A
+136,77,6,Ward,Respiratory Ward 3,R411,B8,02/06/2019 07:29,07/06/2019 08:25,Bed availability
+137,78,7,Ward,Cardiology Ward 1,R142,B2,05/06/2019 21:54,10/06/2019 16:45,N/A
+138,79,1,Ward,Respiratory Ward 3,R479,B5,09/06/2019 18:46,13/06/2019 01:21,N/A
+139,80,23,Ward,Cardiology Ward 1,R409,B4,10/06/2019 23:23,13/06/2019 05:37,N/A
+140,81,22,Ward,Cardiology Ward 1,R364,B3,12/06/2019 23:28,16/06/2019 22:29,N/A
+141,82,23,Ward,Respiratory Ward 3,R211,B9,15/06/2019 00:39,18/06/2019 00:03,N/A
+142,83,25,Ward,Medical Ward 2,R180,B2,16/06/2019 14:18,19/06/2019 01:25,N/A
+143,84,6,Ward,Respiratory Ward 3,R463,B1,16/06/2019 16:49,18/06/2019 05:40,N/A
+144,85,26,Emergency Dept,Emergency Department,R258,B8,23/06/2019 14:12,24/06/2019 08:41,N/A
+145,85,8,Ward,Respiratory Ward 3,R351,B3,24/06/2019 08:41,30/06/2019 03:25,Escalation of care
+146,86,26,Ward,Respiratory Ward 3,R322,B3,28/06/2019 19:48,01/07/2019 18:22,N/A
+147,87,19,Ward,Respiratory Ward 3,R140,B9,01/07/2019 10:10,06/07/2019 09:57,N/A
+148,88,25,Ward,Respiratory Ward 3,R154,B5,01/07/2019 18:34,06/07/2019 09:35,N/A
+149,89,17,Emergency Dept,Emergency Department,R173,B2,03/07/2019 00:15,03/07/2019 19:21,N/A
+150,89,15,Ward,Surgical Ward 4,R206,B9,03/07/2019 19:21,09/07/2019 18:36,Escalation of care
+151,90,5,Emergency Dept,Emergency Department,R329,B6,06/07/2019 23:26,07/07/2019 10:52,N/A
+152,90,8,CCU,Coronary Care,R238,B3,07/07/2019 10:52,10/07/2019 03:14,Specialist care required
+153,90,15,Ward,Surgical Ward 4,R436,B9,10/07/2019 03:14,13/07/2019 17:04,Bed availability
+154,91,15,Ward,Medical Ward 2,R388,B8,12/07/2019 11:22,15/07/2019 02:17,N/A
+155,92,21,Ward,Surgical Ward 4,R467,B2,13/07/2019 03:09,16/07/2019 23:31,N/A
+156,93,25,Ward,Medical Ward 2,R476,B3,14/07/2019 23:39,19/07/2019 20:34,N/A
+157,94,21,Ward,Respiratory Ward 3,R316,B12,15/07/2019 10:15,20/07/2019 09:30,N/A
+158,95,19,Ward,Surgical Ward 4,R196,B2,15/07/2019 21:35,19/07/2019 14:23,N/A
+159,96,8,Ward,Surgical Ward 4,R471,B10,16/07/2019 18:47,19/07/2019 00:45,N/A
+160,97,12,Emergency Dept,Emergency Department,R190,B3,16/07/2019 20:46,17/07/2019 19:28,N/A
+161,97,21,ICU,Intensive Care,R410,B3,17/07/2019 19:28,23/07/2019 03:11,Step-down after improvement
+162,97,19,Ward,Respiratory Ward 3,R281,B11,23/07/2019 03:11,30/07/2019 05:29,Bed availability
+163,98,11,Ward,Surgical Ward 4,R439,B11,19/07/2019 01:26,21/07/2019 15:58,N/A
+164,99,15,Emergency Dept,Emergency Department,R480,B5,22/07/2019 03:16,23/07/2019 01:58,N/A
+165,99,28,Ward,Medical Ward 2,R440,B11,23/07/2019 01:58,30/07/2019 04:14,Step-down after improvement
+166,100,6,Emergency Dept,Emergency Department,R498,B3,24/07/2019 18:05,25/07/2019 05:34,N/A
+167,100,21,CCU,Coronary Care,R128,B3,25/07/2019 05:34,27/07/2019 22:09,Specialist care required
+168,100,19,Ward,Surgical Ward 4,R209,B2,27/07/2019 22:09,31/07/2019 12:18,Specialist care required
+169,101,28,Emergency Dept,Emergency Department,R286,B6,25/07/2019 16:26,,N/A
+170,90663,14,ICU,Intensive Care,R326,B10,26/07/2019 08:07,30/07/2019 00:24,Escalation of care
+171,101,15,Ward,Surgical Ward 4,R116,B7,30/07/2019 00:24,03/08/2019 22:08,Escalation of care
+172,102,26,Emergency Dept,Emergency Department,R330,B7,26/07/2019 03:27,27/07/2019 13:03,N/A
+173,102,7,ICU,Intensive Care,R229,B11,27/07/2019 13:03,04/08/2019 10:07,Bed availability
+174,102,19,Ward,Surgical Ward 4,R218,B9,04/08/2019 10:07,14/08/2019 22:14,Bed availability
+175,103,28,Emergency Dept,Emergency Department,R465,B6,26/07/2019 18:07,27/07/2019 14:43,N/A
+176,103,15,Ward,Respiratory Ward 3,R315,B9,27/07/2019 14:43,03/08/2019 01:20,Bed availability
+177,104,12,Emergency Dept,Emergency Department,R115,B6,29/07/2019 12:11,30/07/2019 03:57,N/A
+178,104,3,Ward,Cardiology Ward 1,R397,B3,30/07/2019 03:57,04/08/2019 02:12,Bed availability
+179,105,21,Emergency Dept,Emergency Department,R265,B3,31/07/2019 04:21,31/07/2019 15:41,N/A
+180,105,2,Ward,Surgical Ward 4,R417,B1,31/07/2019 15:41,31/07/2019 11:41,Specialist care required
+181,106,13,Emergency Dept,Emergency Department,R148,B8,01/08/2019 06:16,02/08/2019 02:43,N/A
+182,106,3,Ward,Medical Ward 2,R369,B8,02/08/2019 02:43,08/08/2019 12:09,Specialist care required
+183,107,10,Emergency Dept,Emergency Department,R452,B7,02/08/2019 16:36,03/08/2019 14:07,N/A
+184,107,22,Ward,Cardiology Ward 1,R305,B1,03/08/2019 14:07,10/08/2019 07:33,Step-down after improvement
+185,108,2,Ward,Medical Ward 2,R365,B9,03/08/2019 00:05,05/08/2019 09:53,N/A
+186,109,10,Ward,Cardiology Ward 1,R255,B4,03/08/2019 06:54,06/08/2019 15:14,N/A
+187,110,18,Ward,Respiratory Ward 3,R381,B5,04/08/2019 17:36,07/08/2019 03:09,N/A
+188,111,22,Ward  ,Surgical Ward 4,R354,B4,05/08/2019 02:37,09/08/2019 09:50,N/A
+189,112,14,Emergency Dept,Emergency Department,R108,B8,09/08/2019 21:48,10/08/2019 15:10,N/A
+190,112,26,Ward,Cardiology Ward 1,R329,B11,10/08/2019 15:10,16/08/2019 01:27,Specialist care required
+191,113,19,Emergency Dept,Emergency Department,R116,B7,19/08/2019 06:32,20/08/2019 03:35,N/A
+192,113,20,ICU,Intensive Care,R436,B9,20/08/2019 03:35,25/08/2019 02:01,Specialist care required
+193,113,10,Ward,Medical Ward 2,R453,B12,25/08/2019 02:01,31/08/2019 15:56,Step-down after improvement
+194,114,22,Ward,Medical Ward 2,R342,B4,19/08/2019 10:46,24/08/2019 05:38,N/A
+195,115,17,Ward,Cardiology Ward 1,R152,B3,20/08/2019 03:53,23/08/2019 22:13,N/A
+196,116,18,Emergency Dept,Emergency Department,R482,B7,21/08/2019 02:07,21/08/2019 11:34,N/A
+197,116,3, Ward ,Cardiology Ward 1,R239,B4,21/08/2019 11:34,24/08/2019 10:29,Specialist care required
+198,117,19,Ward,Respiratory Ward 3,R167,B10,22/08/2019 07:20,26/08/2019 07:41,N/A
+199,118,6,Emergency Dept,Emergency Department,R491,B10,22/08/2019 19:46,23/08/2019 05:28,N/A
+200,118,19,Ward,Respiratory Ward 3,R206,B9,23/08/2019 05:28,26/08/2019 06:21,Step-down after improvement
+201,119,7,Emergency Dept,Emergency Department,R436,B8,24/08/2019 18:58,25/08/2019 16:55,N/A
+202,119,27,ICU,Intensive Care,R111,B4,25/08/2019 16:55,23/08/2019 17:55,Step-down after improvement
+203,119,19,Ward,Surgical Ward 4,R368,B4,30/08/2019 20:23,06/09/2019 17:01,Step-down after improvement
+204,120,8,Emergency Dept,Emergency Department,R467,B9,25/08/2019 22:06,26/08/2019 16:21,N/A
+205,120,18,CCU,Coronary Care,R267,B3,26/08/2019 16:21,30/08/2019 23:02,Step-down after improvement
+206,90818,4,Ward,Cardiology Ward 1,R457,B11,30/08/2019 23:02,05/09/2019 15:57,Escalation of care
+207,121,22,Ward,Medical Ward 2,R186,B11,28/08/2019 12:37,30/08/2019 12:58,N/A
+208,122,19,Emergency Dept,Emergency Department,R335,B11,29/08/2019 08:17,30/08/2019 01:03,N/A
+209,122,7,Ward,Respiratory Ward 3,R122,B3,30/08/2019 01:03,04/09/2019 06:54,Bed availability
+210,123,6,Ward,Surgical Ward 4,R474,B5,31/08/2019 19:10,04/09/2019 02:13,N/A
+211,124,27,Ward,Respiratory Ward 3,R298,B10,31/08/2019 23:56,04/09/2019 20:23,N/A
+212,125,8,Emergency Dept,Emergency Department,R228,B8,01/09/2019 04:02,01/09/2019 15:20,N/A
+213,125,6,Ward,Medical Ward 2,R275,B6,01/09/2019 15:20,05/09/2019 04:05,Bed availability
+214,126,17,Ward,Medical Ward 2,R317,B12,06/09/2019 11:32,10/09/2019 02:59,N/A
+215,127,1,Emergency Dept,Emergency Department,R173,B3,06/09/2019 23:02,07/09/2019 16:47,N/A
+216,127,19,ICU,Intensive Care,R377,B3,07/09/2019 16:47,11/09/2019 20:43,Step-down after improvement
+217,127,5,Ward,Cardiology Ward 1,R366,B8,11/09/2019 20:43,17/09/2019 09:59,Specialist care required
+218,128,10,Emergency Dept,Emergency Department,R280,B7,10/09/2019 04:14,11/09/2019 08:33,N/A
+219,128,9,SICU,Surgical ICU,R482,B10,11/09/2019 08:33,17/09/2019 23:54,Step-down after improvement
+220,128,13,Ward,Surgical Ward 4,R168,B8,17/09/2019 23:54,26/09/2019 20:23,Bed availability
+221,129,23,Emergency Dept,Emergency Department,R200,B3,10/09/2019 22:49,11/09/2019 19:34,N/A
+222,129,5,ICU,Intensive Care,R417,B4,11/09/2019 19:34,16/09/2019 16:19,Bed availability
+223,129,9,Ward,Surgical Ward 4,R375,B5,16/09/2019 16:19,23/09/2019 04:01,Bed availability
+224,130,6,Ward,Medical Ward 2,R105,B1,13/09/2019 12:00,15/09/2019 05:05,N/A
+225,131,25,Emergency Dept,Emergency Department,R392,B4,13/09/2019 21:39,14/09/2019 13:27,N/A
+226,131,22,Ward,Respiratory Ward 3,R341,B12,14/09/2019 13:27,19/09/2019 11:59,Specialist care required
+227,132,23,Ward,Medical Ward 2,R434,B11,16/09/2019 01:10,21/09/2019 04:54,N/A
+228,133,27,Emergency Dept,Emergency Department,R193,B11,20/09/2019 02:37,20/09/2019 21:17,N/A
+229,133,28,Ward,Surgical Ward 4,R136,B1,20/09/2019 21:17,26/09/2019 17:24,Specialist care required
+230,134,24,Emergency Dept,Emergency Department,R245,B10,25/09/2019 19:07,26/09/2019 18:49,N/A
+231,134,23,Ward,Cardiology Ward 1,R205,B2,26/09/2019 18:49,04/10/2019 04:39,Bed availability
+232,135,7,Emergency Dept,Emergency Department,R252,B6,27/09/2019 16:09,28/09/2019 22:00,N/A
+233,135,13,ICU,Intensive Care,R229,B7,28/09/2019 22:00,05/10/2019 21:59,Step-down after improvement
+234,135,12,Ward,Surgical Ward 4,R139,B6,05/10/2019 21:59,15/10/2019 06:00,Step-down after improvement
+235,136,24,Ward,Medical Ward 2,R475,B5,28/09/2019 20:52,03/10/2019 15:09,N/A
+236,137,8,Emergency Dept,Emergency Department,R485,B3,29/09/2019 00:07,29/09/2019 14:01,N/A
+237,137,17,ICU,Intensive Care,R107,B2,29/09/2019 14:01,02/10/2019 20:13,Bed availability
+238,137,27,Ward,Respiratory Ward 3,R385,B10,02/10/2019 20:13,07/10/2019 04:31,Bed availability
+239,138,9,EMERGENCY DEPT,Emergency Department,R495,B6,01/10/2019 03:16,01/10/2019 18:46,N/A
+240,138,28,MICU,Medical ICU,R422,B8,01/10/2019 18:46,05/10/2019 10:01,Step-down after improvement
+241,138,28,Ward,Medical Ward 2,R437,B4,05/10/2019 10:01,10/10/2019 06:23,Step-down after improvement
+242,139,1,Ward,Respiratory Ward 3,R153,B11,06/10/2019 06:28,09/10/2019 01:31,N/A
+243,140,15,Ward,Surgical Ward 4,R248,B5,08/10/2019 01:11,12/10/2019 02:15,N/A
+244,141,28,Emergency Dept,Emergency Department,R306,B12,09/10/2019 09:38,10/10/2019 01:03,N/A
+245,141,18,ICU,Intensive Care,R200,B2,10/10/2019 01:03,13/10/2019 15:46,Bed availability
+246,141,13,CCU,Coronary Care,R418,B5,13/10/2019 15:46,17/10/2019 06:29,Step-down after improvement
+247,90744,20,Ward,Respiratory Ward 3,R490,B9,17/10/2019 06:29,22/10/2019 02:09,Escalation of care
+248,142,13,Ward,Surgical Ward 4,R140,B4,10/10/2019 04:16,15/10/2019 06:51,N/A
+249,143,16,Ward,Respiratory Ward 3,R309,B2,10/10/2019 13:57,12/10/2019 07:02,N/A
+250,144,23,Emergency Dept,Emergency Department,R123,B4,11/10/2019 15:37,12/10/2019 02:58,N/A
+251,144,13,ICU,Intensive Care,R170,B9,12/10/2019 02:58,,Specialist care required
+252,144,21,Ward,Medical Ward 2,R356,B11,14/10/2019 18:52,18/10/2019 08:07,Escalation of care
+253,145,25,Emergency Dept,Emergency Department,R176,B9,17/10/2019 21:40,18/10/2019 20:22,N/A
+254,145,19,Ward,Respiratory Ward 3,R330,B10,18/10/2019 20:22,25/10/2019 22:37,Bed availability
+255,146,11,Ward,Medical Ward 2,R449,B8,19/10/2019 21:04,22/10/2019 00:14,N/A
+256,147,17,Ward,Surgical Ward 4,R390,B1,29/10/2019 02:22,31/10/2019 23:36,N/A
+257,148,15,Emergency Dept,Emergency Department,R343,B1,30/10/2019 10:45,,N/A
+258,148,21,ICU,Intensive Care,R333,B6,30/10/2019 18:17,01/11/2019 12:40,Escalation of care
+259,148,23,Ward,Respiratory Ward 3,R458,B3,01/11/2019 12:40,03/11/2019 21:13,Bed availability
+260,149,14,Ward,Surgical Ward 4,R275,B4,31/10/2019 19:45,03/11/2019 19:18,N/A
+261,150,1,Emergency Dept,Emergency Department,R398,B4,01/11/2019 15:58,02/11/2019 23:32,N/A
+262,150,2,Ward,Respiratory Ward 3,R241,B4,02/11/2019 23:32,12/11/2019 20:19,Step-down after improvement
+263,151,27,Emergency Dept,Emergency Department,R218,B5,07/11/2019 16:16,08/11/2019 13:11,N/A
+264,151,12,Ward,Cardiology Ward 1,R430,B3,08/11/2019 13:11,15/11/2019 02:11,Specialist care required
+265,152,18,Emergency Dept,Emergency Department,R441,B12,09/11/2019 07:45,09/11/2019 22:57,N/A
+266,152,14,Ward,Medical Ward 2,R433,B1,09/11/2019 22:57,14/11/2019 16:58,Bed availability
+267,153,21,Emergency Dept,Emergency Department,R269,B5,09/11/2019 08:26,10/11/2019 10:00,N/A
+268,153,10,Ward,Medical Ward 2,R211,B10,10/11/2019 10:00,18/11/2019 09:47,Escalation of care
+269,154,2,Emergency Dept,Emergency Department,R348,B7,09/11/2019 14:33,09/11/2019 23:08,N/A
+270,154,14,Ward,Medical Ward 2,R486,B2,09/11/2019 23:08,12/11/2019 15:32,Step-down after improvement
+271,155,22,Emergency Dept,Emergency Department,R431,B3,11/11/2019 12:56,12/11/2019 13:58,N/A
+272,155,15,Ward,Cardiology Ward 1,R145,B11,12/11/2019 13:58,20/11/2019 09:50,Bed availability
+273,156,5, Ward ,Cardiology Ward 1,R256,B11,12/11/2019 16:08,16/11/2019 21:40,N/A
+274,157,2,Ward,Surgical Ward 4,R412,B3,12/11/2019 23:48,15/11/2019 18:55,N/A
+275,158,6,Ward,Respiratory Ward 3,R119,B3,17/11/2019 00:18,23/11/2019 20:31,N/A
+276,159,25,Ward,Respiratory Ward 3,R142,B12,18/11/2019 21:05,21/11/2019 18:41,N/A
+277,160,17,Emergency Dept,Emergency Department,R183,B12,22/11/2019 03:42,23/11/2019 01:31,N/A
+278,160,24,ICU,Intensive Care,R186,B9,23/11/2019 01:31,28/11/2019 04:19,Specialist care required
+279,160,4,Ward,Respiratory Ward 3,R229,B1,28/11/2019 04:19,05/12/2019 00:05,Specialist care required
+280,161,18,Ward,Surgical Ward 4,R428,B3,22/11/2019 11:25,23/11/2019 19:01,N/A
+281,162,11, Ward ,Surgical Ward 4,R403,B11,23/11/2019 07:45,26/11/2019 03:03,N/A
+282,163,25,Ward,Surgical Ward 4,R346,B4,28/11/2019 23:02,03/12/2019 09:06,N/A
+283,164,4,Ward,Respiratory Ward 3,R232,B6,29/11/2019 05:22,03/12/2019 07:09,N/A
+284,165,28,Ward,Surgical Ward 4,R493,B8,29/11/2019 07:56,01/12/2019 21:43,N/A
+285,166,9,Ward,Cardiology Ward 1,R117,B7,30/11/2019 04:47,28/11/2019 06:47,N/A
+286,167,21, Emergency Dept ,Emergency Department,R117,B5,30/11/2019 09:40,01/12/2019 06:37,N/A
+287,167,23,Ward,Cardiology Ward 1,R413,B2,01/12/2019 06:37,07/12/2019 19:50,Escalation of care
+288,168,26,Emergency Dept,Emergency Department,R180,B11,30/11/2019 12:29,30/11/2019 23:29,N/A
+289,168,19,ICU,Intensive Care,R222,B10,30/11/2019 23:29,03/12/2019 13:25,Specialist care required
+290,168,5,CCU,Coronary Care,R334,B1,03/12/2019 13:25,06/12/2019 03:21,Bed availability
+291,168,20,Ward,Medical Ward 2,R303,B6,06/12/2019 03:21,09/12/2019 13:57,Specialist care required
+292,169,15,Ward,Medical Ward 2,R147,B1,30/11/2019 22:08,05/12/2019 08:57,N/A
+293,170,17,Emergency Dept,Emergency Department,R372,B6,04/12/2019 10:20,04/12/2019 22:26,N/A
+294,170,23,Ward,Surgical Ward 4,R208,B8,04/12/2019 22:26,08/12/2019 17:16,Escalation of care
+295,171,14,Ward,Medical Ward 2,R203,B8,05/12/2019 23:42,08/12/2019 01:48,N/A
+296,172,28,Ward,Cardiology Ward 1,R400,B11,08/12/2019 17:32,11/12/2019 23:46,N/A
+297,173,19,Emergency Dept,Emergency Department,R491,B6,11/12/2019 23:14,12/12/2019 23:22,N/A
+298,173,16,Ward,Respiratory Ward 3,R208,B2,12/12/2019 23:22,20/12/2019 12:22,Step-down after improvement
+299,174,20,Ward,Cardiology Ward 1,R276,B6,12/12/2019 07:48,13/12/2019 17:49,N/A
+300,175,24,Ward,Respiratory Ward 3,R495,B12,15/12/2019 22:27,18/12/2019 01:07,N/A
+301,176,5,Ward,Medical Ward 2,R133,B11,20/12/2019 07:04,21/12/2019 07:16,N/A
+302,177,12,Ward,Surgical Ward 4,R291,B8,22/12/2019 19:52,26/12/2019 19:27,N/A
+303,178,14,Emergency Dept,Emergency Department,R391,B4,23/12/2019 10:19,24/12/2019 13:41,N/A
+304,178,24,CCU,Coronary Care,R124,B6,24/12/2019 13:41,30/12/2019 23:38,Step-down after improvement
+305,178,8,Ward,Surgical Ward 4,R386,B3,30/12/2019 23:38,08/01/2020 12:55,Escalation of care
+306,179,8,Ward,Cardiology Ward 1,R163,B11,23/12/2019 23:40,23/12/2019 17:40,N/A
+307,180,11,Ward,Cardiology Ward 1,R299,B9,26/12/2019 00:42,29/12/2019 01:48,N/A
+308,181,27,Ward,Cardiology Ward 1,R139,B5,30/12/2019 08:21,03/01/2020 12:30,N/A
+309,182,24,Emergency Dept,Emergency Department,R201,B1,05/01/2020 03:37,05/01/2020 22:43,N/A
+310,182,20,Ward,Surgical Ward 4,R402,B6,05/01/2020 22:43,11/01/2020 21:59,Specialist care required
+311,183,26,Ward,Cardiology Ward 1,R224,B3,05/01/2020 12:16,09/01/2020 09:38,N/A
+312,184,17,Ward,Medical Ward 2,R436,B2,05/01/2020 17:07,07/01/2020 03:36,N/A
+313,185,20,Ward,Surgical Ward 4,R441,B11,06/01/2020 19:51,13/01/2020 09:48,N/A
+314,186,3, Ward ,Respiratory Ward 3,R440,B4,07/01/2020 14:42,10/01/2020 18:29,N/A
+315,187,13,Emergency Dept,Emergency Department,R234,B1,11/01/2020 10:49,12/01/2020 06:04,N/A
+316,90695,22,Ward,Cardiology Ward 1,R190,B10,12/01/2020 06:04,18/01/2020 06:30,Step-down after improvement
+317,188,6,Ward,Surgical Ward 4,R130,B11,13/01/2020 23:12,19/01/2020 05:55,N/A
+318,189,18,Emergency Dept,Emergency Department,R443,B5,16/01/2020 08:40,16/01/2020 22:08,N/A
+319,189,7,Ward,Surgical Ward 4,R303,B6,16/01/2020 22:08,21/01/2020 03:08,Escalation of care
+320,190,5,Ward,Surgical Ward 4,R268,B9,18/01/2020 06:36,20/01/2020 17:14,N/A
+321,191,4,Emergency Dept,Emergency Department,R407,B10,21/01/2020 21:20,22/01/2020 18:14,N/A
+322,191,14,Ward,Respiratory Ward 3,R469,B9,22/01/2020 18:14,29/01/2020 07:03,Escalation of care
+323,192,11,Emergency Dept,Emergency Department,R455,B3,24/01/2020 18:50,25/01/2020 10:59,N/A
+324,192,23,ICU,Intensive Care,R217,B10,25/01/2020 10:59,29/01/2020 05:53,Step-down after improvement
+325,192,24,Ward,Cardiology Ward 1,R169,B4,29/01/2020 05:53,03/02/2020 07:07,Bed availability
+326,193,3,Ward,Respiratory Ward 3,R486,B10,25/01/2020 12:18,28/01/2020 12:57,N/A
+327,194,16,Ward,Respiratory Ward 3,R252,B11,27/01/2020 04:09,28/01/2020 20:11,N/A
+328,195,17,Ward,Medical Ward 2,R126,B5,28/01/2020 14:53,30/01/2020 08:50,N/A
+329,196,14,Ward,Medical Ward 2,R213,B9,30/01/2020 11:40,04/02/2020 15:39,N/A
+330,197,12,Emergency Dept,Emergency Department,R427,B1,04/02/2020 21:08,05/02/2020 12:31,N/A
+331,197,5,ICU,Intensive Care,R252,B2,05/02/2020 12:31,09/02/2020 03:05,Step-down after improvement
+332,197,17,Ward,Medical Ward 2,R230,B3,09/02/2020 03:05,13/02/2020 22:32,Specialist care required
+333,198,1,Emergency Dept,Emergency Department,R293,B2,08/02/2020 13:07,09/02/2020 09:11,N/A
+334,198,18,Ward,Surgical Ward 4,R342,B2,09/02/2020 09:11,15/02/2020 15:44,Specialist care required
+335,199,28,Emergency Dept,Emergency Department,R270,B3,09/02/2020 03:01,09/02/2020 16:37,N/A
+336,199,17,Ward,Cardiology Ward 1,R268,B11,09/02/2020 16:37,13/02/2020 22:44,Specialist care required
+337,200,10,Ward,Surgical Ward 4,R140,B11,11/02/2020 16:02,,N/A
+338,201,5,Emergency Dept,Emergency Department,R474,B7,12/02/2020 03:37,12/02/2020 23:04,N/A
+339,90906,25,Ward,Surgical Ward 4,R463,B9,12/02/2020 23:04,19/02/2020 01:00,Bed availability
+340,202,6,emergency dept,Emergency Department,R363,B8,13/02/2020 22:01,14/02/2020 13:24,N/A
+341,202,14,Ward,Cardiology Ward 1,R457,B3,14/02/2020 13:24,19/02/2020 08:51,Step-down after improvement
+342,203,12,Ward,Surgical Ward 4,R211,B6,15/02/2020 14:47,20/02/2020 05:37,N/A
+343,204,1,Emergency Dept,Emergency Department,R327,B8,16/02/2020 02:16,16/02/2020 19:51,N/A
+344,204,21,MICU,Medical ICU,R336,B6,16/02/2020 19:51,20/02/2020 22:48,Escalation of care
+345,204,4,Ward,Surgical Ward 4,R441,B4,20/02/2020 22:48,26/02/2020 10:45,Bed availability
+346,205,17,Emergency Dept,Emergency Department,R478,B2,20/02/2020 18:59,21/02/2020 04:00,N/A
+347,205,9,Ward,Surgical Ward 4,R243,B1,21/02/2020 04:00,23/02/2020 23:40,Specialist care required
+348,206,13,Ward,Cardiology Ward 1,R404,B1,21/02/2020 13:55,24/02/2020 12:41,N/A
+349,207,19,Ward,Respiratory Ward 3,R196,B12,22/02/2020 09:29,25/02/2020 01:52,N/A
+350,208,22,Ward,Respiratory Ward 3,R239,B10,24/02/2020 20:50,29/02/2020 01:39,N/A
+351,209,28,Ward,Surgical Ward 4,R472,B2,25/02/2020 00:35,28/02/2020 07:26,N/A
+352,210,19,Emergency Dept,Emergency Department,R108,B1,27/02/2020 13:02,28/02/2020 03:50,N/A
+353,210,21,Ward,Surgical Ward 4,R283,B11,28/02/2020 03:50,03/03/2020 18:51,Step-down after improvement
+354,211,20,Emergency Dept,Emergency Department,R459,B1,28/02/2020 04:17,28/02/2020 19:47,N/A
+355,211,5,MICU,Medical ICU,R221,B9,28/02/2020 19:47,03/03/2020 11:02,Specialist care required
+356,211,17,Ward,Medical Ward 2,R333,B6,03/03/2020 11:02,08/03/2020 07:23,Step-down after improvement
+357,212,3,Ward,Respiratory Ward 3,R247,B11,03/03/2020 08:37,02/03/2020 12:37,N/A
+358,213,28,Emergency Dept,Emergency Department,R214,B11,04/03/2020 13:24,05/03/2020 00:26,N/A
+359,213,19,CCU,Coronary Care,R235,B2,05/03/2020 00:26,07/03/2020 14:32,Escalation of care
+360,213,7,ICU,Intensive Care,R159,B3,07/03/2020 14:32,10/03/2020 04:38,Specialist care required
+361,213,14,Ward,Respiratory Ward 3,R186,B7,10/03/2020 04:38,13/03/2020 15:28,Bed availability
+362,214,12,Emergency Dept,Emergency Department,R407,B2,05/03/2020 04:50,05/03/2020 17:57,N/A
+363,214,13,CCU,Coronary Care,R326,B9,05/03/2020 17:57,08/03/2020 19:46,Step-down after improvement
+364,214,17,Ward,Respiratory Ward 3,R424,B10,08/03/2020 19:46,12/03/2020 22:12,Step-down after improvement
+365,215,24,Ward,Respiratory Ward 3,R172,B9,07/03/2020 12:33,10/03/2020 06:16,N/A
+366,216,7,Emergency Dept,Emergency Department,R125,B8,10/03/2020 18:52,11/03/2020 17:09,N/A
+367,216,13,Ward,Medical Ward 2,R112,B1,11/03/2020 17:09,18/03/2020 16:20,Escalation of care
+368,217,15,Emergency Dept,Emergency Department,R480,B10,12/03/2020 09:52,13/03/2020 09:53,N/A
+369,217,16,Ward,Respiratory Ward 3,R156,B11,13/03/2020 09:53,20/03/2020 22:08,Escalation of care
+370,218,5,Emergency Dept,Emergency Department,R452,B12,13/03/2020 08:35,14/03/2020 04:07,N/A
+371,218,19,CCU,Coronary Care,R333,B3,14/03/2020 04:07,18/03/2020 18:02,Bed availability
+372,218,4,Ward,Cardiology Ward 1,R410,B10,18/03/2020 18:02,24/03/2020 20:36,Bed availability
+373,219,20,Emergency Dept,Emergency Department,R190,B6,15/03/2020 18:32,16/03/2020 09:06,N/A
+374,219,20,ICU,Intensive Care,R227,B12,16/03/2020 09:06,19/03/2020 19:04,Step-down after improvement
+375,219,9,Ward,Surgical Ward 4,R432,B9,19/03/2020 19:04,24/03/2020 08:22,Escalation of care
+376,220,15,Emergency Dept  ,Emergency Department,R402,B8,17/03/2020 18:39,18/03/2020 14:46,N/A
+377,220,13,MICU,Medical ICU,R262,B1,18/03/2020 14:46,23/03/2020 07:57,Step-down after improvement
+378,220,19,Ward,Surgical Ward 4,R199,B3,23/03/2020 07:57,29/03/2020 14:52,Escalation of care
+379,221,21,Ward,Respiratory Ward 3,R489,B9,18/03/2020 17:41,20/03/2020 06:57,N/A
+380,222,14,Emergency Dept,Emergency Department,R162,B7,22/03/2020 05:19,22/03/2020 18:08,N/A
+381,222,11,Ward,Respiratory Ward 3,R486,B10,22/03/2020 18:08,26/03/2020 18:17,Specialist care required
+382,223,6,Ward,Surgical Ward 4,R213,B4,23/03/2020 11:28,26/03/2020 08:33,N/A
+383,224,5,Ward,Medical Ward 2,R422,B8,25/03/2020 11:20,29/03/2020 18:51,N/A
+384,225,3,Ward,Cardiology Ward 1,R406,B2,25/03/2020 15:55,28/03/2020 21:09,N/A
+385,226,7,Ward,Surgical Ward 4,R162,B3,01/04/2020 11:22,04/04/2020 00:37,N/A
+386,227,6,Ward,Cardiology Ward 1,R444,B8,09/04/2020 07:56,12/04/2020 22:38,N/A
+387,228,3,Emergency Dept,Emergency Department,R435,B1,10/04/2020 14:40,11/04/2020 14:47,N/A
+388,228,3,CCU,Coronary Care,R380,B8,11/04/2020 14:47,17/04/2020 06:30,Step-down after improvement
+389,228,23,Ward,Respiratory Ward 3,R417,B7,17/04/2020 06:30,24/04/2020 19:30,Step-down after improvement
+390,229,19,Ward,Respiratory Ward 3,R126,B12,11/04/2020 10:00,,N/A
+391,230,10,Ward,Respiratory Ward 3,R481,B2,12/04/2020 21:49,15/04/2020 13:55,N/A
+392,231,6,Ward,Respiratory Ward 3,R430,B11,18/04/2020 15:42,20/04/2020 17:34,N/A
+393,232,16,Emergency Dept,Emergency Department,R425,B5,24/04/2020 13:37,25/04/2020 02:55,N/A
+394,232,5,Ward,Medical Ward 2,R453,B8,25/04/2020 02:55,29/04/2020 06:43,Escalation of care
+395,233,10,Ward,Medical Ward 2,R221,B1,24/04/2020 13:32,26/04/2020 23:38,N/A
+396,234,5,Emergency Dept,Emergency Department,R384,B8,24/04/2020 21:32,25/04/2020 13:20,N/A
+397,234,22,SICU,Surgical ICU,R294,B2,25/04/2020 13:20,29/04/2020 06:13,Step-down after improvement
+398,234,15,Ward,Cardiology Ward 1,R367,B12,29/04/2020 06:13,04/05/2020 04:46,Bed availability
+399,235,20,Ward,Cardiology Ward 1,R173,B6,27/04/2020 07:04,29/04/2020 04:16,N/A
+400,236,13,Ward,Cardiology Ward 1,R461,B11,06/05/2020 05:30,08/05/2020 20:38,N/A
+401,237,6,Ward,Medical Ward 2,R408,B1,11/05/2020 14:23,14/05/2020 08:10,N/A
+402,238,4,Emergency Dept,Emergency Department,R145,B4,12/05/2020 19:33,13/05/2020 10:02,N/A
+403,238,22,ICU,Intensive Care,R431,B10,13/05/2020 10:02,16/05/2020 19:35,Bed availability
+404,238,13,Ward,Cardiology Ward 1,R217,B2,16/05/2020 19:35,21/05/2020 08:20,Step-down after improvement
+405,239,1,Emergency Dept,Emergency Department,R244,B12,13/05/2020 10:58,14/05/2020 08:37,N/A
+406,239,7,ICU,Intensive Care,R276,B11,14/05/2020 08:37,19/05/2020 10:26,Specialist care required
+407,239,23,Ward,Cardiology Ward 1,R323,B11,19/05/2020 10:26,26/05/2020 04:53,Step-down after improvement
+408,240,21,Ward,Respiratory Ward 3,R445,B4,14/05/2020 11:02,17/05/2020 01:39,N/A
+409,241,2,Emergency Dept,Emergency Department,R235,B3,16/05/2020 22:49,18/05/2020 01:36,N/A
+410,241,18,Ward,Surgical Ward 4,R121,B11,18/05/2020 01:36,26/05/2020 10:35,Specialist care required
+411,242,16,Emergency Dept,Emergency Department,R224,B11,17/05/2020 17:35,18/05/2020 09:45,N/A
+412,242,24,ICU,Intensive Care,R357,B8,18/05/2020 09:45,22/05/2020 04:43,Specialist care required
+413,242,14,Ward,Respiratory Ward 3,R116,B12,22/05/2020 04:43,27/05/2020 06:02,Escalation of care
+414,243,8,Emergency Dept,Emergency Department,R398,B10,22/05/2020 22:46,23/05/2020 19:11,N/A
+415,243,12,ICU,Intensive Care,R426,B1,23/05/2020 19:11,28/05/2020 14:02,Bed availability
+416,243,5,Ward,Medical Ward 2,R118,B6,28/05/2020 14:02,03/06/2020 23:11,Specialist care required
+417,244,25,Ward,Cardiology Ward 1,R105,B5,23/05/2020 20:35,26/05/2020 23:40,N/A
+418,245,23,Emergency Dept  ,Emergency Department,R482,B11,27/05/2020 02:04,27/05/2020 14:49,N/A
+419,245,15,Ward,Respiratory Ward 3,R345,B7,27/05/2020 14:49,31/05/2020 14:29,Escalation of care
+420,246,25,Emergency Dept,Emergency Department,R339,B2,03/06/2020 12:52,04/06/2020 14:38,N/A
+421,246,7,Ward,Surgical Ward 4,R278,B1,04/06/2020 14:38,12/06/2020 16:01,Specialist care required
+422,247,6,Emergency Dept,Emergency Department,R140,B11,03/06/2020 18:56,03/06/2020 03:56,N/A
+423,247,5,Ward,Cardiology Ward 1,R207,B4,04/06/2020 15:24,11/06/2020 00:56,Bed availability
+424,248,23,Emergency Dept,Emergency Department,R194,B6,06/06/2020 13:23,07/06/2020 02:14,N/A
+425,248,12,MICU,Medical ICU,R468,B5,07/06/2020 02:14,10/06/2020 02:33,Escalation of care
+426,248,7,Ward,Cardiology Ward 1,R331,B10,10/06/2020 02:33,14/06/2020 03:00,Escalation of care
+427,249,13,Emergency Dept,Emergency Department,R202,B6,09/06/2020 07:33,10/06/2020 00:47,N/A
+428,249,24,Ward,Medical Ward 2,R334,B4,10/06/2020 00:47,15/06/2020 10:08,Escalation of care
+429,250,2,Emergency Dept,Emergency Department,R396,B3,10/06/2020 11:06,10/06/2020 21:59,N/A
+430,250,18,Ward,Respiratory Ward 3,R138,B11,10/06/2020 21:59,14/06/2020 07:42,Specialist care required
+431,251,7,Emergency Dept,Emergency Department,R134,B6,11/06/2020 05:54,12/06/2020 06:36,N/A
+432,251,4,Ward,Medical Ward 2,R281,B2,12/06/2020 06:36,19/06/2020 23:54,Bed availability
+433,252,11,Emergency Dept,Emergency Department,R368,B1,11/06/2020 14:45,12/06/2020 23:44,N/A
+434,252,19,Ward,Respiratory Ward 3,R279,B9,12/06/2020 23:44,23/06/2020 07:12,Escalation of care
+435,253,17,Emergency Dept,Emergency Department,R337,B11,15/06/2020 08:24,16/06/2020 13:51,N/A
+436,253,25,Ward,Respiratory Ward 3,R493,B12,16/06/2020 13:51,25/06/2020 18:51,Specialist care required
+437,254,28,Ward,Cardiology Ward 1,R269,B12,16/06/2020 14:34,18/06/2020 17:11,N/A
+438,255,3,Ward,Medical Ward 2,R137,B4,18/06/2020 17:27,19/06/2020 18:48,N/A
+439,256,15,Ward,Cardiology Ward 1,R247,B8,19/06/2020 16:39,20/06/2020 21:37,N/A
+440,257,12,Ward,Respiratory Ward 3,R105,B5,20/06/2020 17:33,24/06/2020 03:05,N/A
+441,258,25,Emergency Dept,Emergency Department,R124,B1,25/06/2020 16:53,26/06/2020 06:55,N/A
+442,258,9,Ward,Medical Ward 2,R268,B12,26/06/2020 06:55,30/06/2020 16:16,Escalation of care
+443,259,7,Ward,Medical Ward 2,R334,B3,30/06/2020 00:37,03/07/2020 15:04,N/A
+444,260,17,Ward,Medical Ward 2,R284,B11,05/07/2020 01:16,07/07/2020 09:19,N/A
+445,261,10,Ward,Respiratory Ward 3,R308,B5,07/07/2020 04:36,11/07/2020 09:28,N/A
+446,262,20,Emergency Dept,Emergency Department,R490,B4,10/07/2020 20:09,11/07/2020 20:13,N/A
+447,262,13,MICU,Medical ICU,R452,B1,11/07/2020 20:13,17/07/2020 11:37,Step-down after improvement
+448,262,10,CCU,Coronary Care,R355,B12,17/07/2020 11:37,23/07/2020 03:01,Bed availability
+449,262,16,Ward,Medical Ward 2,R163,B4,23/07/2020 03:01,30/07/2020 15:35,Escalation of care
+450,263,24,Emergency Dept,Emergency Department,R171,B2,11/07/2020 13:39,12/07/2020 11:00,N/A
+451,263,14,Ward,Surgical Ward 4,R336,B7,12/07/2020 11:00,19/07/2020 03:15,Escalation of care
+452,264,27,Ward,Cardiology Ward 1,R235,B9,12/07/2020 00:01,14/07/2020 18:21,N/A
+453,265,23,Emergency Dept,Emergency Department,R256,B3,12/07/2020 11:00,13/07/2020 11:33,N/A
+454,265,18,MICU,Medical ICU,R481,B7,13/07/2020 11:33,19/07/2020 05:42,Step-down after improvement
+455,265,26,Ward,Cardiology Ward 1,R276,B3,19/07/2020 05:42,26/07/2020 21:57,Specialist care required
+456,266,12,Emergency Dept,Emergency Department,R198,B6,13/07/2020 08:18,14/07/2020 10:32,N/A
+457,266,9,ICU,Intensive Care,R111,B3,14/07/2020 10:32,13/07/2020 17:32,Escalation of care
+458,266,14,Ward,Cardiology Ward 1,R175,B11,20/07/2020 14:06,28/07/2020 18:52,Specialist care required
+459,267,7,Emergency Dept,Emergency Department,R366,B2,13/07/2020 11:31,12/07/2020 22:31,N/A
+460,267,10,Ward  ,Medical Ward 2,R336,B2,13/07/2020 21:25,16/07/2020 23:46,Specialist care required
+461,268,4,Emergency Dept,Emergency Department,R480,B12,15/07/2020 00:28,16/07/2020 02:29,N/A
+462,268,16,Ward,Medical Ward 2,R309,B3,16/07/2020 02:29,24/07/2020 05:42,Escalation of care
+463,269,18,Ward,Surgical Ward 4,R420,B2,22/07/2020 14:55,29/07/2020 02:55,N/A
+464,270,18,Ward,Respiratory Ward 3,R478,B11,23/07/2020 14:20,28/07/2020 10:28,N/A
+465,271,2,Emergency Dept  ,Emergency Department,R342,B1,23/07/2020 23:07,25/07/2020 02:00,N/A
+466,271,28,Ward,Medical Ward 2,R465,B11,25/07/2020 02:00,02/08/2020 11:44,Step-down after improvement
+467,272,17,Emergency Dept,Emergency Department,R115,B12,24/07/2020 15:00,25/07/2020 07:34,N/A
+468,272,20,Ward,Surgical Ward 4,R404,B2,25/07/2020 07:34,30/07/2020 11:54,Escalation of care
+469,273,19,Ward,Medical Ward 2,R292,B1,25/07/2020 03:25,27/07/2020 03:09,N/A
+470,274,24,Emergency Dept,Emergency Department,R292,B2,25/07/2020 09:15,26/07/2020 01:58,N/A
+471,274,2,Ward,Respiratory Ward 3,R226,B5,26/07/2020 01:58,31/07/2020 07:25,Bed availability
+472,275,25,Emergency Dept,Emergency Department,R483,B10,26/07/2020 01:31,27/07/2020 01:07,N/A
+473,275,17,Ward,Surgical Ward 4,R162,B6,27/07/2020 01:07,03/08/2020 10:11,Escalation of care
+474,276,14,Ward,Respiratory Ward 3,R213,B5,26/07/2020 01:14,29/07/2020 09:33,N/A
+475,277,23,Emergency Dept,Emergency Department,R272,B4,27/07/2020 23:01,29/07/2020 01:33,N/A
+476,277,23, Ward ,Medical Ward 2,R360,B10,29/07/2020 01:33,06/08/2020 08:34,Bed availability
+477,278,15,Emergency Dept,Emergency Department,R288,B9,30/07/2020 14:50,31/07/2020 03:38,N/A
+478,278,2,Ward,Medical Ward 2,R409,B3,31/07/2020 03:38,04/08/2020 03:40,Specialist care required
+479,279,27,Emergency Dept,Emergency Department,R167,B3,30/07/2020 17:02,31/07/2020 12:53,N/A
+480,279,5,ICU,Intensive Care,R351,B11,31/07/2020 12:53,05/08/2020 04:36,Bed availability
+481,279,24,CCU,Coronary Care,R481,B2,05/08/2020 04:36,09/08/2020 20:19,Step-down after improvement
+482,279,17,Ward,Respiratory Ward 3,R455,B7,09/08/2020 20:19,16/08/2020 01:19,Bed availability
+483,280,15,Ward,Medical Ward 2,R308,B4,30/07/2020 20:25,02/08/2020 05:53,N/A
+484,281,26,Ward,Respiratory Ward 3,R404,B1,31/07/2020 16:28,02/08/2020 08:00,N/A
+485,282,9,Emergency Dept,Emergency Department,R270,B5,03/08/2020 19:12,04/08/2020 15:35,N/A
+486,282,17,MICU  ,Medical ICU,R332,B5,04/08/2020 15:35,09/08/2020 10:15,Step-down after improvement
+487,282,24,Ward,Cardiology Ward 1,R197,B7,09/08/2020 10:15,15/08/2020 19:09,Specialist care required
+488,283,18,Ward,Surgical Ward 4,R201,B8,03/08/2020 21:36,06/08/2020 16:06,N/A
+489,284,16,Ward,Cardiology Ward 1,R281,B9,14/08/2020 03:28,21/08/2020 01:54,N/A
+490,285,12,Emergency Dept,Emergency Department,R143,B8,15/08/2020 20:44,16/08/2020 14:56,N/A
+491,285,6,CCU,Coronary Care,R286,B7,16/08/2020 14:56,20/08/2020 21:21,Escalation of care
+492,285,20,Ward,Respiratory Ward 3,R263,B3,20/08/2020 21:21,26/08/2020 13:57,Bed availability
+493,286,26,Emergency Dept,Emergency Department,R248,B4,18/08/2020 19:59,20/08/2020 01:57,N/A
+494,286,20,MICU,Medical ICU,R412,B8,20/08/2020 01:57,27/08/2020 02:31,Step-down after improvement
+495,286,26,Ward,Respiratory Ward 3,R256,B9,27/08/2020 02:31,05/09/2020 11:18,Specialist care required
+496,287,17,Ward,Surgical Ward 4,R313,B7,20/08/2020 01:38,23/08/2020 13:38,N/A
+497,288,8,Emergency Dept,Emergency Department,R481,B1,21/08/2020 19:18,22/08/2020 14:39,N/A
+498,288,8,CCU,Coronary Care,R260,B9,22/08/2020 14:39,27/08/2020 03:33,Specialist care required
+499,288,25,Ward,Respiratory Ward 3,R111,B10,27/08/2020 03:33,02/09/2020 04:47,Bed availability
+500,289,12,Ward,Surgical Ward 4,R185,B4,26/08/2020 05:35,,N/A
+501,290,24,Emergency Dept,Emergency Department,R327,B6,27/08/2020 05:25,27/08/2020 21:53,N/A
+502,290,12,ICU,Intensive Care,R133,B2,27/08/2020 21:53,31/08/2020 18:32,Bed availability
+503,290,18,Ward,Medical Ward 2,R403,B5,31/08/2020 18:32,05/09/2020 22:05,Specialist care required
+504,291,26,Ward,Cardiology Ward 1,R218,B11,28/08/2020 15:13,31/08/2020 16:05,N/A
+505,292,16,Emergency Dept,Emergency Department,R150,B1,29/08/2020 00:03,29/08/2020 18:36,N/A
+506,292,20,Ward,Cardiology Ward 1,R479,B9,29/08/2020 18:36,04/09/2020 13:44,Specialist care required
+507,293,8,Ward,Medical Ward 2,R410,B8,29/08/2020 13:16,01/09/2020 16:25,N/A
+508,294,8,Emergency Dept,Emergency Department,R400,B3,30/08/2020 01:12,30/08/2020 18:22,N/A
+509,294,7,ICU,Intensive Care,R197,B9,30/08/2020 18:22,03/09/2020 18:57,Step-down after improvement
+510,294,25,Ward,Medical Ward 2,R162,B6,03/09/2020 18:57,09/09/2020 03:46,Step-down after improvement
+511,295,16,Emergency Dept,Emergency Department,R171,B3,02/09/2020 04:17,02/09/2020 17:16,N/A
+512,295,14,Ward,Surgical Ward 4,R326,B4,02/09/2020 17:16,06/09/2020 18:40,Step-down after improvement
+513,296,10,Emergency Dept,Emergency Department,R142,B2,03/09/2020 10:58,04/09/2020 06:24,N/A
+514,296,8,Ward,Surgical Ward 4,R461,B2,04/09/2020 06:24,10/09/2020 08:11,Step-down after improvement
+515,297,23,Ward,Respiratory Ward 3,R179,B5,13/09/2020 05:13,16/09/2020 18:28,N/A
+516,298,3,Emergency Dept,Emergency Department,R265,B9,13/09/2020 22:55,14/09/2020 13:00,N/A
+517,298,14,Ward,Surgical Ward 4,R179,B6,14/09/2020 13:00,18/09/2020 22:38,Step-down after improvement
+518,299,28,Ward,Respiratory Ward 3,R482,B4,14/09/2020 04:57,17/09/2020 23:25,N/A
+519,300,3,Emergency Dept,Emergency Department,R379,B10,15/09/2020 23:59,16/09/2020 19:00,N/A
+520,300,24,Ward,Cardiology Ward 1,R426,B4,16/09/2020 19:00,22/09/2020 17:38,Escalation of care
+521,301,22,Emergency Dept,Emergency Department,R265,B12,18/09/2020 19:13,19/09/2020 13:32,N/A
+522,301,15,Ward,Surgical Ward 4,R123,B8,19/09/2020 13:32,25/09/2020 06:56,Escalation of care
+523,302,22,Emergency Dept,Emergency Department,R326,B4,19/09/2020 12:08,20/09/2020 12:04,N/A
+524,302,11,CCU,Coronary Care,R307,B6,20/09/2020 12:04,26/09/2020 02:44,Step-down after improvement
+525,302,20,Ward,Medical Ward 2,R232,B8,26/09/2020 02:44,03/10/2020 14:19,Bed availability
+526,303,7,Emergency Dept,Emergency Department,R323,B8,20/09/2020 07:11,20/09/2020 23:06,N/A
+527,303,18,Ward  ,Medical Ward 2,R171,B11,20/09/2020 23:06,25/09/2020 22:32,Bed availability
+528,304,21,Emergency Dept,Emergency Department,R371,B3,23/09/2020 06:05,24/09/2020 04:28,N/A
+529,304,4,SICU,Surgical ICU,R167,B4,24/09/2020 04:28,29/09/2020 10:27,Step-down after improvement
+530,304,22,Ward,Surgical Ward 4,R377,B11,29/09/2020 10:27,06/10/2020 10:27,Step-down after improvement
+531,305,11,Ward,Surgical Ward 4,R195,B5,23/09/2020 13:50,27/09/2020 15:24,N/A
+532,306,13,Ward,Cardiology Ward 1,R247,B1,25/09/2020 13:59,29/09/2020 11:49,N/A
+533,307,22,Emergency Dept,Emergency Department,R472,B6,28/09/2020 09:52,28/09/2020 21:20,N/A
+534,307,12,Ward,Cardiology Ward 1,R408,B3,28/09/2020 21:20,02/10/2020 11:26,Bed availability
+535,308,9,Ward,Respiratory Ward 3,R364,B8,30/09/2020 15:45,01/10/2020 15:46,N/A
+536,309,10,Emergency Dept,Emergency Department,R286,B11,05/10/2020 00:35,05/10/2020 12:18,N/A
+537,309,20,CCU,Coronary Care,R493,B6,05/10/2020 12:18,08/10/2020 06:14,Step-down after improvement
+538,309,17,Ward,Surgical Ward 4,R498,B10,08/10/2020 06:14,11/10/2020 22:09,Escalation of care
+539,310,22,Ward,Cardiology Ward 1,R419,B11,11/10/2020 00:28,13/10/2020 21:02,N/A
+540,311,27,Emergency Dept,Emergency Department,R414,B2,14/10/2020 15:30,15/10/2020 09:00,N/A
+541,311,21,Ward,Surgical Ward 4,R415,B1,15/10/2020 09:00,20/10/2020 20:16,Escalation of care
+542,312,17,Emergency Dept,Emergency Department,R121,B6,14/10/2020 19:43,15/10/2020 11:38,N/A
+543,312,5,CCU,Coronary Care,R466,B12,15/10/2020 11:38,19/10/2020 05:13,Specialist care required
+544,312,2,Ward,Respiratory Ward 3,R130,B4,19/10/2020 05:13,24/10/2020 04:41,Escalation of care
+545,313,12,Ward,Respiratory Ward 3,R335,B6,15/10/2020 03:54,18/10/2020 13:58,N/A
+546,314,23,Ward  ,Respiratory Ward 3,R182,B3,18/10/2020 14:07,22/10/2020 22:11,N/A
+547,315,28,Emergency Dept,Emergency Department,R494,B12,19/10/2020 16:52,20/10/2020 22:39,N/A
+548,315,24,CCU,Coronary Care,R139,B9,20/10/2020 22:39,27/10/2020 22:15,Specialist care required
+549,315,15,Ward,Medical Ward 2,R473,B4,27/10/2020 22:15,06/11/2020 05:44,Specialist care required
+550,316,9,Emergency Dept,Emergency Department,R374,B2,19/10/2020 21:48,20/10/2020 16:27,N/A
+551,316,20,Ward,Respiratory Ward 3,R113,B7,20/10/2020 16:27,26/10/2020 12:20,Step-down after improvement
+552,317,6,Ward,Cardiology Ward 1,R129,B7,20/10/2020 07:09,27/10/2020 06:00,N/A
+553,318,18,Emergency Dept,Emergency Department,R178,B10,22/10/2020 00:38,23/10/2020 05:04,N/A
+554,318,12,CCU,Coronary Care,R159,B5,23/10/2020 05:04,29/10/2020 21:00,Bed availability
+555,318,1,Ward,Cardiology Ward 1,R109,B10,29/10/2020 21:00,07/11/2020 18:17,Bed availability
+556,319,14,Ward,Cardiology Ward 1,R353,B7,24/10/2020 00:28,28/10/2020 21:17,N/A
+557,320,26,Ward,Surgical Ward 4,R422,B7,24/10/2020 04:51,26/10/2020 07:20,N/A
+558,321,8,Ward,Surgical Ward 4,R361,B11,29/10/2020 13:39,01/11/2020 22:22,N/A
+559,322,4,Ward,Surgical Ward 4,R343,B7,02/11/2020 00:43,04/11/2020 04:05,N/A
+560,323,16,Emergency Dept,Emergency Department,R339,B6,24/11/2020 09:22,25/11/2020 01:15,N/A
+561,323,20,Ward,Surgical Ward 4,R495,B2,25/11/2020 01:15,30/11/2020 00:27,Step-down after improvement
+562,324,24,Ward,Cardiology Ward 1,R334,B9,24/11/2020 17:00,29/11/2020 14:19,N/A
+563,325,14,Emergency Dept,Emergency Department,R193,B6,26/11/2020 08:15,27/11/2020 02:27,N/A
+564,325,27,MICU,Medical ICU,R328,B8,27/11/2020 02:27,01/12/2020 08:52,Specialist care required
+565,325,6,Ward,Respiratory Ward 3,R356,B10,01/12/2020 08:52,07/12/2020 01:26,Bed availability
+566,326,17,Emergency Dept,Emergency Department,R217,B12,28/11/2020 01:54,29/11/2020 08:20,N/A
+567,326,2,ICU,Intensive Care,R237,B10,29/11/2020 08:20,06/12/2020 11:32,Bed availability
+568,326,20,Ward,Cardiology Ward 1,R338,B4,06/12/2020 11:32,15/12/2020 23:49,Bed availability
+569,327,2,Emergency Dept,Emergency Department,R126,B7,30/11/2020 05:03,01/12/2020 03:05,N/A
+570,327,16,MICU,Medical ICU,R357,B5,01/12/2020 03:05,06/12/2020 07:01,Bed availability
+571,327,22,Ward,Respiratory Ward 3,R109,B2,06/12/2020 07:01,13/12/2020 04:17,Escalation of care
+572,328,20,Ward,Surgical Ward 4,R223,B8,11/12/2020 11:19,13/12/2020 20:53,N/A
+573,329,21,Emergency Dept,Emergency Department,R420,B8,16/12/2020 20:59,17/12/2020 12:13,N/A
+574,329,23,Ward,Surgical Ward 4,R294,B3,17/12/2020 12:13,22/12/2020 06:32,Specialist care required
+575,330,21,Emergency Dept,Emergency Department,R317,B3,17/12/2020 16:51,18/12/2020 10:35,N/A
+576,330,6,Ward,Respiratory Ward 3,R164,B9,18/12/2020 10:35,23/12/2020 23:42,Step-down after improvement
+577,331,14,Ward,Surgical Ward 4,R121,B10,19/12/2020 04:06,23/12/2020 02:10,N/A
+578,332,28,Ward,Respiratory Ward 3,R223,B2,20/12/2020 17:07,19/12/2020 00:07,N/A
+579,333,11,Ward,Cardiology Ward 1,R432,B2,21/12/2020 17:13,23/12/2020 21:06,N/A
+580,334,16,Emergency Dept,Emergency Department,R193,B5,23/12/2020 02:58,24/12/2020 00:34,N/A
+581,334,13,Ward,Surgical Ward 4,R327,B1,24/12/2020 00:34,30/12/2020 18:34,Bed availability
+582,335,7,Emergency Dept,Emergency Department,R224,B5,24/12/2020 01:32,25/12/2020 03:39,N/A
+583,335,1,CCU,Coronary Care,R417,B6,25/12/2020 03:39,31/12/2020 06:37,Step-down after improvement
+584,335,7,Ward,Surgical Ward 4,R394,B3,31/12/2020 06:37,08/01/2021 10:36,Specialist care required
+585,336,23,Ward,Medical Ward 2,R485,B8,24/12/2020 14:35,28/12/2020 22:06,N/A
+586,337,1,Emergency Dept,Emergency Department,R223,B6,25/12/2020 01:11,25/12/2020 19:01,N/A
+587,337,3,Ward,Respiratory Ward 3,R338,B6,25/12/2020 19:01,31/12/2020 08:53,Bed availability
+588,338,21,Emergency Dept,Emergency Department,R105,B4,28/12/2020 06:46,28/12/2020 17:22,N/A
+589,338,6,Ward,Surgical Ward 4,R149,B7,28/12/2020 17:22,01/01/2021 00:58,Escalation of care
+590,339,11,Ward,Respiratory Ward 3,R126,B7,29/12/2020 06:11,30/12/2020 18:04,N/A
+591,340,4,Ward,Medical Ward 2,R249,B10,30/12/2020 04:14,04/01/2021 08:47,N/A
+592,341,12,Ward,Medical Ward 2,R332,B10,31/12/2020 18:15,06/01/2021 02:21,N/A
+593,342,17,Emergency Dept,Emergency Department,R382,B7,03/01/2021 05:59,04/01/2021 02:04,N/A
+594,342,15,Ward,Medical Ward 2,R151,B6,04/01/2021 02:04,10/01/2021 08:47,Specialist care required
+595,343,23,Ward,Cardiology Ward 1,R457,B2,04/01/2021 11:50,09/01/2021 10:07,N/A
+596,344,21,Ward,Respiratory Ward 3,R358,B5,07/01/2021 02:48,11/01/2021 03:46,N/A
+597,345,11,Ward,Surgical Ward 4,R118,B4,10/01/2021 00:31,13/01/2021 16:08,N/A
+598,346,4,Ward,Cardiology Ward 1,R490,B2,11/01/2021 02:53,13/01/2021 13:51,N/A
+599,347,7,Emergency Dept,Emergency Department,R342,B5,18/01/2021 14:10,19/01/2021 10:19,N/A
+600,347,10,ICU,Intensive Care,R473,B11,19/01/2021 10:19,24/01/2021 03:45,Step-down after improvement
+601,347,8,Ward,Respiratory Ward 3,R395,B2,24/01/2021 03:45,30/01/2021 11:01,Bed availability
+602,348,22,Ward,Cardiology Ward 1,R486,B5,19/01/2021 14:34,22/01/2021 18:16,N/A
+603,349,3,Ward,Surgical Ward 4,R279,B6,23/01/2021 17:20,25/01/2021 07:33,N/A
+604,350,11,Ward,Medical Ward 2,R178,B6,23/01/2021 22:33,27/01/2021 03:24,N/A
+605,351,27,Ward,Medical Ward 2,R397,B2,24/01/2021 12:02,25/01/2021 17:23,N/A
+606,352,21,Ward,Respiratory Ward 3,R166,B11,27/01/2021 02:46,29/01/2021 10:29,N/A
+607,353,17,Ward,Medical Ward 2,R439,B8,09/02/2021 01:57,12/02/2021 19:25,N/A
+608,354,19,Emergency Dept,Emergency Department,R339,B7,12/02/2021 15:51,13/02/2021 15:56,N/A
+609,354,18,MICU,Medical ICU,R287,B5,13/02/2021 15:56,19/02/2021 07:26,Step-down after improvement
+610,354,21,Ward,Respiratory Ward 3,R498,B1,19/02/2021 07:26,26/02/2021 20:08,Escalation of care
+611,355,14,Emergency Dept,Emergency Department,R292,B4,12/02/2021 17:43,13/02/2021 06:19,N/A
+612,90899,26,ICU,Intensive Care,R165,B6,13/02/2021 06:19,16/02/2021 05:14,Escalation of care
+613,355,15,Ward,Respiratory Ward 3,R111,B11,16/02/2021 05:14,20/02/2021 03:48,Bed availability
+614,356,18,Emergency Dept,Emergency Department,R411,B5,14/02/2021 07:32,15/02/2021 02:45,N/A
+615,356,7,Ward,Respiratory Ward 3,R377,B2,15/02/2021 02:45,21/02/2021 02:56,Specialist care required
+616,357,13,Emergency Dept,Emergency Department,R338,B7,19/02/2021 22:53,20/02/2021 09:50,N/A
+617,357,9,Ward,Cardiology Ward 1,R475,B7,20/02/2021 09:50,23/02/2021 20:05,Specialist care required
+618,358,16,Emergency Dept,Emergency Department,R343,B7,20/02/2021 06:29,21/02/2021 05:51,N/A
+619,358,2,MICU,Medical ICU,R222,B9,21/02/2021 05:51,26/02/2021 17:19,Step-down after improvement
+620,358,25,Ward,Medical Ward 2,R233,B3,26/02/2021 17:19,06/03/2021 00:38,Step-down after improvement
+621,359,23,Ward,Respiratory Ward 3,R474,B2,22/02/2021 19:04,27/02/2021 12:17,N/A
+622,360,12,Emergency Dept,Emergency Department,R383,B2,25/02/2021 12:34,26/02/2021 08:58,N/A
+623,360,11,Ward,Respiratory Ward 3,R447,B4,26/02/2021 08:58,04/03/2021 18:05,Escalation of care
+624,361,6,Emergency Dept,Emergency Department,R167,B2,25/02/2021 15:55,26/02/2021 08:36,N/A
+625,361,1,MICU,Medical ICU,R250,B2,26/02/2021 08:36,02/03/2021 06:27,Escalation of care
+626,361,16,Ward,Respiratory Ward 3,R434,B8,02/03/2021 06:27,07/03/2021 11:36,Bed availability
+627,362,25,Emergency Dept,Emergency Department,R128,B10,26/02/2021 01:09,26/02/2021 11:41,N/A
+628,362,6,ICU,Intensive Care,R185,B8,26/02/2021 11:41,28/02/2021 23:01,Step-down after improvement
+629,90688,2,Ward,Cardiology Ward 1,R371,B11,28/02/2021 23:01,04/03/2021 06:10,Specialist care required
+630,363,8,Emergency Dept,Emergency Department,R228,B2,26/02/2021 05:12,26/02/2021 22:37,N/A
+631,363,6,Ward,Cardiology Ward 1,R237,B1,26/02/2021 22:37,04/03/2021 09:20,Specialist care required
+632,364,9,Ward,Medical Ward 2,R202,B9,02/03/2021 07:11,04/03/2021 18:12,N/A
+633,365,14,Ward,Respiratory Ward 3,R109,B5,02/03/2021 09:58,05/03/2021 14:34,N/A
+634,366,8,Emergency Dept,Emergency Department,R437,B5,08/03/2021 15:49,09/03/2021 03:21,N/A
+635,366,21,Ward,Medical Ward 2,R232,B1,09/03/2021 03:21,12/03/2021 17:53,Bed availability
+636,367,17,Emergency Dept,Emergency Department,R375,B8,09/03/2021 02:33,09/03/2021 15:46,N/A
+637,367,21,Ward,Medical Ward 2,R165,B1,09/03/2021 15:46,13/03/2021 18:55,Bed availability
+638,368,24,Ward,Medical Ward 2,R235,B7,11/03/2021 14:11,14/03/2021 06:42,N/A
+639,369,6,Ward,Cardiology Ward 1,R231,B9,13/03/2021 22:42,18/03/2021 01:15,N/A
+640,370,10,Emergency Dept,Emergency Department,R129,B1,18/03/2021 07:20,19/03/2021 02:31,N/A
+641,370,24,Ward,Medical Ward 2,R217,B1,19/03/2021 02:31,25/03/2021 02:30,Specialist care required
+642,371,10,Ward,Respiratory Ward 3,R326,B1,19/03/2021 16:18,23/03/2021 18:27,N/A
+643,372,24,Ward,Medical Ward 2,R270,B1,20/03/2021 12:08,26/03/2021 08:43,N/A
+644,373,8,Emergency Dept,Emergency Department,R208,B5,20/03/2021 14:48,21/03/2021 00:35,N/A
+645,373,24,Ward,Respiratory Ward 3,R145,B7,21/03/2021 00:35,24/03/2021 01:59,Escalation of care
+646,374,25,Ward,Cardiology Ward 1,R277,B5,22/03/2021 23:14,28/03/2021 02:03,N/A
+647,375,16,Emergency Dept,Emergency Department,R201,B6,23/03/2021 01:33,23/03/2021 21:58,N/A
+648,375,22,Ward,Cardiology Ward 1,R348,B9,23/03/2021 21:58,30/03/2021 07:06,Bed availability
+649,376,7,Ward,Cardiology Ward 1,R176,B10,01/04/2021 23:57,04/04/2021 05:11,N/A
+650,377,22,Emergency Dept  ,Emergency Department,R468,B2,03/04/2021 19:21,04/04/2021 18:27,N/A
+651,377,25,ICU,Intensive Care,R499,B9,04/04/2021 18:27,10/04/2021 04:25,Escalation of care
+652,377,25,Ward,Cardiology Ward 1,R149,B10,10/04/2021 04:25,17/04/2021 09:43,Step-down after improvement
+653,378,15,Ward,Cardiology Ward 1,R353,B2,04/04/2021 10:24,06/04/2021 23:04,N/A
+654,379,18,Emergency Dept,Emergency Department,R301,B10,08/04/2021 09:13,09/04/2021 16:39,N/A
+655,379,21,Ward,Respiratory Ward 3,R483,B9,09/04/2021 16:39,19/04/2021 12:24,Bed availability
+656,380,10,Ward,Cardiology Ward 1,R260,B5,11/04/2021 04:32,15/04/2021 01:07,N/A
+657,381,22,Emergency Dept,Emergency Department,R318,B9,11/04/2021 06:24,12/04/2021 00:53,N/A
+658,381,5,ICU,Intensive Care,R123,B5,12/04/2021 00:53,16/04/2021 08:51,Bed availability
+659,381,22,Ward,Surgical Ward 4,R242,B8,16/04/2021 08:51,22/04/2021 03:29,Bed availability
+660,382,27,Emergency Dept,Emergency Department,R423,B7,11/04/2021 07:42,11/04/2021 21:55,N/A
+661,382,12,MICU,Medical ICU,R408,B7,11/04/2021 21:55,15/04/2021 05:58,Escalation of care
+662,382,21,Ward,Medical Ward 2,R413,B3,15/04/2021 05:58,19/04/2021 16:44,Step-down after improvement
+663,383,7,Ward,Surgical Ward 4,R245,B11,18/04/2021 04:19,22/04/2021 11:21,N/A
+664,384,28,Emergency Dept,Emergency Department,R373,B12,19/04/2021 10:44,20/04/2021 13:40,N/A
+665,384,10,CCU,Coronary Care,R169,B3,20/04/2021 13:40,26/04/2021 21:15,Bed availability
+666,384,7,Ward,Respiratory Ward 3,R234,B4,26/04/2021 21:15,05/05/2021 07:23,Bed availability
+667,385,24,Ward,Respiratory Ward 3,R455,B4,22/04/2021 22:31,27/04/2021 01:39,N/A
+668,386,10,Emergency Dept,Emergency Department,R102,B10,24/04/2021 17:50,25/04/2021 11:35,N/A
+669,90949,5,Ward,Medical Ward 2,R475,B8,25/04/2021 11:35,01/05/2021 00:45,Step-down after improvement
+670,387,15,Emergency Dept,Emergency Department,R307,B4,27/04/2021 02:08,27/04/2021 11:53,N/A
+671,387,17,MICU,Medical ICU,R384,B6,27/04/2021 11:53,29/04/2021 18:44,Escalation of care
+672,387,13,CCU,Coronary Care,R357,B6,29/04/2021 18:44,02/05/2021 01:35,Escalation of care
+673,387,10,Ward,Surgical Ward 4,R350,B1,02/05/2021 01:35,05/05/2021 02:45,Bed availability
+674,388,5,Ward,Surgical Ward 4,R448,B6,04/05/2021 00:46,08/05/2021 23:41,N/A
+675,389,19,Emergency Dept,Emergency Department,R339,B1,06/05/2021 07:40,07/05/2021 13:02,N/A
+676,389,5,ICU,Intensive Care,R133,B8,07/05/2021 13:02,07/05/2021 06:02,Step-down after improvement
+677,389,21,Ward,Respiratory Ward 3,R356,B6,14/05/2021 10:14,23/05/2021 14:31,Escalation of care
+678,390,2,Ward,Surgical Ward 4,R226,B9,10/05/2021 06:45,14/05/2021 17:01,N/A
+679,391,12,Emergency Dept,Emergency Department,R273,B3,10/05/2021 11:32,11/05/2021 12:42,N/A
+680,391,13,ICU,Intensive Care,R356,B12,11/05/2021 12:42,17/05/2021 10:19,Step-down after improvement
+681,391,9,Ward,Cardiology Ward 1,R370,B11,17/05/2021 10:19,25/05/2021 07:09,Step-down after improvement
+682,392,3,Emergency Dept,Emergency Department,R295,B3,11/05/2021 21:50,12/05/2021 13:19,N/A
+683,392,17,Ward,Respiratory Ward 3,R232,B9,12/05/2021 13:19,17/05/2021 09:27,Escalation of care
+684,393,8,Ward,Medical Ward 2,R408,B3,13/05/2021 16:44,16/05/2021 17:22,N/A
+685,394,15,Ward,Surgical Ward 4,R426,B6,13/05/2021 17:30,16/05/2021 05:00,N/A
+686,395,8,Ward,Medical Ward 2,R229,B7,15/05/2021 06:36,19/05/2021 20:17,N/A
+687,396,25,Emergency Dept,Emergency Department,R388,B9,15/05/2021 10:15,16/05/2021 13:15,N/A
+688,396,28,Ward,Respiratory Ward 3,R255,B1,16/05/2021 13:15,24/05/2021 23:53,Specialist care required
+689,397,18,WARD,Surgical Ward 4,R123,B10,18/05/2021 16:21,24/05/2021 04:28,N/A
+690,398,7,Ward,Respiratory Ward 3,R125,B6,19/05/2021 09:03,21/05/2021 23:24,N/A
+691,399,7,Emergency Dept,Emergency Department,R317,B10,20/05/2021 16:49,21/05/2021 02:43,N/A
+692,399,13,Ward,Cardiology Ward 1,R268,B3,21/05/2021 02:43,24/05/2021 05:05,Bed availability
+693,400,4,Emergency Dept,Emergency Department,R341,B3,23/05/2021 06:07,23/05/2021 23:26,N/A
+694,400,8,CCU,Coronary Care,R154,B9,23/05/2021 23:26,28/05/2021 00:50,Specialist care required
+695,400,23, Ward ,Respiratory Ward 3,R274,B6,28/05/2021 00:50,02/06/2021 10:43,Bed availability
+696,401,4,Ward,Medical Ward 2,R123,B1,24/05/2021 16:23,29/05/2021 01:50,N/A
+697,402,7,Ward,Cardiology Ward 1,R262,B9,27/05/2021 07:34,29/05/2021 00:00,N/A
+698,403,6,Ward,Medical Ward 2,R339,B9,27/05/2021 22:25,30/05/2021 10:07,N/A
+699,404,9,Ward,Cardiology Ward 1,R344,B11,29/05/2021 00:43,31/05/2021 09:47,N/A
+700,405,13,Ward,Cardiology Ward 1,R186,B7,29/05/2021 02:04,02/06/2021 07:17,N/A
+701,406,16,Emergency Dept,Emergency Department,R417,B10,29/05/2021 19:39,30/05/2021 14:25,N/A
+702,406,20,Ward,Respiratory Ward 3,R444,B5,30/05/2021 14:25,05/06/2021 11:18,Escalation of care
+703,407,8,Ward,Medical Ward 2,R243,B4,29/05/2021 21:05,03/06/2021 09:12,N/A
+704,408,24,Ward,Surgical Ward 4,R169,B4,31/05/2021 05:24,03/06/2021 16:49,N/A
+705,409,8,Emergency Dept,Emergency Department,R456,B12,01/06/2021 08:39,02/06/2021 09:17,N/A
+706,409,14,Ward,Cardiology Ward 1,R365,B6,02/06/2021 09:17,10/06/2021 02:08,Specialist care required
+707,410,24,Ward,Surgical Ward 4,R418,B3,03/06/2021 12:46,05/06/2021 21:46,N/A
+708,411,24,Ward,Medical Ward 2,R368,B8,04/06/2021 08:06,09/06/2021 04:39,N/A
+709,412,3,Ward,Respiratory Ward 3,R149,B5,04/06/2021 21:07,06/06/2021 03:22,N/A
+710,413,26,Emergency Dept,Emergency Department,R198,B8,05/06/2021 17:06,06/06/2021 12:24,N/A
+711,413,9,Ward,Respiratory Ward 3,R199,B12,06/06/2021 12:24,12/06/2021 13:16,Specialist care required
+712,414,18,Ward,Medical Ward 2,R131,B3,06/06/2021 13:59,10/06/2021 10:00,N/A
+713,415,6,Emergency Dept,Emergency Department,R214,B12,09/06/2021 10:08,10/06/2021 08:16,N/A
+714,415,24,SICU,Surgical ICU,R241,B10,10/06/2021 08:16,15/06/2021 12:51,Step-down after improvement
+715,415,13,Ward,Medical Ward 2,R217,B11,15/06/2021 12:51,22/06/2021 10:59,Step-down after improvement
+716,416,22,Ward,Respiratory Ward 3,R460,B1,10/06/2021 04:52,14/06/2021 10:36,N/A
+717,417,23,Emergency Dept,Emergency Department,R172,B3,11/06/2021 09:41,12/06/2021 04:57,N/A
+718,417,19,Ward  ,Medical Ward 2,R376,B5,12/06/2021 04:57,18/06/2021 05:31,Escalation of care
+719,418,1,Ward,Cardiology Ward 1,R487,B7,11/06/2021 21:16,15/06/2021 14:13,N/A
+720,419,4,Emergency Dept,Emergency Department,R386,B9,12/06/2021 14:47,13/06/2021 22:48,N/A
+721,419,11,Ward,Medical Ward 2,R179,B12,13/06/2021 22:48,23/06/2021 23:02,Specialist care required
+722,420,22,Ward,Respiratory Ward 3,R105,B11,12/06/2021 17:43,15/06/2021 21:07,N/A
+723,421,5,Emergency Dept,Emergency Department,R360,B6,13/06/2021 09:38,14/06/2021 03:43,N/A
+724,421,1,Ward,Surgical Ward 4,R198,B3,14/06/2021 03:43,19/06/2021 19:21,Step-down after improvement
+725,422,8,Emergency Dept,Emergency Department,R465,B3,13/06/2021 14:48,14/06/2021 12:47,N/A
+726,422,15,Ward,Respiratory Ward 3,R168,B10,14/06/2021 12:47,21/06/2021 09:46,Escalation of care
+727,423,5,Emergency Dept,Emergency Department,R359,B10,18/06/2021 20:25,19/06/2021 21:29,N/A
+728,90159,10,Ward,Cardiology Ward 1,R206,B5,19/06/2021 21:29,27/06/2021 17:30,Step-down after improvement
+729,424,11,Ward,Respiratory Ward 3,R220,B9,21/06/2021 14:23,26/06/2021 03:45,N/A
+730,425,24,Ward,Surgical Ward 4,R376,B7,22/06/2021 22:07,27/06/2021 06:35,N/A
+731,426,6,Ward,Surgical Ward 4,R237,B12,25/06/2021 12:47,26/06/2021 19:06,N/A
+732,427,26,Emergency Dept,Emergency Department,R474,B12,27/06/2021 20:01,28/06/2021 18:50,N/A
+733,427,19,Ward,Medical Ward 2,R463,B7,28/06/2021 18:50,05/07/2021 22:00,Specialist care required
+734,428,7,Emergency Dept,Emergency Department,R159,B8,28/06/2021 19:23,29/06/2021 07:49,N/A
+735,428,9,ICU,Intensive Care,R155,B12,29/06/2021 07:49,02/07/2021 05:49,Bed availability
+736,428,18,Ward,Surgical Ward 4,R314,B7,02/07/2021 05:49,06/07/2021 03:10,Bed availability
+737,429,14,ward,Surgical Ward 4,R197,B7,03/07/2021 06:10,02/07/2021 00:10,N/A
+738,430,21,Emergency Dept,Emergency Department,R212,B3,03/07/2021 16:28,04/07/2021 09:31,N/A
+739,430,10,CCU,Coronary Care,R372,B4,04/07/2021 09:31,08/07/2021 09:26,Specialist care required
+740,430,14,ICU,Intensive Care,R167,B3,08/07/2021 09:26,12/07/2021 09:21,Bed availability
+741,430,18,Ward,Medical Ward 2,R432,B7,12/07/2021 09:21,17/07/2021 17:17,Escalation of care
+742,431,10,Emergency Dept,Emergency Department,R367,B1,05/07/2021 14:45,06/07/2021 19:59,N/A
+743,431,12,CCU,Coronary Care,R211,B1,06/07/2021 19:59,13/07/2021 16:27,Specialist care required
+744,431,5,Ward,Surgical Ward 4,R326,B11,13/07/2021 16:27,22/07/2021 19:47,Bed availability
+745,432,24,Ward,Surgical Ward 4,R164,B12,18/07/2021 12:37,22/07/2021 01:56,N/A
+746,433,7,Ward,Surgical Ward 4,R446,B3,23/07/2021 08:35,26/07/2021 02:55,N/A
+747,434,19,Ward,Surgical Ward 4,R298,B10,26/07/2021 00:48,01/08/2021 16:35,N/A
+748,435,25,Emergency Dept,Emergency Department,R443,B9,28/07/2021 11:38,28/07/2021 23:32,N/A
+749,435,19,ward,Surgical Ward 4,R497,B9,28/07/2021 23:32,01/08/2021 16:54,Step-down after improvement
+750,436,22,Emergency Dept,Emergency Department,R426,B9,29/07/2021 05:20,30/07/2021 02:30,N/A
+751,436,27,MICU,Medical ICU,R476,B7,30/07/2021 02:30,04/08/2021 01:37,Escalation of care
+752,436,9,Ward,Medical Ward 2,R316,B5,04/08/2021 01:37,10/08/2021 16:27,Bed availability
+753,437,21,Ward,Medical Ward 2,R385,B10,01/08/2021 09:04,06/08/2021 14:29,N/A
+754,438,11,Ward,Surgical Ward 4,R254,B6,02/08/2021 13:55,04/08/2021 00:40,N/A
+755,439,9,Ward,Medical Ward 2,R108,B10,05/08/2021 14:38,08/08/2021 23:57,N/A
+756,440,13,Ward,Cardiology Ward 1,R203,B9,08/08/2021 03:16,12/08/2021 07:09,N/A
+757,441,6,Ward,Cardiology Ward 1,R405,B7,12/08/2021 01:48,15/08/2021 18:54,N/A
+758,442,7,Emergency Dept,Emergency Department,R172,B7,19/08/2021 19:09,20/08/2021 17:29,N/A
+759,442,27,Ward,Surgical Ward 4,R132,B7,20/08/2021 17:29,27/08/2021 17:03,Step-down after improvement
+760,443,28,Emergency Dept,Emergency Department,R383,B10,19/08/2021 21:48,20/08/2021 19:06,N/A
+761,443,10,ICU,Intensive Care,R190,B2,20/08/2021 19:06,25/08/2021 18:56,Step-down after improvement
+762,443,14,Ward,Respiratory Ward 3,R206,B8,25/08/2021 18:56,01/09/2021 10:43,Bed availability
+763,444,14,Ward,Surgical Ward 4,R269,B11,22/08/2021 06:22,24/08/2021 17:31,N/A
+764,445,26,Emergency Dept,Emergency Department,R424,B4,22/08/2021 21:26,23/08/2021 22:32,N/A
+765,445,18,Ward,Medical Ward 2,R122,B4,23/08/2021 22:32,31/08/2021 18:52,Specialist care required
+766,446,24,Emergency Dept,Emergency Department,R407,B5,24/08/2021 18:37,25/08/2021 13:57,N/A
+767,446,8,Ward,Cardiology Ward 1,R257,B3,25/08/2021 13:57,31/08/2021 15:05,Bed availability
+768,447,1,Ward,Respiratory Ward 3,R384,B8,25/08/2021 11:06,29/08/2021 22:59,N/A
+769,448,22, Ward ,Surgical Ward 4,R102,B5,30/08/2021 01:29,03/09/2021 20:37,N/A
+770,449,24,WARD,Surgical Ward 4,R348,B6,30/08/2021 01:52,05/09/2021 15:47,N/A
+771,450,28,Ward,Medical Ward 2,R334,B4,30/08/2021 08:14,04/09/2021 16:01,N/A
+772,451,24,Ward,Surgical Ward 4,R132,B9,30/08/2021 10:45,04/09/2021 02:19,N/A
+773,452,26,Emergency Dept  ,Emergency Department,R431,B3,01/09/2021 04:33,01/09/2021 23:44,N/A
+774,452,15,Ward,Surgical Ward 4,R421,B8,01/09/2021 23:44,07/09/2021 23:44,Bed availability
+775,453,15,Ward,Surgical Ward 4,R478,B1,01/09/2021 08:14,03/09/2021 14:27,N/A
+776,454,5,Emergency Dept,Emergency Department,R462,B2,02/09/2021 08:50,02/09/2021 21:37,N/A
+777,454,4,Ward,Surgical Ward 4,R354,B1,02/09/2021 21:37,06/09/2021 21:36,Escalation of care
+778,455,12,Ward,Cardiology Ward 1,R419,B1,02/09/2021 21:01,05/09/2021 10:16,N/A
+779,456,15,Ward,Medical Ward 2,R453,B11,03/09/2021 02:00,06/09/2021 18:26,N/A
+780,457,6,Ward,Respiratory Ward 3,R417,B7,03/09/2021 12:05,05/09/2021 12:48,N/A
+781,458,22,Ward,Cardiology Ward 1,R462,B10,10/09/2021 01:28,12/09/2021 17:54,N/A
+782,459,16,Ward,Surgical Ward 4,R306,B6,11/09/2021 04:46,14/09/2021 05:57,N/A
+783,460,4,Emergency Dept,Emergency Department,R328,B12,12/09/2021 05:59,13/09/2021 00:00,N/A
+784,460,23,ICU,Intensive Care,R135,B11,13/09/2021 00:00,17/09/2021 05:22,Bed availability
+785,460,13,Ward,Surgical Ward 4,R467,B5,17/09/2021 05:22,22/09/2021 20:32,Bed availability
+786,461,21,Emergency Dept,Emergency Department,R449,B12,13/09/2021 21:13,14/09/2021 18:55,N/A
+787,461,20,ward,Cardiology Ward 1,R235,B2,14/09/2021 18:55,21/09/2021 13:44,Bed availability
+788,462,14,Emergency Dept,Emergency Department,R162,B3,16/09/2021 01:31,16/09/2021 15:11,N/A
+789,462,19,CCU,Coronary Care,R330,B1,16/09/2021 15:11,19/09/2021 20:06,Step-down after improvement
+790,462,28,Ward,Respiratory Ward 3,R212,B10,19/09/2021 20:06,24/09/2021 02:40,Specialist care required
+791,463,19,Emergency Dept,Emergency Department,R217,B7,18/09/2021 09:48,19/09/2021 05:39,N/A
+792,463,27,Ward,Cardiology Ward 1,R349,B9,19/09/2021 05:39,25/09/2021 10:36,Step-down after improvement
+793,464,7,Ward,Medical Ward 2,R419,B1,19/09/2021 01:49,22/09/2021 02:31,N/A
+794,465,10,Emergency Dept,Emergency Department,R348,B10,19/09/2021 03:32,20/09/2021 04:17,N/A
+795,465,23,ICU,Intensive Care,R411,B3,20/09/2021 04:17,25/09/2021 23:31,Bed availability
+796,465,28,Ward,Surgical Ward 4,R170,B11,25/09/2021 23:31,03/10/2021 17:11,Step-down after improvement
+797,466,16,Ward,Medical Ward 2,R118,B7,21/09/2021 03:33,25/09/2021 22:11,N/A
+798,467,5,Ward,Medical Ward 2,R261,B5,21/09/2021 19:10,24/09/2021 16:28,N/A
+799,468,8,Ward,Cardiology Ward 1,R462,B5,25/09/2021 21:15,30/09/2021 10:29,N/A
+800,469,21,Ward,Respiratory Ward 3,R188,B2,27/09/2021 05:09,29/09/2021 03:03,N/A
+801,470,22,Ward,Medical Ward 2,R115,B6,29/09/2021 11:14,01/10/2021 23:27,N/A
+802,471,18,Emergency Dept,Emergency Department,R249,B9,02/10/2021 08:12,03/10/2021 03:30,N/A
+803,471,25,Ward,Medical Ward 2,R145,B1,03/10/2021 03:30,09/10/2021 04:18,Escalation of care
+804,472,8,Emergency Dept,Emergency Department,R382,B1,04/10/2021 05:03,05/10/2021 00:19,N/A
+805,472,26,ICU,Intensive Care,R493,B5,05/10/2021 00:19,09/10/2021 12:42,Specialist care required
+806,472,13,Ward,Medical Ward 2,R249,B11,09/10/2021 12:42,15/10/2021 13:14,Specialist care required
+807,473,9,Ward,Respiratory Ward 3,R292,B11,04/10/2021 13:14,06/10/2021 20:58,N/A
+808,474,1,Ward,Surgical Ward 4,R460,B3,08/10/2021 10:20,12/10/2021 05:12,N/A
+809,475,7,Emergency Dept,Emergency Department,R427,B3,23/10/2021 13:17,24/10/2021 02:13,N/A
+810,475,17,Ward,Cardiology Ward 1,R399,B4,24/10/2021 02:13,28/10/2021 03:16,Specialist care required
+811,476,2,Ward,Surgical Ward 4,R389,B7,25/10/2021 04:08,29/10/2021 18:10,N/A
+812,477,22,Ward,Medical Ward 2,R352,B11,27/10/2021 06:24,31/10/2021 17:51,N/A
+813,478,17,Emergency Dept,Emergency Department,R464,B5,30/10/2021 23:45,01/11/2021 03:54,N/A
+814,478,4,Ward,Respiratory Ward 3,R120,B7,01/11/2021 03:54,09/11/2021 23:03,Specialist care required
+815,479,4,Emergency Dept,Emergency Department,R394,B7,03/11/2021 01:18,04/11/2021 00:13,N/A
+816,479,12,ICU,Intensive Care,R207,B5,04/11/2021 00:13,09/11/2021 09:07,Step-down after improvement
+817,479,4,Ward,Cardiology Ward 1,R380,B8,09/11/2021 09:07,16/11/2021 13:00,Bed availability
+818,480,16,Ward,Cardiology Ward 1,R348,B3,04/11/2021 17:14,06/11/2021 09:30,N/A
+819,481,25,Emergency Dept,Emergency Department,R476,B1,04/11/2021 23:46,05/11/2021 08:19,N/A
+820,481,1,Ward,Medical Ward 2,R205,B7,05/11/2021 08:19,08/11/2021 00:33,Specialist care required
+821,482,11,Ward,Surgical Ward 4,R430,B4,05/11/2021 03:00,11/11/2021 02:03,N/A
+822,483,7,Ward,Medical Ward 2,R394,B11,06/11/2021 07:24,09/11/2021 15:12,N/A
+823,484,16,Ward,Respiratory Ward 3,R488,B6,07/11/2021 09:06,10/11/2021 11:13,N/A
+824,485,16,Ward,Medical Ward 2,R444,B3,10/11/2021 07:58,12/11/2021 18:57,N/A
+825,486,28,Emergency Dept,Emergency Department,R343,B6,11/11/2021 21:47,12/11/2021 14:14,N/A
+826,486,25,CCU,Coronary Care,R323,B12,12/11/2021 14:14,16/11/2021 10:51,Escalation of care
+827,486,9,Ward,Medical Ward 2,R359,B12,16/11/2021 10:51,21/11/2021 14:22,Escalation of care
+828,487,2,Emergency Dept,Emergency Department,R190,B11,12/11/2021 19:21,13/11/2021 17:26,N/A
+829,487,13,Ward,Respiratory Ward 3,R416,B8,13/11/2021 17:26,20/11/2021 15:11,Escalation of care
+830,488,26,Emergency Dept,Emergency Department,R432,B2,15/11/2021 12:13,15/11/2021 22:58,N/A
+831,488,17,Ward,Cardiology Ward 1,R232,B8,15/11/2021 22:58,19/11/2021 07:41,Bed availability
+832,489,23,Emergency Dept,Emergency Department,R348,B6,18/11/2021 02:50,19/11/2021 02:32,N/A
+833,489,16,Ward,Surgical Ward 4,R100,B11,19/11/2021 02:32,26/11/2021 12:19,Step-down after improvement
+834,490,16,Ward,Surgical Ward 4,R285,B3,19/11/2021 16:59,24/11/2021 00:08,N/A
+835,491,23,Emergency Dept,Emergency Department,R462,B2,19/11/2021 19:16,20/11/2021 05:53,N/A
+836,491,5,Ward,Medical Ward 2,R440,B4,20/11/2021 05:53,23/11/2021 13:31,Bed availability
+837,492,23,Emergency Dept,Emergency Department,R359,B3,20/11/2021 05:04,20/11/2021 21:32,N/A
+838,492,8,CCU,Coronary Care,R160,B8,20/11/2021 21:32,24/11/2021 18:14,Specialist care required
+839,492,14,Ward,Respiratory Ward 3,R220,B10,24/11/2021 18:14,29/11/2021 21:53,Step-down after improvement
+840,493,2,Emergency Dept,Emergency Department,R170,B11,21/11/2021 06:43,22/11/2021 00:35,N/A
+841,493,11,Ward,Respiratory Ward 3,R460,B5,22/11/2021 00:35,27/11/2021 14:38,Specialist care required
+842,494,14,Ward,Respiratory Ward 3,R304,B9,21/11/2021 09:19,25/11/2021 01:57,N/A
+843,495,14,Ward,Surgical Ward 4,R177,B12,29/11/2021 00:02,04/12/2021 07:17,N/A
+844,496,19,Emergency Dept,Emergency Department,R302,B1,30/11/2021 22:19,01/12/2021 19:49,N/A
+845,496,16,Ward,Respiratory Ward 3,R420,B9,01/12/2021 19:49,08/12/2021 13:09,Bed availability
+846,497,2,Emergency Dept,Emergency Department,R447,B3,04/12/2021 21:23,05/12/2021 14:50,N/A
+847,497,4,MICU,Medical ICU,R315,B7,05/12/2021 14:50,09/12/2021 17:03,Step-down after improvement
+848,497,16,Ward,Medical Ward 2,R280,B3,09/12/2021 17:03,15/12/2021 04:02,Specialist care required
+849,498,17,Emergency Dept,Emergency Department,R462,B6,05/12/2021 14:59,06/12/2021 08:42,N/A
+850,498,10,ICU,Intensive Care,R281,B9,06/12/2021 08:42,10/12/2021 12:25,Escalation of care
+851,498,4,Ward,Respiratory Ward 3,R267,B1,10/12/2021 12:25,16/12/2021 01:23,Bed availability
+852,499,3,Emergency Dept,Emergency Department,R458,B3,08/12/2021 04:34,08/12/2021 18:23,N/A
+853,499,6,MICU,Medical ICU,R452,B9,08/12/2021 18:23,12/12/2021 00:07,Specialist care required
+854,499,28,Ward,Cardiology Ward 1,R110,B5,12/12/2021 00:07,16/12/2021 07:46,Escalation of care
+855,500,13,Ward,Medical Ward 2,R333,B5,11/12/2021 08:06,,N/A
+856,501,24,Emergency Dept,Emergency Department,R332,B7,15/12/2021 19:45,16/12/2021 14:52,N/A
+857,501,16,SICU,Surgical ICU,R243,B3,16/12/2021 14:52,21/12/2021 02:27,Escalation of care
+858,501,21,Ward,Medical Ward 2,R301,B8,21/12/2021 02:27,27/12/2021 01:56,Escalation of care
+859,502,12,Emergency Dept,Emergency Department,R129,B5,17/12/2021 15:08,18/12/2021 11:39,N/A
+860,502,25,SICU,Surgical ICU,R208,B9,18/12/2021 11:39,23/12/2021 07:03,Bed availability
+861,502,11,Ward,Cardiology Ward 1,R151,B3,23/12/2021 07:03,29/12/2021 16:56,Specialist care required
+862,503,18,Ward,Respiratory Ward 3,R363,B8,21/12/2021 04:00,24/12/2021 05:01,N/A
+863,504,26,Ward,Surgical Ward 4,R194,B9,30/12/2021 17:59,02/01/2022 10:02,N/A
+864,505,12,Ward,Cardiology Ward 1,R292,B11,05/01/2022 03:50,08/01/2022 13:07,N/A
+865,506,3,Emergency Dept,Emergency Department,R291,B7,05/01/2022 10:57,05/01/2022 20:36,N/A
+866,506,2,Ward,Surgical Ward 4,R215,B12,05/01/2022 20:36,08/01/2022 21:02,Step-down after improvement
+867,507,8,Ward,Medical Ward 2,R242,B3,07/01/2022 01:07,11/01/2022 00:35,N/A
+868,508,4,Emergency Dept,Emergency Department,R455,B12,17/01/2022 00:18,17/01/2022 11:15,N/A
+869,508,6,Ward,Medical Ward 2,R422,B10,17/01/2022 11:15,20/01/2022 21:25,Bed availability
+870,509,3,Ward,Medical Ward 2,R299,B8,18/01/2022 13:58,21/01/2022 17:31,N/A
+871,510,14,Emergency Dept,Emergency Department,R122,B3,26/01/2022 06:33,26/01/2022 18:57,N/A
+872,510,17,Ward,Medical Ward 2,R144,B1,26/01/2022 18:57,30/01/2022 15:58,Bed availability
+873,511,26,Emergency Dept,Emergency Department,R110,B3,28/01/2022 05:26,28/01/2022 19:20,N/A
+874,511,20,Ward,Medical Ward 2,R271,B5,28/01/2022 19:20,02/02/2022 03:40,Escalation of care
+875,512,11,Emergency Dept,Emergency Department,R435,B11,03/02/2022 04:30,03/02/2022 21:49,N/A
+876,512,22,Ward,Surgical Ward 4,R421,B10,03/02/2022 21:49,09/02/2022 07:46,Escalation of care
+877,513,24,Emergency Dept,Emergency Department,R275,B9,06/02/2022 06:05,07/02/2022 04:55,N/A
+878,513,12,MICU,Medical ICU,R208,B11,07/02/2022 04:55,12/02/2022 13:21,Specialist care required
+879,513,17,CCU,Coronary Care,R488,B2,12/02/2022 13:21,17/02/2022 21:47,Specialist care required
+880,513,27,Ward,Medical Ward 2,R183,B7,17/02/2022 21:47,25/02/2022 01:05,Escalation of care
+881,514,4,Emergency Dept,Emergency Department,R125,B9,06/02/2022 14:18,07/02/2022 08:03,N/A
+882,514,24,CCU,Coronary Care,R324,B11,07/02/2022 08:03,11/02/2022 11:58,Specialist care required
+883,514,17,Ward,Medical Ward 2,R464,B12,11/02/2022 11:58,17/02/2022 01:14,Bed availability
+884,515,1,Emergency Dept,Emergency Department,R452,B9,08/02/2022 11:34,09/02/2022 04:04,N/A
+885,515,13,Ward,Respiratory Ward 3,R233,B1,09/02/2022 04:04,14/02/2022 07:49,Specialist care required
+886,516,14,Emergency Dept,Emergency Department,R360,B6,11/02/2022 12:42,12/02/2022 08:13,N/A
+887,516,22,MICU,Medical ICU,R328,B5,12/02/2022 08:13,16/02/2022 22:00,Bed availability
+888,516,1,Ward,Surgical Ward 4,R327,B5,16/02/2022 22:00,23/02/2022 00:25,Step-down after improvement
+889,517,11,Emergency Dept,Emergency Department,R444,B9,13/02/2022 04:49,13/02/2022 21:06,N/A
+890,517,21,Ward,Medical Ward 2,R213,B11,13/02/2022 21:06,18/02/2022 23:20,Escalation of care
+891,518,6,Ward,Cardiology Ward 1,R468,B9,13/02/2022 06:33,16/02/2022 04:18,N/A
+892,519,22,Emergency Dept,Emergency Department,R467,B3,13/02/2022 16:32,14/02/2022 08:44,N/A
+893,519,26,Ward,Respiratory Ward 3,R434,B12,14/02/2022 08:44,19/02/2022 10:20,Specialist care required
+894,520,28,Ward,Respiratory Ward 3,R112,B3,15/02/2022 11:56,17/02/2022 16:46,N/A
+895,521,6,Ward,Surgical Ward 4,R275,B12,20/02/2022 18:44,23/02/2022 10:23,N/A
+896,522,10,Emergency Dept,Emergency Department,R489,B1,22/02/2022 17:27,23/02/2022 09:16,N/A
+897,522,26,Ward,Respiratory Ward 3,R492,B1,23/02/2022 09:16,28/02/2022 07:58,Specialist care required
+898,523,28,Emergency Dept,Emergency Department,R473,B3,28/02/2022 01:15,28/02/2022 17:38,N/A
+899,523,21,Ward,Respiratory Ward 3,R231,B5,28/02/2022 17:38,05/03/2022 20:36,Specialist care required
+900,524,17,Emergency Dept,Emergency Department,R430,B7,28/02/2022 17:50,01/03/2022 13:40,N/A
+901,524,9,CCU,Coronary Care,R439,B1,01/03/2022 13:40,06/03/2022 05:18,Escalation of care
+902,524,12,Ward,Surgical Ward 4,R405,B7,06/03/2022 05:18,12/03/2022 10:10,Escalation of care
+903,525,1,ward,Respiratory Ward 3,R467,B11,06/03/2022 09:16,12/03/2022 05:49,N/A
+904,526,14,Ward,Respiratory Ward 3,R342,B5,09/03/2022 09:42,12/03/2022 16:06,N/A
+905,527,6,Emergency Dept,Emergency Department,R336,B7,11/03/2022 04:35,12/03/2022 09:46,N/A
+906,527,27,ICU,Intensive Care,R165,B8,12/03/2022 09:46,19/03/2022 05:57,Specialist care required
+907,527,6,Ward,Surgical Ward 4,R385,B7,19/03/2022 05:57,28/03/2022 08:52,Step-down after improvement
+908,528,4,Ward,Respiratory Ward 3,R399,B5,11/03/2022 16:19,13/03/2022 05:53,N/A
+909,529,7,Emergency Dept,Emergency Department,R145,B5,19/03/2022 12:45,20/03/2022 07:21,N/A
+910,529,16,SICU,Surgical ICU,R429,B8,20/03/2022 07:21,24/03/2022 15:58,Specialist care required
+911,529,15,Ward,Cardiology Ward 1,R252,B9,24/03/2022 15:58,30/03/2022 11:29,Escalation of care
+912,530,16,Ward,Surgical Ward 4,R250,B5,22/03/2022 15:38,24/03/2022 20:40,N/A
+913,531,25,Emergency Dept,Emergency Department,R198,B2,23/03/2022 03:36,23/03/2022 19:09,N/A
+914,531,21,Ward,Cardiology Ward 1,R279,B7,23/03/2022 19:09,28/03/2022 15:48,Escalation of care
+915,532,22,Emergency Dept,Emergency Department,R264,B5,27/03/2022 22:06,29/03/2022 01:33,N/A
+916,532,2,CCU,Coronary Care,R345,B4,29/03/2022 01:33,04/04/2022 11:58,Bed availability
+917,532,22, Ward ,Respiratory Ward 3,R261,B11,04/04/2022 11:58,13/04/2022 01:52,Escalation of care
+918,533,26,Emergency Dept,Emergency Department,R361,B5,29/03/2022 02:26,29/03/2022 10:09,N/A
+919,533,2,CCU,Coronary Care,R168,B4,29/03/2022 10:09,31/03/2022 05:38,Step-down after improvement
+920,533,1,ICU,Intensive Care,R102,B6,31/03/2022 05:38,02/04/2022 01:07,Bed availability
+921,533,19,Ward,Medical Ward 2,R199,B4,02/04/2022 01:07,04/04/2022 11:07,Specialist care required
+922,534,5,Ward,Surgical Ward 4,R496,B6,29/03/2022 02:47,,N/A
+923,535,3,Emergency Dept,Emergency Department,R409,B3,29/03/2022 22:09,30/03/2022 20:52,N/A
+924,90137,26,ICU,Intensive Care,R451,B12,30/03/2022 20:52,05/04/2022 04:41,Bed availability
+925,535,26,Ward,Respiratory Ward 3,R300,B10,05/04/2022 04:41,12/04/2022 07:08,Bed availability
+926,536,13,Emergency Dept,Emergency Department,R154,B2,30/03/2022 13:13,31/03/2022 00:38,N/A
+927,536,15,Ward,Cardiology Ward 1,R434,B8,31/03/2022 00:38,03/04/2022 14:22,Specialist care required
+928,537,20,Ward,Surgical Ward 4,R142,B5,30/03/2022 14:32,03/04/2022 09:23,N/A
+929,538,28,Ward,Cardiology Ward 1,R312,B2,01/04/2022 01:09,05/04/2022 00:44,N/A
+930,539,14,Emergency Dept,Emergency Department,R432,B4,08/04/2022 00:22,08/04/2022 14:53,N/A
+931,539,1,Ward,Medical Ward 2,R495,B8,08/04/2022 14:53,13/04/2022 03:49,Step-down after improvement
+932,540,8,EMERGENCY DEPT,Emergency Department,R226,B11,10/04/2022 20:07,11/04/2022 22:34,N/A
+933,540,13,Ward,Medical Ward 2,R261,B12,11/04/2022 22:34,20/04/2022 04:58,Step-down after improvement
+934,541,2,Emergency Dept,Emergency Department,R421,B5,13/04/2022 02:05,14/04/2022 02:13,N/A
+935,541,10,MICU,Medical ICU,R254,B4,14/04/2022 02:13,19/04/2022 18:01,Escalation of care
+936,541,2,Ward,Cardiology Ward 1,R237,B4,19/04/2022 18:01,27/04/2022 07:06,Escalation of care
+937,542,6,Ward,Surgical Ward 4,R456,B3,17/04/2022 05:17,19/04/2022 05:12,N/A
+938,543,14,Emergency Dept,Emergency Department,R301,B4,18/04/2022 06:45,18/04/2022 17:09,N/A
+939,543,15,Ward,Medical Ward 2,R278,B10,18/04/2022 17:09,21/04/2022 23:12,Step-down after improvement
+940,544,20,Emergency Dept,Emergency Department,R244,B7,21/04/2022 09:52,22/04/2022 04:04,N/A
+941,544,10,Ward,Medical Ward 2,R405,B1,22/04/2022 04:04,27/04/2022 20:41,Escalation of care
+942,545,9,Emergency Dept,Emergency Department,R239,B8,21/04/2022 16:49,22/04/2022 20:17,N/A
+943,545,7,ICU,Intensive Care,R192,B10,22/04/2022 20:17,29/04/2022 06:50,Step-down after improvement
+944,90620,14,Ward,Medical Ward 2,R424,B5,29/04/2022 06:50,07/05/2022 20:57,Escalation of care
+945,546,12,Ward,Surgical Ward 4,R252,B10,23/04/2022 04:45,25/04/2022 05:10,N/A
+946,547,16,Emergency Dept,Emergency Department,R359,B6,24/04/2022 09:28,25/04/2022 03:30,N/A
+947,547,14,ICU,Intensive Care,R102,B7,25/04/2022 03:30,29/04/2022 08:57,Escalation of care
+948,547,1,Ward  ,Surgical Ward 4,R175,B10,29/04/2022 08:57,05/05/2022 00:15,Bed availability
+949,548,8,Ward,Cardiology Ward 1,R303,B6,25/04/2022 22:44,29/04/2022 18:17,N/A
+950,549,8,emergency dept,Emergency Department,R318,B9,27/04/2022 03:15,28/04/2022 11:29,N/A
+951,549,18,Ward,Medical Ward 2,R309,B7,28/04/2022 11:29,08/05/2022 13:22,Escalation of care
+952,550,24,Ward,Respiratory Ward 3,R269,B8,29/04/2022 01:01,01/05/2022 14:01,N/A
+953,551,15,Ward,Cardiology Ward 1,R376,B11,29/04/2022 07:12,04/05/2022 21:46,N/A
+954,552,27,Emergency Dept,Emergency Department,R172,B3,30/04/2022 10:43,01/05/2022 14:32,N/A
+955,552,26,Ward,Medical Ward 2,R274,B8,01/05/2022 14:32,10/05/2022 07:11,Bed availability
+956,553,27,Emergency Dept,Emergency Department,R491,B3,01/05/2022 17:34,02/05/2022 05:14,N/A
+957,553,16,Ward,Surgical Ward 4,R475,B6,02/05/2022 05:14,05/05/2022 20:52,Specialist care required
+958,554,26,Emergency Dept,Emergency Department,R427,B12,05/05/2022 03:30,05/05/2022 20:30,N/A
+959,554,4,Ward,Medical Ward 2,R329,B4,05/05/2022 20:30,11/05/2022 04:04,Step-down after improvement
+960,555,9,Emergency Dept,Emergency Department,R179,B7,05/05/2022 10:11,06/05/2022 01:46,N/A
+961,555,28,Ward,Surgical Ward 4,R372,B12,06/05/2022 01:46,10/05/2022 22:44,Step-down after improvement
+962,556,20,Ward,Respiratory Ward 3,R104,B10,08/05/2022 16:43,11/05/2022 03:49,N/A
+963,557,11,Emergency Dept,Emergency Department,R493,B10,11/05/2022 05:55,12/05/2022 01:14,N/A
+964,557,23,Ward,Cardiology Ward 1,R190,B9,12/05/2022 01:14,18/05/2022 02:13,Bed availability
+965,558,11,Emergency Dept,Emergency Department,R480,B12,11/05/2022 21:29,12/05/2022 21:45,N/A
+966,558,23,Ward,Surgical Ward 4,R315,B7,12/05/2022 21:45,20/05/2022 11:45,Bed availability
+967,559,18,Emergency Dept,Emergency Department,R486,B3,14/05/2022 07:31,15/05/2022 13:40,N/A
+968,559,26,CCU,Coronary Care,R208,B6,15/05/2022 13:40,22/05/2022 15:16,Escalation of care
+969,559,2,Ward,Respiratory Ward 3,R218,B1,22/05/2022 15:16,01/06/2022 01:25,Step-down after improvement
+970,560,18,Ward,Medical Ward 2,R333,B1,14/05/2022 19:13,18/05/2022 19:31,N/A
+971,561,27,Ward,Respiratory Ward 3,R112,B6,15/05/2022 02:19,19/05/2022 20:39,N/A
+972,562,3,Ward,Medical Ward 2,R424,B8,16/05/2022 01:37,17/05/2022 02:25,N/A
+973,563,24,Emergency Dept,Emergency Department,R387,B2,18/05/2022 15:55,19/05/2022 09:12,N/A
+974,563,19,Ward,Surgical Ward 4,R170,B2,19/05/2022 09:12,24/05/2022 18:51,Specialist care required
+975,564,20,Emergency Dept,Emergency Department,R147,B8,26/05/2022 09:56,27/05/2022 05:30,N/A
+976,564,2,Ward,Cardiology Ward 1,R230,B8,27/05/2022 05:30,02/06/2022 08:15,Step-down after improvement
+977,565,14,Ward,Respiratory Ward 3,R114,B5,29/05/2022 14:29,01/06/2022 22:01,N/A
+978,566,4,Emergency Dept,Emergency Department,R249,B8,31/05/2022 06:40,01/06/2022 00:09,N/A
+979,566,19,ICU,Intensive Care,R313,B6,01/06/2022 00:09,05/06/2022 02:34,Bed availability
+980,566,14,Ward,Surgical Ward 4,R104,B1,05/06/2022 02:34,10/06/2022 13:50,Bed availability
+981,567,13,Emergency Dept,Emergency Department,R421,B10,04/06/2022 21:13,05/06/2022 15:05,N/A
+982,567,1,Ward,Medical Ward 2,R404,B3,05/06/2022 15:05,11/06/2022 05:10,Bed availability
+983,568,22,Emergency Dept,Emergency Department,R435,B11,06/06/2022 23:44,07/06/2022 16:43,N/A
+984,568,27,Ward,Surgical Ward 4,R164,B12,07/06/2022 16:43,13/06/2022 00:07,Specialist care required
+985,569,22,emergency dept,Emergency Department,R476,B5,15/06/2022 04:02,15/06/2022 15:27,N/A
+986,569,13,Ward,Medical Ward 2,R302,B8,15/06/2022 15:27,19/06/2022 05:11,Specialist care required
+987,570,6,Emergency Dept,Emergency Department,R245,B3,15/06/2022 16:06,16/06/2022 13:04,N/A
+988,570,16,SICU,Surgical ICU,R309,B2,16/06/2022 13:04,21/06/2022 11:01,Bed availability
+989,570,18,Ward,Surgical Ward 4,R326,B4,21/06/2022 11:01,28/06/2022 00:19,Specialist care required
+990,571,15,Ward,Respiratory Ward 3,R454,B1,16/06/2022 09:33,19/06/2022 00:19,N/A
+991,572,19,Ward,Cardiology Ward 1,R122,B12,18/06/2022 01:08,22/06/2022 23:19,N/A
+992,573,11,Ward,Medical Ward 2,R334,B1,18/06/2022 04:07,21/06/2022 02:50,N/A
+993,574,21,Emergency Dept,Emergency Department,R173,B6,19/06/2022 00:58,19/06/2022 18:36,N/A
+994,574,19,CCU,Coronary Care,R201,B6,19/06/2022 18:36,23/06/2022 21:47,Bed availability
+995,574,26,Ward,Cardiology Ward 1,R194,B7,23/06/2022 21:47,29/06/2022 10:03,Specialist care required
+996,575,9,Ward,Cardiology Ward 1,R273,B10,19/06/2022 09:34,23/06/2022 17:30,N/A
+997,576,25,Ward,Surgical Ward 4,R427,B2,28/06/2022 14:16,02/07/2022 11:14,N/A
+998,577,23,Emergency Dept,Emergency Department,R138,B6,30/06/2022 01:25,30/06/2022 21:07,N/A
+999,577,20,ICU,Intensive Care,R212,B8,30/06/2022 21:07,05/07/2022 11:59,Escalation of care
+1000,577,1,Ward,Medical Ward 2,R159,B6,05/07/2022 11:59,11/07/2022 15:50,Escalation of care
+1001,578,21,Ward,Respiratory Ward 3,R448,B8,01/07/2022 21:12,05/07/2022 17:57,N/A
+1002,579,25,Ward,Respiratory Ward 3,R158,B7,10/07/2022 11:14,13/07/2022 12:37,N/A
+1003,580,1,Ward,Cardiology Ward 1,R134,B4,10/07/2022 21:45,13/07/2022 01:16,N/A
+1004,581,27,Ward,Respiratory Ward 3,R457,B9,20/07/2022 02:54,23/07/2022 12:55,N/A
+1005,582,10,Ward,Respiratory Ward 3,R441,B1,22/07/2022 13:36,25/07/2022 08:25,N/A
+1006,583,26,Ward,Medical Ward 2,R359,B8,23/07/2022 03:39,25/07/2022 20:28,N/A
+1007,584,11,Ward,Surgical Ward 4,R242,B9,25/07/2022 10:14,30/07/2022 04:21,N/A
+1008,585,2,Emergency Dept,Emergency Department,R436,B12,25/07/2022 15:15,26/07/2022 08:45,N/A
+1009,585,14,Ward,Respiratory Ward 3,R176,B6,26/07/2022 08:45,31/07/2022 20:04,Bed availability
+1010,586,7,Emergency Dept,Emergency Department,R358,B5,26/07/2022 08:58,27/07/2022 06:47,N/A
+1011,586,28,SICU,Surgical ICU,R396,B7,27/07/2022 06:47,01/08/2022 09:33,Bed availability
+1012,586,22,Ward  ,Medical Ward 2,R121,B9,01/08/2022 09:33,08/08/2022 05:15,Step-down after improvement
+1013,587,21,Emergency Dept,Emergency Department,R337,B9,30/07/2022 15:09,01/08/2022 00:31,N/A
+1014,587,6,ICU,Intensive Care,R222,B6,01/08/2022 00:31,08/08/2022 20:14,Specialist care required
+1015,587,14,Ward,Respiratory Ward 3,R392,B2,08/08/2022 20:14,19/08/2022 06:33,Bed availability
+1016,588,28,ward,Medical Ward 2,R432,B9,30/07/2022 16:31,04/08/2022 02:29,N/A
+1017,589,27,Emergency Dept,Emergency Department,R335,B4,02/08/2022 23:21,03/08/2022 20:43,N/A
+1018,589,12,Ward,Surgical Ward 4,R252,B1,03/08/2022 20:43,10/08/2022 13:00,Bed availability
+1019,590,11,Emergency Dept,Emergency Department,R142,B10,04/08/2022 07:45,04/08/2022 20:08,N/A
+1020,590,28,Ward,Cardiology Ward 1,R407,B5,04/08/2022 20:08,08/08/2022 17:06,Bed availability
+1021,591,10,Emergency Dept,Emergency Department,R315,B3,04/08/2022 17:06,05/08/2022 03:32,N/A
+1022,591,5,Ward,Medical Ward 2,R113,B2,05/08/2022 03:32,08/08/2022 09:50,Specialist care required
+1023,592,13,Emergency Dept,Emergency Department,R232,B4,04/08/2022 19:06,05/08/2022 18:38,N/A
+1024,592,23,MICU,Medical ICU,R164,B7,05/08/2022 18:38,11/08/2022 07:05,Step-down after improvement
+1025,592,21,Ward,Cardiology Ward 1,R247,B8,11/08/2022 07:05,18/08/2022 15:44,Bed availability
+1026,593,4,Emergency Dept,Emergency Department,R203,B12,07/08/2022 14:14,08/08/2022 09:24,N/A
+1027,593,28,Ward,Respiratory Ward 3,R129,B12,08/08/2022 09:24,14/08/2022 09:17,Specialist care required
+1028,594,17,Ward,Cardiology Ward 1,R409,B5,09/08/2022 09:10,12/08/2022 08:37,N/A
+1029,595,25,Emergency Dept,Emergency Department,R300,B11,10/08/2022 17:44,11/08/2022 14:21,N/A
+1030,595,8,ICU,Intensive Care,R425,B3,11/08/2022 14:21,16/08/2022 10:22,Escalation of care
+1031,595,2,Ward,Surgical Ward 4,R329,B11,16/08/2022 10:22,22/08/2022 21:06,Escalation of care
+1032,596,17,Ward,Respiratory Ward 3,R491,B7,12/08/2022 20:22,16/08/2022 17:40,N/A
+1033,597,17,Emergency Dept,Emergency Department,R188,B10,13/08/2022 02:20,13/08/2022 23:16,N/A
+1034,597,10,Ward,Respiratory Ward 3,R101,B12,13/08/2022 23:16,20/08/2022 12:24,Step-down after improvement
+1035,598,28,Emergency Dept,Emergency Department,R300,B3,15/08/2022 02:30,16/08/2022 05:00,N/A
+1036,598,11,ICU,Intensive Care,R207,B4,16/08/2022 05:00,22/08/2022 10:08,Bed availability
+1037,598,9,Ward  ,Medical Ward 2,R261,B6,22/08/2022 10:08,30/08/2022 17:01,Escalation of care
+1038,599,7,Ward,Surgical Ward 4,R462,B11,19/08/2022 01:32,22/08/2022 01:10,N/A
+1039,600,5,Ward,Cardiology Ward 1,R474,B12,19/08/2022 15:52,22/08/2022 21:25,N/A
+1040,601,2,Emergency Dept,Emergency Department,R238,B8,20/08/2022 17:06,21/08/2022 10:19,N/A
+1041,601,24,Ward,Cardiology Ward 1,R319,B9,21/08/2022 10:19,26/08/2022 19:28,Specialist care required
+1042,602,28,Emergency Dept,Emergency Department,R335,B5,22/08/2022 00:20,22/08/2022 12:28,N/A
+1043,602,1,ICU,Intensive Care,R313,B10,22/08/2022 12:28,25/08/2022 08:43,Bed availability
+1044,602,6,Ward,Surgical Ward 4,R103,B8,25/08/2022 08:43,29/08/2022 03:43,Escalation of care
+1045,603,22,Emergency Dept,Emergency Department,R381,B4,23/08/2022 03:28,24/08/2022 01:31,N/A
+1046,603,12,ICU,Intensive Care,R195,B12,24/08/2022 01:31,29/08/2022 05:36,Escalation of care
+1047,603,16,Ward,Surgical Ward 4,R349,B12,29/08/2022 05:36,05/09/2022 03:04,Specialist care required
+1048,604,12,Emergency Dept,Emergency Department,R471,B8,23/08/2022 15:05,24/08/2022 12:55,N/A
+1049,604,15,Ward,Surgical Ward 4,R350,B7,24/08/2022 12:55,31/08/2022 08:44,Specialist care required
+1050,605,15,Emergency Dept,Emergency Department,R298,B8,23/08/2022 21:21,24/08/2022 20:47,N/A
+1051,605,14,ICU,Intensive Care,R329,B2,24/08/2022 20:47,30/08/2022 08:40,Specialist care required
+1052,605,4, Ward ,Medical Ward 2,R118,B1,30/08/2022 08:40,06/09/2022 16:32,Step-down after improvement
+1053,606,19,Ward,Respiratory Ward 3,R303,B11,24/08/2022 15:41,28/08/2022 03:19,N/A
+1054,607,19,Emergency Dept,Emergency Department,R157,B1,28/08/2022 10:31,29/08/2022 08:03,N/A
+1055,607,8,CCU,Coronary Care,R286,B5,29/08/2022 08:03,03/09/2022 09:15,Bed availability
+1056,607,26,Ward,Surgical Ward 4,R490,B1,03/09/2022 09:15,10/09/2022 02:54,Specialist care required
+1057,608,15,Ward,Respiratory Ward 3,R101,B8,30/08/2022 00:06,31/08/2022 16:13,N/A
+1058,609,16,Ward,Surgical Ward 4,R116,B2,30/08/2022 02:27,01/09/2022 22:00,N/A
+1059,610,18,Emergency Dept,Emergency Department,R393,B12,02/09/2022 10:16,03/09/2022 01:37,N/A
+1060,610,26,Ward,Respiratory Ward 3,R161,B3,03/09/2022 01:37,07/09/2022 20:50,Specialist care required
+1061,611,21,Emergency Dept,Emergency Department,R151,B12,03/09/2022 21:47,04/09/2022 19:25,N/A
+1062,611,13,Ward,Medical Ward 2,R279,B11,04/09/2022 19:25,11/09/2022 13:48,Specialist care required
+1063,612,28,Emergency Dept,Emergency Department,R463,B4,04/09/2022 07:47,04/09/2022 20:04,N/A
+1064,612,2,Ward,Cardiology Ward 1,R265,B7,04/09/2022 20:04,08/09/2022 16:17,Specialist care required
+1065,613,14,Emergency Dept,Emergency Department,R241,B6,08/09/2022 00:38,08/09/2022 13:57,N/A
+1066,613,19,Ward,Cardiology Ward 1,R430,B2,08/09/2022 13:57,12/09/2022 17:55,Bed availability
+1067,614,12,Ward,Surgical Ward 4,R108,B6,13/09/2022 14:24,17/09/2022 05:59,N/A
+1068,615,25, Emergency Dept ,Emergency Department,R277,B7,17/09/2022 23:04,18/09/2022 20:24,N/A
+1069,615,6,Ward,Surgical Ward 4,R180,B6,18/09/2022 20:24,25/09/2022 12:29,Bed availability
+1070,616,24,Ward,Medical Ward 2,R211,B6,18/09/2022 04:59,22/09/2022 19:28,N/A
+1071,617,15,Emergency Dept,Emergency Department,R420,B7,22/09/2022 05:42,23/09/2022 09:47,N/A
+1072,617,3,Ward,Medical Ward 2,R156,B11,23/09/2022 09:47,02/10/2022 04:30,Step-down after improvement
+1073,618,20,Ward,Medical Ward 2,R429,B9,22/09/2022 06:15,26/09/2022 11:52,N/A
+1074,619,26,ward,Surgical Ward 4,R250,B3,22/09/2022 15:54,27/09/2022 08:27,N/A
+1075,620,20,Ward,Cardiology Ward 1,R461,B3,24/09/2022 11:13,26/09/2022 03:43,N/A
+1076,621,15,Ward,Respiratory Ward 3,R133,B2,27/09/2022 04:07,30/09/2022 02:49,N/A
+1077,622,28,Ward,Medical Ward 2,R353,B12,27/09/2022 05:11,28/09/2022 15:25,N/A
+1078,623,18,Emergency Dept,Emergency Department,R135,B7,28/09/2022 14:41,29/09/2022 12:38,N/A
+1079,623,9,Ward,Surgical Ward 4,R384,B8,29/09/2022 12:38,06/10/2022 09:22,Specialist care required
+1080,624,13,Emergency Dept,Emergency Department,R257,B7,28/09/2022 19:23,29/09/2022 17:32,N/A
+1081,624,11,MICU,Medical ICU,R493,B10,29/09/2022 17:32,04/10/2022 22:08,Bed availability
+1082,624,20,Ward,Surgical Ward 4,R477,B11,04/10/2022 22:08,11/10/2022 20:17,Step-down after improvement
+1083,625,21,Emergency Dept,Emergency Department,R133,B9,01/10/2022 16:02,02/10/2022 21:33,N/A
+1084,625,3,CCU,Coronary Care,R250,B4,02/10/2022 21:33,09/10/2022 19:35,Escalation of care
+1085,625,5,Ward,Cardiology Ward 1,R363,B11,09/10/2022 19:35,19/10/2022 01:00,Bed availability
+1086,626,5,Ward,Medical Ward 2,R358,B2,05/10/2022 04:56,08/10/2022 22:14,N/A
+1087,627,15,Emergency Dept,Emergency Department,R359,B6,08/10/2022 23:36,09/10/2022 20:58,N/A
+1088,627,17,Ward,Cardiology Ward 1,R450,B3,09/10/2022 20:58,16/10/2022 13:13,Step-down after improvement
+1089,628,18,Ward,Respiratory Ward 3,R417,B12,15/10/2022 18:40,,N/A
+1090,629,27,Ward,Respiratory Ward 3,R268,B3,16/10/2022 21:25,19/10/2022 08:15,N/A
+1091,630,6,Ward,Respiratory Ward 3,R421,B11,22/10/2022 23:19,24/10/2022 23:40,N/A
+1092,631,9,Emergency Dept,Emergency Department,R494,B9,25/10/2022 18:05,26/10/2022 23:15,N/A
+1093,631,2,ICU,Intensive Care,R157,B4,26/10/2022 23:15,02/11/2022 19:23,Specialist care required
+1094,631,23,Ward,Surgical Ward 4,R298,B5,02/11/2022 19:23,11/11/2022 22:15,Escalation of care
+1095,632,24,Emergency Dept,Emergency Department,R326,B6,26/10/2022 05:58,26/10/2022 22:36,N/A
+1096,632,4,SICU,Surgical ICU,R217,B6,26/10/2022 22:36,30/10/2022 20:13,Step-down after improvement
+1097,632,24,Ward,Respiratory Ward 3,R123,B7,30/10/2022 20:13,05/11/2022 01:05,Bed availability
+1098,633,23,Ward,Cardiology Ward 1,R281,B12,31/10/2022 00:06,30/10/2022 20:06,N/A
+1099,634,2,Ward,Cardiology Ward 1,R202,B7,05/11/2022 01:19,06/11/2022 22:41,N/A
+1100,635,22,Emergency Dept,Emergency Department,R161,B2,05/11/2022 11:27,06/11/2022 00:54,N/A
+1101,90267,27,ICU,Intensive Care,R158,B3,06/11/2022 00:54,09/11/2022 04:38,Bed availability
+1102,635,20,Ward,Respiratory Ward 3,R188,B8,09/11/2022 04:38,13/11/2022 09:39,Specialist care required
+1103,636,3,Emergency Dept,Emergency Department,R494,B2,09/11/2022 02:17,10/11/2022 10:43,N/A
+1104,636,27,Ward,Surgical Ward 4,R180,B10,10/11/2022 10:43,20/11/2022 14:04,Step-down after improvement
+1105,637,26,Ward,Surgical Ward 4,R277,B4,09/11/2022 09:12,12/11/2022 12:54,N/A
+1106,638,22,Ward,Respiratory Ward 3,R120,B7,10/11/2022 13:37,13/11/2022 20:48,N/A
+1107,639,5,Emergency Dept,Emergency Department,R169,B7,11/11/2022 20:08,13/11/2022 02:57,N/A
+1108,639,20,icu,Intensive Care,R430,B4,13/11/2022 02:57,20/11/2022 08:22,Step-down after improvement
+1109,639,19,Ward,Medical Ward 2,R359,B12,20/11/2022 08:22,29/11/2022 23:38,Specialist care required
+1110,640,7,Ward,Surgical Ward 4,R205,B1,12/11/2022 05:27,13/11/2022 09:29,N/A
+1111,641,5,Emergency Dept,Emergency Department,R388,B9,14/11/2022 05:15,14/11/2022 23:43,N/A
+1112,641,4,Ward,Cardiology Ward 1,R175,B1,14/11/2022 23:43,20/11/2022 18:18,Escalation of care
+1113,642,5,Ward,Medical Ward 2,R397,B1,18/11/2022 19:33,20/11/2022 08:56,N/A
+1114,643,19,Ward,Cardiology Ward 1,R168,B9,23/11/2022 01:26,26/11/2022 07:59,N/A
+1115,644,5,Ward,Surgical Ward 4,R178,B1,25/11/2022 23:11,24/11/2022 14:11,N/A
+1116,645,5,Ward,Cardiology Ward 1,R450,B8,27/11/2022 16:31,03/12/2022 03:46,N/A
+1117,646,24,Emergency Dept,Emergency Department,R487,B11,01/12/2022 15:23,02/12/2022 15:06,N/A
+1118,646,17,MICU,Medical ICU,R354,B12,02/12/2022 15:06,08/12/2022 04:32,Step-down after improvement
+1119,646,19,Ward,Cardiology Ward 1,R486,B9,08/12/2022 04:32,15/12/2022 14:29,Step-down after improvement
+1120,647,2,Emergency Dept,Emergency Department,R263,B6,02/12/2022 02:55,02/12/2022 18:42,N/A
+1121,647,18,SICU,Surgical ICU,R390,B8,02/12/2022 18:42,06/12/2022 11:29,Specialist care required
+1122,647,28,Ward,Medical Ward 2,R150,B12,06/12/2022 11:29,11/12/2022 09:54,Bed availability
+1123,648,19,Ward,Surgical Ward 4,R274,B8,03/12/2022 10:36,07/12/2022 21:16,N/A
+1124,649,2,Ward,Surgical Ward 4,R303,B5,04/12/2022 02:38,05/12/2022 19:29,N/A
+1125,650,22,Ward,Surgical Ward 4,R256,B4,08/12/2022 22:13,11/12/2022 19:36,N/A
+1126,651,21,Emergency Dept,Emergency Department,R233,B3,11/12/2022 12:58,12/12/2022 03:57,N/A
+1127,651,8,Ward,Surgical Ward 4,R187,B12,12/12/2022 03:57,16/12/2022 20:22,Step-down after improvement
+1128,652,6,Emergency Dept,Emergency Department,R402,B10,15/12/2022 05:19,16/12/2022 04:59,N/A
+1129,652,21,MICU,Medical ICU,R440,B4,16/12/2022 04:59,21/12/2022 18:08,Escalation of care
+1130,652,11,Ward,Surgical Ward 4,R386,B2,21/12/2022 18:08,29/12/2022 03:41,Bed availability
+1131,653,16,Ward,Cardiology Ward 1,R121,B8,15/12/2022 09:15,17/12/2022 03:11,N/A
+1132,654,5,Emergency Dept,Emergency Department,R327,B5,15/12/2022 22:48,16/12/2022 10:07,N/A
+1133,654,3,Ward,Respiratory Ward 3,R228,B11,16/12/2022 10:07,19/12/2022 23:06,Escalation of care
+1134,655,18,Emergency Dept,Emergency Department,R414,B10,18/12/2022 06:41,18/12/2022 22:13,N/A
+1135,655,28,SICU,Surgical ICU,R489,B5,18/12/2022 22:13,22/12/2022 13:35,Bed availability
+1136,655,15,CCU,Coronary Care,R444,B5,22/12/2022 13:35,26/12/2022 04:57,Escalation of care
+1137,655,18,Ward,Cardiology Ward 1,R180,B12,26/12/2022 04:57,31/12/2022 01:29,Specialist care required
+1138,656,10,Emergency Dept,Emergency Department,R378,B6,22/12/2022 18:53,23/12/2022 17:39,N/A
+1139,656,10,Ward,Cardiology Ward 1,R273,B9,23/12/2022 17:39,30/12/2022 20:27,Escalation of care
+1140,657,2,Emergency Dept,Emergency Department,R270,B5,27/12/2022 05:23,27/12/2022 17:23,N/A
+1141,657,11,Ward,Cardiology Ward 1,R294,B9,27/12/2022 17:23,31/12/2022 11:31,Escalation of care
+1142,658,5,Ward,Medical Ward 2,R240,B4,31/12/2022 01:02,02/01/2023 06:58,N/A
+1143,659,15,Emergency Dept,Emergency Department,R314,B9,01/01/2023 20:22,02/01/2023 13:58,N/A
+1144,659,12,MICU,Medical ICU,R244,B2,02/01/2023 13:58,06/01/2023 17:03,Bed availability
+1145,659,7,Ward,Cardiology Ward 1,R311,B11,06/01/2023 17:03,12/01/2023 05:12,Escalation of care
+1146,660,25,Ward,Medical Ward 2,R419,B9,07/01/2023 23:37,12/01/2023 20:23,N/A
+1147,661,1,Ward,Cardiology Ward 1,R109,B2,10/01/2023 01:28,14/01/2023 19:06,N/A
+1148,662,1,Ward,Medical Ward 2,R154,B3,12/01/2023 18:00,11/01/2023 15:00,N/A
+1149,663,18,Ward,Cardiology Ward 1,R453,B9,13/01/2023 16:22,16/01/2023 03:11,N/A
+1150,664,13,Emergency Dept,Emergency Department,R338,B11,15/01/2023 07:57,16/01/2023 11:19,N/A
+1151,664,9,Ward,Respiratory Ward 3,R442,B4,16/01/2023 11:19,25/01/2023 00:34,Step-down after improvement
+1152,665,1,Ward,Medical Ward 2,R379,B9,21/01/2023 13:43,26/01/2023 12:27,N/A
+1153,666,4,Ward,Surgical Ward 4,R310,B10,22/01/2023 16:51,25/01/2023 09:20,N/A
+1154,667,6,Ward,Respiratory Ward 3,R290,B2,24/01/2023 17:36,29/01/2023 14:42,N/A
+1155,668,15,Ward,Medical Ward 2,R423,B5,31/01/2023 00:15,02/02/2023 23:14,N/A
+1156,669,28,Ward,Respiratory Ward 3,R462,B8,06/02/2023 13:49,12/02/2023 10:59,N/A
+1157,670,15,Ward,Medical Ward 2,R349,B7,10/02/2023 21:15,13/02/2023 13:08,N/A
+1158,671,15,Emergency Dept,Emergency Department,R146,B11,10/02/2023 22:09,11/02/2023 17:33,N/A
+1159,671,2,Ward,Cardiology Ward 1,R197,B11,11/02/2023 17:33,17/02/2023 19:04,Escalation of care
+1160,672,1,Emergency Dept,Emergency Department,R308,B7,11/02/2023 03:44,11/02/2023 20:46,N/A
+1161,672,25,MICU,Medical ICU,R212,B10,11/02/2023 20:46,15/02/2023 20:36,Step-down after improvement
+1162,672,1,CCU,Coronary Care,R292,B1,15/02/2023 20:36,19/02/2023 20:26,Escalation of care
+1163,672,2,Ward,Cardiology Ward 1,R339,B4,19/02/2023 20:26,25/02/2023 04:15,Bed availability
+1164,673,16,Emergency Dept,Emergency Department,R287,B6,12/02/2023 05:13,12/02/2023 14:57,N/A
+1165,673,20,Ward,Cardiology Ward 1,R154,B12,12/02/2023 14:57,15/02/2023 15:57,Bed availability
+1166,674,18,Emergency Dept,Emergency Department,R126,B12,13/02/2023 00:01,13/02/2023 13:19,N/A
+1167,674,13,MICU,Medical ICU,R324,B12,13/02/2023 13:19,16/02/2023 16:10,Specialist care required
+1168,674,6,Ward,Medical Ward 2,R114,B8,16/02/2023 16:10,20/02/2023 20:00,Bed availability
+1169,675,22,Emergency Dept,Emergency Department,R204,B8,13/02/2023 17:24,14/02/2023 15:43,N/A
+1170,675,27,SICU,Surgical ICU,R233,B6,14/02/2023 15:43,19/02/2023 21:15,Step-down after improvement
+1171,675,14,Ward,Medical Ward 2,R403,B12,19/02/2023 21:15,26/02/2023 20:39,Escalation of care
+1172,676,22,Ward,Surgical Ward 4,R184,B11,17/02/2023 03:34,21/02/2023 14:41,N/A
+1173,677,5,Emergency Dept,Emergency Department,R315,B5,17/02/2023 14:08,18/02/2023 04:59,N/A
+1174,677,25,ICU,Intensive Care,R444,B3,18/02/2023 04:59,21/02/2023 16:36,Bed availability
+1175,677,14,Ward,Surgical Ward 4,R393,B2,21/02/2023 16:36,26/02/2023 08:07,Step-down after improvement
+1176,678,4,Emergency Dept,Emergency Department,R141,B11,19/02/2023 10:04,19/02/2023 21:06,N/A
+1177,678,13,Ward,Respiratory Ward 3,R223,B1,19/02/2023 21:06,23/02/2023 07:56,Specialist care required
+1178,679,18,Emergency Dept,Emergency Department,R395,B1,21/02/2023 05:24,22/02/2023 09:42,N/A
+1179,679,5,CCU,Coronary Care,R114,B5,22/02/2023 09:42,01/03/2023 00:54,Step-down after improvement
+1180,679,28,Ward,Surgical Ward 4,R202,B6,01/03/2023 00:54,09/03/2023 21:12,Step-down after improvement
+1181,680,3,Ward,Respiratory Ward 3,R430,B3,22/02/2023 18:04,24/02/2023 05:30,N/A
+1182,681,7,Emergency Dept,Emergency Department,R122,B6,23/02/2023 19:19,24/02/2023 08:56,N/A
+1183,681,25,Ward,Medical Ward 2,R331,B11,24/02/2023 08:56,28/02/2023 15:09,Step-down after improvement
+1184,682,11,Ward,Surgical Ward 4,R219,B9,24/02/2023 21:35,27/02/2023 18:38,N/A
+1185,683,23,Ward,Respiratory Ward 3,R451,B7,26/02/2023 02:35,28/02/2023 09:10,N/A
+1186,684,10,Emergency Dept,Emergency Department,R451,B2,27/02/2023 02:13,28/02/2023 04:06,N/A
+1187,684,24,CCU,Coronary Care,R137,B11,28/02/2023 04:06,06/03/2023 05:41,Specialist care required
+1188,684,2,Ward,Surgical Ward 4,R278,B2,06/03/2023 05:41,14/03/2023 07:50,Step-down after improvement
+1189,685,12,Ward,Cardiology Ward 1,R368,B8,02/03/2023 22:33,05/03/2023 12:31,N/A
+1190,686,9,Emergency Dept,Emergency Department,R214,B6,04/03/2023 04:28,04/03/2023 12:51,N/A
+1191,686,26,Ward,Cardiology Ward 1,R364,B11,04/03/2023 12:51,07/03/2023 03:44,Escalation of care
+1192,687,6,Emergency Dept  ,Emergency Department,R221,B5,09/03/2023 17:33,10/03/2023 19:21,N/A
+1193,687,22,Ward,Medical Ward 2,R486,B8,10/03/2023 19:21,18/03/2023 20:57,Step-down after improvement
+1194,688,20,Ward,Cardiology Ward 1,R496,B6,11/03/2023 14:40,15/03/2023 07:54,N/A
+1195,689,12,Emergency Dept,Emergency Department,R284,B3,11/03/2023 15:51,12/03/2023 14:04,N/A
+1196,689,7,Ward,Medical Ward 2,R112,B1,12/03/2023 14:04,19/03/2023 12:45,Specialist care required
+1197,90085,4,Emergency Dept,Emergency Department,R123,B12,18/03/2023 07:20,19/03/2023 07:22,N/A
+1198,690,11,Ward,Surgical Ward 4,R397,B7,19/03/2023 07:22,26/03/2023 19:37,Escalation of care
+1199,691,25,Ward,Respiratory Ward 3,R220,B3,19/03/2023 03:36,23/03/2023 20:28,N/A
+1200,692,5,Ward,Cardiology Ward 1,R193,B4,22/03/2023 05:01,26/03/2023 03:59,N/A
+1201,693,1,Emergency Dept,Emergency Department,R152,B12,22/03/2023 22:15,21/03/2023 06:15,N/A
+1202,693,4,ICU,Intensive Care,R399,B4,23/03/2023 20:04,28/03/2023 22:47,Specialist care required
+1203,693,28,Ward,Respiratory Ward 3,R339,B11,28/03/2023 22:47,04/04/2023 18:26,Step-down after improvement
+1204,694,16,Emergency Dept,Emergency Department,R384,B12,24/03/2023 09:33,24/03/2023 23:02,N/A
+1205,694,23,Ward,Medical Ward 2,R188,B1,24/03/2023 23:02,29/03/2023 04:15,Step-down after improvement
+1206,695,2,Ward,Surgical Ward 4,R125,B12,24/03/2023 15:15,28/03/2023 08:35,N/A
+1207,696,11,Ward,Surgical Ward 4,R245,B6,31/03/2023 07:23,02/04/2023 13:50,N/A
+1208,697,7,Ward,Surgical Ward 4,R261,B7,01/04/2023 20:37,05/04/2023 21:23,N/A
+1209,698,15,Ward,Medical Ward 2,R171,B11,05/04/2023 23:05,08/04/2023 00:36,N/A
+1210,699,12,Emergency Dept,Emergency Department,R203,B12,06/04/2023 22:29,07/04/2023 12:11,N/A
+1211,699,3,ICU,Intensive Care,R461,B10,07/04/2023 12:11,10/04/2023 17:19,Specialist care required
+1212,699,25,Ward,Surgical Ward 4,R158,B6,10/04/2023 17:19,15/04/2023 00:12,Specialist care required
+1213,700,20,Emergency Dept,Emergency Department,R357,B6,07/04/2023 01:25,07/04/2023 18:22,N/A
+1214,700,15,Ward,Cardiology Ward 1,R206,B5,07/04/2023 18:22,13/04/2023 01:30,Escalation of care
+1215,701,8,Emergency Dept,Emergency Department,R186,B5,07/04/2023 09:14,06/04/2023 04:14,N/A
+1216,701,20,SICU,Surgical ICU,R337,B9,08/04/2023 05:28,12/04/2023 23:22,Bed availability
+1217,701,15,Ward,Respiratory Ward 3,R137,B9,12/04/2023 23:22,19/04/2023 07:15,Bed availability
+1218,702,27,Emergency Dept,Emergency Department,R359,B1,09/04/2023 07:28,09/04/2023 16:00,N/A
+1219,702,17,Ward,Surgical Ward 4,R107,B10,09/04/2023 16:00,12/04/2023 08:04,Escalation of care
+1220,703,2,Emergency Dept,Emergency Department,R416,B3,14/04/2023 08:21,15/04/2023 07:59,N/A
+1221,703,11,CCU,Coronary Care,R438,B11,15/04/2023 07:59,20/04/2023 20:55,Step-down after improvement
+1222,703,9,Ward,Surgical Ward 4,R118,B4,20/04/2023 20:55,28/04/2023 06:12,Step-down after improvement
+1223,704,7, Ward ,Cardiology Ward 1,R348,B1,16/04/2023 02:02,18/04/2023 02:55,N/A
+1224,705,27,Emergency Dept,Emergency Department,R449,B5,18/04/2023 01:40,18/04/2023 14:24,N/A
+1225,705,17,Ward,Surgical Ward 4,R225,B10,18/04/2023 14:24,22/04/2023 13:54,Escalation of care
+1226,706,1,Ward,Medical Ward 2,R162,B2,22/04/2023 00:10,25/04/2023 12:26,N/A
+1227,707,26,Emergency Dept,Emergency Department,R258,B6,28/04/2023 11:56,29/04/2023 10:17,N/A
+1228,707,24,CCU,Coronary Care,R383,B8,29/04/2023 10:17,04/05/2023 16:00,Escalation of care
+1229,707,22,Ward,Medical Ward 2,R184,B1,04/05/2023 16:00,11/05/2023 15:39,Escalation of care
+1230,708,1,Ward,Respiratory Ward 3,R450,B2,30/04/2023 13:08,01/05/2023 17:33,N/A
+1231,709,26,Ward,Cardiology Ward 1,R148,B1,30/04/2023 23:15,05/05/2023 14:06,N/A
+1232,710,12,Ward,Respiratory Ward 3,R353,B10,01/05/2023 00:06,03/05/2023 02:31,N/A
+1233,711,11,Emergency Dept,Emergency Department,R109,B7,03/05/2023 23:12,04/05/2023 14:54,N/A
+1234,711,23, Ward ,Respiratory Ward 3,R480,B2,04/05/2023 14:54,09/05/2023 12:43,Escalation of care
+1235,712,27,Ward,Surgical Ward 4,R472,B5,03/05/2023 23:20,06/05/2023 03:30,N/A
+1236,713,20,Emergency Dept,Emergency Department,R434,B12,04/05/2023 11:24,05/05/2023 02:06,N/A
+1237,713,8,Ward,Surgical Ward 4,R440,B6,05/05/2023 02:06,09/05/2023 16:22,Step-down after improvement
+1238,714,27,Ward,Respiratory Ward 3,R390,B12,04/05/2023 21:24,06/05/2023 10:57,N/A
+1239,715,19,Ward,Respiratory Ward 3,R349,B11,05/05/2023 15:37,08/05/2023 01:54,N/A
+1240,716,5,Emergency Dept,Emergency Department,R154,B10,05/05/2023 23:22,06/05/2023 23:49,N/A
+1241,716,15,ICU,Intensive Care,R192,B2,06/05/2023 23:49,12/05/2023 17:24,Bed availability
+1242,716,2,Ward,Medical Ward 2,R381,B9,12/05/2023 17:24,20/05/2023 08:53,Escalation of care
+1243,717,6,Emergency Dept,Emergency Department,R484,B1,10/05/2023 22:02,12/05/2023 03:31,N/A
+1244,717,9,ICU,Intensive Care,R246,B11,12/05/2023 03:31,19/05/2023 01:24,Step-down after improvement
+1245,717,26,Ward,Medical Ward 2,R221,B5,19/05/2023 01:24,28/05/2023 06:37,Bed availability
+1246,718,21,Emergency Dept,Emergency Department,R173,B4,10/05/2023 22:33,11/05/2023 22:15,N/A
+1247,718,20,Ward,Surgical Ward 4,R124,B12,11/05/2023 22:15,19/05/2023 08:03,Escalation of care
+1248,719,13,Ward,Surgical Ward 4,R317,B6,16/05/2023 15:45,22/05/2023 07:42,N/A
+1249,720,1,Ward,Surgical Ward 4,R308,B5,17/05/2023 09:06,19/05/2023 21:43,N/A
+1250,721,19,Ward,Medical Ward 2,R327,B1,21/05/2023 14:10,24/05/2023 18:46,N/A
+1251,722,9,Emergency Dept,Emergency Department,R286,B11,22/05/2023 01:44,22/05/2023 17:52,N/A
+1252,722,20,Ward,Cardiology Ward 1,R245,B1,22/05/2023 17:52,27/05/2023 18:53,Step-down after improvement
+1253,723,15,Ward,Cardiology Ward 1,R424,B6,22/05/2023 11:55,26/05/2023 11:48,N/A
+1254,90913,15,Emergency Dept,Emergency Department,R311,B4,23/05/2023 11:25,24/05/2023 09:26,N/A
+1255,724,10,Ward,Respiratory Ward 3,R445,B4,24/05/2023 09:26,31/05/2023 06:39,Escalation of care
+1256,725,3,Ward,Surgical Ward 4,R309,B7,25/05/2023 00:49,27/05/2023 09:14,N/A
+1257,726,6,Ward,Medical Ward 2,R288,B1,30/05/2023 00:08,04/06/2023 08:53,N/A
+1258,727,25,Emergency Dept,Emergency Department,R408,B10,02/06/2023 17:47,03/06/2023 02:08,N/A
+1259,727,26,ICU,Intensive Care,R418,B10,03/06/2023 02:08,05/06/2023 01:08,Escalation of care
+1260,727,15,CCU,Coronary Care,R286,B4,05/06/2023 01:08,07/06/2023 00:08,Bed availability
+1261,727,23,Ward,Surgical Ward 4,R435,B11,07/06/2023 00:08,09/06/2023 14:49,Step-down after improvement
+1262,728,27,Emergency Dept,Emergency Department,R270,B12,09/06/2023 10:11,10/06/2023 00:12,N/A
+1263,728,3,ICU,Intensive Care,R399,B2,10/06/2023 00:12,13/06/2023 07:07,Bed availability
+1264,728,2,Ward,Surgical Ward 4,R128,B8,13/06/2023 07:07,17/06/2023 16:23,Step-down after improvement
+1265,729,22,Emergency Dept,Emergency Department,R493,B11,09/06/2023 11:44,10/06/2023 03:19,N/A
+1266,729,19,Ward,Medical Ward 2,R439,B4,10/06/2023 03:19,15/06/2023 00:15,Escalation of care
+1267,730,25,Ward,Medical Ward 2,R428,B4,11/06/2023 18:36,13/06/2023 05:12,N/A
+1268,731,2,Ward,Surgical Ward 4,R425,B4,13/06/2023 03:21,14/06/2023 18:26,N/A
+1269,732,26,Ward,Medical Ward 2,R453,B1,13/06/2023 08:51,18/06/2023 20:22,N/A
+1270,733,12,Ward,Surgical Ward 4,R256,B7,15/06/2023 04:00,19/06/2023 08:57,N/A
+1271,734,1,Emergency Dept,Emergency Department,R184,B8,19/06/2023 18:51,20/06/2023 11:23,N/A
+1272,734,24,CCU,Coronary Care,R360,B11,20/06/2023 11:23,24/06/2023 08:24,Specialist care required
+1273,734,10,Ward,Medical Ward 2,R440,B7,24/06/2023 08:24,29/06/2023 12:27,Step-down after improvement
+1274,735,5,Emergency Dept,Emergency Department,R368,B12,19/06/2023 21:43,20/06/2023 17:37,N/A
+1275,735,18,CCU,Coronary Care,R149,B10,20/06/2023 17:37,25/06/2023 09:36,Specialist care required
+1276,735,28,Ward,Respiratory Ward 3,R285,B3,25/06/2023 09:36,01/07/2023 14:57,Bed availability
+1277,736,18,Emergency Dept  ,Emergency Department,R216,B7,21/06/2023 19:40,23/06/2023 00:02,N/A
+1278,736,9,Ward,Surgical Ward 4,R327,B1,23/06/2023 00:02,01/07/2023 20:51,Escalation of care
+1279,737,7,Ward,Cardiology Ward 1,R116,B1,30/06/2023 11:02,05/07/2023 07:40,N/A
+1280,738,8,Ward,Medical Ward 2,R218,B2,02/07/2023 20:02,05/07/2023 03:10,N/A
+1281,739,11,Ward,Respiratory Ward 3,R434,B9,04/07/2023 12:36,08/07/2023 04:02,N/A
+1282,740,2,Emergency Dept,Emergency Department,R443,B1,04/07/2023 12:46,05/07/2023 10:34,N/A
+1283,90554,21,Ward,Respiratory Ward 3,R485,B7,05/07/2023 10:34,12/07/2023 06:09,Bed availability
+1284,741,11,Emergency Dept,Emergency Department,R135,B12,10/07/2023 06:42,10/07/2023 20:46,N/A
+1285,741,7,Ward,Respiratory Ward 3,R300,B11,10/07/2023 20:46,15/07/2023 06:22,Step-down after improvement
+1286,742,5,Ward,Surgical Ward 4,R201,B8,10/07/2023 09:54,15/07/2023 01:57,N/A
+1287,743,27,Emergency Dept,Emergency Department,R265,B4,15/07/2023 08:26,15/07/2023 23:59,N/A
+1288,743,4,Ward,Medical Ward 2,R226,B7,15/07/2023 23:59,20/07/2023 20:37,Specialist care required
+1289,744,1,Emergency Dept,Emergency Department,R246,B8,16/07/2023 10:18,17/07/2023 13:49,N/A
+1290,744,20,Ward,Surgical Ward 4,R127,B7,17/07/2023 13:49,26/07/2023 04:19,Specialist care required
+1291,745,2,Ward,Respiratory Ward 3,R310,B6,23/07/2023 14:41,25/07/2023 08:32,N/A
+1292,746,16,Emergency Dept,Emergency Department,R173,B10,24/07/2023 20:23,25/07/2023 17:28,N/A
+1293,746,17,ICU,Intensive Care,R392,B7,25/07/2023 17:28,30/07/2023 16:04,Bed availability
+1294,746,25,Ward,Cardiology Ward 1,R185,B4,30/07/2023 16:04,06/08/2023 06:14,Escalation of care
+1295,747,15,EMERGENCY DEPT,Emergency Department,R201,B5,28/07/2023 07:19,29/07/2023 02:03,N/A
+1296,747,13,ICU,Intensive Care,R487,B10,29/07/2023 02:03,02/08/2023 11:29,Bed availability
+1297,747,2,Ward,Cardiology Ward 1,R348,B6,02/08/2023 11:29,08/08/2023 08:05,Specialist care required
+1298,748,7,Emergency Dept,Emergency Department,R320,B10,29/07/2023 07:00,29/07/2023 19:40,N/A
+1299,748,25,ICU,Intensive Care,R155,B9,29/07/2023 19:40,01/08/2023 18:58,Specialist care required
+1300,748,9,Ward,Medical Ward 2,R432,B4,01/08/2023 18:58,05/08/2023 18:03,Bed availability
+1301,749,19,Emergency Dept,Emergency Department,R282,B2,08/08/2023 10:19,09/08/2023 07:41,N/A
+1302,749,12,Ward,Surgical Ward 4,R101,B2,09/08/2023 07:41,15/08/2023 23:56,Bed availability
+1303,750,16,Emergency Dept,Emergency Department,R394,B12,11/08/2023 06:31,12/08/2023 08:02,N/A
+1304,750,20,ICU,Intensive Care,R406,B12,12/08/2023 08:02,18/08/2023 07:36,Step-down after improvement
+1305,750,22,Ward,Medical Ward 2,R284,B4,18/08/2023 07:36,26/08/2023 07:03,Escalation of care
+1306,751,9,Ward,Medical Ward 2,R226,B4,12/08/2023 13:00,17/08/2023 09:18,N/A
+1307,752,13,Ward,Surgical Ward 4,R277,B6,14/08/2023 17:16,20/08/2023 13:08,N/A
+1308,753,5,Ward,Respiratory Ward 3,R255,B2,15/08/2023 00:33,19/08/2023 09:12,N/A
+1309,754,26,Emergency Dept,Emergency Department,R369,B9,15/08/2023 02:47,15/08/2023 17:32,N/A
+1310,754,2,Ward,Respiratory Ward 3,R415,B6,15/08/2023 17:32,20/08/2023 08:15,Escalation of care
+1311,755,4,Emergency Dept,Emergency Department,R128,B8,17/08/2023 17:07,18/08/2023 14:45,N/A
+1312,755,26,Ward,Respiratory Ward 3,R442,B1,18/08/2023 14:45,25/08/2023 09:08,Escalation of care
+1313,756,28,Emergency Dept,Emergency Department,R345,B4,19/08/2023 04:51,20/08/2023 12:10,N/A
+1314,756,12,ICU,Intensive Care,R398,B11,20/08/2023 12:10,27/08/2023 20:23,Step-down after improvement
+1315,756,26,Ward,Respiratory Ward 3,R407,B3,27/08/2023 20:23,06/09/2023 15:21,Escalation of care
+1316,757,1,Emergency Dept,Emergency Department,R420,B12,20/08/2023 08:32,21/08/2023 03:32,N/A
+1317,757,9,Ward,Surgical Ward 4,R237,B5,21/08/2023 03:32,27/08/2023 02:02,Specialist care required
+1318,758,12,Ward,Cardiology Ward 1,R394,B1,28/08/2023 02:59,30/08/2023 11:50,N/A
+1319,759,5,Ward,Surgical Ward 4,R258,B9,28/08/2023 19:40,02/09/2023 00:38,N/A
+1320,760,4,Emergency Dept,Emergency Department,R481,B5,30/08/2023 04:20,30/08/2023 21:36,N/A
+1321,760,24,MICU,Medical ICU,R147,B7,30/08/2023 21:36,03/09/2023 22:48,Escalation of care
+1322,760,14,Ward,Surgical Ward 4,R115,B12,03/09/2023 22:48,09/09/2023 08:26,Bed availability
+1323,761,19,Ward,Medical Ward 2,R425,B5,04/09/2023 01:24,08/09/2023 20:41,N/A
+1324,762,5,Ward,Surgical Ward 4,R343,B3,05/09/2023 05:51,06/09/2023 10:08,N/A
+1325,763,5,Emergency Dept,Emergency Department,R436,B12,07/09/2023 09:45,07/09/2023 18:57,N/A
+1326,763,1,Ward,Respiratory Ward 3,R103,B6,07/09/2023 18:57,10/09/2023 16:03,Specialist care required
+1327,764,27,Emergency Dept,Emergency Department,R121,B3,07/09/2023 22:32,08/09/2023 17:57,N/A
+1328,764,25,ICU,Intensive Care,R124,B7,08/09/2023 17:57,13/09/2023 07:10,Specialist care required
+1329,764,12,Ward,Medical Ward 2,R323,B4,13/09/2023 07:10,19/09/2023 08:48,Bed availability
+1330,765,10,Emergency Dept,Emergency Department,R153,B10,10/09/2023 20:46,11/09/2023 16:31,N/A
+1331,765,14,ICU,Intensive Care,R295,B3,11/09/2023 16:31,16/09/2023 07:40,Specialist care required
+1332,765,5,Ward,Cardiology Ward 1,R267,B12,16/09/2023 07:40,,Step-down after improvement
+1333,766,6,Emergency Dept,Emergency Department,R481,B9,10/09/2023 20:55,11/09/2023 16:30,N/A
+1334,766,14,Ward,Cardiology Ward 1,R440,B4,11/09/2023 16:30,17/09/2023 19:29,Bed availability
+1335,767,21,Ward,Medical Ward 2,R232,B8,11/09/2023 00:05,14/09/2023 14:13,N/A
+1336,768,3,WARD,Cardiology Ward 1,R282,B3,17/09/2023 06:16,19/09/2023 11:12,N/A
+1337,769,22,Emergency Dept,Emergency Department,R107,B12,18/09/2023 18:56,19/09/2023 13:06,N/A
+1338,769,17,Ward,Surgical Ward 4,R221,B2,19/09/2023 13:06,25/09/2023 05:22,Specialist care required
+1339,770,25,Emergency Dept,Emergency Department,R243,B7,19/09/2023 14:19,,N/A
+1340,770,21,Ward,Respiratory Ward 3,R278,B12,20/09/2023 03:21,24/09/2023 05:11,Specialist care required
+1341,771,11,Ward,Cardiology Ward 1,R117,B6,22/09/2023 04:23,24/09/2023 06:29,N/A
+1342,772,17,Emergency Dept,Emergency Department,R110,B10,22/09/2023 21:45,23/09/2023 14:43,N/A
+1343,772,26,Ward,Medical Ward 2,R265,B4,23/09/2023 14:43,28/09/2023 22:04,Step-down after improvement
+1344,773,3,Emergency Dept,Emergency Department,R266,B10,23/09/2023 11:59,23/09/2023 21:25,N/A
+1345,773,6,CCU,Coronary Care,R460,B6,23/09/2023 21:25,26/09/2023 02:31,Step-down after improvement
+1346,773,20,ICU,Intensive Care,R367,B6,26/09/2023 02:31,28/09/2023 07:37,Specialist care required
+1347,773,17,Ward,Medical Ward 2,R144,B1,28/09/2023 07:37,01/10/2023 06:26,Escalation of care
+1348,774,12,Emergency Dept,Emergency Department,R411,B12,23/09/2023 18:50,24/09/2023 10:09,N/A
+1349,774,14,ICU,Intensive Care,R483,B5,24/09/2023 10:09,28/09/2023 00:20,Step-down after improvement
+1350,774,3,Ward,Medical Ward 2,R479,B11,28/09/2023 00:20,02/10/2023 19:16,Step-down after improvement
+1351,775,13,Emergency Dept,Emergency Department,R117,B5,26/09/2023 12:35,27/09/2023 04:54,N/A
+1352,775,11,Ward,Respiratory Ward 3,R410,B12,27/09/2023 04:54,02/10/2023 07:20,Escalation of care
+1353,776,5,Ward,Respiratory Ward 3,R436,B6,28/09/2023 03:46,01/10/2023 11:22,N/A
+1354,777,2,Emergency Dept,Emergency Department,R154,B12,28/09/2023 08:06,29/09/2023 01:57,N/A
+1355,777,5,ICU,Intensive Care,R318,B8,29/09/2023 01:57,03/10/2023 06:23,Specialist care required
+1356,777,26,Ward,Respiratory Ward 3,R207,B4,03/10/2023 06:23,08/10/2023 20:19,Step-down after improvement
+1357,778,14,Ward  ,Medical Ward 2,R226,B12,29/09/2023 21:42,29/09/2023 10:42,N/A
+1358,779,14,Emergency Dept,Emergency Department,R371,B8,01/10/2023 13:25,02/10/2023 18:17,N/A
+1359,779,7,ICU,Intensive Care,R236,B1,02/10/2023 18:17,09/10/2023 12:43,Escalation of care
+1360,779,24,Ward,Cardiology Ward 1,R241,B7,09/10/2023 12:43,18/10/2023 13:19,Escalation of care
+1361,780,16,Emergency Dept,Emergency Department,R299,B10,03/10/2023 03:20,03/10/2023 12:05,N/A
+1362,780,18,Ward,Respiratory Ward 3,R387,B2,03/10/2023 12:05,06/10/2023 05:50,Bed availability
+1363,781,14,Ward,Respiratory Ward 3,R459,B8,05/10/2023 18:07,09/10/2023 06:12,N/A
+1364,782,12,Emergency Dept,Emergency Department,R133,B5,07/10/2023 03:23,07/10/2023 20:28,N/A
+1365,782,26,Ward,Medical Ward 2,R297,B6,07/10/2023 20:28,13/10/2023 04:40,Bed availability
+1366,783,24,Emergency Dept,Emergency Department,R390,B10,10/10/2023 01:52,11/10/2023 06:47,N/A
+1367,783,21,Ward,Medical Ward 2,R401,B10,11/10/2023 06:47,20/10/2023 07:45,Bed availability
+1368,784,23,Emergency Dept,Emergency Department,R283,B5,14/10/2023 14:38,15/10/2023 16:48,N/A
+1369,784,11,Ward,Surgical Ward 4,R485,B4,15/10/2023 16:48,23/10/2023 21:08,Specialist care required
+1370,785,6,Emergency Dept,Emergency Department,R156,B6,15/10/2023 14:09,16/10/2023 04:03,N/A
+1371,785,18,MICU,Medical ICU,R422,B1,16/10/2023 04:03,19/10/2023 10:14,Bed availability
+1372,785,7,Ward,Cardiology Ward 1,R284,B10,19/10/2023 10:14,23/10/2023 18:30,Bed availability
+1373,786,13,Ward,Medical Ward 2,R244,B9,18/10/2023 16:41,18/10/2023 07:41,N/A
+1374,787,5,Ward,Medical Ward 2,R251,B9,18/10/2023 21:31,20/10/2023 15:27,N/A
+1375,788,21,Ward,Surgical Ward 4,R480,B1,21/10/2023 03:36,24/10/2023 18:46,N/A
+1376,789,25,Emergency Dept,Emergency Department,R465,B3,23/10/2023 14:23,24/10/2023 05:13,N/A
+1377,789,11,CCU,Coronary Care,R264,B9,24/10/2023 05:13,27/10/2023 16:43,Bed availability
+1378,789,22,Ward,Respiratory Ward 3,R186,B1,27/10/2023 16:43,01/11/2023 08:05,Specialist care required
+1379,790,21,Ward,Surgical Ward 4,R466,B5,28/10/2023 06:24,30/10/2023 12:21,N/A
+1380,791,24,Ward,Medical Ward 2,R265,B8,29/10/2023 04:11,27/10/2023 19:11,N/A
+1381,792,2,Ward,Respiratory Ward 3,R334,B6,29/10/2023 23:41,02/11/2023 00:40,N/A
+1382,793,11,Ward,Medical Ward 2,R385,B5,03/11/2023 22:31,07/11/2023 08:36,N/A
+1383,794,14,Ward,Surgical Ward 4,R165,B1,07/11/2023 07:35,10/11/2023 08:00,N/A
+1384,795,15,Ward,Medical Ward 2,R437,B9,08/11/2023 02:15,12/11/2023 22:36,N/A
+1385,796,9,Emergency Dept,Emergency Department,R430,B1,10/11/2023 05:25,10/11/2023 19:48,N/A
+1386,796,26,Ward,Cardiology Ward 1,R196,B3,10/11/2023 19:48,15/11/2023 07:43,Specialist care required
+1387,797,20,Emergency Dept,Emergency Department,R382,B12,10/11/2023 06:23,11/11/2023 04:26,N/A
+1388,797,22,MICU,Medical ICU,R259,B3,11/11/2023 04:26,16/11/2023 08:29,Escalation of care
+1389,797,1,Ward,Medical Ward 2,R478,B6,16/11/2023 08:29,23/11/2023 05:54,Escalation of care
+1390,798,19,Emergency Dept,Emergency Department,R220,B7,10/11/2023 13:21,11/11/2023 03:50,N/A
+1391,798,19,ICU,Intensive Care,R498,B7,11/11/2023 03:50,14/11/2023 13:23,Specialist care required
+1392,798,20, Ward ,Surgical Ward 4,R180,B6,14/11/2023 13:23,19/11/2023 02:08,Specialist care required
+1393,799,17,Ward,Respiratory Ward 3,R286,B5,10/11/2023 23:48,12/11/2023 21:06,N/A
+1394,800,15,Emergency Dept,Emergency Department,R355,B10,12/11/2023 07:15,12/11/2023 22:48,N/A
+1395,800,26,MICU,Medical ICU,R158,B4,12/11/2023 22:48,16/11/2023 14:19,Bed availability
+1396,800,14,Ward,Cardiology Ward 1,R128,B9,16/11/2023 14:19,21/11/2023 11:03,Escalation of care
+1397,801,24,Emergency Dept,Emergency Department,R387,B12,17/11/2023 07:13,18/11/2023 00:36,N/A
+1398,801,20,Ward,Cardiology Ward 1,R108,B12,18/11/2023 00:36,23/11/2023 11:06,Specialist care required
+1399,802,13,Ward,Medical Ward 2,R137,B10,17/11/2023 12:37,22/11/2023 06:52,N/A
+1400,803,7,Ward,Respiratory Ward 3,R235,B8,19/11/2023 14:18,22/11/2023 03:35,N/A
+1401,804,15,Emergency Dept,Emergency Department,R474,B6,21/11/2023 19:28,22/11/2023 12:05,N/A
+1402,804,16,ICU,Intensive Care,R356,B12,22/11/2023 12:05,26/11/2023 09:37,Bed availability
+1403,804,24,Ward,Surgical Ward 4,R415,B4,26/11/2023 09:37,01/12/2023 14:22,Specialist care required
+1404,805,16,Ward,Respiratory Ward 3,R467,B1,22/11/2023 08:44,27/11/2023 07:14,N/A
+1405,806,8,Ward,Respiratory Ward 3,R196,B12,24/11/2023 21:19,27/11/2023 10:08,N/A
+1406,807,26,Ward,Respiratory Ward 3,R431,B11,25/11/2023 16:47,30/11/2023 12:10,N/A
+1407,808,14,Emergency Dept  ,Emergency Department,R370,B4,26/11/2023 09:13,27/11/2023 06:59,N/A
+1408,808,20,Ward,Surgical Ward 4,R349,B6,27/11/2023 06:59,04/12/2023 02:20,Bed availability
+1409,809,2,Emergency Dept  ,Emergency Department,R376,B3,27/11/2023 05:36,28/11/2023 04:33,N/A
+1410,809,4,CCU,Coronary Care,R189,B7,28/11/2023 04:33,03/12/2023 13:42,Bed availability
+1411,809,19,Ward,Medical Ward 2,R482,B9,03/12/2023 13:42,10/12/2023 17:55,Escalation of care
+1412,810,15,Emergency Dept,Emergency Department,R458,B5,02/12/2023 23:12,03/12/2023 21:08,N/A
+1413,810,9,Ward,Cardiology Ward 1,R480,B8,03/12/2023 21:08,10/12/2023 17:41,Specialist care required
+1414,811,21,Emergency Dept,Emergency Department,R369,B1,03/12/2023 21:13,04/12/2023 14:40,N/A
+1415,811,22,MICU,Medical ICU,R311,B9,04/12/2023 14:40,08/12/2023 16:52,Escalation of care
+1416,811,24,Ward,Cardiology Ward 1,R356,B2,08/12/2023 16:52,14/12/2023 03:50,Specialist care required
+1417,812,26,Ward,Medical Ward 2,R433,B12,06/12/2023 18:08,09/12/2023 20:11,N/A
+1418,813,25,Ward,Respiratory Ward 3,R266,B1,07/12/2023 04:17,08/12/2023 12:47,N/A
+1419,814,1,Emergency Dept,Emergency Department,R287,B8,09/12/2023 10:50,10/12/2023 08:08,N/A
+1420,814,26,SICU,Surgical ICU,R171,B10,10/12/2023 08:08,15/12/2023 07:59,Bed availability
+1421,814,24,Ward,Cardiology Ward 1,R293,B8,15/12/2023 07:59,21/12/2023 23:49,Bed availability
+1422,815,22,Ward,Respiratory Ward 3,R297,B11,09/12/2023 22:05,14/12/2023 07:08,N/A
+1423,816,8,Emergency Dept,Emergency Department,R428,B6,11/12/2023 12:37,12/12/2023 01:26,N/A
+1424,816,25,Ward,Medical Ward 2,R199,B8,12/12/2023 01:26,16/12/2023 01:37,Escalation of care
+1425,817,12,Emergency Dept,Emergency Department,R381,B5,13/12/2023 23:19,15/12/2023 03:15,N/A
+1426,817,25,Ward,Cardiology Ward 1,R442,B11,15/12/2023 03:15,23/12/2023 20:45,Step-down after improvement
+1427,818,9,Ward,Cardiology Ward 1,R214,B12,16/12/2023 08:23,18/12/2023 11:36,N/A
+1428,819,1,Emergency Dept,Emergency Department,R449,B12,18/12/2023 00:02,18/12/2023 14:44,N/A
+1429,819,21,SICU,Surgical ICU,R432,B11,18/12/2023 14:44,22/12/2023 01:28,Bed availability
+1430,819,8,Ward,Cardiology Ward 1,R230,B6,22/12/2023 01:28,26/12/2023 15:49,Specialist care required
+1431,820,2,Emergency Dept,Emergency Department,R364,B11,18/12/2023 01:24,18/12/2023 23:45,N/A
+1432,820,19,ICU,Intensive Care,R451,B1,18/12/2023 23:45,24/12/2023 05:28,Bed availability
+1433,820,1,Ward,Medical Ward 2,R343,B8,24/12/2023 05:28,31/12/2023 05:07,Bed availability
+1434,821,15,Emergency Dept,Emergency Department,R108,B2,19/12/2023 08:10,19/12/2023 21:28,N/A
+1435,821,17,CCU,Coronary Care,R210,B1,19/12/2023 21:28,23/12/2023 00:21,Bed availability
+1436,821,12,Ward,Respiratory Ward 3,R447,B11,23/12/2023 00:21,27/12/2023 04:13,Step-down after improvement
+1437,822,26,Ward,Cardiology Ward 1,R415,B12,24/12/2023 23:37,,N/A
+1438,823,20,Ward,Respiratory Ward 3,R497,B10,26/12/2023 06:04,28/12/2023 02:54,N/A
+1439,824,22, Emergency Dept ,Emergency Department,R133,B8,28/12/2023 10:33,28/12/2023 21:46,N/A
+1440,824,22,Ward,Surgical Ward 4,R159,B7,28/12/2023 21:46,27/12/2023 09:46,Step-down after improvement
+1441,825,12,Emergency Dept,Emergency Department,R356,B3,28/12/2023 23:13,29/12/2023 15:10,N/A
+1442,825,9,Ward  ,Medical Ward 2,R471,B3,29/12/2023 15:10,03/01/2024 14:52,Specialist care required
+1443,826,19,Emergency Dept,Emergency Department,R103,B2,29/12/2023 07:07,30/12/2023 10:56,N/A
+1444,826,7,CCU,Coronary Care,R440,B6,30/12/2023 10:56,05/01/2024 23:25,Bed availability
+1445,826,27,Ward,Medical Ward 2,R427,B1,05/01/2024 23:25,14/01/2024 16:05,Bed availability
+1446,827,27,Emergency Dept,Emergency Department,R199,B11,30/12/2023 10:14,30/12/2023 23:38,N/A
+1447,827,5,Ward,Medical Ward 2,R357,B3,30/12/2023 23:38,04/01/2024 04:09,Step-down after improvement
+1448,828,13,Ward,Surgical Ward 4,R104,B2,31/12/2023 13:52,07/01/2024 02:01,N/A
+1449,829,28,Ward,Respiratory Ward 3,R270,B4,02/01/2024 07:57,,N/A
+1450,830,22,Ward,Cardiology Ward 1,R109,B12,07/01/2024 02:28,12/01/2024 21:31,N/A
+1451,831,10,Emergency Dept,Emergency Department,R481,B4,07/01/2024 02:41,07/01/2024 13:42,N/A
+1452,831,28,Ward,Respiratory Ward 3,R334,B6,07/01/2024 13:42,11/01/2024 00:24,Escalation of care
+1453,832,5,Ward,Cardiology Ward 1,R295,B3,07/01/2024 19:02,12/01/2024 15:25,N/A
+1454,833,28,Emergency Dept,Emergency Department,R112,B3,18/01/2024 09:03,18/01/2024 23:13,N/A
+1455,833,4,Ward,Surgical Ward 4,R405,B12,18/01/2024 23:13,23/01/2024 09:36,Step-down after improvement
+1456,834,7,Ward,Surgical Ward 4,R462,B9,18/01/2024 23:40,21/01/2024 01:05,N/A
+1457,835,15,Emergency Dept,Emergency Department,R355,B2,21/01/2024 22:36,22/01/2024 14:50,N/A
+1458,835,24,ICU,Intensive Care,R372,B1,22/01/2024 14:50,26/01/2024 10:09,Escalation of care
+1459,835,20,WARD,Cardiology Ward 1,R270,B12,26/01/2024 10:09,31/01/2024 11:55,Escalation of care
+1460,836,3,Ward,Cardiology Ward 1,R307,B12,22/01/2024 00:04,25/01/2024 11:17,N/A
+1461,837,6,Emergency Dept,Emergency Department,R218,B4,23/01/2024 03:37,23/01/2024 15:46,N/A
+1462,837,28,CCU,Coronary Care,R251,B6,23/01/2024 15:46,26/01/2024 12:06,Specialist care required
+1463,837,11,WARD,Surgical Ward 4,R122,B9,26/01/2024 12:06,30/01/2024 07:15,Escalation of care
+1464,838,1,Ward,Surgical Ward 4,R219,B11,25/01/2024 04:05,27/01/2024 10:48,N/A
+1465,839,18,Ward,Respiratory Ward 3,R453,B10,25/01/2024 20:00,28/01/2024 00:09,N/A
+1466,840,21,Emergency Dept,Emergency Department,R178,B7,26/01/2024 09:45,26/01/2024 21:45,N/A
+1467,840,27,Ward,Cardiology Ward 1,R346,B12,26/01/2024 21:45,30/01/2024 15:51,Bed availability
+1468,841,19,Emergency Dept,Emergency Department,R162,B1,27/01/2024 04:43,27/01/2024 18:34,N/A
+1469,841,3,Ward,Surgical Ward 4,R367,B1,27/01/2024 18:34,01/02/2024 02:27,Bed availability
+1470,842,17,Emergency Dept,Emergency Department,R260,B5,30/01/2024 02:02,31/01/2024 04:40,N/A
+1471,842,7,MICU,Medical ICU,R428,B10,31/01/2024 04:40,06/02/2024 10:33,Escalation of care
+1472,842,9,Ward,Surgical Ward 4,R285,B11,06/02/2024 10:33,14/02/2024 18:25,Specialist care required
+1473,843,21,Emergency Dept,Emergency Department,R350,B1,03/02/2024 18:06,05/02/2024 00:11,N/A
+1474,843,2,MICU,Medical ICU,R407,B1,05/02/2024 00:11,12/02/2024 01:25,Bed availability
+1475,843,19,Ward,Respiratory Ward 3,R381,B2,12/02/2024 01:25,21/02/2024 11:04,Step-down after improvement
+1476,844,27,Ward,Medical Ward 2,R399,B10,04/02/2024 21:11,08/02/2024 12:21,N/A
+1477,845,10,Ward,Surgical Ward 4,R145,B4,08/02/2024 12:33,12/02/2024 06:18,N/A
+1478,90886,21,Ward,Respiratory Ward 3,R276,B3,15/02/2024 17:17,18/02/2024 03:10,N/A
+1479,847,26,Emergency Dept,Emergency Department,R351,B11,16/02/2024 04:15,17/02/2024 11:06,N/A
+1480,847,14,Ward,Respiratory Ward 3,R325,B6,17/02/2024 11:06,27/02/2024 02:31,Step-down after improvement
+1481,848,13,Emergency Dept,Emergency Department,R133,B9,20/02/2024 11:36,21/02/2024 01:39,N/A
+1482,848,18,ICU,Intensive Care,R397,B1,21/02/2024 01:39,24/02/2024 08:44,Bed availability
+1483,848,5,Ward,Surgical Ward 4,R447,B3,24/02/2024 08:44,28/02/2024 18:12,Step-down after improvement
+1484,849,10,Ward,Medical Ward 2,R198,B5,21/02/2024 07:40,24/02/2024 19:55,N/A
+1485,850,2,Emergency Dept,Emergency Department,R288,B4,22/02/2024 09:06,22/02/2024 20:30,N/A
+1486,850,21,Ward,Surgical Ward 4,R195,B11,22/02/2024 20:30,26/02/2024 10:06,Bed availability
+1487,851,11,Emergency Dept,Emergency Department,R263,B10,27/02/2024 13:38,28/02/2024 07:16,N/A
+1488,851,14,Ward,Surgical Ward 4,R447,B11,28/02/2024 07:16,04/03/2024 19:36,Bed availability
+1489,852,25,Emergency Dept,Emergency Department,R462,B5,28/02/2024 18:53,29/02/2024 19:57,N/A
+1490,852,10,Ward,Respiratory Ward 3,R432,B4,29/02/2024 19:57,08/03/2024 15:57,Specialist care required
+1491,853,20,Ward,Medical Ward 2,R365,B6,29/02/2024 04:22,06/03/2024 15:44,N/A
+1492,854,27,Ward,Respiratory Ward 3,R366,B11,29/02/2024 14:32,05/03/2024 12:31,N/A
+1493,855,8,Emergency Dept,Emergency Department,R232,B5,08/03/2024 08:58,08/03/2024 18:29,N/A
+1494,855,27,Ward,Medical Ward 2,R402,B3,08/03/2024 18:29,11/03/2024 17:52,Step-down after improvement
+1495,856,6,Ward,Medical Ward 2,R471,B2,09/03/2024 17:45,14/03/2024 17:07,N/A
+1496,857,3,Emergency Dept,Emergency Department,R226,B8,14/03/2024 08:00,15/03/2024 04:05,N/A
+1497,857,25,Ward,Surgical Ward 4,R109,B3,15/03/2024 04:05,21/03/2024 10:43,Specialist care required
+1498,858,17,Ward,Surgical Ward 4,R133,B9,15/03/2024 18:49,18/03/2024 06:20,N/A
+1499,859,4,Emergency Dept,Emergency Department,R415,B10,15/03/2024 18:56,16/03/2024 15:28,N/A
+1500,859,27,Ward,Medical Ward 2,R198,B7,16/03/2024 15:28,23/03/2024 01:35,Bed availability
+1501,860,28,Ward,Cardiology Ward 1,R496,B3,17/03/2024 08:13,20/03/2024 08:59,N/A
+1502,861,9,Ward,Respiratory Ward 3,R103,B1,18/03/2024 05:08,20/03/2024 11:37,N/A
+1503,862,8,Ward,Respiratory Ward 3,R248,B4,20/03/2024 21:49,25/03/2024 00:26,N/A
+1504,863,17,Emergency Dept,Emergency Department,R137,B6,21/03/2024 03:26,21/03/2024 23:44,N/A
+1505,863,5,ICU,Intensive Care,R137,B2,21/03/2024 23:44,26/03/2024 17:59,Step-down after improvement
+1506,863,28,Ward,Surgical Ward 4,R348,B1,26/03/2024 17:59,25/03/2024 05:59,Step-down after improvement
+1507,864,17,Emergency Dept,Emergency Department,R127,B1,24/03/2024 09:47,24/03/2024 19:20,N/A
+1508,864,10,Ward,Respiratory Ward 3,R189,B7,24/03/2024 19:20,,Specialist care required
+1509,865,25,Emergency Dept,Emergency Department,R233,B3,24/03/2024 16:17,25/03/2024 07:44,N/A
+1510,865,6,Ward,Medical Ward 2,R302,B6,25/03/2024 07:44,30/03/2024 03:41,Escalation of care
+1511,866,4,Emergency Dept,Emergency Department,R180,B2,26/03/2024 00:22,26/03/2024 15:12,N/A
+1512,866,22,ICU,Intensive Care,R304,B5,26/03/2024 15:12,30/03/2024 02:43,Specialist care required
+1513,866,21,Ward,Medical Ward 2,R317,B5,30/03/2024 02:43,03/04/2024 18:06,Bed availability
+1514,867,1,Emergency Dept,Emergency Department,R255,B5,26/03/2024 19:11,27/03/2024 15:43,N/A
+1515,867,20,Ward,Surgical Ward 4,R178,B3,27/03/2024 15:43,03/04/2024 01:49,Bed availability
+1516,868,27,Ward,Surgical Ward 4,R148,B1,29/03/2024 16:41,03/04/2024 10:29,N/A
+1517,869,28,Ward,Surgical Ward 4,R238,B9,30/03/2024 23:02,04/04/2024 18:44,N/A
+1518,870,13,Ward,Cardiology Ward 1,R353,B9,01/04/2024 10:49,04/04/2024 09:07,N/A
+1519,871,19,Emergency Dept,Emergency Department,R466,B6,05/04/2024 06:03,06/04/2024 00:38,N/A
+1520,871,4,Ward,Surgical Ward 4,R213,B6,06/04/2024 00:38,11/04/2024 20:03,Step-down after improvement
+1521,872,28,Emergency Dept,Emergency Department,R163,B6,08/04/2024 05:57,09/04/2024 06:43,N/A
+1522,872,21,ICU,Intensive Care,R397,B1,09/04/2024 06:43,15/04/2024 02:03,Specialist care required
+1523,872,2,Ward,Surgical Ward 4,R119,B8,15/04/2024 02:03,22/04/2024 19:51,Specialist care required
+1524,873,22,Ward,Medical Ward 2,R222,B7,08/04/2024 19:15,10/04/2024 09:59,N/A
+1525,874,12,Emergency Dept,Emergency Department,R462,B1,08/04/2024 19:35,09/04/2024 19:56,N/A
+1526,874,15,ICU,Intensive Care,R181,B11,09/04/2024 19:56,15/04/2024 12:56,Escalation of care
+1527,874,25,Ward,Medical Ward 2,R369,B4,15/04/2024 12:56,23/04/2024 03:38,Bed availability
+1528,875,7,Ward,Surgical Ward 4,R310,B12,09/04/2024 13:04,16/04/2024 03:04,N/A
+1529,876,12,Ward,Medical Ward 2,R280,B6,09/04/2024 19:54,14/04/2024 02:45,N/A
+1530,877,18,Ward,Surgical Ward 4,R188,B6,11/04/2024 16:48,15/04/2024 05:19,N/A
+1531,878,22,Emergency Dept,Emergency Department,R360,B12,14/04/2024 00:37,15/04/2024 00:38,N/A
+1532,878,16,ICU,Intensive Care,R207,B8,15/04/2024 00:38,20/04/2024 15:45,Bed availability
+1533,878,19,Ward,Respiratory Ward 3,R141,B11,20/04/2024 15:45,28/04/2024 03:56,Step-down after improvement
+1534,879,4,Emergency Dept,Emergency Department,R483,B11,15/04/2024 08:48,15/04/2024 22:39,N/A
+1535,879,18,MICU,Medical ICU,R199,B1,15/04/2024 22:39,19/04/2024 04:33,Bed availability
+1536,879,20,Ward,Surgical Ward 4,R455,B1,19/04/2024 04:33,23/04/2024 12:26,Bed availability
+1537,880,5,Emergency Dept,Emergency Department,R499,B5,15/04/2024 22:21,16/04/2024 19:38,N/A
+1538,880,3,Ward,Medical Ward 2,R194,B12,16/04/2024 19:38,23/04/2024 11:19,Bed availability
+1539,881,11,Ward,Medical Ward 2,R235,B7,19/04/2024 07:39,23/04/2024 05:42,N/A
+1540,882,18,Ward,Medical Ward 2,R261,B7,21/04/2024 20:58,24/04/2024 21:31,N/A
+1541,883,17,Ward,Respiratory Ward 3,R316,B8,22/04/2024 05:15,24/04/2024 20:15,N/A
+1542,884,16,Ward,Surgical Ward 4,R400,B3,24/04/2024 21:01,27/04/2024 13:05,N/A
+1543,885,6,Emergency Dept,Emergency Department,R275,B11,25/04/2024 10:52,25/04/2024 23:50,N/A
+1544,885,12,Ward,Cardiology Ward 1,R137,B8,25/04/2024 23:50,30/04/2024 01:12,Specialist care required
+1545,886,5,EMERGENCY DEPT,Emergency Department,R375,B11,27/04/2024 00:55,,N/A
+1546,886,19,Ward,Cardiology Ward 1,R272,B1,27/04/2024 17:13,02/05/2024 19:33,Step-down after improvement
+1547,887,3,Emergency Dept,Emergency Department,R329,B6,29/04/2024 12:35,30/04/2024 17:05,N/A
+1548,887,18,MICU,Medical ICU,R494,B8,30/04/2024 17:05,07/05/2024 09:23,Escalation of care
+1549,887,25,Ward,Respiratory Ward 3,R204,B4,07/05/2024 09:23,16/05/2024 07:09,Specialist care required
+1550,888,1,Ward,Respiratory Ward 3,R159,B6,02/05/2024 21:45,07/05/2024 03:45,N/A
+1551,889,28,Emergency Dept,Emergency Department,R280,B10,03/05/2024 09:30,03/05/2024 22:42,N/A
+1552,889,20,Ward,Respiratory Ward 3,R430,B9,03/05/2024 22:42,08/05/2024 01:50,Step-down after improvement
+1553,890,15,Ward,Cardiology Ward 1,R392,B9,04/05/2024 20:11,08/05/2024 06:18,N/A
+1554,891,14,Emergency Dept,Emergency Department,R219,B10,05/05/2024 10:30,06/05/2024 11:41,N/A
+1555,891,7,Ward,Medical Ward 2,R275,B12,06/05/2024 11:41,14/05/2024 08:40,Escalation of care
+1556,892,12,Emergency Dept,Emergency Department,R385,B11,07/05/2024 09:00,06/05/2024 20:00,N/A
+1557,892,7,Ward,Surgical Ward 4,R307,B2,08/05/2024 07:36,15/05/2024 09:07,Bed availability
+1558,893,5,Emergency Dept,Emergency Department,R169,B1,07/05/2024 23:44,08/05/2024 20:35,N/A
+1559,893,18,Ward,Cardiology Ward 1,R251,B2,08/05/2024 20:35,15/05/2024 09:01,Escalation of care
+1560,894,16,Emergency Dept,Emergency Department,R304,B1,15/05/2024 14:35,16/05/2024 02:30,N/A
+1561,894,7,Ward,Surgical Ward 4,R394,B9,16/05/2024 02:30,19/05/2024 19:55,Bed availability
+1562,895,12,emergency dept,Emergency Department,R107,B1,19/05/2024 01:20,19/05/2024 20:21,N/A
+1563,895,2,Ward,Respiratory Ward 3,R468,B2,19/05/2024 20:21,25/05/2024 19:00,Step-down after improvement
+1564,896,5,Emergency Dept,Emergency Department,R228,B6,20/05/2024 13:11,,N/A
+1565,896,17,MICU,Medical ICU,R291,B5,21/05/2024 11:13,26/05/2024 15:10,Escalation of care
+1566,896,27,Ward,Surgical Ward 4,R427,B3,26/05/2024 15:10,02/06/2024 12:28,Specialist care required
+1567,897,11,Ward,Respiratory Ward 3,R493,B9,21/05/2024 18:24,25/05/2024 00:53,N/A
+1568,898,22,Emergency Dept,Emergency Department,R352,B12,26/05/2024 11:56,27/05/2024 08:36,N/A
+1569,898,20,ward,Respiratory Ward 3,R169,B8,27/05/2024 08:36,02/06/2024 19:36,Escalation of care
+1570,899,20,Ward,Medical Ward 2,R329,B5,31/05/2024 14:40,04/06/2024 05:49,N/A
+1571,900,10,Emergency Dept,Emergency Department,R302,B3,02/06/2024 15:54,03/06/2024 10:09,N/A
+1572,900,23,Ward,Medical Ward 2,R412,B1,03/06/2024 10:09,09/06/2024 03:04,Bed availability
+1573,901,15,Ward,Surgical Ward 4,R236,B2,05/06/2024 14:55,09/06/2024 00:20,N/A
+1574,902,11,Ward,Respiratory Ward 3,R191,B2,06/06/2024 07:21,08/06/2024 18:46,N/A
+1575,903,10,Emergency Dept,Emergency Department,R374,B4,11/06/2024 23:56,12/06/2024 20:07,N/A
+1576,903,10,Ward,Cardiology Ward 1,R430,B12,12/06/2024 20:07,19/06/2024 03:31,Bed availability
+1577,904,3,ward,Cardiology Ward 1,R492,B9,13/06/2024 21:21,12/06/2024 05:21,N/A
+1578,905,26,Ward,Respiratory Ward 3,R321,B11,14/06/2024 17:56,17/06/2024 18:32,N/A
+1579,906,21,Emergency Dept,Emergency Department,R168,B9,17/06/2024 08:05,18/06/2024 09:09,N/A
+1580,906,28,Ward,Respiratory Ward 3,R130,B8,18/06/2024 09:09,26/06/2024 05:13,Step-down after improvement
+1581,907,23,Emergency Dept,Emergency Department,R107,B12,25/06/2024 05:44,25/06/2024 17:03,N/A
+1582,907,17,Ward,Surgical Ward 4,R260,B9,25/06/2024 17:03,29/06/2024 05:57,Bed availability
+1583,908,17,Ward,Surgical Ward 4,R242,B4,30/06/2024 01:44,04/07/2024 07:30,N/A
+1584,909,13,Emergency Dept,Emergency Department,R457,B7,02/07/2024 17:16,03/07/2024 05:38,N/A
+1585,909,22,CCU,Coronary Care,R273,B2,03/07/2024 05:38,06/07/2024 03:16,Step-down after improvement
+1586,909,13,Ward,Medical Ward 2,R280,B2,06/07/2024 03:16,10/07/2024 00:09,Bed availability
+1587,910,15,Ward,Medical Ward 2,R412,B11,06/07/2024 06:53,08/07/2024 06:39,N/A
+1588,911,16,Emergency Dept,Emergency Department,R329,B1,08/07/2024 20:20,09/07/2024 18:50,N/A
+1589,911,13,Ward,Cardiology Ward 1,R460,B3,09/07/2024 18:50,16/07/2024 19:40,Step-down after improvement
+1590,912,7, Emergency Dept ,Emergency Department,R120,B2,14/07/2024 23:27,15/07/2024 14:39,N/A
+1591,912,25,ICU,Intensive Care,R355,B1,15/07/2024 14:39,19/07/2024 04:11,Escalation of care
+1592,912,16,CCU,Coronary Care,R155,B10,19/07/2024 04:11,22/07/2024 17:43,Escalation of care
+1593,912,3,Ward,Respiratory Ward 3,R105,B3,22/07/2024 17:43,27/07/2024 11:48,Step-down after improvement
+1594,913,25,Ward,Respiratory Ward 3,R214,B5,21/07/2024 10:44,20/07/2024 18:44,N/A
+1595,914,14,Emergency Dept,Emergency Department,R209,B5,21/07/2024 15:40,22/07/2024 01:03,N/A
+1596,914,23,Ward,Surgical Ward 4,R144,B9,22/07/2024 01:03,24/07/2024 23:26,Escalation of care
+1597,915,4,Ward,Respiratory Ward 3,R261,B5,24/07/2024 02:09,28/07/2024 08:47,N/A
+1598,916,18,Ward,Surgical Ward 4,R450,B6,25/07/2024 06:36,28/07/2024 02:16,N/A
+1599,917,11,Ward,Respiratory Ward 3,R236,B11,27/07/2024 05:01,30/07/2024 05:19,N/A
+1600,918,1, Emergency Dept ,Emergency Department,R459,B4,29/07/2024 08:08,29/07/2024 18:58,N/A
+1601,918,23,Ward,Respiratory Ward 3,R161,B9,29/07/2024 18:58,02/08/2024 04:16,Escalation of care
+1602,919,11,Emergency Dept,Emergency Department,R432,B8,29/07/2024 21:58,30/07/2024 13:31,N/A
+1603,919,20,ICU,Intensive Care,R494,B11,30/07/2024 13:31,03/08/2024 05:00,Step-down after improvement
+1604,919,19,Ward,Respiratory Ward 3,R356,B11,03/08/2024 05:00,08/08/2024 01:39,Bed availability
+1605,920,1,Ward,Medical Ward 2,R293,B4,30/07/2024 12:56,31/07/2024 18:18,N/A
+1606,921,28,Emergency Dept,Emergency Department,R352,B1,02/08/2024 23:16,03/08/2024 09:49,N/A
+1607,921,10,CCU,Coronary Care,R178,B6,03/08/2024 09:49,05/08/2024 21:11,Step-down after improvement
+1608,921,25,Ward,Cardiology Ward 1,R209,B5,05/08/2024 21:11,09/08/2024 04:22,Bed availability
+1609,922,17,Ward,Medical Ward 2,R111,B2,04/08/2024 20:24,07/08/2024 10:55,N/A
+1610,923,20,Ward  ,Cardiology Ward 1,R346,B10,06/08/2024 14:07,10/08/2024 19:32,N/A
+1611,924,23,Ward,Surgical Ward 4,R116,B8,11/08/2024 17:24,16/08/2024 15:07,N/A
+1612,925,7,Ward,Cardiology Ward 1,R188,B6,13/08/2024 20:28,19/08/2024 14:54,N/A
+1613,926,26,Ward,Medical Ward 2,R376,B6,14/08/2024 18:24,19/08/2024 06:23,N/A
+1614,927,1,Ward,Respiratory Ward 3,R200,B12,19/08/2024 11:40,24/08/2024 08:44,N/A
+1615,928,16,Ward,Respiratory Ward 3,R226,B2,23/08/2024 19:58,26/08/2024 09:46,N/A
+1616,929,26,Ward,Cardiology Ward 1,R463,B3,28/08/2024 22:22,01/09/2024 13:27,N/A
+1617,930,26,Emergency Dept,Emergency Department,R202,B2,01/09/2024 18:30,02/09/2024 13:12,N/A
+1618,930,8,Ward,Medical Ward 2,R351,B6,02/09/2024 13:12,08/09/2024 09:28,Bed availability
+1619,931,2,Emergency Dept,Emergency Department,R364,B2,04/09/2024 21:12,05/09/2024 15:51,N/A
+1620,931,8,Ward,Medical Ward 2,R286,B1,05/09/2024 15:51,11/09/2024 11:47,Bed availability
+1621,932,4,Ward,Respiratory Ward 3,R406,B6,05/09/2024 12:22,08/09/2024 18:25,N/A
+1622,933,8,Ward,Medical Ward 2,R419,B8,05/09/2024 13:42,07/09/2024 16:08,N/A
+1623,934,3,Emergency Dept,Emergency Department,R440,B4,08/09/2024 03:46,08/09/2024 16:36,N/A
+1624,934,11,Ward,Medical Ward 2,R243,B8,08/09/2024 16:36,12/09/2024 16:57,Specialist care required
+1625,935,17,Emergency Dept,Emergency Department,R198,B5,08/09/2024 12:36,09/09/2024 02:11,N/A
+1626,935,15,Ward,Surgical Ward 4,R374,B3,09/09/2024 02:11,13/09/2024 08:07,Escalation of care
+1627,936,24,Emergency Dept,Emergency Department,R476,B2,08/09/2024 22:21,07/09/2024 08:21,N/A
+1628,936,24,Ward,Surgical Ward 4,R241,B11,09/09/2024 22:02,17/09/2024 07:46,Specialist care required
+1629,937,20,Ward,Respiratory Ward 3,R278,B7,11/09/2024 01:41,13/09/2024 22:37,N/A
+1630,938,20,Ward,Respiratory Ward 3,R199,B3,13/09/2024 17:48,15/09/2024 19:28,N/A
+1631,939,16,Ward,Surgical Ward 4,R325,B6,14/09/2024 16:42,16/09/2024 18:22,N/A
+1632,940,9,Emergency Dept,Emergency Department,R421,B10,17/09/2024 18:02,18/09/2024 12:14,N/A
+1633,940,4,Ward,Cardiology Ward 1,R293,B5,18/09/2024 12:14,24/09/2024 04:46,Specialist care required
+1634,941,14,Emergency Dept,Emergency Department,R488,B9,18/09/2024 08:56,18/09/2024 17:51,N/A
+1635,941,12, ICU ,Intensive Care,R136,B2,18/09/2024 17:51,20/09/2024 20:01,Escalation of care
+1636,941,9,CCU,Coronary Care,R120,B1,20/09/2024 20:01,22/09/2024 22:11,Step-down after improvement
+1637,941,14,Ward,Respiratory Ward 3,R339,B6,22/09/2024 22:11,25/09/2024 17:06,Escalation of care
+1638,942,20,Emergency Dept,Emergency Department,R371,B1,19/09/2024 22:48,20/09/2024 19:24,N/A
+1639,942,25,Ward,Surgical Ward 4,R436,B10,20/09/2024 19:24,27/09/2024 05:57,Escalation of care
+1640,943,4,Emergency Dept,Emergency Department,R493,B5,22/09/2024 08:22,22/09/2024 20:57,N/A
+1641,943,16,Ward,Surgical Ward 4,R477,B2,22/09/2024 20:57,21/09/2024 09:57,Bed availability
+1642,944,25,Emergency Dept,Emergency Department,R134,B9,23/09/2024 21:03,24/09/2024 13:58,N/A
+1643,944,14,MICU,Medical ICU,R213,B12,24/09/2024 13:58,28/09/2024 13:10,Step-down after improvement
+1644,944,1,Ward,Surgical Ward 4,R368,B3,28/09/2024 13:10,03/10/2024 20:08,Step-down after improvement
+1645,945,13,Ward,Cardiology Ward 1,R164,B2,25/09/2024 22:47,29/09/2024 21:16,N/A
+1646,946,5,Ward,Respiratory Ward 3,R119,B10,27/09/2024 04:41,25/09/2024 06:41,N/A
+1647,947,25,Emergency Dept,Emergency Department,R231,B1,27/09/2024 08:48,28/09/2024 05:23,N/A
+1648,947,10,Ward,Cardiology Ward 1,R313,B12,28/09/2024 05:23,04/10/2024 15:51,Specialist care required
+1649,948,19, Ward ,Cardiology Ward 1,R320,B12,28/09/2024 23:57,01/10/2024 08:29,N/A
+1650,949,21,Ward,Cardiology Ward 1,R438,B9,29/09/2024 21:19,02/10/2024 20:10,N/A
+1651,950,18,Emergency Dept,Emergency Department,R247,B7,03/10/2024 03:17,04/10/2024 04:33,N/A
+1652,950,24,MICU,Medical ICU,R472,B8,04/10/2024 04:33,10/10/2024 02:42,Bed availability
+1653,950,16,Ward,Surgical Ward 4,R427,B2,10/10/2024 02:42,18/10/2024 00:15,Specialist care required
+1654,951,19,Emergency Dept,Emergency Department,R350,B3,05/10/2024 00:53,06/10/2024 05:38,N/A
+1655,951,4,SICU,Surgical ICU,R127,B7,06/10/2024 05:38,12/10/2024 23:24,Bed availability
+1656,951,3,Ward,Cardiology Ward 1,R141,B9,12/10/2024 23:24,21/10/2024 23:07,Step-down after improvement
+1657,952,4,Emergency Dept,Emergency Department,R161,B5,11/10/2024 14:48,12/10/2024 09:45,N/A
+1658,952,4,Ward,Surgical Ward 4,R282,B3,12/10/2024 09:45,18/10/2024 07:53,Specialist care required
+1659,953,2,Ward,Surgical Ward 4,R261,B2,12/10/2024 04:47,16/10/2024 04:33,N/A
+1660,954,7,Emergency Dept,Emergency Department,R220,B6,15/10/2024 03:15,16/10/2024 04:40,N/A
+1661,954,25,ICU,Intensive Care,R273,B6,16/10/2024 04:40,22/10/2024 03:39,Step-down after improvement
+1662,954,15,Ward,Medical Ward 2,R354,B6,22/10/2024 03:39,30/10/2024 02:19,Step-down after improvement
+1663,955,21,Ward,Cardiology Ward 1,R278,B12,15/10/2024 23:18,18/10/2024 18:37,N/A
+1664,956,17,Ward,Respiratory Ward 3,R490,B7,16/10/2024 07:47,17/10/2024 07:15,N/A
+1665,957,7,Ward,Respiratory Ward 3,R431,B11,16/10/2024 10:15,19/10/2024 00:25,N/A
+1666,958,24,Ward,Cardiology Ward 1,R184,B6,16/10/2024 13:35,18/10/2024 00:37,N/A
+1667,959,24,Emergency Dept,Emergency Department,R191,B1,17/10/2024 08:24,18/10/2024 01:40,N/A
+1668,959,26,Ward,Respiratory Ward 3,R277,B2,18/10/2024 01:40,23/10/2024 11:12,Escalation of care
+1669,960,25,Emergency Dept,Emergency Department,R380,B9,17/10/2024 09:39,18/10/2024 19:16,N/A
+1670,960,2,Ward,Respiratory Ward 3,R135,B1,18/10/2024 19:16,29/10/2024 07:27,Step-down after improvement
+1671,961,3,Emergency Dept,Emergency Department,R261,B8,19/10/2024 14:56,20/10/2024 07:50,N/A
+1672,961,21,Ward,Respiratory Ward 3,R244,B12,20/10/2024 07:50,25/10/2024 14:42,Escalation of care
+1673,962,13,Emergency Dept,Emergency Department,R225,B10,23/10/2024 23:45,25/10/2024 03:28,N/A
+1674,962,15,CCU,Coronary Care,R282,B6,25/10/2024 03:28,31/10/2024 15:23,Step-down after improvement
+1675,962,12,Ward,Cardiology Ward 1,R269,B6,31/10/2024 15:23,09/11/2024 07:18,Bed availability
+1676,963,26,Emergency Dept,Emergency Department,R395,B3,27/10/2024 01:38,28/10/2024 00:41,N/A
+1677,963,27,ICU,Intensive Care,R188,B11,28/10/2024 00:41,02/11/2024 10:24,Specialist care required
+1678,963,5,Ward,Respiratory Ward 3,R287,B9,02/11/2024 10:24,09/11/2024 15:24,Bed availability
+1679,964,16,Emergency Dept,Emergency Department,R499,B7,29/10/2024 13:15,30/10/2024 03:21,N/A
+1680,964,28, ICU ,Intensive Care,R446,B2,30/10/2024 03:21,02/11/2024 10:43,Step-down after improvement
+1681,964,12, Ward ,Respiratory Ward 3,R210,B4,02/11/2024 10:43,06/11/2024 20:33,Escalation of care
+1682,965,14,Emergency Dept,Emergency Department,R388,B1,30/10/2024 19:12,31/10/2024 12:44,N/A
+1683,965,21,Ward,Medical Ward 2,R183,B1,31/10/2024 12:44,06/11/2024 00:22,Step-down after improvement
+1684,966,3,Emergency Dept,Emergency Department,R161,B5,02/11/2024 07:12,02/11/2024 22:18,N/A
+1685,966,25,Ward,Medical Ward 2,R267,B2,02/11/2024 22:18,07/11/2024 15:35,Bed availability
+1686,967,19,emergency dept,Emergency Department,R485,B10,03/11/2024 02:14,04/11/2024 00:21,N/A
+1687,967,14,MICU,Medical ICU,R397,B10,04/11/2024 00:21,09/11/2024 04:47,Step-down after improvement
+1688,967,21,Ward,Respiratory Ward 3,R313,B11,09/11/2024 04:47,16/11/2024 02:44,Specialist care required
+1689,968,15,Ward,Respiratory Ward 3,R459,B11,03/11/2024 05:08,04/11/2024 05:11,N/A
+1690,969,9,Ward,Medical Ward 2,R215,B2,05/11/2024 13:36,06/11/2024 17:53,N/A
+1691,970,1,Emergency Dept,Emergency Department,R419,B2,08/11/2024 21:49,09/11/2024 20:05,N/A
+1692,970,5,Ward,Cardiology Ward 1,R201,B10,09/11/2024 20:05,16/11/2024 19:10,Escalation of care
+1693,971,26,Ward,Medical Ward 2,R370,B2,21/12/2024 11:44,,N/A
+1694,972,19,Emergency Dept,Emergency Department,R495,B7,21/12/2024 19:37,22/12/2024 21:32,N/A
+1695,972,19,Ward,Surgical Ward 4,R123,B6,22/12/2024 21:32,,Step-down after improvement
+1696,973,15,Ward,Respiratory Ward 3,R471,B4,22/12/2024 00:46,,N/A
+1697,974,11,Ward,Surgical Ward 4,R106,B11,22/12/2024 02:32,,N/A
+1698,975,14,Ward,Medical Ward 2,R435,B11,22/12/2024 05:32,,N/A
+1699,976,19,Emergency Dept,Emergency Department,R109,B8,22/12/2024 12:29,,N/A
+1700,977,10,Emergency Dept,Emergency Department,R479,B12,23/12/2024 06:28,24/12/2024 10:28,N/A
+1701,977,13,CCU,Coronary Care,R349,B4,24/12/2024 10:28,,Specialist care required
+1702,978,2,Ward,Respiratory Ward 3,R168,B11,23/12/2024 11:28,,N/A
+1703,979,11,Ward,Surgical Ward 4,R486,B1,24/12/2024 00:39,,N/A
+1704,980,10,Ward,Surgical Ward 4,R177,B12,24/12/2024 06:58,,N/A
+1705,981,9,Emergency Dept,Emergency Department,R117,B5,24/12/2024 09:28,22/12/2024 20:28,N/A
+1706,981,8,Ward,Surgical Ward 4,R222,B1,25/12/2024 04:07,,Step-down after improvement
+1707,982,25,Emergency Dept,Emergency Department,R452,B1,24/12/2024 09:41,24/12/2024 20:53,N/A
+1708,982,21,CCU,Coronary Care,R393,B2,24/12/2024 20:53,27/12/2024 11:55,Bed availability
+1709,982,5,Ward,Surgical Ward 4,R195,B2,27/12/2024 11:55,,Step-down after improvement
+1710,983,1,Emergency Dept,Emergency Department,R495,B4,24/12/2024 10:30,24/12/2024 21:39,N/A
+1711,983,6,MICU,Medical ICU,R394,B3,24/12/2024 21:39,27/12/2024 12:22,Escalation of care
+1712,983,14,Ward,Surgical Ward 4,R269,B7,27/12/2024 12:22,,Step-down after improvement
+1713,984,26,Emergency Dept,Emergency Department,R343,B1,24/12/2024 11:59,,N/A
+1714,985,14,Ward,Cardiology Ward 1,R316,B3,24/12/2024 15:57,,N/A
+1715,986,8,Ward,Surgical Ward 4,R457,B5,24/12/2024 18:53,,N/A
+1716,987,8,Emergency Dept,Emergency Department,R317,B4,25/12/2024 06:34,26/12/2024 03:18,N/A
+1717,987,10,ICU,Intensive Care,R237,B2,26/12/2024 03:18,,Specialist care required
+1718,988,1,Emergency Dept,Emergency Department,R494,B10,25/12/2024 12:45,25/12/2024 22:02,N/A
+1719,988,23,ICU,Intensive Care,R354,B11,25/12/2024 22:02,28/12/2024 02:18,Escalation of care
+1720,988,9,Ward,Medical Ward 2,R391,B11,28/12/2024 02:18,,Escalation of care
+1721,989,17,Emergency Dept,Emergency Department,R364,B7,25/12/2024 18:38,26/12/2024 09:22,N/A
+1722,989,9,Ward,Surgical Ward 4,R112,B7,26/12/2024 09:22,,Escalation of care
+1723,990,11,Ward,Surgical Ward 4,R453,B12,26/12/2024 00:41,,N/A
+1724,991,16,Emergency Dept,Emergency Department,R417,B6,26/12/2024 03:40,,N/A
+1725,90325,24,Emergency Dept,Emergency Department,R498,B9,26/12/2024 15:00,,N/A
+1726,993,25,Ward,Cardiology Ward 1,R483,B12,27/12/2024 04:36,,N/A
+1727,994,1,Emergency Dept,Emergency Department,R248,B4,27/12/2024 11:25,,N/A
+1728,995,4,Emergency Dept,Emergency Department,R227,B2,27/12/2024 12:45,27/12/2024 22:32,N/A
+1729,995,25,Ward,Medical Ward 2,R494,B1,27/12/2024 22:32,,Escalation of care
+1730,996,5,Emergency Dept,Emergency Department,R263,B9,27/12/2024 18:42,,N/A
+1731,997,14,Ward,Cardiology Ward 1,R391,B12,28/12/2024 07:25,,N/A
+1732,998,24,Emergency Dept,Emergency Department,R117,B6,28/12/2024 13:56,,N/A
+1733,999,19,Ward,Cardiology Ward 1,R210,B12,29/12/2024 15:53,,N/A
+1734,1000,5,Ward,Medical Ward 2,R225,B10,29/12/2024 21:53,,N/A

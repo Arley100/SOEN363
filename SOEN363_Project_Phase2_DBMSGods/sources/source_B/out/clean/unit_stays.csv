@@ -1,0 +1,1519 @@
+stay_no,adm_no,physician_code,unit,ward,room,bed,in_ts,out_ts,move_reason,source_system,continent,source_id
+1,1,17,Ward,Medical Ward 2,R301,B12,2019-01-01 04:36,2019-01-04 11:15,,CityHospitalEHR,North America,1
+2,2,23,Emergency Dept,Emergency Department,R214,B8,2019-01-03 21:39,2019-01-04 15:14,,CityHospitalEHR,North America,2
+3,2,17,Ward,Respiratory Ward 3,R476,B10,2019-01-04 15:14,2019-01-10 03:14,Bed availability,CityHospitalEHR,North America,3
+4,3,21,Emergency Dept,Emergency Department,R455,B7,2019-01-04 03:19,2019-01-05 00:51,,CityHospitalEHR,North America,4
+5,3,26,ICU,Intensive Care,R300,B9,2019-01-05 00:51,2019-01-10 02:01,Escalation of care,CityHospitalEHR,North America,5
+6,3,9,Ward,Surgical Ward 4,R193,B9,2019-01-10 02:01,2019-01-16 19:36,Step-down after improvement,CityHospitalEHR,North America,6
+7,4,2,Emergency Dept,Emergency Department,R100,B3,2019-01-04 04:33,2019-01-04 13:50,,CityHospitalEHR,North America,7
+8,4,16,Ward,Cardiology Ward 1,R130,B12,2019-01-04 13:50,2019-01-07 11:33,Escalation of care,CityHospitalEHR,North America,8
+9,5,17,Ward,Cardiology Ward 1,R415,B6,2019-01-09 03:32,2019-01-11 23:58,,CityHospitalEHR,North America,9
+10,6,19,Emergency Dept,Emergency Department,R212,B7,2019-01-11 19:51,2019-01-12 08:03,,CityHospitalEHR,North America,10
+11,6,18,Ward,Medical Ward 2,R245,B5,2019-01-12 08:03,2019-01-16 03:41,Escalation of care,CityHospitalEHR,North America,11
+12,7,16,Ward,Cardiology Ward 1,R290,B11,2019-01-13 01:30,2019-01-16 06:09,,CityHospitalEHR,North America,12
+13,8,18,Ward,Surgical Ward 4,R447,B10,2019-01-14 21:49,2019-01-17 21:34,,CityHospitalEHR,North America,13
+14,9,14,Emergency Dept,Emergency Department,R466,B8,2019-01-15 14:34,2019-01-16 10:12,,CityHospitalEHR,North America,14
+15,9,2,Ward,Cardiology Ward 1,R150,B9,2019-01-16 10:12,2019-01-22 13:30,Escalation of care,CityHospitalEHR,North America,15
+16,10,23,Emergency Dept,Emergency Department,R364,B8,2019-01-15 17:31,2019-01-16 15:17,,CityHospitalEHR,North America,16
+17,10,5,CCU,Coronary Care,R488,B9,2019-01-16 15:17,2019-01-21 17:46,Step-down after improvement,CityHospitalEHR,North America,17
+18,10,13,Ward,Medical Ward 2,R320,B10,2019-01-21 17:46,2019-01-28 13:07,Bed availability,CityHospitalEHR,North America,18
+19,11,8,Ward,Surgical Ward 4,R190,B3,2019-01-17 03:15,2019-01-20 09:09,,CityHospitalEHR,North America,19
+20,12,24,Emergency Dept,Emergency Department,R260,B4,2019-01-18 03:50,2019-01-18 13:54,,CityHospitalEHR,North America,20
+21,12,8,Ward,Surgical Ward 4,R277,B12,2019-01-18 13:54,2019-01-21 17:27,Specialist care required,CityHospitalEHR,North America,21
+22,13,5,Ward,Cardiology Ward 1,R196,B2,2019-01-18 09:53,2019-01-19 19:49,,CityHospitalEHR,North America,22
+23,14,9,Ward,Cardiology Ward 1,R482,B10,2019-01-18 11:26,2019-01-21 23:14,,CityHospitalEHR,North America,23
+24,15,9,Emergency Dept,Emergency Department,R486,B11,2019-01-21 14:12,2019-01-22 02:41,,CityHospitalEHR,North America,24
+25,15,17,MICU,Medical ICU,R426,B3,2019-01-22 02:41,2019-01-25 00:59,Specialist care required,CityHospitalEHR,North America,25
+26,15,8,Ward,Respiratory Ward 3,R209,B11,2019-01-25 00:59,2019-01-28 22:45,Bed availability,CityHospitalEHR,North America,26
+27,16,21,Ward,Surgical Ward 4,R359,B8,2019-01-23 05:06,2019-01-25 06:25,,CityHospitalEHR,North America,27
+28,17,22,Ward,Respiratory Ward 3,R250,B1,2019-01-23 19:50,2019-01-26 04:10,,CityHospitalEHR,North America,28
+29,18,26,Emergency Dept,Emergency Department,R250,B4,2019-01-24 00:33,2019-01-24 16:06,,CityHospitalEHR,North America,29
+30,18,3,MICU,Medical ICU,R211,B6,2019-01-24 16:06,2019-01-28 07:35,Escalation of care,CityHospitalEHR,North America,30
+31,18,13,Ward,Respiratory Ward 3,R261,B9,2019-01-28 07:35,2019-02-02 04:14,Specialist care required,CityHospitalEHR,North America,31
+32,19,8,Emergency Dept,Emergency Department,R379,B5,2019-01-27 12:08,2019-01-28 10:51,,CityHospitalEHR,North America,32
+33,19,18,Ward,Surgical Ward 4,R112,B4,2019-01-28 10:51,2019-02-04 13:21,Escalation of care,CityHospitalEHR,North America,33
+34,20,23,Ward,Surgical Ward 4,R401,B7,2019-01-31 00:30,2019-02-03 05:06,,CityHospitalEHR,North America,34
+35,21,19,Ward,Surgical Ward 4,R370,B10,2019-02-01 02:18,2019-02-03 00:56,,CityHospitalEHR,North America,35
+36,22,16,Emergency Dept,Emergency Department,R128,B9,2019-02-05 13:13,2019-02-06 15:52,,CityHospitalEHR,North America,36
+37,22,9,Ward,Respiratory Ward 3,R357,B11,2019-02-06 15:52,2019-02-14 23:46,Bed availability,CityHospitalEHR,North America,37
+38,23,9,Emergency Dept,Emergency Department,R466,B2,2019-02-12 02:26,2019-02-13 04:33,,CityHospitalEHR,North America,38
+39,23,14,Ward,Surgical Ward 4,R368,B12,2019-02-13 04:33,2019-02-21 08:33,Escalation of care,CityHospitalEHR,North America,39
+40,24,10,Ward,Respiratory Ward 3,R400,B9,2019-02-12 23:02,2019-02-18 13:20,,CityHospitalEHR,North America,40
+41,25,20,Emergency Dept,Emergency Department,R250,B4,2019-02-13 06:00,2019-02-13 20:43,,CityHospitalEHR,North America,41
+42,25,7,MICU,Medical ICU,R446,B4,2019-02-13 20:43,2019-02-17 07:34,Escalation of care,CityHospitalEHR,North America,42
+43,25,11,Ward,Medical Ward 2,R278,B7,2019-02-17 07:34,2019-02-21 22:03,Escalation of care,CityHospitalEHR,North America,43
+44,26,20,Ward,Cardiology Ward 1,R374,B2,2019-02-14 14:49,2019-02-20 03:49,,CityHospitalEHR,North America,44
+45,27,27,Emergency Dept,Emergency Department,R372,B7,2019-02-16 13:43,2019-02-17 15:48,,CityHospitalEHR,North America,45
+46,27,2,Ward,Respiratory Ward 3,R326,B7,2019-02-17 15:48,2019-02-25 19:26,Step-down after improvement,CityHospitalEHR,North America,46
+47,28,24,Ward,Surgical Ward 4,R355,B6,2019-02-18 15:04,2019-02-20 03:51,,CityHospitalEHR,North America,47
+48,29,16,Emergency Dept,Emergency Department,R141,B11,2019-02-19 06:24,2019-02-20 16:19,,CityHospitalEHR,North America,48
+50,29,13,Ward,Surgical Ward 4,R376,B4,2019-02-28 15:06,2019-03-11 05:29,Bed availability,CityHospitalEHR,North America,50
+51,30,18,Emergency Dept,Emergency Department,R496,B1,2019-02-19 10:31,2019-02-19 22:50,,CityHospitalEHR,North America,51
+52,30,23,Ward,Cardiology Ward 1,R364,B8,2019-02-19 22:50,2019-02-23 19:14,Specialist care required,CityHospitalEHR,North America,52
+53,31,27,Emergency Dept,Emergency Department,R335,B8,2019-02-21 14:24,2019-02-22 12:44,,CityHospitalEHR,North America,53
+54,31,24,Ward,Respiratory Ward 3,R319,B4,2019-02-22 12:44,2019-03-01 12:15,Specialist care required,CityHospitalEHR,North America,54
+55,32,12,Ward,Surgical Ward 4,R467,B12,2019-02-22 17:51,2019-02-26 16:28,,CityHospitalEHR,North America,55
+56,33,2,Ward,Respiratory Ward 3,R407,B3,2019-02-26 16:19,2019-03-02 07:12,,CityHospitalEHR,North America,56
+57,34,14,Emergency Dept,Emergency Department,R121,B8,2019-02-27 14:16,2019-02-28 07:38,,CityHospitalEHR,North America,57
+58,34,3,Ward,Cardiology Ward 1,R385,B3,2019-02-28 07:38,2019-03-05 17:56,Specialist care required,CityHospitalEHR,North America,58
+59,35,20,Emergency Dept,Emergency Department,R421,B5,2019-03-01 12:00,2019-03-02 13:21,,CityHospitalEHR,North America,59
+60,35,6,Ward,Medical Ward 2,R243,B9,2019-03-02 13:21,2019-03-10 11:36,Escalation of care,CityHospitalEHR,North America,60
+61,36,3,Emergency Dept,Emergency Department,R430,B5,2019-03-06 19:23,2019-03-07 13:06,,CityHospitalEHR,North America,61
+62,36,21,Ward,Surgical Ward 4,R221,B10,2019-03-07 13:06,2019-03-13 02:01,Escalation of care,CityHospitalEHR,North America,62
+63,37,14,Emergency Dept,Emergency Department,R311,B1,2019-03-07 01:52,2019-03-07 10:17,,CityHospitalEHR,North America,63
+64,37,22,Ward,Medical Ward 2,R366,B7,2019-03-07 10:17,2019-03-10 01:29,Step-down after improvement,CityHospitalEHR,North America,64
+65,38,12,Emergency Dept,Emergency Department,R310,B11,2019-03-11 13:30,2019-03-12 04:13,,CityHospitalEHR,North America,65
+66,38,19,MICU,Medical ICU,R222,B5,2019-03-12 04:13,2019-03-15 15:02,Escalation of care,CityHospitalEHR,North America,66
+67,38,2,Ward,Medical Ward 2,R185,B12,2019-03-15 15:02,2019-03-20 05:28,Specialist care required,CityHospitalEHR,North America,67
+68,39,2,Ward,Respiratory Ward 3,R489,B10,2019-03-12 08:35,2019-03-17 00:50,,CityHospitalEHR,North America,68
+69,40,14,Emergency Dept,Emergency Department,R218,B10,2019-03-19 13:43,2019-03-20 04:20,,CityHospitalEHR,North America,69
+70,40,16,ICU,Intensive Care,R351,B8,2019-03-20 04:20,2019-03-23 14:35,Escalation of care,CityHospitalEHR,North America,70
+71,40,20,Ward,Surgical Ward 4,R153,B5,2019-03-23 14:35,2019-03-28 04:16,Bed availability,CityHospitalEHR,North America,71
+72,41,19,Emergency Dept,Emergency Department,R215,B7,2019-03-21 03:49,2019-03-21 20:05,,CityHospitalEHR,North America,72
+74,41,19,Ward,Medical Ward 2,R329,B9,2019-03-25 15:38,2019-03-30 17:43,Step-down after improvement,CityHospitalEHR,North America,74
+77,43,6,Ward,Surgical Ward 4,R315,B11,2019-03-27 06:23,2019-03-28 09:33,,CityHospitalEHR,North America,77
+78,44,3,Emergency Dept,Emergency Department,R336,B4,2019-03-28 16:46,2019-03-29 16:38,,CityHospitalEHR,North America,78
+79,44,11,Ward,Medical Ward 2,R145,B7,2019-03-29 16:38,2019-04-06 03:44,Step-down after improvement,CityHospitalEHR,North America,79
+82,46,19,Emergency Dept,Emergency Department,R357,B6,2019-04-06 15:43,2019-04-07 09:40,,CityHospitalEHR,North America,82
+89,49,6,Ward,Surgical Ward 4,R303,B11,2019-04-19 03:23,2019-04-22 12:01,,CityHospitalEHR,North America,89
+90,50,2,Emergency Dept,Emergency Department,R118,B7,2019-04-20 21:30,2019-04-21 17:09,,CityHospitalEHR,North America,90
+91,50,26,Ward,Respiratory Ward 3,R284,B10,2019-04-21 17:09,2019-04-27 20:37,Step-down after improvement,CityHospitalEHR,North America,91
+92,51,14,Ward,Cardiology Ward 1,R104,B5,2019-04-21 19:56,2019-04-24 06:21,,CityHospitalEHR,North America,92
+93,52,23,Emergency Dept,Emergency Department,R111,B8,2019-04-23 00:24,2019-04-24 02:55,,CityHospitalEHR,North America,93
+94,52,4,Ward,Surgical Ward 4,R303,B8,2019-04-24 02:55,2019-05-02 09:55,Bed availability,CityHospitalEHR,North America,94
+95,53,12,Ward,Medical Ward 2,R449,B1,2019-04-23 05:53,2019-04-25 21:29,,CityHospitalEHR,North America,95
+98,55,16,Emergency Dept,Emergency Department,R140,B4,2019-04-23 18:27,2019-04-24 18:33,,CityHospitalEHR,North America,98
+99,55,22,ICU,Intensive Care,R393,B1,2019-04-24 18:33,2019-04-30 10:07,Step-down after improvement,CityHospitalEHR,North America,99
+100,55,5,Ward,Cardiology Ward 1,R326,B2,2019-04-30 10:07,2019-05-07 22:54,Escalation of care,CityHospitalEHR,North America,100
+101,56,26,Ward,Respiratory Ward 3,R149,B4,2019-04-24 12:40,2019-04-26 21:06,,CityHospitalEHR,North America,101
+102,57,19,Emergency Dept,Emergency Department,R196,B7,2019-04-27 23:28,2019-04-28 11:31,,CityHospitalEHR,North America,102
+103,57,27,Ward,Cardiology Ward 1,R488,B12,2019-04-28 11:31,2019-05-02 05:57,Bed availability,CityHospitalEHR,North America,103
+104,58,16,Ward,Respiratory Ward 3,R406,B1,2019-04-28 02:33,2019-04-30 06:28,,CityHospitalEHR,North America,104
+105,59,22,Emergency Dept,Emergency Department,R376,B9,2019-04-28 05:04,2019-04-28 19:34,,CityHospitalEHR,North America,105
+106,59,6,Ward,Cardiology Ward 1,R193,B2,2019-04-28 19:34,2019-05-03 08:20,Specialist care required,CityHospitalEHR,North America,106
+107,60,26,Ward,Respiratory Ward 3,R144,B3,2019-04-29 10:47,2019-05-02 16:25,,CityHospitalEHR,North America,107
+109,62,3,Emergency Dept,Emergency Department,R415,B1,2019-05-03 12:04,2019-05-04 01:36,,CityHospitalEHR,North America,109
+110,62,15,Ward,Cardiology Ward 1,R393,B8,2019-05-04 01:36,2019-05-08 07:12,Bed availability,CityHospitalEHR,North America,110
+111,63,22,Emergency Dept,Emergency Department,R193,B10,2019-05-06 08:08,2019-05-07 01:46,,CityHospitalEHR,North America,111
+112,63,17,ICU,Intensive Care,R446,B2,2019-05-07 01:46,2019-05-11 05:01,Step-down after improvement,CityHospitalEHR,North America,112
+113,63,8,Ward,Cardiology Ward 1,R434,B12,2019-05-11 05:01,2019-05-16 17:23,Specialist care required,CityHospitalEHR,North America,113
+114,64,9,Emergency Dept,Emergency Department,R333,B5,2019-05-08 13:31,2019-05-09 02:01,,CityHospitalEHR,North America,114
+115,64,24,Ward,Medical Ward 2,R107,B6,2019-05-09 02:01,2019-05-12 23:46,Specialist care required,CityHospitalEHR,North America,115
+116,65,2,Ward,Medical Ward 2,R405,B8,2019-05-10 11:47,2019-05-13 08:57,,CityHospitalEHR,North America,116
+117,66,9,Emergency Dept,Emergency Department,R153,B8,2019-05-11 02:07,2019-05-11 15:12,,CityHospitalEHR,North America,117
+118,66,6,Ward,Medical Ward 2,R488,B4,2019-05-11 15:12,2019-05-15 17:20,Escalation of care,CityHospitalEHR,North America,118
+120,68,20,Ward,Respiratory Ward 3,R321,B3,2019-05-13 12:57,2019-05-16 16:20,,CityHospitalEHR,North America,120
+121,69,19,Ward,Respiratory Ward 3,R409,B10,2019-05-14 00:50,2019-05-15 06:12,,CityHospitalEHR,North America,121
+122,70,16,Ward,Cardiology Ward 1,R252,B8,2019-05-20 09:57,2019-05-24 15:29,,CityHospitalEHR,North America,122
+123,71,6,Emergency Dept,Emergency Department,R217,B5,2019-05-23 05:40,2019-05-24 02:39,,CityHospitalEHR,North America,123
+124,71,24,ICU,Intensive Care,R139,B1,2019-05-24 02:39,2019-05-29 00:43,Bed availability,CityHospitalEHR,North America,124
+125,71,10,Ward,Respiratory Ward 3,R100,B11,2019-05-29 00:43,2019-06-04 14:10,Step-down after improvement,CityHospitalEHR,North America,125
+126,72,1,Emergency Dept,Emergency Department,R323,B4,2019-05-26 02:47,2019-05-26 14:32,,CityHospitalEHR,North America,126
+127,72,18,Ward,Medical Ward 2,R455,B8,2019-05-26 14:32,2019-05-30 06:47,Specialist care required,CityHospitalEHR,North America,127
+129,73,27,CCU,Coronary Care,R249,B9,2019-05-29 16:57,2019-06-02 07:25,Step-down after improvement,CityHospitalEHR,North America,129
+130,73,6,Ward,Respiratory Ward 3,R181,B10,2019-06-02 07:25,2019-06-07 02:43,Step-down after improvement,CityHospitalEHR,North America,130
+131,74,15,Ward,Respiratory Ward 3,R354,B10,2019-05-29 08:46,2019-05-31 04:06,,CityHospitalEHR,North America,131
+132,75,1,Emergency Dept,Emergency Department,R196,B8,2019-05-31 12:44,2019-05-31 22:19,,CityHospitalEHR,North America,132
+133,75,28,Ward,Respiratory Ward 3,R437,B11,2019-05-31 22:19,2019-06-03 22:16,Bed availability,CityHospitalEHR,North America,133
+135,77,14,Emergency Dept,Emergency Department,R352,B3,2019-06-01 15:22,2019-06-02 07:29,,CityHospitalEHR,North America,135
+136,77,6,Ward,Respiratory Ward 3,R411,B8,2019-06-02 07:29,2019-06-07 08:25,Bed availability,CityHospitalEHR,North America,136
+137,78,7,Ward,Cardiology Ward 1,R142,B2,2019-06-05 21:54,2019-06-10 16:45,,CityHospitalEHR,North America,137
+138,79,1,Ward,Respiratory Ward 3,R479,B5,2019-06-09 18:46,2019-06-13 01:21,,CityHospitalEHR,North America,138
+139,80,23,Ward,Cardiology Ward 1,R409,B4,2019-06-10 23:23,2019-06-13 05:37,,CityHospitalEHR,North America,139
+140,81,22,Ward,Cardiology Ward 1,R364,B3,2019-06-12 23:28,2019-06-16 22:29,,CityHospitalEHR,North America,140
+141,82,23,Ward,Respiratory Ward 3,R211,B9,2019-06-15 00:39,2019-06-18 00:03,,CityHospitalEHR,North America,141
+142,83,25,Ward,Medical Ward 2,R180,B2,2019-06-16 14:18,2019-06-19 01:25,,CityHospitalEHR,North America,142
+143,84,6,Ward,Respiratory Ward 3,R463,B1,2019-06-16 16:49,2019-06-18 05:40,,CityHospitalEHR,North America,143
+144,85,26,Emergency Dept,Emergency Department,R258,B8,2019-06-23 14:12,2019-06-24 08:41,,CityHospitalEHR,North America,144
+145,85,8,Ward,Respiratory Ward 3,R351,B3,2019-06-24 08:41,2019-06-30 03:25,Escalation of care,CityHospitalEHR,North America,145
+146,86,26,Ward,Respiratory Ward 3,R322,B3,2019-06-28 19:48,2019-07-01 18:22,,CityHospitalEHR,North America,146
+147,87,19,Ward,Respiratory Ward 3,R140,B9,2019-07-01 10:10,2019-07-06 09:57,,CityHospitalEHR,North America,147
+148,88,25,Ward,Respiratory Ward 3,R154,B5,2019-07-01 18:34,2019-07-06 09:35,,CityHospitalEHR,North America,148
+149,89,17,Emergency Dept,Emergency Department,R173,B2,2019-07-03 00:15,2019-07-03 19:21,,CityHospitalEHR,North America,149
+150,89,15,Ward,Surgical Ward 4,R206,B9,2019-07-03 19:21,2019-07-09 18:36,Escalation of care,CityHospitalEHR,North America,150
+151,90,5,Emergency Dept,Emergency Department,R329,B6,2019-07-06 23:26,2019-07-07 10:52,,CityHospitalEHR,North America,151
+152,90,8,CCU,Coronary Care,R238,B3,2019-07-07 10:52,2019-07-10 03:14,Specialist care required,CityHospitalEHR,North America,152
+153,90,15,Ward,Surgical Ward 4,R436,B9,2019-07-10 03:14,2019-07-13 17:04,Bed availability,CityHospitalEHR,North America,153
+154,91,15,Ward,Medical Ward 2,R388,B8,2019-07-12 11:22,2019-07-15 02:17,,CityHospitalEHR,North America,154
+155,92,21,Ward,Surgical Ward 4,R467,B2,2019-07-13 03:09,2019-07-16 23:31,,CityHospitalEHR,North America,155
+156,93,25,Ward,Medical Ward 2,R476,B3,2019-07-14 23:39,2019-07-19 20:34,,CityHospitalEHR,North America,156
+157,94,21,Ward,Respiratory Ward 3,R316,B12,2019-07-15 10:15,2019-07-20 09:30,,CityHospitalEHR,North America,157
+158,95,19,Ward,Surgical Ward 4,R196,B2,2019-07-15 21:35,2019-07-19 14:23,,CityHospitalEHR,North America,158
+160,97,12,Emergency Dept,Emergency Department,R190,B3,2019-07-16 20:46,2019-07-17 19:28,,CityHospitalEHR,North America,160
+161,97,21,ICU,Intensive Care,R410,B3,2019-07-17 19:28,2019-07-23 03:11,Step-down after improvement,CityHospitalEHR,North America,161
+162,97,19,Ward,Respiratory Ward 3,R281,B11,2019-07-23 03:11,2019-07-30 05:29,Bed availability,CityHospitalEHR,North America,162
+163,98,11,Ward,Surgical Ward 4,R439,B11,2019-07-19 01:26,2019-07-21 15:58,,CityHospitalEHR,North America,163
+164,99,15,Emergency Dept,Emergency Department,R480,B5,2019-07-22 03:16,2019-07-23 01:58,,CityHospitalEHR,North America,164
+165,99,28,Ward,Medical Ward 2,R440,B11,2019-07-23 01:58,2019-07-30 04:14,Step-down after improvement,CityHospitalEHR,North America,165
+166,100,6,Emergency Dept,Emergency Department,R498,B3,2019-07-24 18:05,2019-07-25 05:34,,CityHospitalEHR,North America,166
+167,100,21,CCU,Coronary Care,R128,B3,2019-07-25 05:34,2019-07-27 22:09,Specialist care required,CityHospitalEHR,North America,167
+168,100,19,Ward,Surgical Ward 4,R209,B2,2019-07-27 22:09,2019-07-31 12:18,Specialist care required,CityHospitalEHR,North America,168
+171,101,15,Ward,Surgical Ward 4,R116,B7,2019-07-30 00:24,2019-08-03 22:08,Escalation of care,CityHospitalEHR,North America,171
+172,102,26,Emergency Dept,Emergency Department,R330,B7,2019-07-26 03:27,2019-07-27 13:03,,CityHospitalEHR,North America,172
+173,102,7,ICU,Intensive Care,R229,B11,2019-07-27 13:03,2019-08-04 10:07,Bed availability,CityHospitalEHR,North America,173
+174,102,19,Ward,Surgical Ward 4,R218,B9,2019-08-04 10:07,2019-08-14 22:14,Bed availability,CityHospitalEHR,North America,174
+175,103,28,Emergency Dept,Emergency Department,R465,B6,2019-07-26 18:07,2019-07-27 14:43,,CityHospitalEHR,North America,175
+176,103,15,Ward,Respiratory Ward 3,R315,B9,2019-07-27 14:43,2019-08-03 01:20,Bed availability,CityHospitalEHR,North America,176
+177,104,12,Emergency Dept,Emergency Department,R115,B6,2019-07-29 12:11,2019-07-30 03:57,,CityHospitalEHR,North America,177
+178,104,3,Ward,Cardiology Ward 1,R397,B3,2019-07-30 03:57,2019-08-04 02:12,Bed availability,CityHospitalEHR,North America,178
+179,105,21,Emergency Dept,Emergency Department,R265,B3,2019-07-31 04:21,2019-07-31 15:41,,CityHospitalEHR,North America,179
+181,106,13,Emergency Dept,Emergency Department,R148,B8,2019-08-01 06:16,2019-08-02 02:43,,CityHospitalEHR,North America,181
+182,106,3,Ward,Medical Ward 2,R369,B8,2019-08-02 02:43,2019-08-08 12:09,Specialist care required,CityHospitalEHR,North America,182
+183,107,10,Emergency Dept,Emergency Department,R452,B7,2019-08-02 16:36,2019-08-03 14:07,,CityHospitalEHR,North America,183
+184,107,22,Ward,Cardiology Ward 1,R305,B1,2019-08-03 14:07,2019-08-10 07:33,Step-down after improvement,CityHospitalEHR,North America,184
+185,108,2,Ward,Medical Ward 2,R365,B9,2019-08-03 00:05,2019-08-05 09:53,,CityHospitalEHR,North America,185
+186,109,10,Ward,Cardiology Ward 1,R255,B4,2019-08-03 06:54,2019-08-06 15:14,,CityHospitalEHR,North America,186
+187,110,18,Ward,Respiratory Ward 3,R381,B5,2019-08-04 17:36,2019-08-07 03:09,,CityHospitalEHR,North America,187
+188,111,22,Ward,Surgical Ward 4,R354,B4,2019-08-05 02:37,2019-08-09 09:50,,CityHospitalEHR,North America,188
+191,113,19,Emergency Dept,Emergency Department,R116,B7,2019-08-19 06:32,2019-08-20 03:35,,CityHospitalEHR,North America,191
+192,113,20,ICU,Intensive Care,R436,B9,2019-08-20 03:35,2019-08-25 02:01,Specialist care required,CityHospitalEHR,North America,192
+193,113,10,Ward,Medical Ward 2,R453,B12,2019-08-25 02:01,2019-08-31 15:56,Step-down after improvement,CityHospitalEHR,North America,193
+194,114,22,Ward,Medical Ward 2,R342,B4,2019-08-19 10:46,2019-08-24 05:38,,CityHospitalEHR,North America,194
+195,115,17,Ward,Cardiology Ward 1,R152,B3,2019-08-20 03:53,2019-08-23 22:13,,CityHospitalEHR,North America,195
+196,116,18,Emergency Dept,Emergency Department,R482,B7,2019-08-21 02:07,2019-08-21 11:34,,CityHospitalEHR,North America,196
+197,116,3,Ward,Cardiology Ward 1,R239,B4,2019-08-21 11:34,2019-08-24 10:29,Specialist care required,CityHospitalEHR,North America,197
+198,117,19,Ward,Respiratory Ward 3,R167,B10,2019-08-22 07:20,2019-08-26 07:41,,CityHospitalEHR,North America,198
+201,119,7,Emergency Dept,Emergency Department,R436,B8,2019-08-24 18:58,2019-08-25 16:55,,CityHospitalEHR,North America,201
+203,119,19,Ward,Surgical Ward 4,R368,B4,2019-08-30 20:23,2019-09-06 17:01,Step-down after improvement,CityHospitalEHR,North America,203
+204,120,8,Emergency Dept,Emergency Department,R467,B9,2019-08-25 22:06,2019-08-26 16:21,,CityHospitalEHR,North America,204
+205,120,18,CCU,Coronary Care,R267,B3,2019-08-26 16:21,2019-08-30 23:02,Step-down after improvement,CityHospitalEHR,North America,205
+207,121,22,Ward,Medical Ward 2,R186,B11,2019-08-28 12:37,2019-08-30 12:58,,CityHospitalEHR,North America,207
+208,122,19,Emergency Dept,Emergency Department,R335,B11,2019-08-29 08:17,2019-08-30 01:03,,CityHospitalEHR,North America,208
+209,122,7,Ward,Respiratory Ward 3,R122,B3,2019-08-30 01:03,2019-09-04 06:54,Bed availability,CityHospitalEHR,North America,209
+210,123,6,Ward,Surgical Ward 4,R474,B5,2019-08-31 19:10,2019-09-04 02:13,,CityHospitalEHR,North America,210
+211,124,27,Ward,Respiratory Ward 3,R298,B10,2019-08-31 23:56,2019-09-04 20:23,,CityHospitalEHR,North America,211
+212,125,8,Emergency Dept,Emergency Department,R228,B8,2019-09-01 04:02,2019-09-01 15:20,,CityHospitalEHR,North America,212
+213,125,6,Ward,Medical Ward 2,R275,B6,2019-09-01 15:20,2019-09-05 04:05,Bed availability,CityHospitalEHR,North America,213
+214,126,17,Ward,Medical Ward 2,R317,B12,2019-09-06 11:32,2019-09-10 02:59,,CityHospitalEHR,North America,214
+215,127,1,Emergency Dept,Emergency Department,R173,B3,2019-09-06 23:02,2019-09-07 16:47,,CityHospitalEHR,North America,215
+216,127,19,ICU,Intensive Care,R377,B3,2019-09-07 16:47,2019-09-11 20:43,Step-down after improvement,CityHospitalEHR,North America,216
+217,127,5,Ward,Cardiology Ward 1,R366,B8,2019-09-11 20:43,2019-09-17 09:59,Specialist care required,CityHospitalEHR,North America,217
+218,128,10,Emergency Dept,Emergency Department,R280,B7,2019-09-10 04:14,2019-09-11 08:33,,CityHospitalEHR,North America,218
+219,128,9,SICU,Surgical ICU,R482,B10,2019-09-11 08:33,2019-09-17 23:54,Step-down after improvement,CityHospitalEHR,North America,219
+220,128,13,Ward,Surgical Ward 4,R168,B8,2019-09-17 23:54,2019-09-26 20:23,Bed availability,CityHospitalEHR,North America,220
+221,129,23,Emergency Dept,Emergency Department,R200,B3,2019-09-10 22:49,2019-09-11 19:34,,CityHospitalEHR,North America,221
+222,129,5,ICU,Intensive Care,R417,B4,2019-09-11 19:34,2019-09-16 16:19,Bed availability,CityHospitalEHR,North America,222
+223,129,9,Ward,Surgical Ward 4,R375,B5,2019-09-16 16:19,2019-09-23 04:01,Bed availability,CityHospitalEHR,North America,223
+227,132,23,Ward,Medical Ward 2,R434,B11,2019-09-16 01:10,2019-09-21 04:54,,CityHospitalEHR,North America,227
+228,133,27,Emergency Dept,Emergency Department,R193,B11,2019-09-20 02:37,2019-09-20 21:17,,CityHospitalEHR,North America,228
+229,133,28,Ward,Surgical Ward 4,R136,B1,2019-09-20 21:17,2019-09-26 17:24,Specialist care required,CityHospitalEHR,North America,229
+230,134,24,Emergency Dept,Emergency Department,R245,B10,2019-09-25 19:07,2019-09-26 18:49,,CityHospitalEHR,North America,230
+231,134,23,Ward,Cardiology Ward 1,R205,B2,2019-09-26 18:49,2019-10-04 04:39,Bed availability,CityHospitalEHR,North America,231
+232,135,7,Emergency Dept,Emergency Department,R252,B6,2019-09-27 16:09,2019-09-28 22:00,,CityHospitalEHR,North America,232
+233,135,13,ICU,Intensive Care,R229,B7,2019-09-28 22:00,2019-10-05 21:59,Step-down after improvement,CityHospitalEHR,North America,233
+234,135,12,Ward,Surgical Ward 4,R139,B6,2019-10-05 21:59,2019-10-15 06:00,Step-down after improvement,CityHospitalEHR,North America,234
+236,137,8,Emergency Dept,Emergency Department,R485,B3,2019-09-29 00:07,2019-09-29 14:01,,CityHospitalEHR,North America,236
+237,137,17,ICU,Intensive Care,R107,B2,2019-09-29 14:01,2019-10-02 20:13,Bed availability,CityHospitalEHR,North America,237
+238,137,27,Ward,Respiratory Ward 3,R385,B10,2019-10-02 20:13,2019-10-07 04:31,Bed availability,CityHospitalEHR,North America,238
+239,138,9,Emergency Dept,Emergency Department,R495,B6,2019-10-01 03:16,2019-10-01 18:46,,CityHospitalEHR,North America,239
+240,138,28,MICU,Medical ICU,R422,B8,2019-10-01 18:46,2019-10-05 10:01,Step-down after improvement,CityHospitalEHR,North America,240
+241,138,28,Ward,Medical Ward 2,R437,B4,2019-10-05 10:01,2019-10-10 06:23,Step-down after improvement,CityHospitalEHR,North America,241
+242,139,1,Ward,Respiratory Ward 3,R153,B11,2019-10-06 06:28,2019-10-09 01:31,,CityHospitalEHR,North America,242
+243,140,15,Ward,Surgical Ward 4,R248,B5,2019-10-08 01:11,2019-10-12 02:15,,CityHospitalEHR,North America,243
+244,141,28,Emergency Dept,Emergency Department,R306,B12,2019-10-09 09:38,2019-10-10 01:03,,CityHospitalEHR,North America,244
+245,141,18,ICU,Intensive Care,R200,B2,2019-10-10 01:03,2019-10-13 15:46,Bed availability,CityHospitalEHR,North America,245
+246,141,13,CCU,Coronary Care,R418,B5,2019-10-13 15:46,2019-10-17 06:29,Step-down after improvement,CityHospitalEHR,North America,246
+248,142,13,Ward,Surgical Ward 4,R140,B4,2019-10-10 04:16,2019-10-15 06:51,,CityHospitalEHR,North America,248
+249,143,16,Ward,Respiratory Ward 3,R309,B2,2019-10-10 13:57,2019-10-12 07:02,,CityHospitalEHR,North America,249
+250,144,23,Emergency Dept,Emergency Department,R123,B4,2019-10-11 15:37,2019-10-12 02:58,,CityHospitalEHR,North America,250
+252,144,21,Ward,Medical Ward 2,R356,B11,2019-10-14 18:52,2019-10-18 08:07,Escalation of care,CityHospitalEHR,North America,252
+253,145,25,Emergency Dept,Emergency Department,R176,B9,2019-10-17 21:40,2019-10-18 20:22,,CityHospitalEHR,North America,253
+254,145,19,Ward,Respiratory Ward 3,R330,B10,2019-10-18 20:22,2019-10-25 22:37,Bed availability,CityHospitalEHR,North America,254
+255,146,11,Ward,Medical Ward 2,R449,B8,2019-10-19 21:04,2019-10-22 00:14,,CityHospitalEHR,North America,255
+256,147,17,Ward,Surgical Ward 4,R390,B1,2019-10-29 02:22,2019-10-31 23:36,,CityHospitalEHR,North America,256
+258,148,21,ICU,Intensive Care,R333,B6,2019-10-30 18:17,2019-11-01 12:40,Escalation of care,CityHospitalEHR,North America,258
+259,148,23,Ward,Respiratory Ward 3,R458,B3,2019-11-01 12:40,2019-11-03 21:13,Bed availability,CityHospitalEHR,North America,259
+260,149,14,Ward,Surgical Ward 4,R275,B4,2019-10-31 19:45,2019-11-03 19:18,,CityHospitalEHR,North America,260
+261,150,1,Emergency Dept,Emergency Department,R398,B4,2019-11-01 15:58,2019-11-02 23:32,,CityHospitalEHR,North America,261
+262,150,2,Ward,Respiratory Ward 3,R241,B4,2019-11-02 23:32,2019-11-12 20:19,Step-down after improvement,CityHospitalEHR,North America,262
+263,151,27,Emergency Dept,Emergency Department,R218,B5,2019-11-07 16:16,2019-11-08 13:11,,CityHospitalEHR,North America,263
+264,151,12,Ward,Cardiology Ward 1,R430,B3,2019-11-08 13:11,2019-11-15 02:11,Specialist care required,CityHospitalEHR,North America,264
+265,152,18,Emergency Dept,Emergency Department,R441,B12,2019-11-09 07:45,2019-11-09 22:57,,CityHospitalEHR,North America,265
+266,152,14,Ward,Medical Ward 2,R433,B1,2019-11-09 22:57,2019-11-14 16:58,Bed availability,CityHospitalEHR,North America,266
+267,153,21,Emergency Dept,Emergency Department,R269,B5,2019-11-09 08:26,2019-11-10 10:00,,CityHospitalEHR,North America,267
+268,153,10,Ward,Medical Ward 2,R211,B10,2019-11-10 10:00,2019-11-18 09:47,Escalation of care,CityHospitalEHR,North America,268
+269,154,2,Emergency Dept,Emergency Department,R348,B7,2019-11-09 14:33,2019-11-09 23:08,,CityHospitalEHR,North America,269
+270,154,14,Ward,Medical Ward 2,R486,B2,2019-11-09 23:08,2019-11-12 15:32,Step-down after improvement,CityHospitalEHR,North America,270
+271,155,22,Emergency Dept,Emergency Department,R431,B3,2019-11-11 12:56,2019-11-12 13:58,,CityHospitalEHR,North America,271
+272,155,15,Ward,Cardiology Ward 1,R145,B11,2019-11-12 13:58,2019-11-20 09:50,Bed availability,CityHospitalEHR,North America,272
+273,156,5,Ward,Cardiology Ward 1,R256,B11,2019-11-12 16:08,2019-11-16 21:40,,CityHospitalEHR,North America,273
+274,157,2,Ward,Surgical Ward 4,R412,B3,2019-11-12 23:48,2019-11-15 18:55,,CityHospitalEHR,North America,274
+275,158,6,Ward,Respiratory Ward 3,R119,B3,2019-11-17 00:18,2019-11-23 20:31,,CityHospitalEHR,North America,275
+276,159,25,Ward,Respiratory Ward 3,R142,B12,2019-11-18 21:05,2019-11-21 18:41,,CityHospitalEHR,North America,276
+277,160,17,Emergency Dept,Emergency Department,R183,B12,2019-11-22 03:42,2019-11-23 01:31,,CityHospitalEHR,North America,277
+278,160,24,ICU,Intensive Care,R186,B9,2019-11-23 01:31,2019-11-28 04:19,Specialist care required,CityHospitalEHR,North America,278
+279,160,4,Ward,Respiratory Ward 3,R229,B1,2019-11-28 04:19,2019-12-05 00:05,Specialist care required,CityHospitalEHR,North America,279
+280,161,18,Ward,Surgical Ward 4,R428,B3,2019-11-22 11:25,2019-11-23 19:01,,CityHospitalEHR,North America,280
+281,162,11,Ward,Surgical Ward 4,R403,B11,2019-11-23 07:45,2019-11-26 03:03,,CityHospitalEHR,North America,281
+282,163,25,Ward,Surgical Ward 4,R346,B4,2019-11-28 23:02,2019-12-03 09:06,,CityHospitalEHR,North America,282
+283,164,4,Ward,Respiratory Ward 3,R232,B6,2019-11-29 05:22,2019-12-03 07:09,,CityHospitalEHR,North America,283
+284,165,28,Ward,Surgical Ward 4,R493,B8,2019-11-29 07:56,2019-12-01 21:43,,CityHospitalEHR,North America,284
+288,168,26,Emergency Dept,Emergency Department,R180,B11,2019-11-30 12:29,2019-11-30 23:29,,CityHospitalEHR,North America,288
+289,168,19,ICU,Intensive Care,R222,B10,2019-11-30 23:29,2019-12-03 13:25,Specialist care required,CityHospitalEHR,North America,289
+290,168,5,CCU,Coronary Care,R334,B1,2019-12-03 13:25,2019-12-06 03:21,Bed availability,CityHospitalEHR,North America,290
+291,168,20,Ward,Medical Ward 2,R303,B6,2019-12-06 03:21,2019-12-09 13:57,Specialist care required,CityHospitalEHR,North America,291
+292,169,15,Ward,Medical Ward 2,R147,B1,2019-11-30 22:08,2019-12-05 08:57,,CityHospitalEHR,North America,292
+293,170,17,Emergency Dept,Emergency Department,R372,B6,2019-12-04 10:20,2019-12-04 22:26,,CityHospitalEHR,North America,293
+294,170,23,Ward,Surgical Ward 4,R208,B8,2019-12-04 22:26,2019-12-08 17:16,Escalation of care,CityHospitalEHR,North America,294
+295,171,14,Ward,Medical Ward 2,R203,B8,2019-12-05 23:42,2019-12-08 01:48,,CityHospitalEHR,North America,295
+296,172,28,Ward,Cardiology Ward 1,R400,B11,2019-12-08 17:32,2019-12-11 23:46,,CityHospitalEHR,North America,296
+297,173,19,Emergency Dept,Emergency Department,R491,B6,2019-12-11 23:14,2019-12-12 23:22,,CityHospitalEHR,North America,297
+298,173,16,Ward,Respiratory Ward 3,R208,B2,2019-12-12 23:22,2019-12-20 12:22,Step-down after improvement,CityHospitalEHR,North America,298
+299,174,20,Ward,Cardiology Ward 1,R276,B6,2019-12-12 07:48,2019-12-13 17:49,,CityHospitalEHR,North America,299
+300,175,24,Ward,Respiratory Ward 3,R495,B12,2019-12-15 22:27,2019-12-18 01:07,,CityHospitalEHR,North America,300
+301,176,5,Ward,Medical Ward 2,R133,B11,2019-12-20 07:04,2019-12-21 07:16,,CityHospitalEHR,North America,301
+302,177,12,Ward,Surgical Ward 4,R291,B8,2019-12-22 19:52,2019-12-26 19:27,,CityHospitalEHR,North America,302
+303,178,14,Emergency Dept,Emergency Department,R391,B4,2019-12-23 10:19,2019-12-24 13:41,,CityHospitalEHR,North America,303
+304,178,24,CCU,Coronary Care,R124,B6,2019-12-24 13:41,2019-12-30 23:38,Step-down after improvement,CityHospitalEHR,North America,304
+305,178,8,Ward,Surgical Ward 4,R386,B3,2019-12-30 23:38,2020-01-08 12:55,Escalation of care,CityHospitalEHR,North America,305
+307,180,11,Ward,Cardiology Ward 1,R299,B9,2019-12-26 00:42,2019-12-29 01:48,,CityHospitalEHR,North America,307
+308,181,27,Ward,Cardiology Ward 1,R139,B5,2019-12-30 08:21,2020-01-03 12:30,,CityHospitalEHR,North America,308
+309,182,24,Emergency Dept,Emergency Department,R201,B1,2020-01-05 03:37,2020-01-05 22:43,,CityHospitalEHR,North America,309
+310,182,20,Ward,Surgical Ward 4,R402,B6,2020-01-05 22:43,2020-01-11 21:59,Specialist care required,CityHospitalEHR,North America,310
+311,183,26,Ward,Cardiology Ward 1,R224,B3,2020-01-05 12:16,2020-01-09 09:38,,CityHospitalEHR,North America,311
+312,184,17,Ward,Medical Ward 2,R436,B2,2020-01-05 17:07,2020-01-07 03:36,,CityHospitalEHR,North America,312
+313,185,20,Ward,Surgical Ward 4,R441,B11,2020-01-06 19:51,2020-01-13 09:48,,CityHospitalEHR,North America,313
+314,186,3,Ward,Respiratory Ward 3,R440,B4,2020-01-07 14:42,2020-01-10 18:29,,CityHospitalEHR,North America,314
+315,187,13,Emergency Dept,Emergency Department,R234,B1,2020-01-11 10:49,2020-01-12 06:04,,CityHospitalEHR,North America,315
+317,188,6,Ward,Surgical Ward 4,R130,B11,2020-01-13 23:12,2020-01-19 05:55,,CityHospitalEHR,North America,317
+320,190,5,Ward,Surgical Ward 4,R268,B9,2020-01-18 06:36,2020-01-20 17:14,,CityHospitalEHR,North America,320
+321,191,4,Emergency Dept,Emergency Department,R407,B10,2020-01-21 21:20,2020-01-22 18:14,,CityHospitalEHR,North America,321
+322,191,14,Ward,Respiratory Ward 3,R469,B9,2020-01-22 18:14,2020-01-29 07:03,Escalation of care,CityHospitalEHR,North America,322
+323,192,11,Emergency Dept,Emergency Department,R455,B3,2020-01-24 18:50,2020-01-25 10:59,,CityHospitalEHR,North America,323
+324,192,23,ICU,Intensive Care,R217,B10,2020-01-25 10:59,2020-01-29 05:53,Step-down after improvement,CityHospitalEHR,North America,324
+325,192,24,Ward,Cardiology Ward 1,R169,B4,2020-01-29 05:53,2020-02-03 07:07,Bed availability,CityHospitalEHR,North America,325
+326,193,3,Ward,Respiratory Ward 3,R486,B10,2020-01-25 12:18,2020-01-28 12:57,,CityHospitalEHR,North America,326
+327,194,16,Ward,Respiratory Ward 3,R252,B11,2020-01-27 04:09,2020-01-28 20:11,,CityHospitalEHR,North America,327
+328,195,17,Ward,Medical Ward 2,R126,B5,2020-01-28 14:53,2020-01-30 08:50,,CityHospitalEHR,North America,328
+329,196,14,Ward,Medical Ward 2,R213,B9,2020-01-30 11:40,2020-02-04 15:39,,CityHospitalEHR,North America,329
+330,197,12,Emergency Dept,Emergency Department,R427,B1,2020-02-04 21:08,2020-02-05 12:31,,CityHospitalEHR,North America,330
+331,197,5,ICU,Intensive Care,R252,B2,2020-02-05 12:31,2020-02-09 03:05,Step-down after improvement,CityHospitalEHR,North America,331
+332,197,17,Ward,Medical Ward 2,R230,B3,2020-02-09 03:05,2020-02-13 22:32,Specialist care required,CityHospitalEHR,North America,332
+333,198,1,Emergency Dept,Emergency Department,R293,B2,2020-02-08 13:07,2020-02-09 09:11,,CityHospitalEHR,North America,333
+334,198,18,Ward,Surgical Ward 4,R342,B2,2020-02-09 09:11,2020-02-15 15:44,Specialist care required,CityHospitalEHR,North America,334
+335,199,28,Emergency Dept,Emergency Department,R270,B3,2020-02-09 03:01,2020-02-09 16:37,,CityHospitalEHR,North America,335
+336,199,17,Ward,Cardiology Ward 1,R268,B11,2020-02-09 16:37,2020-02-13 22:44,Specialist care required,CityHospitalEHR,North America,336
+338,201,5,Emergency Dept,Emergency Department,R474,B7,2020-02-12 03:37,2020-02-12 23:04,,CityHospitalEHR,North America,338
+340,202,6,Emergency Dept,Emergency Department,R363,B8,2020-02-13 22:01,2020-02-14 13:24,,CityHospitalEHR,North America,340
+341,202,14,Ward,Cardiology Ward 1,R457,B3,2020-02-14 13:24,2020-02-19 08:51,Step-down after improvement,CityHospitalEHR,North America,341
+342,203,12,Ward,Surgical Ward 4,R211,B6,2020-02-15 14:47,2020-02-20 05:37,,CityHospitalEHR,North America,342
+343,204,1,Emergency Dept,Emergency Department,R327,B8,2020-02-16 02:16,2020-02-16 19:51,,CityHospitalEHR,North America,343
+344,204,21,MICU,Medical ICU,R336,B6,2020-02-16 19:51,2020-02-20 22:48,Escalation of care,CityHospitalEHR,North America,344
+345,204,4,Ward,Surgical Ward 4,R441,B4,2020-02-20 22:48,2020-02-26 10:45,Bed availability,CityHospitalEHR,North America,345
+346,205,17,Emergency Dept,Emergency Department,R478,B2,2020-02-20 18:59,2020-02-21 04:00,,CityHospitalEHR,North America,346
+347,205,9,Ward,Surgical Ward 4,R243,B1,2020-02-21 04:00,2020-02-23 23:40,Specialist care required,CityHospitalEHR,North America,347
+349,207,19,Ward,Respiratory Ward 3,R196,B12,2020-02-22 09:29,2020-02-25 01:52,,CityHospitalEHR,North America,349
+350,208,22,Ward,Respiratory Ward 3,R239,B10,2020-02-24 20:50,2020-02-29 01:39,,CityHospitalEHR,North America,350
+351,209,28,Ward,Surgical Ward 4,R472,B2,2020-02-25 00:35,2020-02-28 07:26,,CityHospitalEHR,North America,351
+352,210,19,Emergency Dept,Emergency Department,R108,B1,2020-02-27 13:02,2020-02-28 03:50,,CityHospitalEHR,North America,352
+353,210,21,Ward,Surgical Ward 4,R283,B11,2020-02-28 03:50,2020-03-03 18:51,Step-down after improvement,CityHospitalEHR,North America,353
+354,211,20,Emergency Dept,Emergency Department,R459,B1,2020-02-28 04:17,2020-02-28 19:47,,CityHospitalEHR,North America,354
+355,211,5,MICU,Medical ICU,R221,B9,2020-02-28 19:47,2020-03-03 11:02,Specialist care required,CityHospitalEHR,North America,355
+356,211,17,Ward,Medical Ward 2,R333,B6,2020-03-03 11:02,2020-03-08 07:23,Step-down after improvement,CityHospitalEHR,North America,356
+358,213,28,Emergency Dept,Emergency Department,R214,B11,2020-03-04 13:24,2020-03-05 00:26,,CityHospitalEHR,North America,358
+359,213,19,CCU,Coronary Care,R235,B2,2020-03-05 00:26,2020-03-07 14:32,Escalation of care,CityHospitalEHR,North America,359
+360,213,7,ICU,Intensive Care,R159,B3,2020-03-07 14:32,2020-03-10 04:38,Specialist care required,CityHospitalEHR,North America,360
+361,213,14,Ward,Respiratory Ward 3,R186,B7,2020-03-10 04:38,2020-03-13 15:28,Bed availability,CityHospitalEHR,North America,361
+362,214,12,Emergency Dept,Emergency Department,R407,B2,2020-03-05 04:50,2020-03-05 17:57,,CityHospitalEHR,North America,362
+363,214,13,CCU,Coronary Care,R326,B9,2020-03-05 17:57,2020-03-08 19:46,Step-down after improvement,CityHospitalEHR,North America,363
+364,214,17,Ward,Respiratory Ward 3,R424,B10,2020-03-08 19:46,2020-03-12 22:12,Step-down after improvement,CityHospitalEHR,North America,364
+365,215,24,Ward,Respiratory Ward 3,R172,B9,2020-03-07 12:33,2020-03-10 06:16,,CityHospitalEHR,North America,365
+366,216,7,Emergency Dept,Emergency Department,R125,B8,2020-03-10 18:52,2020-03-11 17:09,,CityHospitalEHR,North America,366
+367,216,13,Ward,Medical Ward 2,R112,B1,2020-03-11 17:09,2020-03-18 16:20,Escalation of care,CityHospitalEHR,North America,367
+368,217,15,Emergency Dept,Emergency Department,R480,B10,2020-03-12 09:52,2020-03-13 09:53,,CityHospitalEHR,North America,368
+369,217,16,Ward,Respiratory Ward 3,R156,B11,2020-03-13 09:53,2020-03-20 22:08,Escalation of care,CityHospitalEHR,North America,369
+370,218,5,Emergency Dept,Emergency Department,R452,B12,2020-03-13 08:35,2020-03-14 04:07,,CityHospitalEHR,North America,370
+371,218,19,CCU,Coronary Care,R333,B3,2020-03-14 04:07,2020-03-18 18:02,Bed availability,CityHospitalEHR,North America,371
+372,218,4,Ward,Cardiology Ward 1,R410,B10,2020-03-18 18:02,2020-03-24 20:36,Bed availability,CityHospitalEHR,North America,372
+373,219,20,Emergency Dept,Emergency Department,R190,B6,2020-03-15 18:32,2020-03-16 09:06,,CityHospitalEHR,North America,373
+374,219,20,ICU,Intensive Care,R227,B12,2020-03-16 09:06,2020-03-19 19:04,Step-down after improvement,CityHospitalEHR,North America,374
+375,219,9,Ward,Surgical Ward 4,R432,B9,2020-03-19 19:04,2020-03-24 08:22,Escalation of care,CityHospitalEHR,North America,375
+379,221,21,Ward,Respiratory Ward 3,R489,B9,2020-03-18 17:41,2020-03-20 06:57,,CityHospitalEHR,North America,379
+380,222,14,Emergency Dept,Emergency Department,R162,B7,2020-03-22 05:19,2020-03-22 18:08,,CityHospitalEHR,North America,380
+381,222,11,Ward,Respiratory Ward 3,R486,B10,2020-03-22 18:08,2020-03-26 18:17,Specialist care required,CityHospitalEHR,North America,381
+382,223,6,Ward,Surgical Ward 4,R213,B4,2020-03-23 11:28,2020-03-26 08:33,,CityHospitalEHR,North America,382
+383,224,5,Ward,Medical Ward 2,R422,B8,2020-03-25 11:20,2020-03-29 18:51,,CityHospitalEHR,North America,383
+384,225,3,Ward,Cardiology Ward 1,R406,B2,2020-03-25 15:55,2020-03-28 21:09,,CityHospitalEHR,North America,384
+385,226,7,Ward,Surgical Ward 4,R162,B3,2020-04-01 11:22,2020-04-04 00:37,,CityHospitalEHR,North America,385
+387,228,3,Emergency Dept,Emergency Department,R435,B1,2020-04-10 14:40,2020-04-11 14:47,,CityHospitalEHR,North America,387
+388,228,3,CCU,Coronary Care,R380,B8,2020-04-11 14:47,2020-04-17 06:30,Step-down after improvement,CityHospitalEHR,North America,388
+389,228,23,Ward,Respiratory Ward 3,R417,B7,2020-04-17 06:30,2020-04-24 19:30,Step-down after improvement,CityHospitalEHR,North America,389
+391,230,10,Ward,Respiratory Ward 3,R481,B2,2020-04-12 21:49,2020-04-15 13:55,,CityHospitalEHR,North America,391
+392,231,6,Ward,Respiratory Ward 3,R430,B11,2020-04-18 15:42,2020-04-20 17:34,,CityHospitalEHR,North America,392
+393,232,16,Emergency Dept,Emergency Department,R425,B5,2020-04-24 13:37,2020-04-25 02:55,,CityHospitalEHR,North America,393
+394,232,5,Ward,Medical Ward 2,R453,B8,2020-04-25 02:55,2020-04-29 06:43,Escalation of care,CityHospitalEHR,North America,394
+395,233,10,Ward,Medical Ward 2,R221,B1,2020-04-24 13:32,2020-04-26 23:38,,CityHospitalEHR,North America,395
+396,234,5,Emergency Dept,Emergency Department,R384,B8,2020-04-24 21:32,2020-04-25 13:20,,CityHospitalEHR,North America,396
+397,234,22,SICU,Surgical ICU,R294,B2,2020-04-25 13:20,2020-04-29 06:13,Step-down after improvement,CityHospitalEHR,North America,397
+398,234,15,Ward,Cardiology Ward 1,R367,B12,2020-04-29 06:13,2020-05-04 04:46,Bed availability,CityHospitalEHR,North America,398
+399,235,20,Ward,Cardiology Ward 1,R173,B6,2020-04-27 07:04,2020-04-29 04:16,,CityHospitalEHR,North America,399
+400,236,13,Ward,Cardiology Ward 1,R461,B11,2020-05-06 05:30,2020-05-08 20:38,,CityHospitalEHR,North America,400
+401,237,6,Ward,Medical Ward 2,R408,B1,2020-05-11 14:23,2020-05-14 08:10,,CityHospitalEHR,North America,401
+405,239,1,Emergency Dept,Emergency Department,R244,B12,2020-05-13 10:58,2020-05-14 08:37,,CityHospitalEHR,North America,405
+406,239,7,ICU,Intensive Care,R276,B11,2020-05-14 08:37,2020-05-19 10:26,Specialist care required,CityHospitalEHR,North America,406
+407,239,23,Ward,Cardiology Ward 1,R323,B11,2020-05-19 10:26,2020-05-26 04:53,Step-down after improvement,CityHospitalEHR,North America,407
+408,240,21,Ward,Respiratory Ward 3,R445,B4,2020-05-14 11:02,2020-05-17 01:39,,CityHospitalEHR,North America,408
+409,241,2,Emergency Dept,Emergency Department,R235,B3,2020-05-16 22:49,2020-05-18 01:36,,CityHospitalEHR,North America,409
+410,241,18,Ward,Surgical Ward 4,R121,B11,2020-05-18 01:36,2020-05-26 10:35,Specialist care required,CityHospitalEHR,North America,410
+411,242,16,Emergency Dept,Emergency Department,R224,B11,2020-05-17 17:35,2020-05-18 09:45,,CityHospitalEHR,North America,411
+412,242,24,ICU,Intensive Care,R357,B8,2020-05-18 09:45,2020-05-22 04:43,Specialist care required,CityHospitalEHR,North America,412
+413,242,14,Ward,Respiratory Ward 3,R116,B12,2020-05-22 04:43,2020-05-27 06:02,Escalation of care,CityHospitalEHR,North America,413
+418,245,23,Emergency Dept,Emergency Department,R482,B11,2020-05-27 02:04,2020-05-27 14:49,,CityHospitalEHR,North America,418
+419,245,15,Ward,Respiratory Ward 3,R345,B7,2020-05-27 14:49,2020-05-31 14:29,Escalation of care,CityHospitalEHR,North America,419
+423,247,5,Ward,Cardiology Ward 1,R207,B4,2020-06-04 15:24,2020-06-11 00:56,Bed availability,CityHospitalEHR,North America,423
+424,248,23,Emergency Dept,Emergency Department,R194,B6,2020-06-06 13:23,2020-06-07 02:14,,CityHospitalEHR,North America,424
+425,248,12,MICU,Medical ICU,R468,B5,2020-06-07 02:14,2020-06-10 02:33,Escalation of care,CityHospitalEHR,North America,425
+426,248,7,Ward,Cardiology Ward 1,R331,B10,2020-06-10 02:33,2020-06-14 03:00,Escalation of care,CityHospitalEHR,North America,426
+427,249,13,Emergency Dept,Emergency Department,R202,B6,2020-06-09 07:33,2020-06-10 00:47,,CityHospitalEHR,North America,427
+428,249,24,Ward,Medical Ward 2,R334,B4,2020-06-10 00:47,2020-06-15 10:08,Escalation of care,CityHospitalEHR,North America,428
+429,250,2,Emergency Dept,Emergency Department,R396,B3,2020-06-10 11:06,2020-06-10 21:59,,CityHospitalEHR,North America,429
+430,250,18,Ward,Respiratory Ward 3,R138,B11,2020-06-10 21:59,2020-06-14 07:42,Specialist care required,CityHospitalEHR,North America,430
+431,251,7,Emergency Dept,Emergency Department,R134,B6,2020-06-11 05:54,2020-06-12 06:36,,CityHospitalEHR,North America,431
+432,251,4,Ward,Medical Ward 2,R281,B2,2020-06-12 06:36,2020-06-19 23:54,Bed availability,CityHospitalEHR,North America,432
+433,252,11,Emergency Dept,Emergency Department,R368,B1,2020-06-11 14:45,2020-06-12 23:44,,CityHospitalEHR,North America,433
+434,252,19,Ward,Respiratory Ward 3,R279,B9,2020-06-12 23:44,2020-06-23 07:12,Escalation of care,CityHospitalEHR,North America,434
+435,253,17,Emergency Dept,Emergency Department,R337,B11,2020-06-15 08:24,2020-06-16 13:51,,CityHospitalEHR,North America,435
+436,253,25,Ward,Respiratory Ward 3,R493,B12,2020-06-16 13:51,2020-06-25 18:51,Specialist care required,CityHospitalEHR,North America,436
+437,254,28,Ward,Cardiology Ward 1,R269,B12,2020-06-16 14:34,2020-06-18 17:11,,CityHospitalEHR,North America,437
+438,255,3,Ward,Medical Ward 2,R137,B4,2020-06-18 17:27,2020-06-19 18:48,,CityHospitalEHR,North America,438
+439,256,15,Ward,Cardiology Ward 1,R247,B8,2020-06-19 16:39,2020-06-20 21:37,,CityHospitalEHR,North America,439
+440,257,12,Ward,Respiratory Ward 3,R105,B5,2020-06-20 17:33,2020-06-24 03:05,,CityHospitalEHR,North America,440
+441,258,25,Emergency Dept,Emergency Department,R124,B1,2020-06-25 16:53,2020-06-26 06:55,,CityHospitalEHR,North America,441
+442,258,9,Ward,Medical Ward 2,R268,B12,2020-06-26 06:55,2020-06-30 16:16,Escalation of care,CityHospitalEHR,North America,442
+443,259,7,Ward,Medical Ward 2,R334,B3,2020-06-30 00:37,2020-07-03 15:04,,CityHospitalEHR,North America,443
+444,260,17,Ward,Medical Ward 2,R284,B11,2020-07-05 01:16,2020-07-07 09:19,,CityHospitalEHR,North America,444
+445,261,10,Ward,Respiratory Ward 3,R308,B5,2020-07-07 04:36,2020-07-11 09:28,,CityHospitalEHR,North America,445
+446,262,20,Emergency Dept,Emergency Department,R490,B4,2020-07-10 20:09,2020-07-11 20:13,,CityHospitalEHR,North America,446
+447,262,13,MICU,Medical ICU,R452,B1,2020-07-11 20:13,2020-07-17 11:37,Step-down after improvement,CityHospitalEHR,North America,447
+448,262,10,CCU,Coronary Care,R355,B12,2020-07-17 11:37,2020-07-23 03:01,Bed availability,CityHospitalEHR,North America,448
+449,262,16,Ward,Medical Ward 2,R163,B4,2020-07-23 03:01,2020-07-30 15:35,Escalation of care,CityHospitalEHR,North America,449
+450,263,24,Emergency Dept,Emergency Department,R171,B2,2020-07-11 13:39,2020-07-12 11:00,,CityHospitalEHR,North America,450
+451,263,14,Ward,Surgical Ward 4,R336,B7,2020-07-12 11:00,2020-07-19 03:15,Escalation of care,CityHospitalEHR,North America,451
+452,264,27,Ward,Cardiology Ward 1,R235,B9,2020-07-12 00:01,2020-07-14 18:21,,CityHospitalEHR,North America,452
+456,266,12,Emergency Dept,Emergency Department,R198,B6,2020-07-13 08:18,2020-07-14 10:32,,CityHospitalEHR,North America,456
+458,266,14,Ward,Cardiology Ward 1,R175,B11,2020-07-20 14:06,2020-07-28 18:52,Specialist care required,CityHospitalEHR,North America,458
+460,267,10,Ward,Medical Ward 2,R336,B2,2020-07-13 21:25,2020-07-16 23:46,Specialist care required,CityHospitalEHR,North America,460
+461,268,4,Emergency Dept,Emergency Department,R480,B12,2020-07-15 00:28,2020-07-16 02:29,,CityHospitalEHR,North America,461
+462,268,16,Ward,Medical Ward 2,R309,B3,2020-07-16 02:29,2020-07-24 05:42,Escalation of care,CityHospitalEHR,North America,462
+463,269,18,Ward,Surgical Ward 4,R420,B2,2020-07-22 14:55,2020-07-29 02:55,,CityHospitalEHR,North America,463
+464,270,18,Ward,Respiratory Ward 3,R478,B11,2020-07-23 14:20,2020-07-28 10:28,,CityHospitalEHR,North America,464
+465,271,2,Emergency Dept,Emergency Department,R342,B1,2020-07-23 23:07,2020-07-25 02:00,,CityHospitalEHR,North America,465
+466,271,28,Ward,Medical Ward 2,R465,B11,2020-07-25 02:00,2020-08-02 11:44,Step-down after improvement,CityHospitalEHR,North America,466
+467,272,17,Emergency Dept,Emergency Department,R115,B12,2020-07-24 15:00,2020-07-25 07:34,,CityHospitalEHR,North America,467
+468,272,20,Ward,Surgical Ward 4,R404,B2,2020-07-25 07:34,2020-07-30 11:54,Escalation of care,CityHospitalEHR,North America,468
+469,273,19,Ward,Medical Ward 2,R292,B1,2020-07-25 03:25,2020-07-27 03:09,,CityHospitalEHR,North America,469
+470,274,24,Emergency Dept,Emergency Department,R292,B2,2020-07-25 09:15,2020-07-26 01:58,,CityHospitalEHR,North America,470
+471,274,2,Ward,Respiratory Ward 3,R226,B5,2020-07-26 01:58,2020-07-31 07:25,Bed availability,CityHospitalEHR,North America,471
+472,275,25,Emergency Dept,Emergency Department,R483,B10,2020-07-26 01:31,2020-07-27 01:07,,CityHospitalEHR,North America,472
+473,275,17,Ward,Surgical Ward 4,R162,B6,2020-07-27 01:07,2020-08-03 10:11,Escalation of care,CityHospitalEHR,North America,473
+474,276,14,Ward,Respiratory Ward 3,R213,B5,2020-07-26 01:14,2020-07-29 09:33,,CityHospitalEHR,North America,474
+475,277,23,Emergency Dept,Emergency Department,R272,B4,2020-07-27 23:01,2020-07-29 01:33,,CityHospitalEHR,North America,475
+476,277,23,Ward,Medical Ward 2,R360,B10,2020-07-29 01:33,2020-08-06 08:34,Bed availability,CityHospitalEHR,North America,476
+477,278,15,Emergency Dept,Emergency Department,R288,B9,2020-07-30 14:50,2020-07-31 03:38,,CityHospitalEHR,North America,477
+478,278,2,Ward,Medical Ward 2,R409,B3,2020-07-31 03:38,2020-08-04 03:40,Specialist care required,CityHospitalEHR,North America,478
+479,279,27,Emergency Dept,Emergency Department,R167,B3,2020-07-30 17:02,2020-07-31 12:53,,CityHospitalEHR,North America,479
+480,279,5,ICU,Intensive Care,R351,B11,2020-07-31 12:53,2020-08-05 04:36,Bed availability,CityHospitalEHR,North America,480
+481,279,24,CCU,Coronary Care,R481,B2,2020-08-05 04:36,2020-08-09 20:19,Step-down after improvement,CityHospitalEHR,North America,481
+482,279,17,Ward,Respiratory Ward 3,R455,B7,2020-08-09 20:19,2020-08-16 01:19,Bed availability,CityHospitalEHR,North America,482
+483,280,15,Ward,Medical Ward 2,R308,B4,2020-07-30 20:25,2020-08-02 05:53,,CityHospitalEHR,North America,483
+484,281,26,Ward,Respiratory Ward 3,R404,B1,2020-07-31 16:28,2020-08-02 08:00,,CityHospitalEHR,North America,484
+485,282,9,Emergency Dept,Emergency Department,R270,B5,2020-08-03 19:12,2020-08-04 15:35,,CityHospitalEHR,North America,485
+486,282,17,MICU,Medical ICU,R332,B5,2020-08-04 15:35,2020-08-09 10:15,Step-down after improvement,CityHospitalEHR,North America,486
+487,282,24,Ward,Cardiology Ward 1,R197,B7,2020-08-09 10:15,2020-08-15 19:09,Specialist care required,CityHospitalEHR,North America,487
+488,283,18,Ward,Surgical Ward 4,R201,B8,2020-08-03 21:36,2020-08-06 16:06,,CityHospitalEHR,North America,488
+493,286,26,Emergency Dept,Emergency Department,R248,B4,2020-08-18 19:59,2020-08-20 01:57,,CityHospitalEHR,North America,493
+494,286,20,MICU,Medical ICU,R412,B8,2020-08-20 01:57,2020-08-27 02:31,Step-down after improvement,CityHospitalEHR,North America,494
+495,286,26,Ward,Respiratory Ward 3,R256,B9,2020-08-27 02:31,2020-09-05 11:18,Specialist care required,CityHospitalEHR,North America,495
+496,287,17,Ward,Surgical Ward 4,R313,B7,2020-08-20 01:38,2020-08-23 13:38,,CityHospitalEHR,North America,496
+497,288,8,Emergency Dept,Emergency Department,R481,B1,2020-08-21 19:18,2020-08-22 14:39,,CityHospitalEHR,North America,497
+498,288,8,CCU,Coronary Care,R260,B9,2020-08-22 14:39,2020-08-27 03:33,Specialist care required,CityHospitalEHR,North America,498
+499,288,25,Ward,Respiratory Ward 3,R111,B10,2020-08-27 03:33,2020-09-02 04:47,Bed availability,CityHospitalEHR,North America,499
+501,290,24,Emergency Dept,Emergency Department,R327,B6,2020-08-27 05:25,2020-08-27 21:53,,CityHospitalEHR,North America,501
+502,290,12,ICU,Intensive Care,R133,B2,2020-08-27 21:53,2020-08-31 18:32,Bed availability,CityHospitalEHR,North America,502
+503,290,18,Ward,Medical Ward 2,R403,B5,2020-08-31 18:32,2020-09-05 22:05,Specialist care required,CityHospitalEHR,North America,503
+504,291,26,Ward,Cardiology Ward 1,R218,B11,2020-08-28 15:13,2020-08-31 16:05,,CityHospitalEHR,North America,504
+505,292,16,Emergency Dept,Emergency Department,R150,B1,2020-08-29 00:03,2020-08-29 18:36,,CityHospitalEHR,North America,505
+506,292,20,Ward,Cardiology Ward 1,R479,B9,2020-08-29 18:36,2020-09-04 13:44,Specialist care required,CityHospitalEHR,North America,506
+507,293,8,Ward,Medical Ward 2,R410,B8,2020-08-29 13:16,2020-09-01 16:25,,CityHospitalEHR,North America,507
+508,294,8,Emergency Dept,Emergency Department,R400,B3,2020-08-30 01:12,2020-08-30 18:22,,CityHospitalEHR,North America,508
+509,294,7,ICU,Intensive Care,R197,B9,2020-08-30 18:22,2020-09-03 18:57,Step-down after improvement,CityHospitalEHR,North America,509
+510,294,25,Ward,Medical Ward 2,R162,B6,2020-09-03 18:57,2020-09-09 03:46,Step-down after improvement,CityHospitalEHR,North America,510
+513,296,10,Emergency Dept,Emergency Department,R142,B2,2020-09-03 10:58,2020-09-04 06:24,,CityHospitalEHR,North America,513
+514,296,8,Ward,Surgical Ward 4,R461,B2,2020-09-04 06:24,2020-09-10 08:11,Step-down after improvement,CityHospitalEHR,North America,514
+515,297,23,Ward,Respiratory Ward 3,R179,B5,2020-09-13 05:13,2020-09-16 18:28,,CityHospitalEHR,North America,515
+516,298,3,Emergency Dept,Emergency Department,R265,B9,2020-09-13 22:55,2020-09-14 13:00,,CityHospitalEHR,North America,516
+517,298,14,Ward,Surgical Ward 4,R179,B6,2020-09-14 13:00,2020-09-18 22:38,Step-down after improvement,CityHospitalEHR,North America,517
+518,299,28,Ward,Respiratory Ward 3,R482,B4,2020-09-14 04:57,2020-09-17 23:25,,CityHospitalEHR,North America,518
+519,300,3,Emergency Dept,Emergency Department,R379,B10,2020-09-15 23:59,2020-09-16 19:00,,CityHospitalEHR,North America,519
+520,300,24,Ward,Cardiology Ward 1,R426,B4,2020-09-16 19:00,2020-09-22 17:38,Escalation of care,CityHospitalEHR,North America,520
+521,301,22,Emergency Dept,Emergency Department,R265,B12,2020-09-18 19:13,2020-09-19 13:32,,CityHospitalEHR,North America,521
+522,301,15,Ward,Surgical Ward 4,R123,B8,2020-09-19 13:32,2020-09-25 06:56,Escalation of care,CityHospitalEHR,North America,522
+523,302,22,Emergency Dept,Emergency Department,R326,B4,2020-09-19 12:08,2020-09-20 12:04,,CityHospitalEHR,North America,523
+524,302,11,CCU,Coronary Care,R307,B6,2020-09-20 12:04,2020-09-26 02:44,Step-down after improvement,CityHospitalEHR,North America,524
+525,302,20,Ward,Medical Ward 2,R232,B8,2020-09-26 02:44,2020-10-03 14:19,Bed availability,CityHospitalEHR,North America,525
+526,303,7,Emergency Dept,Emergency Department,R323,B8,2020-09-20 07:11,2020-09-20 23:06,,CityHospitalEHR,North America,526
+527,303,18,Ward,Medical Ward 2,R171,B11,2020-09-20 23:06,2020-09-25 22:32,Bed availability,CityHospitalEHR,North America,527
+528,304,21,Emergency Dept,Emergency Department,R371,B3,2020-09-23 06:05,2020-09-24 04:28,,CityHospitalEHR,North America,528
+529,304,4,SICU,Surgical ICU,R167,B4,2020-09-24 04:28,2020-09-29 10:27,Step-down after improvement,CityHospitalEHR,North America,529
+530,304,22,Ward,Surgical Ward 4,R377,B11,2020-09-29 10:27,2020-10-06 10:27,Step-down after improvement,CityHospitalEHR,North America,530
+531,305,11,Ward,Surgical Ward 4,R195,B5,2020-09-23 13:50,2020-09-27 15:24,,CityHospitalEHR,North America,531
+532,306,13,Ward,Cardiology Ward 1,R247,B1,2020-09-25 13:59,2020-09-29 11:49,,CityHospitalEHR,North America,532
+533,307,22,Emergency Dept,Emergency Department,R472,B6,2020-09-28 09:52,2020-09-28 21:20,,CityHospitalEHR,North America,533
+534,307,12,Ward,Cardiology Ward 1,R408,B3,2020-09-28 21:20,2020-10-02 11:26,Bed availability,CityHospitalEHR,North America,534
+535,308,9,Ward,Respiratory Ward 3,R364,B8,2020-09-30 15:45,2020-10-01 15:46,,CityHospitalEHR,North America,535
+536,309,10,Emergency Dept,Emergency Department,R286,B11,2020-10-05 00:35,2020-10-05 12:18,,CityHospitalEHR,North America,536
+537,309,20,CCU,Coronary Care,R493,B6,2020-10-05 12:18,2020-10-08 06:14,Step-down after improvement,CityHospitalEHR,North America,537
+538,309,17,Ward,Surgical Ward 4,R498,B10,2020-10-08 06:14,2020-10-11 22:09,Escalation of care,CityHospitalEHR,North America,538
+539,310,22,Ward,Cardiology Ward 1,R419,B11,2020-10-11 00:28,2020-10-13 21:02,,CityHospitalEHR,North America,539
+540,311,27,Emergency Dept,Emergency Department,R414,B2,2020-10-14 15:30,2020-10-15 09:00,,CityHospitalEHR,North America,540
+541,311,21,Ward,Surgical Ward 4,R415,B1,2020-10-15 09:00,2020-10-20 20:16,Escalation of care,CityHospitalEHR,North America,541
+542,312,17,Emergency Dept,Emergency Department,R121,B6,2020-10-14 19:43,2020-10-15 11:38,,CityHospitalEHR,North America,542
+543,312,5,CCU,Coronary Care,R466,B12,2020-10-15 11:38,2020-10-19 05:13,Specialist care required,CityHospitalEHR,North America,543
+544,312,2,Ward,Respiratory Ward 3,R130,B4,2020-10-19 05:13,2020-10-24 04:41,Escalation of care,CityHospitalEHR,North America,544
+545,313,12,Ward,Respiratory Ward 3,R335,B6,2020-10-15 03:54,2020-10-18 13:58,,CityHospitalEHR,North America,545
+546,314,23,Ward,Respiratory Ward 3,R182,B3,2020-10-18 14:07,2020-10-22 22:11,,CityHospitalEHR,North America,546
+547,315,28,Emergency Dept,Emergency Department,R494,B12,2020-10-19 16:52,2020-10-20 22:39,,CityHospitalEHR,North America,547
+548,315,24,CCU,Coronary Care,R139,B9,2020-10-20 22:39,2020-10-27 22:15,Specialist care required,CityHospitalEHR,North America,548
+549,315,15,Ward,Medical Ward 2,R473,B4,2020-10-27 22:15,2020-11-06 05:44,Specialist care required,CityHospitalEHR,North America,549
+552,317,6,Ward,Cardiology Ward 1,R129,B7,2020-10-20 07:09,2020-10-27 06:00,,CityHospitalEHR,North America,552
+553,318,18,Emergency Dept,Emergency Department,R178,B10,2020-10-22 00:38,2020-10-23 05:04,,CityHospitalEHR,North America,553
+554,318,12,CCU,Coronary Care,R159,B5,2020-10-23 05:04,2020-10-29 21:00,Bed availability,CityHospitalEHR,North America,554
+555,318,1,Ward,Cardiology Ward 1,R109,B10,2020-10-29 21:00,2020-11-07 18:17,Bed availability,CityHospitalEHR,North America,555
+556,319,14,Ward,Cardiology Ward 1,R353,B7,2020-10-24 00:28,2020-10-28 21:17,,CityHospitalEHR,North America,556
+557,320,26,Ward,Surgical Ward 4,R422,B7,2020-10-24 04:51,2020-10-26 07:20,,CityHospitalEHR,North America,557
+558,321,8,Ward,Surgical Ward 4,R361,B11,2020-10-29 13:39,2020-11-01 22:22,,CityHospitalEHR,North America,558
+559,322,4,Ward,Surgical Ward 4,R343,B7,2020-11-02 00:43,2020-11-04 04:05,,CityHospitalEHR,North America,559
+560,323,16,Emergency Dept,Emergency Department,R339,B6,2020-11-24 09:22,2020-11-25 01:15,,CityHospitalEHR,North America,560
+561,323,20,Ward,Surgical Ward 4,R495,B2,2020-11-25 01:15,2020-11-30 00:27,Step-down after improvement,CityHospitalEHR,North America,561
+562,324,24,Ward,Cardiology Ward 1,R334,B9,2020-11-24 17:00,2020-11-29 14:19,,CityHospitalEHR,North America,562
+563,325,14,Emergency Dept,Emergency Department,R193,B6,2020-11-26 08:15,2020-11-27 02:27,,CityHospitalEHR,North America,563
+564,325,27,MICU,Medical ICU,R328,B8,2020-11-27 02:27,2020-12-01 08:52,Specialist care required,CityHospitalEHR,North America,564
+565,325,6,Ward,Respiratory Ward 3,R356,B10,2020-12-01 08:52,2020-12-07 01:26,Bed availability,CityHospitalEHR,North America,565
+566,326,17,Emergency Dept,Emergency Department,R217,B12,2020-11-28 01:54,2020-11-29 08:20,,CityHospitalEHR,North America,566
+567,326,2,ICU,Intensive Care,R237,B10,2020-11-29 08:20,2020-12-06 11:32,Bed availability,CityHospitalEHR,North America,567
+568,326,20,Ward,Cardiology Ward 1,R338,B4,2020-12-06 11:32,2020-12-15 23:49,Bed availability,CityHospitalEHR,North America,568
+572,328,20,Ward,Surgical Ward 4,R223,B8,2020-12-11 11:19,2020-12-13 20:53,,CityHospitalEHR,North America,572
+573,329,21,Emergency Dept,Emergency Department,R420,B8,2020-12-16 20:59,2020-12-17 12:13,,CityHospitalEHR,North America,573
+574,329,23,Ward,Surgical Ward 4,R294,B3,2020-12-17 12:13,2020-12-22 06:32,Specialist care required,CityHospitalEHR,North America,574
+575,330,21,Emergency Dept,Emergency Department,R317,B3,2020-12-17 16:51,2020-12-18 10:35,,CityHospitalEHR,North America,575
+576,330,6,Ward,Respiratory Ward 3,R164,B9,2020-12-18 10:35,2020-12-23 23:42,Step-down after improvement,CityHospitalEHR,North America,576
+577,331,14,Ward,Surgical Ward 4,R121,B10,2020-12-19 04:06,2020-12-23 02:10,,CityHospitalEHR,North America,577
+579,333,11,Ward,Cardiology Ward 1,R432,B2,2020-12-21 17:13,2020-12-23 21:06,,CityHospitalEHR,North America,579
+580,334,16,Emergency Dept,Emergency Department,R193,B5,2020-12-23 02:58,2020-12-24 00:34,,CityHospitalEHR,North America,580
+581,334,13,Ward,Surgical Ward 4,R327,B1,2020-12-24 00:34,2020-12-30 18:34,Bed availability,CityHospitalEHR,North America,581
+582,335,7,Emergency Dept,Emergency Department,R224,B5,2020-12-24 01:32,2020-12-25 03:39,,CityHospitalEHR,North America,582
+583,335,1,CCU,Coronary Care,R417,B6,2020-12-25 03:39,2020-12-31 06:37,Step-down after improvement,CityHospitalEHR,North America,583
+584,335,7,Ward,Surgical Ward 4,R394,B3,2020-12-31 06:37,2021-01-08 10:36,Specialist care required,CityHospitalEHR,North America,584
+585,336,23,Ward,Medical Ward 2,R485,B8,2020-12-24 14:35,2020-12-28 22:06,,CityHospitalEHR,North America,585
+586,337,1,Emergency Dept,Emergency Department,R223,B6,2020-12-25 01:11,2020-12-25 19:01,,CityHospitalEHR,North America,586
+587,337,3,Ward,Respiratory Ward 3,R338,B6,2020-12-25 19:01,2020-12-31 08:53,Bed availability,CityHospitalEHR,North America,587
+588,338,21,Emergency Dept,Emergency Department,R105,B4,2020-12-28 06:46,2020-12-28 17:22,,CityHospitalEHR,North America,588
+589,338,6,Ward,Surgical Ward 4,R149,B7,2020-12-28 17:22,2021-01-01 00:58,Escalation of care,CityHospitalEHR,North America,589
+590,339,11,Ward,Respiratory Ward 3,R126,B7,2020-12-29 06:11,2020-12-30 18:04,,CityHospitalEHR,North America,590
+591,340,4,Ward,Medical Ward 2,R249,B10,2020-12-30 04:14,2021-01-04 08:47,,CityHospitalEHR,North America,591
+592,341,12,Ward,Medical Ward 2,R332,B10,2020-12-31 18:15,2021-01-06 02:21,,CityHospitalEHR,North America,592
+595,343,23,Ward,Cardiology Ward 1,R457,B2,2021-01-04 11:50,2021-01-09 10:07,,CityHospitalEHR,North America,595
+596,344,21,Ward,Respiratory Ward 3,R358,B5,2021-01-07 02:48,2021-01-11 03:46,,CityHospitalEHR,North America,596
+597,345,11,Ward,Surgical Ward 4,R118,B4,2021-01-10 00:31,2021-01-13 16:08,,CityHospitalEHR,North America,597
+598,346,4,Ward,Cardiology Ward 1,R490,B2,2021-01-11 02:53,2021-01-13 13:51,,CityHospitalEHR,North America,598
+599,347,7,Emergency Dept,Emergency Department,R342,B5,2021-01-18 14:10,2021-01-19 10:19,,CityHospitalEHR,North America,599
+600,347,10,ICU,Intensive Care,R473,B11,2021-01-19 10:19,2021-01-24 03:45,Step-down after improvement,CityHospitalEHR,North America,600
+601,347,8,Ward,Respiratory Ward 3,R395,B2,2021-01-24 03:45,2021-01-30 11:01,Bed availability,CityHospitalEHR,North America,601
+602,348,22,Ward,Cardiology Ward 1,R486,B5,2021-01-19 14:34,2021-01-22 18:16,,CityHospitalEHR,North America,602
+603,349,3,Ward,Surgical Ward 4,R279,B6,2021-01-23 17:20,2021-01-25 07:33,,CityHospitalEHR,North America,603
+604,350,11,Ward,Medical Ward 2,R178,B6,2021-01-23 22:33,2021-01-27 03:24,,CityHospitalEHR,North America,604
+605,351,27,Ward,Medical Ward 2,R397,B2,2021-01-24 12:02,2021-01-25 17:23,,CityHospitalEHR,North America,605
+606,352,21,Ward,Respiratory Ward 3,R166,B11,2021-01-27 02:46,2021-01-29 10:29,,CityHospitalEHR,North America,606
+607,353,17,Ward,Medical Ward 2,R439,B8,2021-02-09 01:57,2021-02-12 19:25,,CityHospitalEHR,North America,607
+608,354,19,Emergency Dept,Emergency Department,R339,B7,2021-02-12 15:51,2021-02-13 15:56,,CityHospitalEHR,North America,608
+609,354,18,MICU,Medical ICU,R287,B5,2021-02-13 15:56,2021-02-19 07:26,Step-down after improvement,CityHospitalEHR,North America,609
+610,354,21,Ward,Respiratory Ward 3,R498,B1,2021-02-19 07:26,2021-02-26 20:08,Escalation of care,CityHospitalEHR,North America,610
+611,355,14,Emergency Dept,Emergency Department,R292,B4,2021-02-12 17:43,2021-02-13 06:19,,CityHospitalEHR,North America,611
+613,355,15,Ward,Respiratory Ward 3,R111,B11,2021-02-16 05:14,2021-02-20 03:48,Bed availability,CityHospitalEHR,North America,613
+614,356,18,Emergency Dept,Emergency Department,R411,B5,2021-02-14 07:32,2021-02-15 02:45,,CityHospitalEHR,North America,614
+615,356,7,Ward,Respiratory Ward 3,R377,B2,2021-02-15 02:45,2021-02-21 02:56,Specialist care required,CityHospitalEHR,North America,615
+616,357,13,Emergency Dept,Emergency Department,R338,B7,2021-02-19 22:53,2021-02-20 09:50,,CityHospitalEHR,North America,616
+617,357,9,Ward,Cardiology Ward 1,R475,B7,2021-02-20 09:50,2021-02-23 20:05,Specialist care required,CityHospitalEHR,North America,617
+618,358,16,Emergency Dept,Emergency Department,R343,B7,2021-02-20 06:29,2021-02-21 05:51,,CityHospitalEHR,North America,618
+619,358,2,MICU,Medical ICU,R222,B9,2021-02-21 05:51,2021-02-26 17:19,Step-down after improvement,CityHospitalEHR,North America,619
+620,358,25,Ward,Medical Ward 2,R233,B3,2021-02-26 17:19,2021-03-06 00:38,Step-down after improvement,CityHospitalEHR,North America,620
+621,359,23,Ward,Respiratory Ward 3,R474,B2,2021-02-22 19:04,2021-02-27 12:17,,CityHospitalEHR,North America,621
+622,360,12,Emergency Dept,Emergency Department,R383,B2,2021-02-25 12:34,2021-02-26 08:58,,CityHospitalEHR,North America,622
+623,360,11,Ward,Respiratory Ward 3,R447,B4,2021-02-26 08:58,2021-03-04 18:05,Escalation of care,CityHospitalEHR,North America,623
+624,361,6,Emergency Dept,Emergency Department,R167,B2,2021-02-25 15:55,2021-02-26 08:36,,CityHospitalEHR,North America,624
+625,361,1,MICU,Medical ICU,R250,B2,2021-02-26 08:36,2021-03-02 06:27,Escalation of care,CityHospitalEHR,North America,625
+626,361,16,Ward,Respiratory Ward 3,R434,B8,2021-03-02 06:27,2021-03-07 11:36,Bed availability,CityHospitalEHR,North America,626
+627,362,25,Emergency Dept,Emergency Department,R128,B10,2021-02-26 01:09,2021-02-26 11:41,,CityHospitalEHR,North America,627
+628,362,6,ICU,Intensive Care,R185,B8,2021-02-26 11:41,2021-02-28 23:01,Step-down after improvement,CityHospitalEHR,North America,628
+630,363,8,Emergency Dept,Emergency Department,R228,B2,2021-02-26 05:12,2021-02-26 22:37,,CityHospitalEHR,North America,630
+631,363,6,Ward,Cardiology Ward 1,R237,B1,2021-02-26 22:37,2021-03-04 09:20,Specialist care required,CityHospitalEHR,North America,631
+632,364,9,Ward,Medical Ward 2,R202,B9,2021-03-02 07:11,2021-03-04 18:12,,CityHospitalEHR,North America,632
+633,365,14,Ward,Respiratory Ward 3,R109,B5,2021-03-02 09:58,2021-03-05 14:34,,CityHospitalEHR,North America,633
+634,366,8,Emergency Dept,Emergency Department,R437,B5,2021-03-08 15:49,2021-03-09 03:21,,CityHospitalEHR,North America,634
+635,366,21,Ward,Medical Ward 2,R232,B1,2021-03-09 03:21,2021-03-12 17:53,Bed availability,CityHospitalEHR,North America,635
+636,367,17,Emergency Dept,Emergency Department,R375,B8,2021-03-09 02:33,2021-03-09 15:46,,CityHospitalEHR,North America,636
+637,367,21,Ward,Medical Ward 2,R165,B1,2021-03-09 15:46,2021-03-13 18:55,Bed availability,CityHospitalEHR,North America,637
+639,369,6,Ward,Cardiology Ward 1,R231,B9,2021-03-13 22:42,2021-03-18 01:15,,CityHospitalEHR,North America,639
+640,370,10,Emergency Dept,Emergency Department,R129,B1,2021-03-18 07:20,2021-03-19 02:31,,CityHospitalEHR,North America,640
+641,370,24,Ward,Medical Ward 2,R217,B1,2021-03-19 02:31,2021-03-25 02:30,Specialist care required,CityHospitalEHR,North America,641
+642,371,10,Ward,Respiratory Ward 3,R326,B1,2021-03-19 16:18,2021-03-23 18:27,,CityHospitalEHR,North America,642
+643,372,24,Ward,Medical Ward 2,R270,B1,2021-03-20 12:08,2021-03-26 08:43,,CityHospitalEHR,North America,643
+644,373,8,Emergency Dept,Emergency Department,R208,B5,2021-03-20 14:48,2021-03-21 00:35,,CityHospitalEHR,North America,644
+645,373,24,Ward,Respiratory Ward 3,R145,B7,2021-03-21 00:35,2021-03-24 01:59,Escalation of care,CityHospitalEHR,North America,645
+646,374,25,Ward,Cardiology Ward 1,R277,B5,2021-03-22 23:14,2021-03-28 02:03,,CityHospitalEHR,North America,646
+647,375,16,Emergency Dept,Emergency Department,R201,B6,2021-03-23 01:33,2021-03-23 21:58,,CityHospitalEHR,North America,647
+648,375,22,Ward,Cardiology Ward 1,R348,B9,2021-03-23 21:58,2021-03-30 07:06,Bed availability,CityHospitalEHR,North America,648
+649,376,7,Ward,Cardiology Ward 1,R176,B10,2021-04-01 23:57,2021-04-04 05:11,,CityHospitalEHR,North America,649
+650,377,22,Emergency Dept,Emergency Department,R468,B2,2021-04-03 19:21,2021-04-04 18:27,,CityHospitalEHR,North America,650
+651,377,25,ICU,Intensive Care,R499,B9,2021-04-04 18:27,2021-04-10 04:25,Escalation of care,CityHospitalEHR,North America,651
+652,377,25,Ward,Cardiology Ward 1,R149,B10,2021-04-10 04:25,2021-04-17 09:43,Step-down after improvement,CityHospitalEHR,North America,652
+653,378,15,Ward,Cardiology Ward 1,R353,B2,2021-04-04 10:24,2021-04-06 23:04,,CityHospitalEHR,North America,653
+654,379,18,Emergency Dept,Emergency Department,R301,B10,2021-04-08 09:13,2021-04-09 16:39,,CityHospitalEHR,North America,654
+655,379,21,Ward,Respiratory Ward 3,R483,B9,2021-04-09 16:39,2021-04-19 12:24,Bed availability,CityHospitalEHR,North America,655
+656,380,10,Ward,Cardiology Ward 1,R260,B5,2021-04-11 04:32,2021-04-15 01:07,,CityHospitalEHR,North America,656
+657,381,22,Emergency Dept,Emergency Department,R318,B9,2021-04-11 06:24,2021-04-12 00:53,,CityHospitalEHR,North America,657
+658,381,5,ICU,Intensive Care,R123,B5,2021-04-12 00:53,2021-04-16 08:51,Bed availability,CityHospitalEHR,North America,658
+659,381,22,Ward,Surgical Ward 4,R242,B8,2021-04-16 08:51,2021-04-22 03:29,Bed availability,CityHospitalEHR,North America,659
+663,383,7,Ward,Surgical Ward 4,R245,B11,2021-04-18 04:19,2021-04-22 11:21,,CityHospitalEHR,North America,663
+664,384,28,Emergency Dept,Emergency Department,R373,B12,2021-04-19 10:44,2021-04-20 13:40,,CityHospitalEHR,North America,664
+665,384,10,CCU,Coronary Care,R169,B3,2021-04-20 13:40,2021-04-26 21:15,Bed availability,CityHospitalEHR,North America,665
+666,384,7,Ward,Respiratory Ward 3,R234,B4,2021-04-26 21:15,2021-05-05 07:23,Bed availability,CityHospitalEHR,North America,666
+667,385,24,Ward,Respiratory Ward 3,R455,B4,2021-04-22 22:31,2021-04-27 01:39,,CityHospitalEHR,North America,667
+668,386,10,Emergency Dept,Emergency Department,R102,B10,2021-04-24 17:50,2021-04-25 11:35,,CityHospitalEHR,North America,668
+670,387,15,Emergency Dept,Emergency Department,R307,B4,2021-04-27 02:08,2021-04-27 11:53,,CityHospitalEHR,North America,670
+671,387,17,MICU,Medical ICU,R384,B6,2021-04-27 11:53,2021-04-29 18:44,Escalation of care,CityHospitalEHR,North America,671
+672,387,13,CCU,Coronary Care,R357,B6,2021-04-29 18:44,2021-05-02 01:35,Escalation of care,CityHospitalEHR,North America,672
+673,387,10,Ward,Surgical Ward 4,R350,B1,2021-05-02 01:35,2021-05-05 02:45,Bed availability,CityHospitalEHR,North America,673
+674,388,5,Ward,Surgical Ward 4,R448,B6,2021-05-04 00:46,2021-05-08 23:41,,CityHospitalEHR,North America,674
+675,389,19,Emergency Dept,Emergency Department,R339,B1,2021-05-06 07:40,2021-05-07 13:02,,CityHospitalEHR,North America,675
+677,389,21,Ward,Respiratory Ward 3,R356,B6,2021-05-14 10:14,2021-05-23 14:31,Escalation of care,CityHospitalEHR,North America,677
+678,390,2,Ward,Surgical Ward 4,R226,B9,2021-05-10 06:45,2021-05-14 17:01,,CityHospitalEHR,North America,678
+679,391,12,Emergency Dept,Emergency Department,R273,B3,2021-05-10 11:32,2021-05-11 12:42,,CityHospitalEHR,North America,679
+680,391,13,ICU,Intensive Care,R356,B12,2021-05-11 12:42,2021-05-17 10:19,Step-down after improvement,CityHospitalEHR,North America,680
+681,391,9,Ward,Cardiology Ward 1,R370,B11,2021-05-17 10:19,2021-05-25 07:09,Step-down after improvement,CityHospitalEHR,North America,681
+682,392,3,Emergency Dept,Emergency Department,R295,B3,2021-05-11 21:50,2021-05-12 13:19,,CityHospitalEHR,North America,682
+683,392,17,Ward,Respiratory Ward 3,R232,B9,2021-05-12 13:19,2021-05-17 09:27,Escalation of care,CityHospitalEHR,North America,683
+684,393,8,Ward,Medical Ward 2,R408,B3,2021-05-13 16:44,2021-05-16 17:22,,CityHospitalEHR,North America,684
+686,395,8,Ward,Medical Ward 2,R229,B7,2021-05-15 06:36,2021-05-19 20:17,,CityHospitalEHR,North America,686
+687,396,25,Emergency Dept,Emergency Department,R388,B9,2021-05-15 10:15,2021-05-16 13:15,,CityHospitalEHR,North America,687
+688,396,28,Ward,Respiratory Ward 3,R255,B1,2021-05-16 13:15,2021-05-24 23:53,Specialist care required,CityHospitalEHR,North America,688
+689,397,18,Ward,Surgical Ward 4,R123,B10,2021-05-18 16:21,2021-05-24 04:28,,CityHospitalEHR,North America,689
+690,398,7,Ward,Respiratory Ward 3,R125,B6,2021-05-19 09:03,2021-05-21 23:24,,CityHospitalEHR,North America,690
+691,399,7,Emergency Dept,Emergency Department,R317,B10,2021-05-20 16:49,2021-05-21 02:43,,CityHospitalEHR,North America,691
+692,399,13,Ward,Cardiology Ward 1,R268,B3,2021-05-21 02:43,2021-05-24 05:05,Bed availability,CityHospitalEHR,North America,692
+696,401,4,Ward,Medical Ward 2,R123,B1,2021-05-24 16:23,2021-05-29 01:50,,CityHospitalEHR,North America,696
+697,402,7,Ward,Cardiology Ward 1,R262,B9,2021-05-27 07:34,2021-05-29 00:00,,CityHospitalEHR,North America,697
+698,403,6,Ward,Medical Ward 2,R339,B9,2021-05-27 22:25,2021-05-30 10:07,,CityHospitalEHR,North America,698
+700,405,13,Ward,Cardiology Ward 1,R186,B7,2021-05-29 02:04,2021-06-02 07:17,,CityHospitalEHR,North America,700
+701,406,16,Emergency Dept,Emergency Department,R417,B10,2021-05-29 19:39,2021-05-30 14:25,,CityHospitalEHR,North America,701
+702,406,20,Ward,Respiratory Ward 3,R444,B5,2021-05-30 14:25,2021-06-05 11:18,Escalation of care,CityHospitalEHR,North America,702
+703,407,8,Ward,Medical Ward 2,R243,B4,2021-05-29 21:05,2021-06-03 09:12,,CityHospitalEHR,North America,703
+704,408,24,Ward,Surgical Ward 4,R169,B4,2021-05-31 05:24,2021-06-03 16:49,,CityHospitalEHR,North America,704
+705,409,8,Emergency Dept,Emergency Department,R456,B12,2021-06-01 08:39,2021-06-02 09:17,,CityHospitalEHR,North America,705
+706,409,14,Ward,Cardiology Ward 1,R365,B6,2021-06-02 09:17,2021-06-10 02:08,Specialist care required,CityHospitalEHR,North America,706
+707,410,24,Ward,Surgical Ward 4,R418,B3,2021-06-03 12:46,2021-06-05 21:46,,CityHospitalEHR,North America,707
+708,411,24,Ward,Medical Ward 2,R368,B8,2021-06-04 08:06,2021-06-09 04:39,,CityHospitalEHR,North America,708
+709,412,3,Ward,Respiratory Ward 3,R149,B5,2021-06-04 21:07,2021-06-06 03:22,,CityHospitalEHR,North America,709
+710,413,26,Emergency Dept,Emergency Department,R198,B8,2021-06-05 17:06,2021-06-06 12:24,,CityHospitalEHR,North America,710
+711,413,9,Ward,Respiratory Ward 3,R199,B12,2021-06-06 12:24,2021-06-12 13:16,Specialist care required,CityHospitalEHR,North America,711
+712,414,18,Ward,Medical Ward 2,R131,B3,2021-06-06 13:59,2021-06-10 10:00,,CityHospitalEHR,North America,712
+713,415,6,Emergency Dept,Emergency Department,R214,B12,2021-06-09 10:08,2021-06-10 08:16,,CityHospitalEHR,North America,713
+714,415,24,SICU,Surgical ICU,R241,B10,2021-06-10 08:16,2021-06-15 12:51,Step-down after improvement,CityHospitalEHR,North America,714
+715,415,13,Ward,Medical Ward 2,R217,B11,2021-06-15 12:51,2021-06-22 10:59,Step-down after improvement,CityHospitalEHR,North America,715
+716,416,22,Ward,Respiratory Ward 3,R460,B1,2021-06-10 04:52,2021-06-14 10:36,,CityHospitalEHR,North America,716
+717,417,23,Emergency Dept,Emergency Department,R172,B3,2021-06-11 09:41,2021-06-12 04:57,,CityHospitalEHR,North America,717
+718,417,19,Ward,Medical Ward 2,R376,B5,2021-06-12 04:57,2021-06-18 05:31,Escalation of care,CityHospitalEHR,North America,718
+719,418,1,Ward,Cardiology Ward 1,R487,B7,2021-06-11 21:16,2021-06-15 14:13,,CityHospitalEHR,North America,719
+720,419,4,Emergency Dept,Emergency Department,R386,B9,2021-06-12 14:47,2021-06-13 22:48,,CityHospitalEHR,North America,720
+721,419,11,Ward,Medical Ward 2,R179,B12,2021-06-13 22:48,2021-06-23 23:02,Specialist care required,CityHospitalEHR,North America,721
+722,420,22,Ward,Respiratory Ward 3,R105,B11,2021-06-12 17:43,2021-06-15 21:07,,CityHospitalEHR,North America,722
+723,421,5,Emergency Dept,Emergency Department,R360,B6,2021-06-13 09:38,2021-06-14 03:43,,CityHospitalEHR,North America,723
+724,421,1,Ward,Surgical Ward 4,R198,B3,2021-06-14 03:43,2021-06-19 19:21,Step-down after improvement,CityHospitalEHR,North America,724
+725,422,8,Emergency Dept,Emergency Department,R465,B3,2021-06-13 14:48,2021-06-14 12:47,,CityHospitalEHR,North America,725
+726,422,15,Ward,Respiratory Ward 3,R168,B10,2021-06-14 12:47,2021-06-21 09:46,Escalation of care,CityHospitalEHR,North America,726
+727,423,5,Emergency Dept,Emergency Department,R359,B10,2021-06-18 20:25,2021-06-19 21:29,,CityHospitalEHR,North America,727
+729,424,11,Ward,Respiratory Ward 3,R220,B9,2021-06-21 14:23,2021-06-26 03:45,,CityHospitalEHR,North America,729
+730,425,24,Ward,Surgical Ward 4,R376,B7,2021-06-22 22:07,2021-06-27 06:35,,CityHospitalEHR,North America,730
+731,426,6,Ward,Surgical Ward 4,R237,B12,2021-06-25 12:47,2021-06-26 19:06,,CityHospitalEHR,North America,731
+734,428,7,Emergency Dept,Emergency Department,R159,B8,2021-06-28 19:23,2021-06-29 07:49,,CityHospitalEHR,North America,734
+735,428,9,ICU,Intensive Care,R155,B12,2021-06-29 07:49,2021-07-02 05:49,Bed availability,CityHospitalEHR,North America,735
+736,428,18,Ward,Surgical Ward 4,R314,B7,2021-07-02 05:49,2021-07-06 03:10,Bed availability,CityHospitalEHR,North America,736
+738,430,21,Emergency Dept,Emergency Department,R212,B3,2021-07-03 16:28,2021-07-04 09:31,,CityHospitalEHR,North America,738
+739,430,10,CCU,Coronary Care,R372,B4,2021-07-04 09:31,2021-07-08 09:26,Specialist care required,CityHospitalEHR,North America,739
+740,430,14,ICU,Intensive Care,R167,B3,2021-07-08 09:26,2021-07-12 09:21,Bed availability,CityHospitalEHR,North America,740
+741,430,18,Ward,Medical Ward 2,R432,B7,2021-07-12 09:21,2021-07-17 17:17,Escalation of care,CityHospitalEHR,North America,741
+742,431,10,Emergency Dept,Emergency Department,R367,B1,2021-07-05 14:45,2021-07-06 19:59,,CityHospitalEHR,North America,742
+743,431,12,CCU,Coronary Care,R211,B1,2021-07-06 19:59,2021-07-13 16:27,Specialist care required,CityHospitalEHR,North America,743
+744,431,5,Ward,Surgical Ward 4,R326,B11,2021-07-13 16:27,2021-07-22 19:47,Bed availability,CityHospitalEHR,North America,744
+745,432,24,Ward,Surgical Ward 4,R164,B12,2021-07-18 12:37,2021-07-22 01:56,,CityHospitalEHR,North America,745
+746,433,7,Ward,Surgical Ward 4,R446,B3,2021-07-23 08:35,2021-07-26 02:55,,CityHospitalEHR,North America,746
+747,434,19,Ward,Surgical Ward 4,R298,B10,2021-07-26 00:48,2021-08-01 16:35,,CityHospitalEHR,North America,747
+748,435,25,Emergency Dept,Emergency Department,R443,B9,2021-07-28 11:38,2021-07-28 23:32,,CityHospitalEHR,North America,748
+749,435,19,Ward,Surgical Ward 4,R497,B9,2021-07-28 23:32,2021-08-01 16:54,Step-down after improvement,CityHospitalEHR,North America,749
+750,436,22,Emergency Dept,Emergency Department,R426,B9,2021-07-29 05:20,2021-07-30 02:30,,CityHospitalEHR,North America,750
+751,436,27,MICU,Medical ICU,R476,B7,2021-07-30 02:30,2021-08-04 01:37,Escalation of care,CityHospitalEHR,North America,751
+752,436,9,Ward,Medical Ward 2,R316,B5,2021-08-04 01:37,2021-08-10 16:27,Bed availability,CityHospitalEHR,North America,752
+753,437,21,Ward,Medical Ward 2,R385,B10,2021-08-01 09:04,2021-08-06 14:29,,CityHospitalEHR,North America,753
+754,438,11,Ward,Surgical Ward 4,R254,B6,2021-08-02 13:55,2021-08-04 00:40,,CityHospitalEHR,North America,754
+755,439,9,Ward,Medical Ward 2,R108,B10,2021-08-05 14:38,2021-08-08 23:57,,CityHospitalEHR,North America,755
+756,440,13,Ward,Cardiology Ward 1,R203,B9,2021-08-08 03:16,2021-08-12 07:09,,CityHospitalEHR,North America,756
+758,442,7,Emergency Dept,Emergency Department,R172,B7,2021-08-19 19:09,2021-08-20 17:29,,CityHospitalEHR,North America,758
+759,442,27,Ward,Surgical Ward 4,R132,B7,2021-08-20 17:29,2021-08-27 17:03,Step-down after improvement,CityHospitalEHR,North America,759
+760,443,28,Emergency Dept,Emergency Department,R383,B10,2021-08-19 21:48,2021-08-20 19:06,,CityHospitalEHR,North America,760
+761,443,10,ICU,Intensive Care,R190,B2,2021-08-20 19:06,2021-08-25 18:56,Step-down after improvement,CityHospitalEHR,North America,761
+762,443,14,Ward,Respiratory Ward 3,R206,B8,2021-08-25 18:56,2021-09-01 10:43,Bed availability,CityHospitalEHR,North America,762
+763,444,14,Ward,Surgical Ward 4,R269,B11,2021-08-22 06:22,2021-08-24 17:31,,CityHospitalEHR,North America,763
+766,446,24,Emergency Dept,Emergency Department,R407,B5,2021-08-24 18:37,2021-08-25 13:57,,CityHospitalEHR,North America,766
+767,446,8,Ward,Cardiology Ward 1,R257,B3,2021-08-25 13:57,2021-08-31 15:05,Bed availability,CityHospitalEHR,North America,767
+768,447,1,Ward,Respiratory Ward 3,R384,B8,2021-08-25 11:06,2021-08-29 22:59,,CityHospitalEHR,North America,768
+769,448,22,Ward,Surgical Ward 4,R102,B5,2021-08-30 01:29,2021-09-03 20:37,,CityHospitalEHR,North America,769
+770,449,24,Ward,Surgical Ward 4,R348,B6,2021-08-30 01:52,2021-09-05 15:47,,CityHospitalEHR,North America,770
+771,450,28,Ward,Medical Ward 2,R334,B4,2021-08-30 08:14,2021-09-04 16:01,,CityHospitalEHR,North America,771
+772,451,24,Ward,Surgical Ward 4,R132,B9,2021-08-30 10:45,2021-09-04 02:19,,CityHospitalEHR,North America,772
+773,452,26,Emergency Dept,Emergency Department,R431,B3,2021-09-01 04:33,2021-09-01 23:44,,CityHospitalEHR,North America,773
+774,452,15,Ward,Surgical Ward 4,R421,B8,2021-09-01 23:44,2021-09-07 23:44,Bed availability,CityHospitalEHR,North America,774
+775,453,15,Ward,Surgical Ward 4,R478,B1,2021-09-01 08:14,2021-09-03 14:27,,CityHospitalEHR,North America,775
+776,454,5,Emergency Dept,Emergency Department,R462,B2,2021-09-02 08:50,2021-09-02 21:37,,CityHospitalEHR,North America,776
+777,454,4,Ward,Surgical Ward 4,R354,B1,2021-09-02 21:37,2021-09-06 21:36,Escalation of care,CityHospitalEHR,North America,777
+779,456,15,Ward,Medical Ward 2,R453,B11,2021-09-03 02:00,2021-09-06 18:26,,CityHospitalEHR,North America,779
+780,457,6,Ward,Respiratory Ward 3,R417,B7,2021-09-03 12:05,2021-09-05 12:48,,CityHospitalEHR,North America,780
+781,458,22,Ward,Cardiology Ward 1,R462,B10,2021-09-10 01:28,2021-09-12 17:54,,CityHospitalEHR,North America,781
+782,459,16,Ward,Surgical Ward 4,R306,B6,2021-09-11 04:46,2021-09-14 05:57,,CityHospitalEHR,North America,782
+783,460,4,Emergency Dept,Emergency Department,R328,B12,2021-09-12 05:59,2021-09-13 00:00,,CityHospitalEHR,North America,783
+784,460,23,ICU,Intensive Care,R135,B11,2021-09-13 00:00,2021-09-17 05:22,Bed availability,CityHospitalEHR,North America,784
+785,460,13,Ward,Surgical Ward 4,R467,B5,2021-09-17 05:22,2021-09-22 20:32,Bed availability,CityHospitalEHR,North America,785
+786,461,21,Emergency Dept,Emergency Department,R449,B12,2021-09-13 21:13,2021-09-14 18:55,,CityHospitalEHR,North America,786
+787,461,20,Ward,Cardiology Ward 1,R235,B2,2021-09-14 18:55,2021-09-21 13:44,Bed availability,CityHospitalEHR,North America,787
+788,462,14,Emergency Dept,Emergency Department,R162,B3,2021-09-16 01:31,2021-09-16 15:11,,CityHospitalEHR,North America,788
+789,462,19,CCU,Coronary Care,R330,B1,2021-09-16 15:11,2021-09-19 20:06,Step-down after improvement,CityHospitalEHR,North America,789
+790,462,28,Ward,Respiratory Ward 3,R212,B10,2021-09-19 20:06,2021-09-24 02:40,Specialist care required,CityHospitalEHR,North America,790
+791,463,19,Emergency Dept,Emergency Department,R217,B7,2021-09-18 09:48,2021-09-19 05:39,,CityHospitalEHR,North America,791
+792,463,27,Ward,Cardiology Ward 1,R349,B9,2021-09-19 05:39,2021-09-25 10:36,Step-down after improvement,CityHospitalEHR,North America,792
+793,464,7,Ward,Medical Ward 2,R419,B1,2021-09-19 01:49,2021-09-22 02:31,,CityHospitalEHR,North America,793
+794,465,10,Emergency Dept,Emergency Department,R348,B10,2021-09-19 03:32,2021-09-20 04:17,,CityHospitalEHR,North America,794
+795,465,23,ICU,Intensive Care,R411,B3,2021-09-20 04:17,2021-09-25 23:31,Bed availability,CityHospitalEHR,North America,795
+796,465,28,Ward,Surgical Ward 4,R170,B11,2021-09-25 23:31,2021-10-03 17:11,Step-down after improvement,CityHospitalEHR,North America,796
+797,466,16,Ward,Medical Ward 2,R118,B7,2021-09-21 03:33,2021-09-25 22:11,,CityHospitalEHR,North America,797
+798,467,5,Ward,Medical Ward 2,R261,B5,2021-09-21 19:10,2021-09-24 16:28,,CityHospitalEHR,North America,798
+799,468,8,Ward,Cardiology Ward 1,R462,B5,2021-09-25 21:15,2021-09-30 10:29,,CityHospitalEHR,North America,799
+800,469,21,Ward,Respiratory Ward 3,R188,B2,2021-09-27 05:09,2021-09-29 03:03,,CityHospitalEHR,North America,800
+801,470,22,Ward,Medical Ward 2,R115,B6,2021-09-29 11:14,2021-10-01 23:27,,CityHospitalEHR,North America,801
+802,471,18,Emergency Dept,Emergency Department,R249,B9,2021-10-02 08:12,2021-10-03 03:30,,CityHospitalEHR,North America,802
+803,471,25,Ward,Medical Ward 2,R145,B1,2021-10-03 03:30,2021-10-09 04:18,Escalation of care,CityHospitalEHR,North America,803
+804,472,8,Emergency Dept,Emergency Department,R382,B1,2021-10-04 05:03,2021-10-05 00:19,,CityHospitalEHR,North America,804
+805,472,26,ICU,Intensive Care,R493,B5,2021-10-05 00:19,2021-10-09 12:42,Specialist care required,CityHospitalEHR,North America,805
+806,472,13,Ward,Medical Ward 2,R249,B11,2021-10-09 12:42,2021-10-15 13:14,Specialist care required,CityHospitalEHR,North America,806
+807,473,9,Ward,Respiratory Ward 3,R292,B11,2021-10-04 13:14,2021-10-06 20:58,,CityHospitalEHR,North America,807
+809,475,7,Emergency Dept,Emergency Department,R427,B3,2021-10-23 13:17,2021-10-24 02:13,,CityHospitalEHR,North America,809
+810,475,17,Ward,Cardiology Ward 1,R399,B4,2021-10-24 02:13,2021-10-28 03:16,Specialist care required,CityHospitalEHR,North America,810
+811,476,2,Ward,Surgical Ward 4,R389,B7,2021-10-25 04:08,2021-10-29 18:10,,CityHospitalEHR,North America,811
+812,477,22,Ward,Medical Ward 2,R352,B11,2021-10-27 06:24,2021-10-31 17:51,,CityHospitalEHR,North America,812
+813,478,17,Emergency Dept,Emergency Department,R464,B5,2021-10-30 23:45,2021-11-01 03:54,,CityHospitalEHR,North America,813
+814,478,4,Ward,Respiratory Ward 3,R120,B7,2021-11-01 03:54,2021-11-09 23:03,Specialist care required,CityHospitalEHR,North America,814
+815,479,4,Emergency Dept,Emergency Department,R394,B7,2021-11-03 01:18,2021-11-04 00:13,,CityHospitalEHR,North America,815
+816,479,12,ICU,Intensive Care,R207,B5,2021-11-04 00:13,2021-11-09 09:07,Step-down after improvement,CityHospitalEHR,North America,816
+817,479,4,Ward,Cardiology Ward 1,R380,B8,2021-11-09 09:07,2021-11-16 13:00,Bed availability,CityHospitalEHR,North America,817
+818,480,16,Ward,Cardiology Ward 1,R348,B3,2021-11-04 17:14,2021-11-06 09:30,,CityHospitalEHR,North America,818
+819,481,25,Emergency Dept,Emergency Department,R476,B1,2021-11-04 23:46,2021-11-05 08:19,,CityHospitalEHR,North America,819
+820,481,1,Ward,Medical Ward 2,R205,B7,2021-11-05 08:19,2021-11-08 00:33,Specialist care required,CityHospitalEHR,North America,820
+821,482,11,Ward,Surgical Ward 4,R430,B4,2021-11-05 03:00,2021-11-11 02:03,,CityHospitalEHR,North America,821
+822,483,7,Ward,Medical Ward 2,R394,B11,2021-11-06 07:24,2021-11-09 15:12,,CityHospitalEHR,North America,822
+823,484,16,Ward,Respiratory Ward 3,R488,B6,2021-11-07 09:06,2021-11-10 11:13,,CityHospitalEHR,North America,823
+824,485,16,Ward,Medical Ward 2,R444,B3,2021-11-10 07:58,2021-11-12 18:57,,CityHospitalEHR,North America,824
+825,486,28,Emergency Dept,Emergency Department,R343,B6,2021-11-11 21:47,2021-11-12 14:14,,CityHospitalEHR,North America,825
+826,486,25,CCU,Coronary Care,R323,B12,2021-11-12 14:14,2021-11-16 10:51,Escalation of care,CityHospitalEHR,North America,826
+827,486,9,Ward,Medical Ward 2,R359,B12,2021-11-16 10:51,2021-11-21 14:22,Escalation of care,CityHospitalEHR,North America,827
+828,487,2,Emergency Dept,Emergency Department,R190,B11,2021-11-12 19:21,2021-11-13 17:26,,CityHospitalEHR,North America,828
+829,487,13,Ward,Respiratory Ward 3,R416,B8,2021-11-13 17:26,2021-11-20 15:11,Escalation of care,CityHospitalEHR,North America,829
+830,488,26,Emergency Dept,Emergency Department,R432,B2,2021-11-15 12:13,2021-11-15 22:58,,CityHospitalEHR,North America,830
+831,488,17,Ward,Cardiology Ward 1,R232,B8,2021-11-15 22:58,2021-11-19 07:41,Bed availability,CityHospitalEHR,North America,831
+832,489,23,Emergency Dept,Emergency Department,R348,B6,2021-11-18 02:50,2021-11-19 02:32,,CityHospitalEHR,North America,832
+833,489,16,Ward,Surgical Ward 4,R100,B11,2021-11-19 02:32,2021-11-26 12:19,Step-down after improvement,CityHospitalEHR,North America,833
+834,490,16,Ward,Surgical Ward 4,R285,B3,2021-11-19 16:59,2021-11-24 00:08,,CityHospitalEHR,North America,834
+835,491,23,Emergency Dept,Emergency Department,R462,B2,2021-11-19 19:16,2021-11-20 05:53,,CityHospitalEHR,North America,835
+836,491,5,Ward,Medical Ward 2,R440,B4,2021-11-20 05:53,2021-11-23 13:31,Bed availability,CityHospitalEHR,North America,836
+840,493,2,Emergency Dept,Emergency Department,R170,B11,2021-11-21 06:43,2021-11-22 00:35,,CityHospitalEHR,North America,840
+841,493,11,Ward,Respiratory Ward 3,R460,B5,2021-11-22 00:35,2021-11-27 14:38,Specialist care required,CityHospitalEHR,North America,841
+842,494,14,Ward,Respiratory Ward 3,R304,B9,2021-11-21 09:19,2021-11-25 01:57,,CityHospitalEHR,North America,842
+843,495,14,Ward,Surgical Ward 4,R177,B12,2021-11-29 00:02,2021-12-04 07:17,,CityHospitalEHR,North America,843
+844,496,19,Emergency Dept,Emergency Department,R302,B1,2021-11-30 22:19,2021-12-01 19:49,,CityHospitalEHR,North America,844
+845,496,16,Ward,Respiratory Ward 3,R420,B9,2021-12-01 19:49,2021-12-08 13:09,Bed availability,CityHospitalEHR,North America,845
+846,497,2,Emergency Dept,Emergency Department,R447,B3,2021-12-04 21:23,2021-12-05 14:50,,CityHospitalEHR,North America,846
+847,497,4,MICU,Medical ICU,R315,B7,2021-12-05 14:50,2021-12-09 17:03,Step-down after improvement,CityHospitalEHR,North America,847
+848,497,16,Ward,Medical Ward 2,R280,B3,2021-12-09 17:03,2021-12-15 04:02,Specialist care required,CityHospitalEHR,North America,848
+849,498,17,Emergency Dept,Emergency Department,R462,B6,2021-12-05 14:59,2021-12-06 08:42,,CityHospitalEHR,North America,849
+850,498,10,ICU,Intensive Care,R281,B9,2021-12-06 08:42,2021-12-10 12:25,Escalation of care,CityHospitalEHR,North America,850
+851,498,4,Ward,Respiratory Ward 3,R267,B1,2021-12-10 12:25,2021-12-16 01:23,Bed availability,CityHospitalEHR,North America,851
+852,499,3,Emergency Dept,Emergency Department,R458,B3,2021-12-08 04:34,2021-12-08 18:23,,CityHospitalEHR,North America,852
+853,499,6,MICU,Medical ICU,R452,B9,2021-12-08 18:23,2021-12-12 00:07,Specialist care required,CityHospitalEHR,North America,853
+854,499,28,Ward,Cardiology Ward 1,R110,B5,2021-12-12 00:07,2021-12-16 07:46,Escalation of care,CityHospitalEHR,North America,854
+859,502,12,Emergency Dept,Emergency Department,R129,B5,2021-12-17 15:08,2021-12-18 11:39,,CityHospitalEHR,North America,859
+860,502,25,SICU,Surgical ICU,R208,B9,2021-12-18 11:39,2021-12-23 07:03,Bed availability,CityHospitalEHR,North America,860
+861,502,11,Ward,Cardiology Ward 1,R151,B3,2021-12-23 07:03,2021-12-29 16:56,Specialist care required,CityHospitalEHR,North America,861
+862,503,18,Ward,Respiratory Ward 3,R363,B8,2021-12-21 04:00,2021-12-24 05:01,,CityHospitalEHR,North America,862
+863,504,26,Ward,Surgical Ward 4,R194,B9,2021-12-30 17:59,2022-01-02 10:02,,CityHospitalEHR,North America,863
+864,505,12,Ward,Cardiology Ward 1,R292,B11,2022-01-05 03:50,2022-01-08 13:07,,CityHospitalEHR,North America,864
+865,506,3,Emergency Dept,Emergency Department,R291,B7,2022-01-05 10:57,2022-01-05 20:36,,CityHospitalEHR,North America,865
+866,506,2,Ward,Surgical Ward 4,R215,B12,2022-01-05 20:36,2022-01-08 21:02,Step-down after improvement,CityHospitalEHR,North America,866
+867,507,8,Ward,Medical Ward 2,R242,B3,2022-01-07 01:07,2022-01-11 00:35,,CityHospitalEHR,North America,867
+868,508,4,Emergency Dept,Emergency Department,R455,B12,2022-01-17 00:18,2022-01-17 11:15,,CityHospitalEHR,North America,868
+869,508,6,Ward,Medical Ward 2,R422,B10,2022-01-17 11:15,2022-01-20 21:25,Bed availability,CityHospitalEHR,North America,869
+870,509,3,Ward,Medical Ward 2,R299,B8,2022-01-18 13:58,2022-01-21 17:31,,CityHospitalEHR,North America,870
+871,510,14,Emergency Dept,Emergency Department,R122,B3,2022-01-26 06:33,2022-01-26 18:57,,CityHospitalEHR,North America,871
+872,510,17,Ward,Medical Ward 2,R144,B1,2022-01-26 18:57,2022-01-30 15:58,Bed availability,CityHospitalEHR,North America,872
+873,511,26,Emergency Dept,Emergency Department,R110,B3,2022-01-28 05:26,2022-01-28 19:20,,CityHospitalEHR,North America,873
+874,511,20,Ward,Medical Ward 2,R271,B5,2022-01-28 19:20,2022-02-02 03:40,Escalation of care,CityHospitalEHR,North America,874
+875,512,11,Emergency Dept,Emergency Department,R435,B11,2022-02-03 04:30,2022-02-03 21:49,,CityHospitalEHR,North America,875
+876,512,22,Ward,Surgical Ward 4,R421,B10,2022-02-03 21:49,2022-02-09 07:46,Escalation of care,CityHospitalEHR,North America,876
+877,513,24,Emergency Dept,Emergency Department,R275,B9,2022-02-06 06:05,2022-02-07 04:55,,CityHospitalEHR,North America,877
+878,513,12,MICU,Medical ICU,R208,B11,2022-02-07 04:55,2022-02-12 13:21,Specialist care required,CityHospitalEHR,North America,878
+879,513,17,CCU,Coronary Care,R488,B2,2022-02-12 13:21,2022-02-17 21:47,Specialist care required,CityHospitalEHR,North America,879
+880,513,27,Ward,Medical Ward 2,R183,B7,2022-02-17 21:47,2022-02-25 01:05,Escalation of care,CityHospitalEHR,North America,880
+881,514,4,Emergency Dept,Emergency Department,R125,B9,2022-02-06 14:18,2022-02-07 08:03,,CityHospitalEHR,North America,881
+882,514,24,CCU,Coronary Care,R324,B11,2022-02-07 08:03,2022-02-11 11:58,Specialist care required,CityHospitalEHR,North America,882
+883,514,17,Ward,Medical Ward 2,R464,B12,2022-02-11 11:58,2022-02-17 01:14,Bed availability,CityHospitalEHR,North America,883
+884,515,1,Emergency Dept,Emergency Department,R452,B9,2022-02-08 11:34,2022-02-09 04:04,,CityHospitalEHR,North America,884
+885,515,13,Ward,Respiratory Ward 3,R233,B1,2022-02-09 04:04,2022-02-14 07:49,Specialist care required,CityHospitalEHR,North America,885
+886,516,14,Emergency Dept,Emergency Department,R360,B6,2022-02-11 12:42,2022-02-12 08:13,,CityHospitalEHR,North America,886
+887,516,22,MICU,Medical ICU,R328,B5,2022-02-12 08:13,2022-02-16 22:00,Bed availability,CityHospitalEHR,North America,887
+888,516,1,Ward,Surgical Ward 4,R327,B5,2022-02-16 22:00,2022-02-23 00:25,Step-down after improvement,CityHospitalEHR,North America,888
+889,517,11,Emergency Dept,Emergency Department,R444,B9,2022-02-13 04:49,2022-02-13 21:06,,CityHospitalEHR,North America,889
+890,517,21,Ward,Medical Ward 2,R213,B11,2022-02-13 21:06,2022-02-18 23:20,Escalation of care,CityHospitalEHR,North America,890
+891,518,6,Ward,Cardiology Ward 1,R468,B9,2022-02-13 06:33,2022-02-16 04:18,,CityHospitalEHR,North America,891
+892,519,22,Emergency Dept,Emergency Department,R467,B3,2022-02-13 16:32,2022-02-14 08:44,,CityHospitalEHR,North America,892
+893,519,26,Ward,Respiratory Ward 3,R434,B12,2022-02-14 08:44,2022-02-19 10:20,Specialist care required,CityHospitalEHR,North America,893
+894,520,28,Ward,Respiratory Ward 3,R112,B3,2022-02-15 11:56,2022-02-17 16:46,,CityHospitalEHR,North America,894
+895,521,6,Ward,Surgical Ward 4,R275,B12,2022-02-20 18:44,2022-02-23 10:23,,CityHospitalEHR,North America,895
+896,522,10,Emergency Dept,Emergency Department,R489,B1,2022-02-22 17:27,2022-02-23 09:16,,CityHospitalEHR,North America,896
+897,522,26,Ward,Respiratory Ward 3,R492,B1,2022-02-23 09:16,2022-02-28 07:58,Specialist care required,CityHospitalEHR,North America,897
+898,523,28,Emergency Dept,Emergency Department,R473,B3,2022-02-28 01:15,2022-02-28 17:38,,CityHospitalEHR,North America,898
+899,523,21,Ward,Respiratory Ward 3,R231,B5,2022-02-28 17:38,2022-03-05 20:36,Specialist care required,CityHospitalEHR,North America,899
+900,524,17,Emergency Dept,Emergency Department,R430,B7,2022-02-28 17:50,2022-03-01 13:40,,CityHospitalEHR,North America,900
+901,524,9,CCU,Coronary Care,R439,B1,2022-03-01 13:40,2022-03-06 05:18,Escalation of care,CityHospitalEHR,North America,901
+902,524,12,Ward,Surgical Ward 4,R405,B7,2022-03-06 05:18,2022-03-12 10:10,Escalation of care,CityHospitalEHR,North America,902
+903,525,1,Ward,Respiratory Ward 3,R467,B11,2022-03-06 09:16,2022-03-12 05:49,,CityHospitalEHR,North America,903
+904,526,14,Ward,Respiratory Ward 3,R342,B5,2022-03-09 09:42,2022-03-12 16:06,,CityHospitalEHR,North America,904
+905,527,6,Emergency Dept,Emergency Department,R336,B7,2022-03-11 04:35,2022-03-12 09:46,,CityHospitalEHR,North America,905
+906,527,27,ICU,Intensive Care,R165,B8,2022-03-12 09:46,2022-03-19 05:57,Specialist care required,CityHospitalEHR,North America,906
+907,527,6,Ward,Surgical Ward 4,R385,B7,2022-03-19 05:57,2022-03-28 08:52,Step-down after improvement,CityHospitalEHR,North America,907
+908,528,4,Ward,Respiratory Ward 3,R399,B5,2022-03-11 16:19,2022-03-13 05:53,,CityHospitalEHR,North America,908
+912,530,16,Ward,Surgical Ward 4,R250,B5,2022-03-22 15:38,2022-03-24 20:40,,CityHospitalEHR,North America,912
+913,531,25,Emergency Dept,Emergency Department,R198,B2,2022-03-23 03:36,2022-03-23 19:09,,CityHospitalEHR,North America,913
+914,531,21,Ward,Cardiology Ward 1,R279,B7,2022-03-23 19:09,2022-03-28 15:48,Escalation of care,CityHospitalEHR,North America,914
+915,532,22,Emergency Dept,Emergency Department,R264,B5,2022-03-27 22:06,2022-03-29 01:33,,CityHospitalEHR,North America,915
+916,532,2,CCU,Coronary Care,R345,B4,2022-03-29 01:33,2022-04-04 11:58,Bed availability,CityHospitalEHR,North America,916
+917,532,22,Ward,Respiratory Ward 3,R261,B11,2022-04-04 11:58,2022-04-13 01:52,Escalation of care,CityHospitalEHR,North America,917
+918,533,26,Emergency Dept,Emergency Department,R361,B5,2022-03-29 02:26,2022-03-29 10:09,,CityHospitalEHR,North America,918
+919,533,2,CCU,Coronary Care,R168,B4,2022-03-29 10:09,2022-03-31 05:38,Step-down after improvement,CityHospitalEHR,North America,919
+920,533,1,ICU,Intensive Care,R102,B6,2022-03-31 05:38,2022-04-02 01:07,Bed availability,CityHospitalEHR,North America,920
+921,533,19,Ward,Medical Ward 2,R199,B4,2022-04-02 01:07,2022-04-04 11:07,Specialist care required,CityHospitalEHR,North America,921
+923,535,3,Emergency Dept,Emergency Department,R409,B3,2022-03-29 22:09,2022-03-30 20:52,,CityHospitalEHR,North America,923
+925,535,26,Ward,Respiratory Ward 3,R300,B10,2022-04-05 04:41,2022-04-12 07:08,Bed availability,CityHospitalEHR,North America,925
+926,536,13,Emergency Dept,Emergency Department,R154,B2,2022-03-30 13:13,2022-03-31 00:38,,CityHospitalEHR,North America,926
+927,536,15,Ward,Cardiology Ward 1,R434,B8,2022-03-31 00:38,2022-04-03 14:22,Specialist care required,CityHospitalEHR,North America,927
+928,537,20,Ward,Surgical Ward 4,R142,B5,2022-03-30 14:32,2022-04-03 09:23,,CityHospitalEHR,North America,928
+929,538,28,Ward,Cardiology Ward 1,R312,B2,2022-04-01 01:09,2022-04-05 00:44,,CityHospitalEHR,North America,929
+930,539,14,Emergency Dept,Emergency Department,R432,B4,2022-04-08 00:22,2022-04-08 14:53,,CityHospitalEHR,North America,930
+931,539,1,Ward,Medical Ward 2,R495,B8,2022-04-08 14:53,2022-04-13 03:49,Step-down after improvement,CityHospitalEHR,North America,931
+932,540,8,Emergency Dept,Emergency Department,R226,B11,2022-04-10 20:07,2022-04-11 22:34,,CityHospitalEHR,North America,932
+933,540,13,Ward,Medical Ward 2,R261,B12,2022-04-11 22:34,2022-04-20 04:58,Step-down after improvement,CityHospitalEHR,North America,933
+934,541,2,Emergency Dept,Emergency Department,R421,B5,2022-04-13 02:05,2022-04-14 02:13,,CityHospitalEHR,North America,934
+935,541,10,MICU,Medical ICU,R254,B4,2022-04-14 02:13,2022-04-19 18:01,Escalation of care,CityHospitalEHR,North America,935
+936,541,2,Ward,Cardiology Ward 1,R237,B4,2022-04-19 18:01,2022-04-27 07:06,Escalation of care,CityHospitalEHR,North America,936
+937,542,6,Ward,Surgical Ward 4,R456,B3,2022-04-17 05:17,2022-04-19 05:12,,CityHospitalEHR,North America,937
+940,544,20,Emergency Dept,Emergency Department,R244,B7,2022-04-21 09:52,2022-04-22 04:04,,CityHospitalEHR,North America,940
+941,544,10,Ward,Medical Ward 2,R405,B1,2022-04-22 04:04,2022-04-27 20:41,Escalation of care,CityHospitalEHR,North America,941
+942,545,9,Emergency Dept,Emergency Department,R239,B8,2022-04-21 16:49,2022-04-22 20:17,,CityHospitalEHR,North America,942
+943,545,7,ICU,Intensive Care,R192,B10,2022-04-22 20:17,2022-04-29 06:50,Step-down after improvement,CityHospitalEHR,North America,943
+946,547,16,Emergency Dept,Emergency Department,R359,B6,2022-04-24 09:28,2022-04-25 03:30,,CityHospitalEHR,North America,946
+947,547,14,ICU,Intensive Care,R102,B7,2022-04-25 03:30,2022-04-29 08:57,Escalation of care,CityHospitalEHR,North America,947
+948,547,1,Ward,Surgical Ward 4,R175,B10,2022-04-29 08:57,2022-05-05 00:15,Bed availability,CityHospitalEHR,North America,948
+949,548,8,Ward,Cardiology Ward 1,R303,B6,2022-04-25 22:44,2022-04-29 18:17,,CityHospitalEHR,North America,949
+950,549,8,Emergency Dept,Emergency Department,R318,B9,2022-04-27 03:15,2022-04-28 11:29,,CityHospitalEHR,North America,950
+951,549,18,Ward,Medical Ward 2,R309,B7,2022-04-28 11:29,2022-05-08 13:22,Escalation of care,CityHospitalEHR,North America,951
+952,550,24,Ward,Respiratory Ward 3,R269,B8,2022-04-29 01:01,2022-05-01 14:01,,CityHospitalEHR,North America,952
+953,551,15,Ward,Cardiology Ward 1,R376,B11,2022-04-29 07:12,2022-05-04 21:46,,CityHospitalEHR,North America,953
+956,553,27,Emergency Dept,Emergency Department,R491,B3,2022-05-01 17:34,2022-05-02 05:14,,CityHospitalEHR,North America,956
+957,553,16,Ward,Surgical Ward 4,R475,B6,2022-05-02 05:14,2022-05-05 20:52,Specialist care required,CityHospitalEHR,North America,957
+958,554,26,Emergency Dept,Emergency Department,R427,B12,2022-05-05 03:30,2022-05-05 20:30,,CityHospitalEHR,North America,958
+959,554,4,Ward,Medical Ward 2,R329,B4,2022-05-05 20:30,2022-05-11 04:04,Step-down after improvement,CityHospitalEHR,North America,959
+960,555,9,Emergency Dept,Emergency Department,R179,B7,2022-05-05 10:11,2022-05-06 01:46,,CityHospitalEHR,North America,960
+961,555,28,Ward,Surgical Ward 4,R372,B12,2022-05-06 01:46,2022-05-10 22:44,Step-down after improvement,CityHospitalEHR,North America,961
+962,556,20,Ward,Respiratory Ward 3,R104,B10,2022-05-08 16:43,2022-05-11 03:49,,CityHospitalEHR,North America,962
+963,557,11,Emergency Dept,Emergency Department,R493,B10,2022-05-11 05:55,2022-05-12 01:14,,CityHospitalEHR,North America,963
+964,557,23,Ward,Cardiology Ward 1,R190,B9,2022-05-12 01:14,2022-05-18 02:13,Bed availability,CityHospitalEHR,North America,964
+965,558,11,Emergency Dept,Emergency Department,R480,B12,2022-05-11 21:29,2022-05-12 21:45,,CityHospitalEHR,North America,965
+966,558,23,Ward,Surgical Ward 4,R315,B7,2022-05-12 21:45,2022-05-20 11:45,Bed availability,CityHospitalEHR,North America,966
+967,559,18,Emergency Dept,Emergency Department,R486,B3,2022-05-14 07:31,2022-05-15 13:40,,CityHospitalEHR,North America,967
+968,559,26,CCU,Coronary Care,R208,B6,2022-05-15 13:40,2022-05-22 15:16,Escalation of care,CityHospitalEHR,North America,968
+969,559,2,Ward,Respiratory Ward 3,R218,B1,2022-05-22 15:16,2022-06-01 01:25,Step-down after improvement,CityHospitalEHR,North America,969
+970,560,18,Ward,Medical Ward 2,R333,B1,2022-05-14 19:13,2022-05-18 19:31,,CityHospitalEHR,North America,970
+971,561,27,Ward,Respiratory Ward 3,R112,B6,2022-05-15 02:19,2022-05-19 20:39,,CityHospitalEHR,North America,971
+973,563,24,Emergency Dept,Emergency Department,R387,B2,2022-05-18 15:55,2022-05-19 09:12,,CityHospitalEHR,North America,973
+974,563,19,Ward,Surgical Ward 4,R170,B2,2022-05-19 09:12,2022-05-24 18:51,Specialist care required,CityHospitalEHR,North America,974
+975,564,20,Emergency Dept,Emergency Department,R147,B8,2022-05-26 09:56,2022-05-27 05:30,,CityHospitalEHR,North America,975
+976,564,2,Ward,Cardiology Ward 1,R230,B8,2022-05-27 05:30,2022-06-02 08:15,Step-down after improvement,CityHospitalEHR,North America,976
+977,565,14,Ward,Respiratory Ward 3,R114,B5,2022-05-29 14:29,2022-06-01 22:01,,CityHospitalEHR,North America,977
+978,566,4,Emergency Dept,Emergency Department,R249,B8,2022-05-31 06:40,2022-06-01 00:09,,CityHospitalEHR,North America,978
+979,566,19,ICU,Intensive Care,R313,B6,2022-06-01 00:09,2022-06-05 02:34,Bed availability,CityHospitalEHR,North America,979
+980,566,14,Ward,Surgical Ward 4,R104,B1,2022-06-05 02:34,2022-06-10 13:50,Bed availability,CityHospitalEHR,North America,980
+981,567,13,Emergency Dept,Emergency Department,R421,B10,2022-06-04 21:13,2022-06-05 15:05,,CityHospitalEHR,North America,981
+982,567,1,Ward,Medical Ward 2,R404,B3,2022-06-05 15:05,2022-06-11 05:10,Bed availability,CityHospitalEHR,North America,982
+983,568,22,Emergency Dept,Emergency Department,R435,B11,2022-06-06 23:44,2022-06-07 16:43,,CityHospitalEHR,North America,983
+984,568,27,Ward,Surgical Ward 4,R164,B12,2022-06-07 16:43,2022-06-13 00:07,Specialist care required,CityHospitalEHR,North America,984
+985,569,22,Emergency Dept,Emergency Department,R476,B5,2022-06-15 04:02,2022-06-15 15:27,,CityHospitalEHR,North America,985
+986,569,13,Ward,Medical Ward 2,R302,B8,2022-06-15 15:27,2022-06-19 05:11,Specialist care required,CityHospitalEHR,North America,986
+987,570,6,Emergency Dept,Emergency Department,R245,B3,2022-06-15 16:06,2022-06-16 13:04,,CityHospitalEHR,North America,987
+988,570,16,SICU,Surgical ICU,R309,B2,2022-06-16 13:04,2022-06-21 11:01,Bed availability,CityHospitalEHR,North America,988
+989,570,18,Ward,Surgical Ward 4,R326,B4,2022-06-21 11:01,2022-06-28 00:19,Specialist care required,CityHospitalEHR,North America,989
+990,571,15,Ward,Respiratory Ward 3,R454,B1,2022-06-16 09:33,2022-06-19 00:19,,CityHospitalEHR,North America,990
+991,572,19,Ward,Cardiology Ward 1,R122,B12,2022-06-18 01:08,2022-06-22 23:19,,CityHospitalEHR,North America,991
+992,573,11,Ward,Medical Ward 2,R334,B1,2022-06-18 04:07,2022-06-21 02:50,,CityHospitalEHR,North America,992
+993,574,21,Emergency Dept,Emergency Department,R173,B6,2022-06-19 00:58,2022-06-19 18:36,,CityHospitalEHR,North America,993
+994,574,19,CCU,Coronary Care,R201,B6,2022-06-19 18:36,2022-06-23 21:47,Bed availability,CityHospitalEHR,North America,994
+995,574,26,Ward,Cardiology Ward 1,R194,B7,2022-06-23 21:47,2022-06-29 10:03,Specialist care required,CityHospitalEHR,North America,995
+996,575,9,Ward,Cardiology Ward 1,R273,B10,2022-06-19 09:34,2022-06-23 17:30,,CityHospitalEHR,North America,996
+997,576,25,Ward,Surgical Ward 4,R427,B2,2022-06-28 14:16,2022-07-02 11:14,,CityHospitalEHR,North America,997
+998,577,23,Emergency Dept,Emergency Department,R138,B6,2022-06-30 01:25,2022-06-30 21:07,,CityHospitalEHR,North America,998
+999,577,20,ICU,Intensive Care,R212,B8,2022-06-30 21:07,2022-07-05 11:59,Escalation of care,CityHospitalEHR,North America,999
+1000,577,1,Ward,Medical Ward 2,R159,B6,2022-07-05 11:59,2022-07-11 15:50,Escalation of care,CityHospitalEHR,North America,1000
+1001,578,21,Ward,Respiratory Ward 3,R448,B8,2022-07-01 21:12,2022-07-05 17:57,,CityHospitalEHR,North America,1001
+1002,579,25,Ward,Respiratory Ward 3,R158,B7,2022-07-10 11:14,2022-07-13 12:37,,CityHospitalEHR,North America,1002
+1003,580,1,Ward,Cardiology Ward 1,R134,B4,2022-07-10 21:45,2022-07-13 01:16,,CityHospitalEHR,North America,1003
+1004,581,27,Ward,Respiratory Ward 3,R457,B9,2022-07-20 02:54,2022-07-23 12:55,,CityHospitalEHR,North America,1004
+1005,582,10,Ward,Respiratory Ward 3,R441,B1,2022-07-22 13:36,2022-07-25 08:25,,CityHospitalEHR,North America,1005
+1006,583,26,Ward,Medical Ward 2,R359,B8,2022-07-23 03:39,2022-07-25 20:28,,CityHospitalEHR,North America,1006
+1007,584,11,Ward,Surgical Ward 4,R242,B9,2022-07-25 10:14,2022-07-30 04:21,,CityHospitalEHR,North America,1007
+1008,585,2,Emergency Dept,Emergency Department,R436,B12,2022-07-25 15:15,2022-07-26 08:45,,CityHospitalEHR,North America,1008
+1009,585,14,Ward,Respiratory Ward 3,R176,B6,2022-07-26 08:45,2022-07-31 20:04,Bed availability,CityHospitalEHR,North America,1009
+1010,586,7,Emergency Dept,Emergency Department,R358,B5,2022-07-26 08:58,2022-07-27 06:47,,CityHospitalEHR,North America,1010
+1011,586,28,SICU,Surgical ICU,R396,B7,2022-07-27 06:47,2022-08-01 09:33,Bed availability,CityHospitalEHR,North America,1011
+1012,586,22,Ward,Medical Ward 2,R121,B9,2022-08-01 09:33,2022-08-08 05:15,Step-down after improvement,CityHospitalEHR,North America,1012
+1013,587,21,Emergency Dept,Emergency Department,R337,B9,2022-07-30 15:09,2022-08-01 00:31,,CityHospitalEHR,North America,1013
+1014,587,6,ICU,Intensive Care,R222,B6,2022-08-01 00:31,2022-08-08 20:14,Specialist care required,CityHospitalEHR,North America,1014
+1015,587,14,Ward,Respiratory Ward 3,R392,B2,2022-08-08 20:14,2022-08-19 06:33,Bed availability,CityHospitalEHR,North America,1015
+1016,588,28,Ward,Medical Ward 2,R432,B9,2022-07-30 16:31,2022-08-04 02:29,,CityHospitalEHR,North America,1016
+1017,589,27,Emergency Dept,Emergency Department,R335,B4,2022-08-02 23:21,2022-08-03 20:43,,CityHospitalEHR,North America,1017
+1018,589,12,Ward,Surgical Ward 4,R252,B1,2022-08-03 20:43,2022-08-10 13:00,Bed availability,CityHospitalEHR,North America,1018
+1019,590,11,Emergency Dept,Emergency Department,R142,B10,2022-08-04 07:45,2022-08-04 20:08,,CityHospitalEHR,North America,1019
+1020,590,28,Ward,Cardiology Ward 1,R407,B5,2022-08-04 20:08,2022-08-08 17:06,Bed availability,CityHospitalEHR,North America,1020
+1023,592,13,Emergency Dept,Emergency Department,R232,B4,2022-08-04 19:06,2022-08-05 18:38,,CityHospitalEHR,North America,1023
+1024,592,23,MICU,Medical ICU,R164,B7,2022-08-05 18:38,2022-08-11 07:05,Step-down after improvement,CityHospitalEHR,North America,1024
+1025,592,21,Ward,Cardiology Ward 1,R247,B8,2022-08-11 07:05,2022-08-18 15:44,Bed availability,CityHospitalEHR,North America,1025
+1026,593,4,Emergency Dept,Emergency Department,R203,B12,2022-08-07 14:14,2022-08-08 09:24,,CityHospitalEHR,North America,1026
+1027,593,28,Ward,Respiratory Ward 3,R129,B12,2022-08-08 09:24,2022-08-14 09:17,Specialist care required,CityHospitalEHR,North America,1027
+1028,594,17,Ward,Cardiology Ward 1,R409,B5,2022-08-09 09:10,2022-08-12 08:37,,CityHospitalEHR,North America,1028
+1029,595,25,Emergency Dept,Emergency Department,R300,B11,2022-08-10 17:44,2022-08-11 14:21,,CityHospitalEHR,North America,1029
+1030,595,8,ICU,Intensive Care,R425,B3,2022-08-11 14:21,2022-08-16 10:22,Escalation of care,CityHospitalEHR,North America,1030
+1031,595,2,Ward,Surgical Ward 4,R329,B11,2022-08-16 10:22,2022-08-22 21:06,Escalation of care,CityHospitalEHR,North America,1031
+1032,596,17,Ward,Respiratory Ward 3,R491,B7,2022-08-12 20:22,2022-08-16 17:40,,CityHospitalEHR,North America,1032
+1033,597,17,Emergency Dept,Emergency Department,R188,B10,2022-08-13 02:20,2022-08-13 23:16,,CityHospitalEHR,North America,1033
+1034,597,10,Ward,Respiratory Ward 3,R101,B12,2022-08-13 23:16,2022-08-20 12:24,Step-down after improvement,CityHospitalEHR,North America,1034
+1035,598,28,Emergency Dept,Emergency Department,R300,B3,2022-08-15 02:30,2022-08-16 05:00,,CityHospitalEHR,North America,1035
+1036,598,11,ICU,Intensive Care,R207,B4,2022-08-16 05:00,2022-08-22 10:08,Bed availability,CityHospitalEHR,North America,1036
+1037,598,9,Ward,Medical Ward 2,R261,B6,2022-08-22 10:08,2022-08-30 17:01,Escalation of care,CityHospitalEHR,North America,1037
+1038,599,7,Ward,Surgical Ward 4,R462,B11,2022-08-19 01:32,2022-08-22 01:10,,CityHospitalEHR,North America,1038
+1039,600,5,Ward,Cardiology Ward 1,R474,B12,2022-08-19 15:52,2022-08-22 21:25,,CityHospitalEHR,North America,1039
+1040,601,2,Emergency Dept,Emergency Department,R238,B8,2022-08-20 17:06,2022-08-21 10:19,,CityHospitalEHR,North America,1040
+1041,601,24,Ward,Cardiology Ward 1,R319,B9,2022-08-21 10:19,2022-08-26 19:28,Specialist care required,CityHospitalEHR,North America,1041
+1042,602,28,Emergency Dept,Emergency Department,R335,B5,2022-08-22 00:20,2022-08-22 12:28,,CityHospitalEHR,North America,1042
+1043,602,1,ICU,Intensive Care,R313,B10,2022-08-22 12:28,2022-08-25 08:43,Bed availability,CityHospitalEHR,North America,1043
+1044,602,6,Ward,Surgical Ward 4,R103,B8,2022-08-25 08:43,2022-08-29 03:43,Escalation of care,CityHospitalEHR,North America,1044
+1045,603,22,Emergency Dept,Emergency Department,R381,B4,2022-08-23 03:28,2022-08-24 01:31,,CityHospitalEHR,North America,1045
+1046,603,12,ICU,Intensive Care,R195,B12,2022-08-24 01:31,2022-08-29 05:36,Escalation of care,CityHospitalEHR,North America,1046
+1047,603,16,Ward,Surgical Ward 4,R349,B12,2022-08-29 05:36,2022-09-05 03:04,Specialist care required,CityHospitalEHR,North America,1047
+1048,604,12,Emergency Dept,Emergency Department,R471,B8,2022-08-23 15:05,2022-08-24 12:55,,CityHospitalEHR,North America,1048
+1049,604,15,Ward,Surgical Ward 4,R350,B7,2022-08-24 12:55,2022-08-31 08:44,Specialist care required,CityHospitalEHR,North America,1049
+1050,605,15,Emergency Dept,Emergency Department,R298,B8,2022-08-23 21:21,2022-08-24 20:47,,CityHospitalEHR,North America,1050
+1051,605,14,ICU,Intensive Care,R329,B2,2022-08-24 20:47,2022-08-30 08:40,Specialist care required,CityHospitalEHR,North America,1051
+1052,605,4,Ward,Medical Ward 2,R118,B1,2022-08-30 08:40,2022-09-06 16:32,Step-down after improvement,CityHospitalEHR,North America,1052
+1053,606,19,Ward,Respiratory Ward 3,R303,B11,2022-08-24 15:41,2022-08-28 03:19,,CityHospitalEHR,North America,1053
+1054,607,19,Emergency Dept,Emergency Department,R157,B1,2022-08-28 10:31,2022-08-29 08:03,,CityHospitalEHR,North America,1054
+1055,607,8,CCU,Coronary Care,R286,B5,2022-08-29 08:03,2022-09-03 09:15,Bed availability,CityHospitalEHR,North America,1055
+1056,607,26,Ward,Surgical Ward 4,R490,B1,2022-09-03 09:15,2022-09-10 02:54,Specialist care required,CityHospitalEHR,North America,1056
+1057,608,15,Ward,Respiratory Ward 3,R101,B8,2022-08-30 00:06,2022-08-31 16:13,,CityHospitalEHR,North America,1057
+1058,609,16,Ward,Surgical Ward 4,R116,B2,2022-08-30 02:27,2022-09-01 22:00,,CityHospitalEHR,North America,1058
+1061,611,21,Emergency Dept,Emergency Department,R151,B12,2022-09-03 21:47,2022-09-04 19:25,,CityHospitalEHR,North America,1061
+1062,611,13,Ward,Medical Ward 2,R279,B11,2022-09-04 19:25,2022-09-11 13:48,Specialist care required,CityHospitalEHR,North America,1062
+1063,612,28,Emergency Dept,Emergency Department,R463,B4,2022-09-04 07:47,2022-09-04 20:04,,CityHospitalEHR,North America,1063
+1064,612,2,Ward,Cardiology Ward 1,R265,B7,2022-09-04 20:04,2022-09-08 16:17,Specialist care required,CityHospitalEHR,North America,1064
+1065,613,14,Emergency Dept,Emergency Department,R241,B6,2022-09-08 00:38,2022-09-08 13:57,,CityHospitalEHR,North America,1065
+1066,613,19,Ward,Cardiology Ward 1,R430,B2,2022-09-08 13:57,2022-09-12 17:55,Bed availability,CityHospitalEHR,North America,1066
+1067,614,12,Ward,Surgical Ward 4,R108,B6,2022-09-13 14:24,2022-09-17 05:59,,CityHospitalEHR,North America,1067
+1070,616,24,Ward,Medical Ward 2,R211,B6,2022-09-18 04:59,2022-09-22 19:28,,CityHospitalEHR,North America,1070
+1071,617,15,Emergency Dept,Emergency Department,R420,B7,2022-09-22 05:42,2022-09-23 09:47,,CityHospitalEHR,North America,1071
+1072,617,3,Ward,Medical Ward 2,R156,B11,2022-09-23 09:47,2022-10-02 04:30,Step-down after improvement,CityHospitalEHR,North America,1072
+1073,618,20,Ward,Medical Ward 2,R429,B9,2022-09-22 06:15,2022-09-26 11:52,,CityHospitalEHR,North America,1073
+1074,619,26,Ward,Surgical Ward 4,R250,B3,2022-09-22 15:54,2022-09-27 08:27,,CityHospitalEHR,North America,1074
+1075,620,20,Ward,Cardiology Ward 1,R461,B3,2022-09-24 11:13,2022-09-26 03:43,,CityHospitalEHR,North America,1075
+1076,621,15,Ward,Respiratory Ward 3,R133,B2,2022-09-27 04:07,2022-09-30 02:49,,CityHospitalEHR,North America,1076
+1077,622,28,Ward,Medical Ward 2,R353,B12,2022-09-27 05:11,2022-09-28 15:25,,CityHospitalEHR,North America,1077
+1078,623,18,Emergency Dept,Emergency Department,R135,B7,2022-09-28 14:41,2022-09-29 12:38,,CityHospitalEHR,North America,1078
+1079,623,9,Ward,Surgical Ward 4,R384,B8,2022-09-29 12:38,2022-10-06 09:22,Specialist care required,CityHospitalEHR,North America,1079
+1080,624,13,Emergency Dept,Emergency Department,R257,B7,2022-09-28 19:23,2022-09-29 17:32,,CityHospitalEHR,North America,1080
+1081,624,11,MICU,Medical ICU,R493,B10,2022-09-29 17:32,2022-10-04 22:08,Bed availability,CityHospitalEHR,North America,1081
+1082,624,20,Ward,Surgical Ward 4,R477,B11,2022-10-04 22:08,2022-10-11 20:17,Step-down after improvement,CityHospitalEHR,North America,1082
+1083,625,21,Emergency Dept,Emergency Department,R133,B9,2022-10-01 16:02,2022-10-02 21:33,,CityHospitalEHR,North America,1083
+1084,625,3,CCU,Coronary Care,R250,B4,2022-10-02 21:33,2022-10-09 19:35,Escalation of care,CityHospitalEHR,North America,1084
+1085,625,5,Ward,Cardiology Ward 1,R363,B11,2022-10-09 19:35,2022-10-19 01:00,Bed availability,CityHospitalEHR,North America,1085
+1086,626,5,Ward,Medical Ward 2,R358,B2,2022-10-05 04:56,2022-10-08 22:14,,CityHospitalEHR,North America,1086
+1090,629,27,Ward,Respiratory Ward 3,R268,B3,2022-10-16 21:25,2022-10-19 08:15,,CityHospitalEHR,North America,1090
+1091,630,6,Ward,Respiratory Ward 3,R421,B11,2022-10-22 23:19,2022-10-24 23:40,,CityHospitalEHR,North America,1091
+1092,631,9,Emergency Dept,Emergency Department,R494,B9,2022-10-25 18:05,2022-10-26 23:15,,CityHospitalEHR,North America,1092
+1093,631,2,ICU,Intensive Care,R157,B4,2022-10-26 23:15,2022-11-02 19:23,Specialist care required,CityHospitalEHR,North America,1093
+1094,631,23,Ward,Surgical Ward 4,R298,B5,2022-11-02 19:23,2022-11-11 22:15,Escalation of care,CityHospitalEHR,North America,1094
+1095,632,24,Emergency Dept,Emergency Department,R326,B6,2022-10-26 05:58,2022-10-26 22:36,,CityHospitalEHR,North America,1095
+1096,632,4,SICU,Surgical ICU,R217,B6,2022-10-26 22:36,2022-10-30 20:13,Step-down after improvement,CityHospitalEHR,North America,1096
+1097,632,24,Ward,Respiratory Ward 3,R123,B7,2022-10-30 20:13,2022-11-05 01:05,Bed availability,CityHospitalEHR,North America,1097
+1099,634,2,Ward,Cardiology Ward 1,R202,B7,2022-11-05 01:19,2022-11-06 22:41,,CityHospitalEHR,North America,1099
+1100,635,22,Emergency Dept,Emergency Department,R161,B2,2022-11-05 11:27,2022-11-06 00:54,,CityHospitalEHR,North America,1100
+1102,635,20,Ward,Respiratory Ward 3,R188,B8,2022-11-09 04:38,2022-11-13 09:39,Specialist care required,CityHospitalEHR,North America,1102
+1103,636,3,Emergency Dept,Emergency Department,R494,B2,2022-11-09 02:17,2022-11-10 10:43,,CityHospitalEHR,North America,1103
+1104,636,27,Ward,Surgical Ward 4,R180,B10,2022-11-10 10:43,2022-11-20 14:04,Step-down after improvement,CityHospitalEHR,North America,1104
+1106,638,22,Ward,Respiratory Ward 3,R120,B7,2022-11-10 13:37,2022-11-13 20:48,,CityHospitalEHR,North America,1106
+1107,639,5,Emergency Dept,Emergency Department,R169,B7,2022-11-11 20:08,2022-11-13 02:57,,CityHospitalEHR,North America,1107
+1108,639,20,ICU,Intensive Care,R430,B4,2022-11-13 02:57,2022-11-20 08:22,Step-down after improvement,CityHospitalEHR,North America,1108
+1109,639,19,Ward,Medical Ward 2,R359,B12,2022-11-20 08:22,2022-11-29 23:38,Specialist care required,CityHospitalEHR,North America,1109
+1110,640,7,Ward,Surgical Ward 4,R205,B1,2022-11-12 05:27,2022-11-13 09:29,,CityHospitalEHR,North America,1110
+1111,641,5,Emergency Dept,Emergency Department,R388,B9,2022-11-14 05:15,2022-11-14 23:43,,CityHospitalEHR,North America,1111
+1112,641,4,Ward,Cardiology Ward 1,R175,B1,2022-11-14 23:43,2022-11-20 18:18,Escalation of care,CityHospitalEHR,North America,1112
+1113,642,5,Ward,Medical Ward 2,R397,B1,2022-11-18 19:33,2022-11-20 08:56,,CityHospitalEHR,North America,1113
+1114,643,19,Ward,Cardiology Ward 1,R168,B9,2022-11-23 01:26,2022-11-26 07:59,,CityHospitalEHR,North America,1114
+1116,645,5,Ward,Cardiology Ward 1,R450,B8,2022-11-27 16:31,2022-12-03 03:46,,CityHospitalEHR,North America,1116
+1117,646,24,Emergency Dept,Emergency Department,R487,B11,2022-12-01 15:23,2022-12-02 15:06,,CityHospitalEHR,North America,1117
+1118,646,17,MICU,Medical ICU,R354,B12,2022-12-02 15:06,2022-12-08 04:32,Step-down after improvement,CityHospitalEHR,North America,1118
+1119,646,19,Ward,Cardiology Ward 1,R486,B9,2022-12-08 04:32,2022-12-15 14:29,Step-down after improvement,CityHospitalEHR,North America,1119
+1120,647,2,Emergency Dept,Emergency Department,R263,B6,2022-12-02 02:55,2022-12-02 18:42,,CityHospitalEHR,North America,1120
+1121,647,18,SICU,Surgical ICU,R390,B8,2022-12-02 18:42,2022-12-06 11:29,Specialist care required,CityHospitalEHR,North America,1121
+1122,647,28,Ward,Medical Ward 2,R150,B12,2022-12-06 11:29,2022-12-11 09:54,Bed availability,CityHospitalEHR,North America,1122
+1123,648,19,Ward,Surgical Ward 4,R274,B8,2022-12-03 10:36,2022-12-07 21:16,,CityHospitalEHR,North America,1123
+1124,649,2,Ward,Surgical Ward 4,R303,B5,2022-12-04 02:38,2022-12-05 19:29,,CityHospitalEHR,North America,1124
+1125,650,22,Ward,Surgical Ward 4,R256,B4,2022-12-08 22:13,2022-12-11 19:36,,CityHospitalEHR,North America,1125
+1126,651,21,Emergency Dept,Emergency Department,R233,B3,2022-12-11 12:58,2022-12-12 03:57,,CityHospitalEHR,North America,1126
+1127,651,8,Ward,Surgical Ward 4,R187,B12,2022-12-12 03:57,2022-12-16 20:22,Step-down after improvement,CityHospitalEHR,North America,1127
+1132,654,5,Emergency Dept,Emergency Department,R327,B5,2022-12-15 22:48,2022-12-16 10:07,,CityHospitalEHR,North America,1132
+1133,654,3,Ward,Respiratory Ward 3,R228,B11,2022-12-16 10:07,2022-12-19 23:06,Escalation of care,CityHospitalEHR,North America,1133
+1134,655,18,Emergency Dept,Emergency Department,R414,B10,2022-12-18 06:41,2022-12-18 22:13,,CityHospitalEHR,North America,1134
+1135,655,28,SICU,Surgical ICU,R489,B5,2022-12-18 22:13,2022-12-22 13:35,Bed availability,CityHospitalEHR,North America,1135
+1136,655,15,CCU,Coronary Care,R444,B5,2022-12-22 13:35,2022-12-26 04:57,Escalation of care,CityHospitalEHR,North America,1136
+1137,655,18,Ward,Cardiology Ward 1,R180,B12,2022-12-26 04:57,2022-12-31 01:29,Specialist care required,CityHospitalEHR,North America,1137
+1138,656,10,Emergency Dept,Emergency Department,R378,B6,2022-12-22 18:53,2022-12-23 17:39,,CityHospitalEHR,North America,1138
+1139,656,10,Ward,Cardiology Ward 1,R273,B9,2022-12-23 17:39,2022-12-30 20:27,Escalation of care,CityHospitalEHR,North America,1139
+1140,657,2,Emergency Dept,Emergency Department,R270,B5,2022-12-27 05:23,2022-12-27 17:23,,CityHospitalEHR,North America,1140
+1141,657,11,Ward,Cardiology Ward 1,R294,B9,2022-12-27 17:23,2022-12-31 11:31,Escalation of care,CityHospitalEHR,North America,1141
+1142,658,5,Ward,Medical Ward 2,R240,B4,2022-12-31 01:02,2023-01-02 06:58,,CityHospitalEHR,North America,1142
+1143,659,15,Emergency Dept,Emergency Department,R314,B9,2023-01-01 20:22,2023-01-02 13:58,,CityHospitalEHR,North America,1143
+1144,659,12,MICU,Medical ICU,R244,B2,2023-01-02 13:58,2023-01-06 17:03,Bed availability,CityHospitalEHR,North America,1144
+1145,659,7,Ward,Cardiology Ward 1,R311,B11,2023-01-06 17:03,2023-01-12 05:12,Escalation of care,CityHospitalEHR,North America,1145
+1146,660,25,Ward,Medical Ward 2,R419,B9,2023-01-07 23:37,2023-01-12 20:23,,CityHospitalEHR,North America,1146
+1147,661,1,Ward,Cardiology Ward 1,R109,B2,2023-01-10 01:28,2023-01-14 19:06,,CityHospitalEHR,North America,1147
+1149,663,18,Ward,Cardiology Ward 1,R453,B9,2023-01-13 16:22,2023-01-16 03:11,,CityHospitalEHR,North America,1149
+1150,664,13,Emergency Dept,Emergency Department,R338,B11,2023-01-15 07:57,2023-01-16 11:19,,CityHospitalEHR,North America,1150
+1151,664,9,Ward,Respiratory Ward 3,R442,B4,2023-01-16 11:19,2023-01-25 00:34,Step-down after improvement,CityHospitalEHR,North America,1151
+1152,665,1,Ward,Medical Ward 2,R379,B9,2023-01-21 13:43,2023-01-26 12:27,,CityHospitalEHR,North America,1152
+1154,667,6,Ward,Respiratory Ward 3,R290,B2,2023-01-24 17:36,2023-01-29 14:42,,CityHospitalEHR,North America,1154
+1155,668,15,Ward,Medical Ward 2,R423,B5,2023-01-31 00:15,2023-02-02 23:14,,CityHospitalEHR,North America,1155
+1156,669,28,Ward,Respiratory Ward 3,R462,B8,2023-02-06 13:49,2023-02-12 10:59,,CityHospitalEHR,North America,1156
+1157,670,15,Ward,Medical Ward 2,R349,B7,2023-02-10 21:15,2023-02-13 13:08,,CityHospitalEHR,North America,1157
+1158,671,15,Emergency Dept,Emergency Department,R146,B11,2023-02-10 22:09,2023-02-11 17:33,,CityHospitalEHR,North America,1158
+1159,671,2,Ward,Cardiology Ward 1,R197,B11,2023-02-11 17:33,2023-02-17 19:04,Escalation of care,CityHospitalEHR,North America,1159
+1160,672,1,Emergency Dept,Emergency Department,R308,B7,2023-02-11 03:44,2023-02-11 20:46,,CityHospitalEHR,North America,1160
+1161,672,25,MICU,Medical ICU,R212,B10,2023-02-11 20:46,2023-02-15 20:36,Step-down after improvement,CityHospitalEHR,North America,1161
+1162,672,1,CCU,Coronary Care,R292,B1,2023-02-15 20:36,2023-02-19 20:26,Escalation of care,CityHospitalEHR,North America,1162
+1163,672,2,Ward,Cardiology Ward 1,R339,B4,2023-02-19 20:26,2023-02-25 04:15,Bed availability,CityHospitalEHR,North America,1163
+1164,673,16,Emergency Dept,Emergency Department,R287,B6,2023-02-12 05:13,2023-02-12 14:57,,CityHospitalEHR,North America,1164
+1165,673,20,Ward,Cardiology Ward 1,R154,B12,2023-02-12 14:57,2023-02-15 15:57,Bed availability,CityHospitalEHR,North America,1165
+1169,675,22,Emergency Dept,Emergency Department,R204,B8,2023-02-13 17:24,2023-02-14 15:43,,CityHospitalEHR,North America,1169
+1170,675,27,SICU,Surgical ICU,R233,B6,2023-02-14 15:43,2023-02-19 21:15,Step-down after improvement,CityHospitalEHR,North America,1170
+1171,675,14,Ward,Medical Ward 2,R403,B12,2023-02-19 21:15,2023-02-26 20:39,Escalation of care,CityHospitalEHR,North America,1171
+1172,676,22,Ward,Surgical Ward 4,R184,B11,2023-02-17 03:34,2023-02-21 14:41,,CityHospitalEHR,North America,1172
+1173,677,5,Emergency Dept,Emergency Department,R315,B5,2023-02-17 14:08,2023-02-18 04:59,,CityHospitalEHR,North America,1173
+1174,677,25,ICU,Intensive Care,R444,B3,2023-02-18 04:59,2023-02-21 16:36,Bed availability,CityHospitalEHR,North America,1174
+1175,677,14,Ward,Surgical Ward 4,R393,B2,2023-02-21 16:36,2023-02-26 08:07,Step-down after improvement,CityHospitalEHR,North America,1175
+1176,678,4,Emergency Dept,Emergency Department,R141,B11,2023-02-19 10:04,2023-02-19 21:06,,CityHospitalEHR,North America,1176
+1177,678,13,Ward,Respiratory Ward 3,R223,B1,2023-02-19 21:06,2023-02-23 07:56,Specialist care required,CityHospitalEHR,North America,1177
+1178,679,18,Emergency Dept,Emergency Department,R395,B1,2023-02-21 05:24,2023-02-22 09:42,,CityHospitalEHR,North America,1178
+1179,679,5,CCU,Coronary Care,R114,B5,2023-02-22 09:42,2023-03-01 00:54,Step-down after improvement,CityHospitalEHR,North America,1179
+1180,679,28,Ward,Surgical Ward 4,R202,B6,2023-03-01 00:54,2023-03-09 21:12,Step-down after improvement,CityHospitalEHR,North America,1180
+1181,680,3,Ward,Respiratory Ward 3,R430,B3,2023-02-22 18:04,2023-02-24 05:30,,CityHospitalEHR,North America,1181
+1182,681,7,Emergency Dept,Emergency Department,R122,B6,2023-02-23 19:19,2023-02-24 08:56,,CityHospitalEHR,North America,1182
+1183,681,25,Ward,Medical Ward 2,R331,B11,2023-02-24 08:56,2023-02-28 15:09,Step-down after improvement,CityHospitalEHR,North America,1183
+1185,683,23,Ward,Respiratory Ward 3,R451,B7,2023-02-26 02:35,2023-02-28 09:10,,CityHospitalEHR,North America,1185
+1186,684,10,Emergency Dept,Emergency Department,R451,B2,2023-02-27 02:13,2023-02-28 04:06,,CityHospitalEHR,North America,1186
+1187,684,24,CCU,Coronary Care,R137,B11,2023-02-28 04:06,2023-03-06 05:41,Specialist care required,CityHospitalEHR,North America,1187
+1188,684,2,Ward,Surgical Ward 4,R278,B2,2023-03-06 05:41,2023-03-14 07:50,Step-down after improvement,CityHospitalEHR,North America,1188
+1189,685,12,Ward,Cardiology Ward 1,R368,B8,2023-03-02 22:33,2023-03-05 12:31,,CityHospitalEHR,North America,1189
+1190,686,9,Emergency Dept,Emergency Department,R214,B6,2023-03-04 04:28,2023-03-04 12:51,,CityHospitalEHR,North America,1190
+1191,686,26,Ward,Cardiology Ward 1,R364,B11,2023-03-04 12:51,2023-03-07 03:44,Escalation of care,CityHospitalEHR,North America,1191
+1192,687,6,Emergency Dept,Emergency Department,R221,B5,2023-03-09 17:33,2023-03-10 19:21,,CityHospitalEHR,North America,1192
+1193,687,22,Ward,Medical Ward 2,R486,B8,2023-03-10 19:21,2023-03-18 20:57,Step-down after improvement,CityHospitalEHR,North America,1193
+1194,688,20,Ward,Cardiology Ward 1,R496,B6,2023-03-11 14:40,2023-03-15 07:54,,CityHospitalEHR,North America,1194
+1195,689,12,Emergency Dept,Emergency Department,R284,B3,2023-03-11 15:51,2023-03-12 14:04,,CityHospitalEHR,North America,1195
+1196,689,7,Ward,Medical Ward 2,R112,B1,2023-03-12 14:04,2023-03-19 12:45,Specialist care required,CityHospitalEHR,North America,1196
+1198,690,11,Ward,Surgical Ward 4,R397,B7,2023-03-19 07:22,2023-03-26 19:37,Escalation of care,CityHospitalEHR,North America,1198
+1199,691,25,Ward,Respiratory Ward 3,R220,B3,2023-03-19 03:36,2023-03-23 20:28,,CityHospitalEHR,North America,1199
+1200,692,5,Ward,Cardiology Ward 1,R193,B4,2023-03-22 05:01,2023-03-26 03:59,,CityHospitalEHR,North America,1200
+1202,693,4,ICU,Intensive Care,R399,B4,2023-03-23 20:04,2023-03-28 22:47,Specialist care required,CityHospitalEHR,North America,1202
+1203,693,28,Ward,Respiratory Ward 3,R339,B11,2023-03-28 22:47,2023-04-04 18:26,Step-down after improvement,CityHospitalEHR,North America,1203
+1204,694,16,Emergency Dept,Emergency Department,R384,B12,2023-03-24 09:33,2023-03-24 23:02,,CityHospitalEHR,North America,1204
+1205,694,23,Ward,Medical Ward 2,R188,B1,2023-03-24 23:02,2023-03-29 04:15,Step-down after improvement,CityHospitalEHR,North America,1205
+1206,695,2,Ward,Surgical Ward 4,R125,B12,2023-03-24 15:15,2023-03-28 08:35,,CityHospitalEHR,North America,1206
+1207,696,11,Ward,Surgical Ward 4,R245,B6,2023-03-31 07:23,2023-04-02 13:50,,CityHospitalEHR,North America,1207
+1208,697,7,Ward,Surgical Ward 4,R261,B7,2023-04-01 20:37,2023-04-05 21:23,,CityHospitalEHR,North America,1208
+1209,698,15,Ward,Medical Ward 2,R171,B11,2023-04-05 23:05,2023-04-08 00:36,,CityHospitalEHR,North America,1209
+1210,699,12,Emergency Dept,Emergency Department,R203,B12,2023-04-06 22:29,2023-04-07 12:11,,CityHospitalEHR,North America,1210
+1211,699,3,ICU,Intensive Care,R461,B10,2023-04-07 12:11,2023-04-10 17:19,Specialist care required,CityHospitalEHR,North America,1211
+1212,699,25,Ward,Surgical Ward 4,R158,B6,2023-04-10 17:19,2023-04-15 00:12,Specialist care required,CityHospitalEHR,North America,1212
+1213,700,20,Emergency Dept,Emergency Department,R357,B6,2023-04-07 01:25,2023-04-07 18:22,,CityHospitalEHR,North America,1213
+1214,700,15,Ward,Cardiology Ward 1,R206,B5,2023-04-07 18:22,2023-04-13 01:30,Escalation of care,CityHospitalEHR,North America,1214
+1216,701,20,SICU,Surgical ICU,R337,B9,2023-04-08 05:28,2023-04-12 23:22,Bed availability,CityHospitalEHR,North America,1216
+1217,701,15,Ward,Respiratory Ward 3,R137,B9,2023-04-12 23:22,2023-04-19 07:15,Bed availability,CityHospitalEHR,North America,1217
+1218,702,27,Emergency Dept,Emergency Department,R359,B1,2023-04-09 07:28,2023-04-09 16:00,,CityHospitalEHR,North America,1218
+1219,702,17,Ward,Surgical Ward 4,R107,B10,2023-04-09 16:00,2023-04-12 08:04,Escalation of care,CityHospitalEHR,North America,1219
+1220,703,2,Emergency Dept,Emergency Department,R416,B3,2023-04-14 08:21,2023-04-15 07:59,,CityHospitalEHR,North America,1220
+1221,703,11,CCU,Coronary Care,R438,B11,2023-04-15 07:59,2023-04-20 20:55,Step-down after improvement,CityHospitalEHR,North America,1221
+1222,703,9,Ward,Surgical Ward 4,R118,B4,2023-04-20 20:55,2023-04-28 06:12,Step-down after improvement,CityHospitalEHR,North America,1222
+1223,704,7,Ward,Cardiology Ward 1,R348,B1,2023-04-16 02:02,2023-04-18 02:55,,CityHospitalEHR,North America,1223
+1224,705,27,Emergency Dept,Emergency Department,R449,B5,2023-04-18 01:40,2023-04-18 14:24,,CityHospitalEHR,North America,1224
+1225,705,17,Ward,Surgical Ward 4,R225,B10,2023-04-18 14:24,2023-04-22 13:54,Escalation of care,CityHospitalEHR,North America,1225
+1226,706,1,Ward,Medical Ward 2,R162,B2,2023-04-22 00:10,2023-04-25 12:26,,CityHospitalEHR,North America,1226
+1227,707,26,Emergency Dept,Emergency Department,R258,B6,2023-04-28 11:56,2023-04-29 10:17,,CityHospitalEHR,North America,1227
+1228,707,24,CCU,Coronary Care,R383,B8,2023-04-29 10:17,2023-05-04 16:00,Escalation of care,CityHospitalEHR,North America,1228
+1229,707,22,Ward,Medical Ward 2,R184,B1,2023-05-04 16:00,2023-05-11 15:39,Escalation of care,CityHospitalEHR,North America,1229
+1230,708,1,Ward,Respiratory Ward 3,R450,B2,2023-04-30 13:08,2023-05-01 17:33,,CityHospitalEHR,North America,1230
+1231,709,26,Ward,Cardiology Ward 1,R148,B1,2023-04-30 23:15,2023-05-05 14:06,,CityHospitalEHR,North America,1231
+1232,710,12,Ward,Respiratory Ward 3,R353,B10,2023-05-01 00:06,2023-05-03 02:31,,CityHospitalEHR,North America,1232
+1233,711,11,Emergency Dept,Emergency Department,R109,B7,2023-05-03 23:12,2023-05-04 14:54,,CityHospitalEHR,North America,1233
+1234,711,23,Ward,Respiratory Ward 3,R480,B2,2023-05-04 14:54,2023-05-09 12:43,Escalation of care,CityHospitalEHR,North America,1234
+1235,712,27,Ward,Surgical Ward 4,R472,B5,2023-05-03 23:20,2023-05-06 03:30,,CityHospitalEHR,North America,1235
+1236,713,20,Emergency Dept,Emergency Department,R434,B12,2023-05-04 11:24,2023-05-05 02:06,,CityHospitalEHR,North America,1236
+1237,713,8,Ward,Surgical Ward 4,R440,B6,2023-05-05 02:06,2023-05-09 16:22,Step-down after improvement,CityHospitalEHR,North America,1237
+1238,714,27,Ward,Respiratory Ward 3,R390,B12,2023-05-04 21:24,2023-05-06 10:57,,CityHospitalEHR,North America,1238
+1239,715,19,Ward,Respiratory Ward 3,R349,B11,2023-05-05 15:37,2023-05-08 01:54,,CityHospitalEHR,North America,1239
+1240,716,5,Emergency Dept,Emergency Department,R154,B10,2023-05-05 23:22,2023-05-06 23:49,,CityHospitalEHR,North America,1240
+1241,716,15,ICU,Intensive Care,R192,B2,2023-05-06 23:49,2023-05-12 17:24,Bed availability,CityHospitalEHR,North America,1241
+1242,716,2,Ward,Medical Ward 2,R381,B9,2023-05-12 17:24,2023-05-20 08:53,Escalation of care,CityHospitalEHR,North America,1242
+1243,717,6,Emergency Dept,Emergency Department,R484,B1,2023-05-10 22:02,2023-05-12 03:31,,CityHospitalEHR,North America,1243
+1244,717,9,ICU,Intensive Care,R246,B11,2023-05-12 03:31,2023-05-19 01:24,Step-down after improvement,CityHospitalEHR,North America,1244
+1245,717,26,Ward,Medical Ward 2,R221,B5,2023-05-19 01:24,2023-05-28 06:37,Bed availability,CityHospitalEHR,North America,1245
+1246,718,21,Emergency Dept,Emergency Department,R173,B4,2023-05-10 22:33,2023-05-11 22:15,,CityHospitalEHR,North America,1246
+1247,718,20,Ward,Surgical Ward 4,R124,B12,2023-05-11 22:15,2023-05-19 08:03,Escalation of care,CityHospitalEHR,North America,1247
+1248,719,13,Ward,Surgical Ward 4,R317,B6,2023-05-16 15:45,2023-05-22 07:42,,CityHospitalEHR,North America,1248
+1249,720,1,Ward,Surgical Ward 4,R308,B5,2023-05-17 09:06,2023-05-19 21:43,,CityHospitalEHR,North America,1249
+1250,721,19,Ward,Medical Ward 2,R327,B1,2023-05-21 14:10,2023-05-24 18:46,,CityHospitalEHR,North America,1250
+1251,722,9,Emergency Dept,Emergency Department,R286,B11,2023-05-22 01:44,2023-05-22 17:52,,CityHospitalEHR,North America,1251
+1252,722,20,Ward,Cardiology Ward 1,R245,B1,2023-05-22 17:52,2023-05-27 18:53,Step-down after improvement,CityHospitalEHR,North America,1252
+1255,724,10,Ward,Respiratory Ward 3,R445,B4,2023-05-24 09:26,2023-05-31 06:39,Escalation of care,CityHospitalEHR,North America,1255
+1257,726,6,Ward,Medical Ward 2,R288,B1,2023-05-30 00:08,2023-06-04 08:53,,CityHospitalEHR,North America,1257
+1258,727,25,Emergency Dept,Emergency Department,R408,B10,2023-06-02 17:47,2023-06-03 02:08,,CityHospitalEHR,North America,1258
+1259,727,26,ICU,Intensive Care,R418,B10,2023-06-03 02:08,2023-06-05 01:08,Escalation of care,CityHospitalEHR,North America,1259
+1260,727,15,CCU,Coronary Care,R286,B4,2023-06-05 01:08,2023-06-07 00:08,Bed availability,CityHospitalEHR,North America,1260
+1261,727,23,Ward,Surgical Ward 4,R435,B11,2023-06-07 00:08,2023-06-09 14:49,Step-down after improvement,CityHospitalEHR,North America,1261
+1262,728,27,Emergency Dept,Emergency Department,R270,B12,2023-06-09 10:11,2023-06-10 00:12,,CityHospitalEHR,North America,1262
+1263,728,3,ICU,Intensive Care,R399,B2,2023-06-10 00:12,2023-06-13 07:07,Bed availability,CityHospitalEHR,North America,1263
+1264,728,2,Ward,Surgical Ward 4,R128,B8,2023-06-13 07:07,2023-06-17 16:23,Step-down after improvement,CityHospitalEHR,North America,1264
+1265,729,22,Emergency Dept,Emergency Department,R493,B11,2023-06-09 11:44,2023-06-10 03:19,,CityHospitalEHR,North America,1265
+1266,729,19,Ward,Medical Ward 2,R439,B4,2023-06-10 03:19,2023-06-15 00:15,Escalation of care,CityHospitalEHR,North America,1266
+1267,730,25,Ward,Medical Ward 2,R428,B4,2023-06-11 18:36,2023-06-13 05:12,,CityHospitalEHR,North America,1267
+1268,731,2,Ward,Surgical Ward 4,R425,B4,2023-06-13 03:21,2023-06-14 18:26,,CityHospitalEHR,North America,1268
+1269,732,26,Ward,Medical Ward 2,R453,B1,2023-06-13 08:51,2023-06-18 20:22,,CityHospitalEHR,North America,1269
+1270,733,12,Ward,Surgical Ward 4,R256,B7,2023-06-15 04:00,2023-06-19 08:57,,CityHospitalEHR,North America,1270
+1271,734,1,Emergency Dept,Emergency Department,R184,B8,2023-06-19 18:51,2023-06-20 11:23,,CityHospitalEHR,North America,1271
+1272,734,24,CCU,Coronary Care,R360,B11,2023-06-20 11:23,2023-06-24 08:24,Specialist care required,CityHospitalEHR,North America,1272
+1273,734,10,Ward,Medical Ward 2,R440,B7,2023-06-24 08:24,2023-06-29 12:27,Step-down after improvement,CityHospitalEHR,North America,1273
+1274,735,5,Emergency Dept,Emergency Department,R368,B12,2023-06-19 21:43,2023-06-20 17:37,,CityHospitalEHR,North America,1274
+1275,735,18,CCU,Coronary Care,R149,B10,2023-06-20 17:37,2023-06-25 09:36,Specialist care required,CityHospitalEHR,North America,1275
+1276,735,28,Ward,Respiratory Ward 3,R285,B3,2023-06-25 09:36,2023-07-01 14:57,Bed availability,CityHospitalEHR,North America,1276
+1277,736,18,Emergency Dept,Emergency Department,R216,B7,2023-06-21 19:40,2023-06-23 00:02,,CityHospitalEHR,North America,1277
+1278,736,9,Ward,Surgical Ward 4,R327,B1,2023-06-23 00:02,2023-07-01 20:51,Escalation of care,CityHospitalEHR,North America,1278
+1279,737,7,Ward,Cardiology Ward 1,R116,B1,2023-06-30 11:02,2023-07-05 07:40,,CityHospitalEHR,North America,1279
+1280,738,8,Ward,Medical Ward 2,R218,B2,2023-07-02 20:02,2023-07-05 03:10,,CityHospitalEHR,North America,1280
+1281,739,11,Ward,Respiratory Ward 3,R434,B9,2023-07-04 12:36,2023-07-08 04:02,,CityHospitalEHR,North America,1281
+1282,740,2,Emergency Dept,Emergency Department,R443,B1,2023-07-04 12:46,2023-07-05 10:34,,CityHospitalEHR,North America,1282
+1284,741,11,Emergency Dept,Emergency Department,R135,B12,2023-07-10 06:42,2023-07-10 20:46,,CityHospitalEHR,North America,1284
+1285,741,7,Ward,Respiratory Ward 3,R300,B11,2023-07-10 20:46,2023-07-15 06:22,Step-down after improvement,CityHospitalEHR,North America,1285
+1286,742,5,Ward,Surgical Ward 4,R201,B8,2023-07-10 09:54,2023-07-15 01:57,,CityHospitalEHR,North America,1286
+1287,743,27,Emergency Dept,Emergency Department,R265,B4,2023-07-15 08:26,2023-07-15 23:59,,CityHospitalEHR,North America,1287
+1288,743,4,Ward,Medical Ward 2,R226,B7,2023-07-15 23:59,2023-07-20 20:37,Specialist care required,CityHospitalEHR,North America,1288
+1289,744,1,Emergency Dept,Emergency Department,R246,B8,2023-07-16 10:18,2023-07-17 13:49,,CityHospitalEHR,North America,1289
+1290,744,20,Ward,Surgical Ward 4,R127,B7,2023-07-17 13:49,2023-07-26 04:19,Specialist care required,CityHospitalEHR,North America,1290
+1291,745,2,Ward,Respiratory Ward 3,R310,B6,2023-07-23 14:41,2023-07-25 08:32,,CityHospitalEHR,North America,1291
+1295,747,15,Emergency Dept,Emergency Department,R201,B5,2023-07-28 07:19,2023-07-29 02:03,,CityHospitalEHR,North America,1295
+1296,747,13,ICU,Intensive Care,R487,B10,2023-07-29 02:03,2023-08-02 11:29,Bed availability,CityHospitalEHR,North America,1296
+1297,747,2,Ward,Cardiology Ward 1,R348,B6,2023-08-02 11:29,2023-08-08 08:05,Specialist care required,CityHospitalEHR,North America,1297
+1298,748,7,Emergency Dept,Emergency Department,R320,B10,2023-07-29 07:00,2023-07-29 19:40,,CityHospitalEHR,North America,1298
+1299,748,25,ICU,Intensive Care,R155,B9,2023-07-29 19:40,2023-08-01 18:58,Specialist care required,CityHospitalEHR,North America,1299
+1300,748,9,Ward,Medical Ward 2,R432,B4,2023-08-01 18:58,2023-08-05 18:03,Bed availability,CityHospitalEHR,North America,1300
+1301,749,19,Emergency Dept,Emergency Department,R282,B2,2023-08-08 10:19,2023-08-09 07:41,,CityHospitalEHR,North America,1301
+1302,749,12,Ward,Surgical Ward 4,R101,B2,2023-08-09 07:41,2023-08-15 23:56,Bed availability,CityHospitalEHR,North America,1302
+1306,751,9,Ward,Medical Ward 2,R226,B4,2023-08-12 13:00,2023-08-17 09:18,,CityHospitalEHR,North America,1306
+1307,752,13,Ward,Surgical Ward 4,R277,B6,2023-08-14 17:16,2023-08-20 13:08,,CityHospitalEHR,North America,1307
+1308,753,5,Ward,Respiratory Ward 3,R255,B2,2023-08-15 00:33,2023-08-19 09:12,,CityHospitalEHR,North America,1308
+1309,754,26,Emergency Dept,Emergency Department,R369,B9,2023-08-15 02:47,2023-08-15 17:32,,CityHospitalEHR,North America,1309
+1310,754,2,Ward,Respiratory Ward 3,R415,B6,2023-08-15 17:32,2023-08-20 08:15,Escalation of care,CityHospitalEHR,North America,1310
+1313,756,28,Emergency Dept,Emergency Department,R345,B4,2023-08-19 04:51,2023-08-20 12:10,,CityHospitalEHR,North America,1313
+1314,756,12,ICU,Intensive Care,R398,B11,2023-08-20 12:10,2023-08-27 20:23,Step-down after improvement,CityHospitalEHR,North America,1314
+1315,756,26,Ward,Respiratory Ward 3,R407,B3,2023-08-27 20:23,2023-09-06 15:21,Escalation of care,CityHospitalEHR,North America,1315
+1318,758,12,Ward,Cardiology Ward 1,R394,B1,2023-08-28 02:59,2023-08-30 11:50,,CityHospitalEHR,North America,1318
+1319,759,5,Ward,Surgical Ward 4,R258,B9,2023-08-28 19:40,2023-09-02 00:38,,CityHospitalEHR,North America,1319
+1320,760,4,Emergency Dept,Emergency Department,R481,B5,2023-08-30 04:20,2023-08-30 21:36,,CityHospitalEHR,North America,1320
+1321,760,24,MICU,Medical ICU,R147,B7,2023-08-30 21:36,2023-09-03 22:48,Escalation of care,CityHospitalEHR,North America,1321
+1322,760,14,Ward,Surgical Ward 4,R115,B12,2023-09-03 22:48,2023-09-09 08:26,Bed availability,CityHospitalEHR,North America,1322
+1324,762,5,Ward,Surgical Ward 4,R343,B3,2023-09-05 05:51,2023-09-06 10:08,,CityHospitalEHR,North America,1324
+1325,763,5,Emergency Dept,Emergency Department,R436,B12,2023-09-07 09:45,2023-09-07 18:57,,CityHospitalEHR,North America,1325
+1326,763,1,Ward,Respiratory Ward 3,R103,B6,2023-09-07 18:57,2023-09-10 16:03,Specialist care required,CityHospitalEHR,North America,1326
+1327,764,27,Emergency Dept,Emergency Department,R121,B3,2023-09-07 22:32,2023-09-08 17:57,,CityHospitalEHR,North America,1327
+1328,764,25,ICU,Intensive Care,R124,B7,2023-09-08 17:57,2023-09-13 07:10,Specialist care required,CityHospitalEHR,North America,1328
+1329,764,12,Ward,Medical Ward 2,R323,B4,2023-09-13 07:10,2023-09-19 08:48,Bed availability,CityHospitalEHR,North America,1329
+1330,765,10,Emergency Dept,Emergency Department,R153,B10,2023-09-10 20:46,2023-09-11 16:31,,CityHospitalEHR,North America,1330
+1331,765,14,ICU,Intensive Care,R295,B3,2023-09-11 16:31,2023-09-16 07:40,Specialist care required,CityHospitalEHR,North America,1331
+1333,766,6,Emergency Dept,Emergency Department,R481,B9,2023-09-10 20:55,2023-09-11 16:30,,CityHospitalEHR,North America,1333
+1334,766,14,Ward,Cardiology Ward 1,R440,B4,2023-09-11 16:30,2023-09-17 19:29,Bed availability,CityHospitalEHR,North America,1334
+1335,767,21,Ward,Medical Ward 2,R232,B8,2023-09-11 00:05,2023-09-14 14:13,,CityHospitalEHR,North America,1335
+1336,768,3,Ward,Cardiology Ward 1,R282,B3,2023-09-17 06:16,2023-09-19 11:12,,CityHospitalEHR,North America,1336
+1337,769,22,Emergency Dept,Emergency Department,R107,B12,2023-09-18 18:56,2023-09-19 13:06,,CityHospitalEHR,North America,1337
+1338,769,17,Ward,Surgical Ward 4,R221,B2,2023-09-19 13:06,2023-09-25 05:22,Specialist care required,CityHospitalEHR,North America,1338
+1340,770,21,Ward,Respiratory Ward 3,R278,B12,2023-09-20 03:21,2023-09-24 05:11,Specialist care required,CityHospitalEHR,North America,1340
+1342,772,17,Emergency Dept,Emergency Department,R110,B10,2023-09-22 21:45,2023-09-23 14:43,,CityHospitalEHR,North America,1342
+1343,772,26,Ward,Medical Ward 2,R265,B4,2023-09-23 14:43,2023-09-28 22:04,Step-down after improvement,CityHospitalEHR,North America,1343
+1344,773,3,Emergency Dept,Emergency Department,R266,B10,2023-09-23 11:59,2023-09-23 21:25,,CityHospitalEHR,North America,1344
+1345,773,6,CCU,Coronary Care,R460,B6,2023-09-23 21:25,2023-09-26 02:31,Step-down after improvement,CityHospitalEHR,North America,1345
+1346,773,20,ICU,Intensive Care,R367,B6,2023-09-26 02:31,2023-09-28 07:37,Specialist care required,CityHospitalEHR,North America,1346
+1347,773,17,Ward,Medical Ward 2,R144,B1,2023-09-28 07:37,2023-10-01 06:26,Escalation of care,CityHospitalEHR,North America,1347
+1348,774,12,Emergency Dept,Emergency Department,R411,B12,2023-09-23 18:50,2023-09-24 10:09,,CityHospitalEHR,North America,1348
+1349,774,14,ICU,Intensive Care,R483,B5,2023-09-24 10:09,2023-09-28 00:20,Step-down after improvement,CityHospitalEHR,North America,1349
+1350,774,3,Ward,Medical Ward 2,R479,B11,2023-09-28 00:20,2023-10-02 19:16,Step-down after improvement,CityHospitalEHR,North America,1350
+1351,775,13,Emergency Dept,Emergency Department,R117,B5,2023-09-26 12:35,2023-09-27 04:54,,CityHospitalEHR,North America,1351
+1352,775,11,Ward,Respiratory Ward 3,R410,B12,2023-09-27 04:54,2023-10-02 07:20,Escalation of care,CityHospitalEHR,North America,1352
+1353,776,5,Ward,Respiratory Ward 3,R436,B6,2023-09-28 03:46,2023-10-01 11:22,,CityHospitalEHR,North America,1353
+1354,777,2,Emergency Dept,Emergency Department,R154,B12,2023-09-28 08:06,2023-09-29 01:57,,CityHospitalEHR,North America,1354
+1355,777,5,ICU,Intensive Care,R318,B8,2023-09-29 01:57,2023-10-03 06:23,Specialist care required,CityHospitalEHR,North America,1355
+1356,777,26,Ward,Respiratory Ward 3,R207,B4,2023-10-03 06:23,2023-10-08 20:19,Step-down after improvement,CityHospitalEHR,North America,1356
+1358,779,14,Emergency Dept,Emergency Department,R371,B8,2023-10-01 13:25,2023-10-02 18:17,,CityHospitalEHR,North America,1358
+1359,779,7,ICU,Intensive Care,R236,B1,2023-10-02 18:17,2023-10-09 12:43,Escalation of care,CityHospitalEHR,North America,1359
+1360,779,24,Ward,Cardiology Ward 1,R241,B7,2023-10-09 12:43,2023-10-18 13:19,Escalation of care,CityHospitalEHR,North America,1360
+1361,780,16,Emergency Dept,Emergency Department,R299,B10,2023-10-03 03:20,2023-10-03 12:05,,CityHospitalEHR,North America,1361
+1362,780,18,Ward,Respiratory Ward 3,R387,B2,2023-10-03 12:05,2023-10-06 05:50,Bed availability,CityHospitalEHR,North America,1362
+1363,781,14,Ward,Respiratory Ward 3,R459,B8,2023-10-05 18:07,2023-10-09 06:12,,CityHospitalEHR,North America,1363
+1364,782,12,Emergency Dept,Emergency Department,R133,B5,2023-10-07 03:23,2023-10-07 20:28,,CityHospitalEHR,North America,1364
+1365,782,26,Ward,Medical Ward 2,R297,B6,2023-10-07 20:28,2023-10-13 04:40,Bed availability,CityHospitalEHR,North America,1365
+1366,783,24,Emergency Dept,Emergency Department,R390,B10,2023-10-10 01:52,2023-10-11 06:47,,CityHospitalEHR,North America,1366
+1367,783,21,Ward,Medical Ward 2,R401,B10,2023-10-11 06:47,2023-10-20 07:45,Bed availability,CityHospitalEHR,North America,1367
+1368,784,23,Emergency Dept,Emergency Department,R283,B5,2023-10-14 14:38,2023-10-15 16:48,,CityHospitalEHR,North America,1368
+1369,784,11,Ward,Surgical Ward 4,R485,B4,2023-10-15 16:48,2023-10-23 21:08,Specialist care required,CityHospitalEHR,North America,1369
+1370,785,6,Emergency Dept,Emergency Department,R156,B6,2023-10-15 14:09,2023-10-16 04:03,,CityHospitalEHR,North America,1370
+1371,785,18,MICU,Medical ICU,R422,B1,2023-10-16 04:03,2023-10-19 10:14,Bed availability,CityHospitalEHR,North America,1371
+1372,785,7,Ward,Cardiology Ward 1,R284,B10,2023-10-19 10:14,2023-10-23 18:30,Bed availability,CityHospitalEHR,North America,1372
+1374,787,5,Ward,Medical Ward 2,R251,B9,2023-10-18 21:31,2023-10-20 15:27,,CityHospitalEHR,North America,1374
+1375,788,21,Ward,Surgical Ward 4,R480,B1,2023-10-21 03:36,2023-10-24 18:46,,CityHospitalEHR,North America,1375
+1376,789,25,Emergency Dept,Emergency Department,R465,B3,2023-10-23 14:23,2023-10-24 05:13,,CityHospitalEHR,North America,1376
+1377,789,11,CCU,Coronary Care,R264,B9,2023-10-24 05:13,2023-10-27 16:43,Bed availability,CityHospitalEHR,North America,1377
+1378,789,22,Ward,Respiratory Ward 3,R186,B1,2023-10-27 16:43,2023-11-01 08:05,Specialist care required,CityHospitalEHR,North America,1378
+1379,790,21,Ward,Surgical Ward 4,R466,B5,2023-10-28 06:24,2023-10-30 12:21,,CityHospitalEHR,North America,1379
+1381,792,2,Ward,Respiratory Ward 3,R334,B6,2023-10-29 23:41,2023-11-02 00:40,,CityHospitalEHR,North America,1381
+1382,793,11,Ward,Medical Ward 2,R385,B5,2023-11-03 22:31,2023-11-07 08:36,,CityHospitalEHR,North America,1382
+1383,794,14,Ward,Surgical Ward 4,R165,B1,2023-11-07 07:35,2023-11-10 08:00,,CityHospitalEHR,North America,1383
+1384,795,15,Ward,Medical Ward 2,R437,B9,2023-11-08 02:15,2023-11-12 22:36,,CityHospitalEHR,North America,1384
+1385,796,9,Emergency Dept,Emergency Department,R430,B1,2023-11-10 05:25,2023-11-10 19:48,,CityHospitalEHR,North America,1385
+1386,796,26,Ward,Cardiology Ward 1,R196,B3,2023-11-10 19:48,2023-11-15 07:43,Specialist care required,CityHospitalEHR,North America,1386
+1387,797,20,Emergency Dept,Emergency Department,R382,B12,2023-11-10 06:23,2023-11-11 04:26,,CityHospitalEHR,North America,1387
+1388,797,22,MICU,Medical ICU,R259,B3,2023-11-11 04:26,2023-11-16 08:29,Escalation of care,CityHospitalEHR,North America,1388
+1389,797,1,Ward,Medical Ward 2,R478,B6,2023-11-16 08:29,2023-11-23 05:54,Escalation of care,CityHospitalEHR,North America,1389
+1390,798,19,Emergency Dept,Emergency Department,R220,B7,2023-11-10 13:21,2023-11-11 03:50,,CityHospitalEHR,North America,1390
+1391,798,19,ICU,Intensive Care,R498,B7,2023-11-11 03:50,2023-11-14 13:23,Specialist care required,CityHospitalEHR,North America,1391
+1392,798,20,Ward,Surgical Ward 4,R180,B6,2023-11-14 13:23,2023-11-19 02:08,Specialist care required,CityHospitalEHR,North America,1392
+1393,799,17,Ward,Respiratory Ward 3,R286,B5,2023-11-10 23:48,2023-11-12 21:06,,CityHospitalEHR,North America,1393
+1394,800,15,Emergency Dept,Emergency Department,R355,B10,2023-11-12 07:15,2023-11-12 22:48,,CityHospitalEHR,North America,1394
+1395,800,26,MICU,Medical ICU,R158,B4,2023-11-12 22:48,2023-11-16 14:19,Bed availability,CityHospitalEHR,North America,1395
+1396,800,14,Ward,Cardiology Ward 1,R128,B9,2023-11-16 14:19,2023-11-21 11:03,Escalation of care,CityHospitalEHR,North America,1396
+1397,801,24,Emergency Dept,Emergency Department,R387,B12,2023-11-17 07:13,2023-11-18 00:36,,CityHospitalEHR,North America,1397
+1398,801,20,Ward,Cardiology Ward 1,R108,B12,2023-11-18 00:36,2023-11-23 11:06,Specialist care required,CityHospitalEHR,North America,1398
+1399,802,13,Ward,Medical Ward 2,R137,B10,2023-11-17 12:37,2023-11-22 06:52,,CityHospitalEHR,North America,1399
+1400,803,7,Ward,Respiratory Ward 3,R235,B8,2023-11-19 14:18,2023-11-22 03:35,,CityHospitalEHR,North America,1400
+1401,804,15,Emergency Dept,Emergency Department,R474,B6,2023-11-21 19:28,2023-11-22 12:05,,CityHospitalEHR,North America,1401
+1402,804,16,ICU,Intensive Care,R356,B12,2023-11-22 12:05,2023-11-26 09:37,Bed availability,CityHospitalEHR,North America,1402
+1403,804,24,Ward,Surgical Ward 4,R415,B4,2023-11-26 09:37,2023-12-01 14:22,Specialist care required,CityHospitalEHR,North America,1403
+1404,805,16,Ward,Respiratory Ward 3,R467,B1,2023-11-22 08:44,2023-11-27 07:14,,CityHospitalEHR,North America,1404
+1405,806,8,Ward,Respiratory Ward 3,R196,B12,2023-11-24 21:19,2023-11-27 10:08,,CityHospitalEHR,North America,1405
+1406,807,26,Ward,Respiratory Ward 3,R431,B11,2023-11-25 16:47,2023-11-30 12:10,,CityHospitalEHR,North America,1406
+1407,808,14,Emergency Dept,Emergency Department,R370,B4,2023-11-26 09:13,2023-11-27 06:59,,CityHospitalEHR,North America,1407
+1408,808,20,Ward,Surgical Ward 4,R349,B6,2023-11-27 06:59,2023-12-04 02:20,Bed availability,CityHospitalEHR,North America,1408
+1409,809,2,Emergency Dept,Emergency Department,R376,B3,2023-11-27 05:36,2023-11-28 04:33,,CityHospitalEHR,North America,1409
+1410,809,4,CCU,Coronary Care,R189,B7,2023-11-28 04:33,2023-12-03 13:42,Bed availability,CityHospitalEHR,North America,1410
+1411,809,19,Ward,Medical Ward 2,R482,B9,2023-12-03 13:42,2023-12-10 17:55,Escalation of care,CityHospitalEHR,North America,1411
+1412,810,15,Emergency Dept,Emergency Department,R458,B5,2023-12-02 23:12,2023-12-03 21:08,,CityHospitalEHR,North America,1412
+1413,810,9,Ward,Cardiology Ward 1,R480,B8,2023-12-03 21:08,2023-12-10 17:41,Specialist care required,CityHospitalEHR,North America,1413
+1414,811,21,Emergency Dept,Emergency Department,R369,B1,2023-12-03 21:13,2023-12-04 14:40,,CityHospitalEHR,North America,1414
+1415,811,22,MICU,Medical ICU,R311,B9,2023-12-04 14:40,2023-12-08 16:52,Escalation of care,CityHospitalEHR,North America,1415
+1416,811,24,Ward,Cardiology Ward 1,R356,B2,2023-12-08 16:52,2023-12-14 03:50,Specialist care required,CityHospitalEHR,North America,1416
+1417,812,26,Ward,Medical Ward 2,R433,B12,2023-12-06 18:08,2023-12-09 20:11,,CityHospitalEHR,North America,1417
+1418,813,25,Ward,Respiratory Ward 3,R266,B1,2023-12-07 04:17,2023-12-08 12:47,,CityHospitalEHR,North America,1418
+1419,814,1,Emergency Dept,Emergency Department,R287,B8,2023-12-09 10:50,2023-12-10 08:08,,CityHospitalEHR,North America,1419
+1420,814,26,SICU,Surgical ICU,R171,B10,2023-12-10 08:08,2023-12-15 07:59,Bed availability,CityHospitalEHR,North America,1420
+1421,814,24,Ward,Cardiology Ward 1,R293,B8,2023-12-15 07:59,2023-12-21 23:49,Bed availability,CityHospitalEHR,North America,1421
+1422,815,22,Ward,Respiratory Ward 3,R297,B11,2023-12-09 22:05,2023-12-14 07:08,,CityHospitalEHR,North America,1422
+1423,816,8,Emergency Dept,Emergency Department,R428,B6,2023-12-11 12:37,2023-12-12 01:26,,CityHospitalEHR,North America,1423
+1424,816,25,Ward,Medical Ward 2,R199,B8,2023-12-12 01:26,2023-12-16 01:37,Escalation of care,CityHospitalEHR,North America,1424
+1425,817,12,Emergency Dept,Emergency Department,R381,B5,2023-12-13 23:19,2023-12-15 03:15,,CityHospitalEHR,North America,1425
+1426,817,25,Ward,Cardiology Ward 1,R442,B11,2023-12-15 03:15,2023-12-23 20:45,Step-down after improvement,CityHospitalEHR,North America,1426
+1427,818,9,Ward,Cardiology Ward 1,R214,B12,2023-12-16 08:23,2023-12-18 11:36,,CityHospitalEHR,North America,1427
+1428,819,1,Emergency Dept,Emergency Department,R449,B12,2023-12-18 00:02,2023-12-18 14:44,,CityHospitalEHR,North America,1428
+1429,819,21,SICU,Surgical ICU,R432,B11,2023-12-18 14:44,2023-12-22 01:28,Bed availability,CityHospitalEHR,North America,1429
+1430,819,8,Ward,Cardiology Ward 1,R230,B6,2023-12-22 01:28,2023-12-26 15:49,Specialist care required,CityHospitalEHR,North America,1430
+1431,820,2,Emergency Dept,Emergency Department,R364,B11,2023-12-18 01:24,2023-12-18 23:45,,CityHospitalEHR,North America,1431
+1432,820,19,ICU,Intensive Care,R451,B1,2023-12-18 23:45,2023-12-24 05:28,Bed availability,CityHospitalEHR,North America,1432
+1433,820,1,Ward,Medical Ward 2,R343,B8,2023-12-24 05:28,2023-12-31 05:07,Bed availability,CityHospitalEHR,North America,1433
+1434,821,15,Emergency Dept,Emergency Department,R108,B2,2023-12-19 08:10,2023-12-19 21:28,,CityHospitalEHR,North America,1434
+1435,821,17,CCU,Coronary Care,R210,B1,2023-12-19 21:28,2023-12-23 00:21,Bed availability,CityHospitalEHR,North America,1435
+1436,821,12,Ward,Respiratory Ward 3,R447,B11,2023-12-23 00:21,2023-12-27 04:13,Step-down after improvement,CityHospitalEHR,North America,1436
+1438,823,20,Ward,Respiratory Ward 3,R497,B10,2023-12-26 06:04,2023-12-28 02:54,,CityHospitalEHR,North America,1438
+1439,824,22,Emergency Dept,Emergency Department,R133,B8,2023-12-28 10:33,2023-12-28 21:46,,CityHospitalEHR,North America,1439
+1441,825,12,Emergency Dept,Emergency Department,R356,B3,2023-12-28 23:13,2023-12-29 15:10,,CityHospitalEHR,North America,1441
+1442,825,9,Ward,Medical Ward 2,R471,B3,2023-12-29 15:10,2024-01-03 14:52,Specialist care required,CityHospitalEHR,North America,1442
+1443,826,19,Emergency Dept,Emergency Department,R103,B2,2023-12-29 07:07,2023-12-30 10:56,,CityHospitalEHR,North America,1443
+1444,826,7,CCU,Coronary Care,R440,B6,2023-12-30 10:56,2024-01-05 23:25,Bed availability,CityHospitalEHR,North America,1444
+1445,826,27,Ward,Medical Ward 2,R427,B1,2024-01-05 23:25,2024-01-14 16:05,Bed availability,CityHospitalEHR,North America,1445
+1446,827,27,Emergency Dept,Emergency Department,R199,B11,2023-12-30 10:14,2023-12-30 23:38,,CityHospitalEHR,North America,1446
+1447,827,5,Ward,Medical Ward 2,R357,B3,2023-12-30 23:38,2024-01-04 04:09,Step-down after improvement,CityHospitalEHR,North America,1447
+1448,828,13,Ward,Surgical Ward 4,R104,B2,2023-12-31 13:52,2024-01-07 02:01,,CityHospitalEHR,North America,1448
+1450,830,22,Ward,Cardiology Ward 1,R109,B12,2024-01-07 02:28,2024-01-12 21:31,,CityHospitalEHR,North America,1450
+1451,831,10,Emergency Dept,Emergency Department,R481,B4,2024-01-07 02:41,2024-01-07 13:42,,CityHospitalEHR,North America,1451
+1452,831,28,Ward,Respiratory Ward 3,R334,B6,2024-01-07 13:42,2024-01-11 00:24,Escalation of care,CityHospitalEHR,North America,1452
+1453,832,5,Ward,Cardiology Ward 1,R295,B3,2024-01-07 19:02,2024-01-12 15:25,,CityHospitalEHR,North America,1453
+1454,833,28,Emergency Dept,Emergency Department,R112,B3,2024-01-18 09:03,2024-01-18 23:13,,CityHospitalEHR,North America,1454
+1455,833,4,Ward,Surgical Ward 4,R405,B12,2024-01-18 23:13,2024-01-23 09:36,Step-down after improvement,CityHospitalEHR,North America,1455
+1456,834,7,Ward,Surgical Ward 4,R462,B9,2024-01-18 23:40,2024-01-21 01:05,,CityHospitalEHR,North America,1456
+1457,835,15,Emergency Dept,Emergency Department,R355,B2,2024-01-21 22:36,2024-01-22 14:50,,CityHospitalEHR,North America,1457
+1458,835,24,ICU,Intensive Care,R372,B1,2024-01-22 14:50,2024-01-26 10:09,Escalation of care,CityHospitalEHR,North America,1458
+1459,835,20,Ward,Cardiology Ward 1,R270,B12,2024-01-26 10:09,2024-01-31 11:55,Escalation of care,CityHospitalEHR,North America,1459
+1460,836,3,Ward,Cardiology Ward 1,R307,B12,2024-01-22 00:04,2024-01-25 11:17,,CityHospitalEHR,North America,1460
+1461,837,6,Emergency Dept,Emergency Department,R218,B4,2024-01-23 03:37,2024-01-23 15:46,,CityHospitalEHR,North America,1461
+1462,837,28,CCU,Coronary Care,R251,B6,2024-01-23 15:46,2024-01-26 12:06,Specialist care required,CityHospitalEHR,North America,1462
+1463,837,11,Ward,Surgical Ward 4,R122,B9,2024-01-26 12:06,2024-01-30 07:15,Escalation of care,CityHospitalEHR,North America,1463
+1465,839,18,Ward,Respiratory Ward 3,R453,B10,2024-01-25 20:00,2024-01-28 00:09,,CityHospitalEHR,North America,1465
+1466,840,21,Emergency Dept,Emergency Department,R178,B7,2024-01-26 09:45,2024-01-26 21:45,,CityHospitalEHR,North America,1466
+1467,840,27,Ward,Cardiology Ward 1,R346,B12,2024-01-26 21:45,2024-01-30 15:51,Bed availability,CityHospitalEHR,North America,1467
+1468,841,19,Emergency Dept,Emergency Department,R162,B1,2024-01-27 04:43,2024-01-27 18:34,,CityHospitalEHR,North America,1468
+1469,841,3,Ward,Surgical Ward 4,R367,B1,2024-01-27 18:34,2024-02-01 02:27,Bed availability,CityHospitalEHR,North America,1469
+1470,842,17,Emergency Dept,Emergency Department,R260,B5,2024-01-30 02:02,2024-01-31 04:40,,CityHospitalEHR,North America,1470
+1471,842,7,MICU,Medical ICU,R428,B10,2024-01-31 04:40,2024-02-06 10:33,Escalation of care,CityHospitalEHR,North America,1471
+1472,842,9,Ward,Surgical Ward 4,R285,B11,2024-02-06 10:33,2024-02-14 18:25,Specialist care required,CityHospitalEHR,North America,1472
+1473,843,21,Emergency Dept,Emergency Department,R350,B1,2024-02-03 18:06,2024-02-05 00:11,,CityHospitalEHR,North America,1473
+1474,843,2,MICU,Medical ICU,R407,B1,2024-02-05 00:11,2024-02-12 01:25,Bed availability,CityHospitalEHR,North America,1474
+1475,843,19,Ward,Respiratory Ward 3,R381,B2,2024-02-12 01:25,2024-02-21 11:04,Step-down after improvement,CityHospitalEHR,North America,1475
+1476,844,27,Ward,Medical Ward 2,R399,B10,2024-02-04 21:11,2024-02-08 12:21,,CityHospitalEHR,North America,1476
+1477,845,10,Ward,Surgical Ward 4,R145,B4,2024-02-08 12:33,2024-02-12 06:18,,CityHospitalEHR,North America,1477
+1479,847,26,Emergency Dept,Emergency Department,R351,B11,2024-02-16 04:15,2024-02-17 11:06,,CityHospitalEHR,North America,1479
+1480,847,14,Ward,Respiratory Ward 3,R325,B6,2024-02-17 11:06,2024-02-27 02:31,Step-down after improvement,CityHospitalEHR,North America,1480
+1481,848,13,Emergency Dept,Emergency Department,R133,B9,2024-02-20 11:36,2024-02-21 01:39,,CityHospitalEHR,North America,1481
+1482,848,18,ICU,Intensive Care,R397,B1,2024-02-21 01:39,2024-02-24 08:44,Bed availability,CityHospitalEHR,North America,1482
+1483,848,5,Ward,Surgical Ward 4,R447,B3,2024-02-24 08:44,2024-02-28 18:12,Step-down after improvement,CityHospitalEHR,North America,1483
+1484,849,10,Ward,Medical Ward 2,R198,B5,2024-02-21 07:40,2024-02-24 19:55,,CityHospitalEHR,North America,1484
+1485,850,2,Emergency Dept,Emergency Department,R288,B4,2024-02-22 09:06,2024-02-22 20:30,,CityHospitalEHR,North America,1485
+1486,850,21,Ward,Surgical Ward 4,R195,B11,2024-02-22 20:30,2024-02-26 10:06,Bed availability,CityHospitalEHR,North America,1486
+1487,851,11,Emergency Dept,Emergency Department,R263,B10,2024-02-27 13:38,2024-02-28 07:16,,CityHospitalEHR,North America,1487
+1488,851,14,Ward,Surgical Ward 4,R447,B11,2024-02-28 07:16,2024-03-04 19:36,Bed availability,CityHospitalEHR,North America,1488
+1491,853,20,Ward,Medical Ward 2,R365,B6,2024-02-29 04:22,2024-03-06 15:44,,CityHospitalEHR,North America,1491
+1492,854,27,Ward,Respiratory Ward 3,R366,B11,2024-02-29 14:32,2024-03-05 12:31,,CityHospitalEHR,North America,1492
+1493,855,8,Emergency Dept,Emergency Department,R232,B5,2024-03-08 08:58,2024-03-08 18:29,,CityHospitalEHR,North America,1493
+1494,855,27,Ward,Medical Ward 2,R402,B3,2024-03-08 18:29,2024-03-11 17:52,Step-down after improvement,CityHospitalEHR,North America,1494
+1495,856,6,Ward,Medical Ward 2,R471,B2,2024-03-09 17:45,2024-03-14 17:07,,CityHospitalEHR,North America,1495
+1496,857,3,Emergency Dept,Emergency Department,R226,B8,2024-03-14 08:00,2024-03-15 04:05,,CityHospitalEHR,North America,1496
+1497,857,25,Ward,Surgical Ward 4,R109,B3,2024-03-15 04:05,2024-03-21 10:43,Specialist care required,CityHospitalEHR,North America,1497
+1498,858,17,Ward,Surgical Ward 4,R133,B9,2024-03-15 18:49,2024-03-18 06:20,,CityHospitalEHR,North America,1498
+1499,859,4,Emergency Dept,Emergency Department,R415,B10,2024-03-15 18:56,2024-03-16 15:28,,CityHospitalEHR,North America,1499
+1500,859,27,Ward,Medical Ward 2,R198,B7,2024-03-16 15:28,2024-03-23 01:35,Bed availability,CityHospitalEHR,North America,1500
+1501,860,28,Ward,Cardiology Ward 1,R496,B3,2024-03-17 08:13,2024-03-20 08:59,,CityHospitalEHR,North America,1501
+1502,861,9,Ward,Respiratory Ward 3,R103,B1,2024-03-18 05:08,2024-03-20 11:37,,CityHospitalEHR,North America,1502
+1503,862,8,Ward,Respiratory Ward 3,R248,B4,2024-03-20 21:49,2024-03-25 00:26,,CityHospitalEHR,North America,1503
+1511,866,4,Emergency Dept,Emergency Department,R180,B2,2024-03-26 00:22,2024-03-26 15:12,,CityHospitalEHR,North America,1511
+1512,866,22,ICU,Intensive Care,R304,B5,2024-03-26 15:12,2024-03-30 02:43,Specialist care required,CityHospitalEHR,North America,1512
+1513,866,21,Ward,Medical Ward 2,R317,B5,2024-03-30 02:43,2024-04-03 18:06,Bed availability,CityHospitalEHR,North America,1513
+1514,867,1,Emergency Dept,Emergency Department,R255,B5,2024-03-26 19:11,2024-03-27 15:43,,CityHospitalEHR,North America,1514
+1515,867,20,Ward,Surgical Ward 4,R178,B3,2024-03-27 15:43,2024-04-03 01:49,Bed availability,CityHospitalEHR,North America,1515
+1516,868,27,Ward,Surgical Ward 4,R148,B1,2024-03-29 16:41,2024-04-03 10:29,,CityHospitalEHR,North America,1516
+1517,869,28,Ward,Surgical Ward 4,R238,B9,2024-03-30 23:02,2024-04-04 18:44,,CityHospitalEHR,North America,1517
+1518,870,13,Ward,Cardiology Ward 1,R353,B9,2024-04-01 10:49,2024-04-04 09:07,,CityHospitalEHR,North America,1518
+1519,871,19,Emergency Dept,Emergency Department,R466,B6,2024-04-05 06:03,2024-04-06 00:38,,CityHospitalEHR,North America,1519
+1520,871,4,Ward,Surgical Ward 4,R213,B6,2024-04-06 00:38,2024-04-11 20:03,Step-down after improvement,CityHospitalEHR,North America,1520
+1521,872,28,Emergency Dept,Emergency Department,R163,B6,2024-04-08 05:57,2024-04-09 06:43,,CityHospitalEHR,North America,1521
+1522,872,21,ICU,Intensive Care,R397,B1,2024-04-09 06:43,2024-04-15 02:03,Specialist care required,CityHospitalEHR,North America,1522
+1523,872,2,Ward,Surgical Ward 4,R119,B8,2024-04-15 02:03,2024-04-22 19:51,Specialist care required,CityHospitalEHR,North America,1523
+1524,873,22,Ward,Medical Ward 2,R222,B7,2024-04-08 19:15,2024-04-10 09:59,,CityHospitalEHR,North America,1524
+1528,875,7,Ward,Surgical Ward 4,R310,B12,2024-04-09 13:04,2024-04-16 03:04,,CityHospitalEHR,North America,1528
+1529,876,12,Ward,Medical Ward 2,R280,B6,2024-04-09 19:54,2024-04-14 02:45,,CityHospitalEHR,North America,1529
+1530,877,18,Ward,Surgical Ward 4,R188,B6,2024-04-11 16:48,2024-04-15 05:19,,CityHospitalEHR,North America,1530
+1531,878,22,Emergency Dept,Emergency Department,R360,B12,2024-04-14 00:37,2024-04-15 00:38,,CityHospitalEHR,North America,1531
+1532,878,16,ICU,Intensive Care,R207,B8,2024-04-15 00:38,2024-04-20 15:45,Bed availability,CityHospitalEHR,North America,1532
+1533,878,19,Ward,Respiratory Ward 3,R141,B11,2024-04-20 15:45,2024-04-28 03:56,Step-down after improvement,CityHospitalEHR,North America,1533
+1534,879,4,Emergency Dept,Emergency Department,R483,B11,2024-04-15 08:48,2024-04-15 22:39,,CityHospitalEHR,North America,1534
+1535,879,18,MICU,Medical ICU,R199,B1,2024-04-15 22:39,2024-04-19 04:33,Bed availability,CityHospitalEHR,North America,1535
+1536,879,20,Ward,Surgical Ward 4,R455,B1,2024-04-19 04:33,2024-04-23 12:26,Bed availability,CityHospitalEHR,North America,1536
+1537,880,5,Emergency Dept,Emergency Department,R499,B5,2024-04-15 22:21,2024-04-16 19:38,,CityHospitalEHR,North America,1537
+1538,880,3,Ward,Medical Ward 2,R194,B12,2024-04-16 19:38,2024-04-23 11:19,Bed availability,CityHospitalEHR,North America,1538
+1540,882,18,Ward,Medical Ward 2,R261,B7,2024-04-21 20:58,2024-04-24 21:31,,CityHospitalEHR,North America,1540
+1543,885,6,Emergency Dept,Emergency Department,R275,B11,2024-04-25 10:52,2024-04-25 23:50,,CityHospitalEHR,North America,1543
+1544,885,12,Ward,Cardiology Ward 1,R137,B8,2024-04-25 23:50,2024-04-30 01:12,Specialist care required,CityHospitalEHR,North America,1544
+1546,886,19,Ward,Cardiology Ward 1,R272,B1,2024-04-27 17:13,2024-05-02 19:33,Step-down after improvement,CityHospitalEHR,North America,1546
+1547,887,3,Emergency Dept,Emergency Department,R329,B6,2024-04-29 12:35,2024-04-30 17:05,,CityHospitalEHR,North America,1547
+1548,887,18,MICU,Medical ICU,R494,B8,2024-04-30 17:05,2024-05-07 09:23,Escalation of care,CityHospitalEHR,North America,1548
+1549,887,25,Ward,Respiratory Ward 3,R204,B4,2024-05-07 09:23,2024-05-16 07:09,Specialist care required,CityHospitalEHR,North America,1549
+1550,888,1,Ward,Respiratory Ward 3,R159,B6,2024-05-02 21:45,2024-05-07 03:45,,CityHospitalEHR,North America,1550
+1551,889,28,Emergency Dept,Emergency Department,R280,B10,2024-05-03 09:30,2024-05-03 22:42,,CityHospitalEHR,North America,1551
+1552,889,20,Ward,Respiratory Ward 3,R430,B9,2024-05-03 22:42,2024-05-08 01:50,Step-down after improvement,CityHospitalEHR,North America,1552
+1553,890,15,Ward,Cardiology Ward 1,R392,B9,2024-05-04 20:11,2024-05-08 06:18,,CityHospitalEHR,North America,1553
+1554,891,14,Emergency Dept,Emergency Department,R219,B10,2024-05-05 10:30,2024-05-06 11:41,,CityHospitalEHR,North America,1554
+1555,891,7,Ward,Medical Ward 2,R275,B12,2024-05-06 11:41,2024-05-14 08:40,Escalation of care,CityHospitalEHR,North America,1555
+1557,892,7,Ward,Surgical Ward 4,R307,B2,2024-05-08 07:36,2024-05-15 09:07,Bed availability,CityHospitalEHR,North America,1557
+1558,893,5,Emergency Dept,Emergency Department,R169,B1,2024-05-07 23:44,2024-05-08 20:35,,CityHospitalEHR,North America,1558
+1559,893,18,Ward,Cardiology Ward 1,R251,B2,2024-05-08 20:35,2024-05-15 09:01,Escalation of care,CityHospitalEHR,North America,1559
+1560,894,16,Emergency Dept,Emergency Department,R304,B1,2024-05-15 14:35,2024-05-16 02:30,,CityHospitalEHR,North America,1560
+1561,894,7,Ward,Surgical Ward 4,R394,B9,2024-05-16 02:30,2024-05-19 19:55,Bed availability,CityHospitalEHR,North America,1561
+1562,895,12,Emergency Dept,Emergency Department,R107,B1,2024-05-19 01:20,2024-05-19 20:21,,CityHospitalEHR,North America,1562
+1563,895,2,Ward,Respiratory Ward 3,R468,B2,2024-05-19 20:21,2024-05-25 19:00,Step-down after improvement,CityHospitalEHR,North America,1563
+1565,896,17,MICU,Medical ICU,R291,B5,2024-05-21 11:13,2024-05-26 15:10,Escalation of care,CityHospitalEHR,North America,1565
+1566,896,27,Ward,Surgical Ward 4,R427,B3,2024-05-26 15:10,2024-06-02 12:28,Specialist care required,CityHospitalEHR,North America,1566
+1567,897,11,Ward,Respiratory Ward 3,R493,B9,2024-05-21 18:24,2024-05-25 00:53,,CityHospitalEHR,North America,1567
+1568,898,22,Emergency Dept,Emergency Department,R352,B12,2024-05-26 11:56,2024-05-27 08:36,,CityHospitalEHR,North America,1568
+1569,898,20,Ward,Respiratory Ward 3,R169,B8,2024-05-27 08:36,2024-06-02 19:36,Escalation of care,CityHospitalEHR,North America,1569
+1570,899,20,Ward,Medical Ward 2,R329,B5,2024-05-31 14:40,2024-06-04 05:49,,CityHospitalEHR,North America,1570
+1571,900,10,Emergency Dept,Emergency Department,R302,B3,2024-06-02 15:54,2024-06-03 10:09,,CityHospitalEHR,North America,1571
+1572,900,23,Ward,Medical Ward 2,R412,B1,2024-06-03 10:09,2024-06-09 03:04,Bed availability,CityHospitalEHR,North America,1572
+1573,901,15,Ward,Surgical Ward 4,R236,B2,2024-06-05 14:55,2024-06-09 00:20,,CityHospitalEHR,North America,1573
+1574,902,11,Ward,Respiratory Ward 3,R191,B2,2024-06-06 07:21,2024-06-08 18:46,,CityHospitalEHR,North America,1574
+1575,903,10,Emergency Dept,Emergency Department,R374,B4,2024-06-11 23:56,2024-06-12 20:07,,CityHospitalEHR,North America,1575
+1576,903,10,Ward,Cardiology Ward 1,R430,B12,2024-06-12 20:07,2024-06-19 03:31,Bed availability,CityHospitalEHR,North America,1576
+1578,905,26,Ward,Respiratory Ward 3,R321,B11,2024-06-14 17:56,2024-06-17 18:32,,CityHospitalEHR,North America,1578
+1579,906,21,Emergency Dept,Emergency Department,R168,B9,2024-06-17 08:05,2024-06-18 09:09,,CityHospitalEHR,North America,1579
+1580,906,28,Ward,Respiratory Ward 3,R130,B8,2024-06-18 09:09,2024-06-26 05:13,Step-down after improvement,CityHospitalEHR,North America,1580
+1581,907,23,Emergency Dept,Emergency Department,R107,B12,2024-06-25 05:44,2024-06-25 17:03,,CityHospitalEHR,North America,1581
+1582,907,17,Ward,Surgical Ward 4,R260,B9,2024-06-25 17:03,2024-06-29 05:57,Bed availability,CityHospitalEHR,North America,1582
+1583,908,17,Ward,Surgical Ward 4,R242,B4,2024-06-30 01:44,2024-07-04 07:30,,CityHospitalEHR,North America,1583
+1584,909,13,Emergency Dept,Emergency Department,R457,B7,2024-07-02 17:16,2024-07-03 05:38,,CityHospitalEHR,North America,1584
+1585,909,22,CCU,Coronary Care,R273,B2,2024-07-03 05:38,2024-07-06 03:16,Step-down after improvement,CityHospitalEHR,North America,1585
+1586,909,13,Ward,Medical Ward 2,R280,B2,2024-07-06 03:16,2024-07-10 00:09,Bed availability,CityHospitalEHR,North America,1586
+1587,910,15,Ward,Medical Ward 2,R412,B11,2024-07-06 06:53,2024-07-08 06:39,,CityHospitalEHR,North America,1587
+1588,911,16,Emergency Dept,Emergency Department,R329,B1,2024-07-08 20:20,2024-07-09 18:50,,CityHospitalEHR,North America,1588
+1589,911,13,Ward,Cardiology Ward 1,R460,B3,2024-07-09 18:50,2024-07-16 19:40,Step-down after improvement,CityHospitalEHR,North America,1589
+1590,912,7,Emergency Dept,Emergency Department,R120,B2,2024-07-14 23:27,2024-07-15 14:39,,CityHospitalEHR,North America,1590
+1591,912,25,ICU,Intensive Care,R355,B1,2024-07-15 14:39,2024-07-19 04:11,Escalation of care,CityHospitalEHR,North America,1591
+1592,912,16,CCU,Coronary Care,R155,B10,2024-07-19 04:11,2024-07-22 17:43,Escalation of care,CityHospitalEHR,North America,1592
+1593,912,3,Ward,Respiratory Ward 3,R105,B3,2024-07-22 17:43,2024-07-27 11:48,Step-down after improvement,CityHospitalEHR,North America,1593
+1595,914,14,Emergency Dept,Emergency Department,R209,B5,2024-07-21 15:40,2024-07-22 01:03,,CityHospitalEHR,North America,1595
+1596,914,23,Ward,Surgical Ward 4,R144,B9,2024-07-22 01:03,2024-07-24 23:26,Escalation of care,CityHospitalEHR,North America,1596
+1597,915,4,Ward,Respiratory Ward 3,R261,B5,2024-07-24 02:09,2024-07-28 08:47,,CityHospitalEHR,North America,1597
+1598,916,18,Ward,Surgical Ward 4,R450,B6,2024-07-25 06:36,2024-07-28 02:16,,CityHospitalEHR,North America,1598
+1599,917,11,Ward,Respiratory Ward 3,R236,B11,2024-07-27 05:01,2024-07-30 05:19,,CityHospitalEHR,North America,1599
+1600,918,1,Emergency Dept,Emergency Department,R459,B4,2024-07-29 08:08,2024-07-29 18:58,,CityHospitalEHR,North America,1600
+1601,918,23,Ward,Respiratory Ward 3,R161,B9,2024-07-29 18:58,2024-08-02 04:16,Escalation of care,CityHospitalEHR,North America,1601
+1602,919,11,Emergency Dept,Emergency Department,R432,B8,2024-07-29 21:58,2024-07-30 13:31,,CityHospitalEHR,North America,1602
+1603,919,20,ICU,Intensive Care,R494,B11,2024-07-30 13:31,2024-08-03 05:00,Step-down after improvement,CityHospitalEHR,North America,1603
+1604,919,19,Ward,Respiratory Ward 3,R356,B11,2024-08-03 05:00,2024-08-08 01:39,Bed availability,CityHospitalEHR,North America,1604
+1605,920,1,Ward,Medical Ward 2,R293,B4,2024-07-30 12:56,2024-07-31 18:18,,CityHospitalEHR,North America,1605
+1606,921,28,Emergency Dept,Emergency Department,R352,B1,2024-08-02 23:16,2024-08-03 09:49,,CityHospitalEHR,North America,1606
+1607,921,10,CCU,Coronary Care,R178,B6,2024-08-03 09:49,2024-08-05 21:11,Step-down after improvement,CityHospitalEHR,North America,1607
+1608,921,25,Ward,Cardiology Ward 1,R209,B5,2024-08-05 21:11,2024-08-09 04:22,Bed availability,CityHospitalEHR,North America,1608
+1609,922,17,Ward,Medical Ward 2,R111,B2,2024-08-04 20:24,2024-08-07 10:55,,CityHospitalEHR,North America,1609
+1610,923,20,Ward,Cardiology Ward 1,R346,B10,2024-08-06 14:07,2024-08-10 19:32,,CityHospitalEHR,North America,1610
+1611,924,23,Ward,Surgical Ward 4,R116,B8,2024-08-11 17:24,2024-08-16 15:07,,CityHospitalEHR,North America,1611
+1612,925,7,Ward,Cardiology Ward 1,R188,B6,2024-08-13 20:28,2024-08-19 14:54,,CityHospitalEHR,North America,1612
+1613,926,26,Ward,Medical Ward 2,R376,B6,2024-08-14 18:24,2024-08-19 06:23,,CityHospitalEHR,North America,1613
+1614,927,1,Ward,Respiratory Ward 3,R200,B12,2024-08-19 11:40,2024-08-24 08:44,,CityHospitalEHR,North America,1614
+1615,928,16,Ward,Respiratory Ward 3,R226,B2,2024-08-23 19:58,2024-08-26 09:46,,CityHospitalEHR,North America,1615
+1616,929,26,Ward,Cardiology Ward 1,R463,B3,2024-08-28 22:22,2024-09-01 13:27,,CityHospitalEHR,North America,1616
+1617,930,26,Emergency Dept,Emergency Department,R202,B2,2024-09-01 18:30,2024-09-02 13:12,,CityHospitalEHR,North America,1617
+1618,930,8,Ward,Medical Ward 2,R351,B6,2024-09-02 13:12,2024-09-08 09:28,Bed availability,CityHospitalEHR,North America,1618
+1619,931,2,Emergency Dept,Emergency Department,R364,B2,2024-09-04 21:12,2024-09-05 15:51,,CityHospitalEHR,North America,1619
+1620,931,8,Ward,Medical Ward 2,R286,B1,2024-09-05 15:51,2024-09-11 11:47,Bed availability,CityHospitalEHR,North America,1620
+1621,932,4,Ward,Respiratory Ward 3,R406,B6,2024-09-05 12:22,2024-09-08 18:25,,CityHospitalEHR,North America,1621
+1622,933,8,Ward,Medical Ward 2,R419,B8,2024-09-05 13:42,2024-09-07 16:08,,CityHospitalEHR,North America,1622
+1623,934,3,Emergency Dept,Emergency Department,R440,B4,2024-09-08 03:46,2024-09-08 16:36,,CityHospitalEHR,North America,1623
+1624,934,11,Ward,Medical Ward 2,R243,B8,2024-09-08 16:36,2024-09-12 16:57,Specialist care required,CityHospitalEHR,North America,1624
+1625,935,17,Emergency Dept,Emergency Department,R198,B5,2024-09-08 12:36,2024-09-09 02:11,,CityHospitalEHR,North America,1625
+1626,935,15,Ward,Surgical Ward 4,R374,B3,2024-09-09 02:11,2024-09-13 08:07,Escalation of care,CityHospitalEHR,North America,1626
+1628,936,24,Ward,Surgical Ward 4,R241,B11,2024-09-09 22:02,2024-09-17 07:46,Specialist care required,CityHospitalEHR,North America,1628
+1629,937,20,Ward,Respiratory Ward 3,R278,B7,2024-09-11 01:41,2024-09-13 22:37,,CityHospitalEHR,North America,1629
+1631,939,16,Ward,Surgical Ward 4,R325,B6,2024-09-14 16:42,2024-09-16 18:22,,CityHospitalEHR,North America,1631
+1632,940,9,Emergency Dept,Emergency Department,R421,B10,2024-09-17 18:02,2024-09-18 12:14,,CityHospitalEHR,North America,1632
+1633,940,4,Ward,Cardiology Ward 1,R293,B5,2024-09-18 12:14,2024-09-24 04:46,Specialist care required,CityHospitalEHR,North America,1633
+1634,941,14,Emergency Dept,Emergency Department,R488,B9,2024-09-18 08:56,2024-09-18 17:51,,CityHospitalEHR,North America,1634
+1635,941,12,ICU,Intensive Care,R136,B2,2024-09-18 17:51,2024-09-20 20:01,Escalation of care,CityHospitalEHR,North America,1635
+1636,941,9,CCU,Coronary Care,R120,B1,2024-09-20 20:01,2024-09-22 22:11,Step-down after improvement,CityHospitalEHR,North America,1636
+1637,941,14,Ward,Respiratory Ward 3,R339,B6,2024-09-22 22:11,2024-09-25 17:06,Escalation of care,CityHospitalEHR,North America,1637
+1638,942,20,Emergency Dept,Emergency Department,R371,B1,2024-09-19 22:48,2024-09-20 19:24,,CityHospitalEHR,North America,1638
+1639,942,25,Ward,Surgical Ward 4,R436,B10,2024-09-20 19:24,2024-09-27 05:57,Escalation of care,CityHospitalEHR,North America,1639
+1640,943,4,Emergency Dept,Emergency Department,R493,B5,2024-09-22 08:22,2024-09-22 20:57,,CityHospitalEHR,North America,1640
+1642,944,25,Emergency Dept,Emergency Department,R134,B9,2024-09-23 21:03,2024-09-24 13:58,,CityHospitalEHR,North America,1642
+1643,944,14,MICU,Medical ICU,R213,B12,2024-09-24 13:58,2024-09-28 13:10,Step-down after improvement,CityHospitalEHR,North America,1643
+1644,944,1,Ward,Surgical Ward 4,R368,B3,2024-09-28 13:10,2024-10-03 20:08,Step-down after improvement,CityHospitalEHR,North America,1644
+1645,945,13,Ward,Cardiology Ward 1,R164,B2,2024-09-25 22:47,2024-09-29 21:16,,CityHospitalEHR,North America,1645
+1649,948,19,Ward,Cardiology Ward 1,R320,B12,2024-09-28 23:57,2024-10-01 08:29,,CityHospitalEHR,North America,1649
+1650,949,21,Ward,Cardiology Ward 1,R438,B9,2024-09-29 21:19,2024-10-02 20:10,,CityHospitalEHR,North America,1650
+1654,951,19,Emergency Dept,Emergency Department,R350,B3,2024-10-05 00:53,2024-10-06 05:38,,CityHospitalEHR,North America,1654
+1655,951,4,SICU,Surgical ICU,R127,B7,2024-10-06 05:38,2024-10-12 23:24,Bed availability,CityHospitalEHR,North America,1655
+1656,951,3,Ward,Cardiology Ward 1,R141,B9,2024-10-12 23:24,2024-10-21 23:07,Step-down after improvement,CityHospitalEHR,North America,1656
+1657,952,4,Emergency Dept,Emergency Department,R161,B5,2024-10-11 14:48,2024-10-12 09:45,,CityHospitalEHR,North America,1657
+1658,952,4,Ward,Surgical Ward 4,R282,B3,2024-10-12 09:45,2024-10-18 07:53,Specialist care required,CityHospitalEHR,North America,1658
+1659,953,2,Ward,Surgical Ward 4,R261,B2,2024-10-12 04:47,2024-10-16 04:33,,CityHospitalEHR,North America,1659
+1660,954,7,Emergency Dept,Emergency Department,R220,B6,2024-10-15 03:15,2024-10-16 04:40,,CityHospitalEHR,North America,1660
+1661,954,25,ICU,Intensive Care,R273,B6,2024-10-16 04:40,2024-10-22 03:39,Step-down after improvement,CityHospitalEHR,North America,1661
+1662,954,15,Ward,Medical Ward 2,R354,B6,2024-10-22 03:39,2024-10-30 02:19,Step-down after improvement,CityHospitalEHR,North America,1662
+1663,955,21,Ward,Cardiology Ward 1,R278,B12,2024-10-15 23:18,2024-10-18 18:37,,CityHospitalEHR,North America,1663
+1664,956,17,Ward,Respiratory Ward 3,R490,B7,2024-10-16 07:47,2024-10-17 07:15,,CityHospitalEHR,North America,1664
+1665,957,7,Ward,Respiratory Ward 3,R431,B11,2024-10-16 10:15,2024-10-19 00:25,,CityHospitalEHR,North America,1665
+1666,958,24,Ward,Cardiology Ward 1,R184,B6,2024-10-16 13:35,2024-10-18 00:37,,CityHospitalEHR,North America,1666
+1667,959,24,Emergency Dept,Emergency Department,R191,B1,2024-10-17 08:24,2024-10-18 01:40,,CityHospitalEHR,North America,1667
+1668,959,26,Ward,Respiratory Ward 3,R277,B2,2024-10-18 01:40,2024-10-23 11:12,Escalation of care,CityHospitalEHR,North America,1668
+1669,960,25,Emergency Dept,Emergency Department,R380,B9,2024-10-17 09:39,2024-10-18 19:16,,CityHospitalEHR,North America,1669
+1670,960,2,Ward,Respiratory Ward 3,R135,B1,2024-10-18 19:16,2024-10-29 07:27,Step-down after improvement,CityHospitalEHR,North America,1670
+1671,961,3,Emergency Dept,Emergency Department,R261,B8,2024-10-19 14:56,2024-10-20 07:50,,CityHospitalEHR,North America,1671
+1672,961,21,Ward,Respiratory Ward 3,R244,B12,2024-10-20 07:50,2024-10-25 14:42,Escalation of care,CityHospitalEHR,North America,1672
+1673,962,13,Emergency Dept,Emergency Department,R225,B10,2024-10-23 23:45,2024-10-25 03:28,,CityHospitalEHR,North America,1673
+1674,962,15,CCU,Coronary Care,R282,B6,2024-10-25 03:28,2024-10-31 15:23,Step-down after improvement,CityHospitalEHR,North America,1674
+1675,962,12,Ward,Cardiology Ward 1,R269,B6,2024-10-31 15:23,2024-11-09 07:18,Bed availability,CityHospitalEHR,North America,1675
+1676,963,26,Emergency Dept,Emergency Department,R395,B3,2024-10-27 01:38,2024-10-28 00:41,,CityHospitalEHR,North America,1676
+1677,963,27,ICU,Intensive Care,R188,B11,2024-10-28 00:41,2024-11-02 10:24,Specialist care required,CityHospitalEHR,North America,1677
+1678,963,5,Ward,Respiratory Ward 3,R287,B9,2024-11-02 10:24,2024-11-09 15:24,Bed availability,CityHospitalEHR,North America,1678
+1682,965,14,Emergency Dept,Emergency Department,R388,B1,2024-10-30 19:12,2024-10-31 12:44,,CityHospitalEHR,North America,1682
+1683,965,21,Ward,Medical Ward 2,R183,B1,2024-10-31 12:44,2024-11-06 00:22,Step-down after improvement,CityHospitalEHR,North America,1683
+1684,966,3,Emergency Dept,Emergency Department,R161,B5,2024-11-02 07:12,2024-11-02 22:18,,CityHospitalEHR,North America,1684
+1685,966,25,Ward,Medical Ward 2,R267,B2,2024-11-02 22:18,2024-11-07 15:35,Bed availability,CityHospitalEHR,North America,1685
+1686,967,19,Emergency Dept,Emergency Department,R485,B10,2024-11-03 02:14,2024-11-04 00:21,,CityHospitalEHR,North America,1686
+1687,967,14,MICU,Medical ICU,R397,B10,2024-11-04 00:21,2024-11-09 04:47,Step-down after improvement,CityHospitalEHR,North America,1687
+1688,967,21,Ward,Respiratory Ward 3,R313,B11,2024-11-09 04:47,2024-11-16 02:44,Specialist care required,CityHospitalEHR,North America,1688
+1689,968,15,Ward,Respiratory Ward 3,R459,B11,2024-11-03 05:08,2024-11-04 05:11,,CityHospitalEHR,North America,1689
+1690,969,9,Ward,Medical Ward 2,R215,B2,2024-11-05 13:36,2024-11-06 17:53,,CityHospitalEHR,North America,1690
+1691,970,1,Emergency Dept,Emergency Department,R419,B2,2024-11-08 21:49,2024-11-09 20:05,,CityHospitalEHR,North America,1691
+1692,970,5,Ward,Cardiology Ward 1,R201,B10,2024-11-09 20:05,2024-11-16 19:10,Escalation of care,CityHospitalEHR,North America,1692
+1693,971,26,Ward,Medical Ward 2,R370,B2,2024-12-21 11:44,,,CityHospitalEHR,North America,1693
+1694,972,19,Emergency Dept,Emergency Department,R495,B7,2024-12-21 19:37,2024-12-22 21:32,,CityHospitalEHR,North America,1694
+1695,972,19,Ward,Surgical Ward 4,R123,B6,2024-12-22 21:32,,Step-down after improvement,CityHospitalEHR,North America,1695
+1696,973,15,Ward,Respiratory Ward 3,R471,B4,2024-12-22 00:46,,,CityHospitalEHR,North America,1696
+1697,974,11,Ward,Surgical Ward 4,R106,B11,2024-12-22 02:32,,,CityHospitalEHR,North America,1697
+1698,975,14,Ward,Medical Ward 2,R435,B11,2024-12-22 05:32,,,CityHospitalEHR,North America,1698
+1699,976,19,Emergency Dept,Emergency Department,R109,B8,2024-12-22 12:29,,,CityHospitalEHR,North America,1699
+1700,977,10,Emergency Dept,Emergency Department,R479,B12,2024-12-23 06:28,2024-12-24 10:28,,CityHospitalEHR,North America,1700
+1701,977,13,CCU,Coronary Care,R349,B4,2024-12-24 10:28,,Specialist care required,CityHospitalEHR,North America,1701
+1702,978,2,Ward,Respiratory Ward 3,R168,B11,2024-12-23 11:28,,,CityHospitalEHR,North America,1702
+1704,980,10,Ward,Surgical Ward 4,R177,B12,2024-12-24 06:58,,,CityHospitalEHR,North America,1704
+1706,981,8,Ward,Surgical Ward 4,R222,B1,2024-12-25 04:07,,Step-down after improvement,CityHospitalEHR,North America,1706
+1707,982,25,Emergency Dept,Emergency Department,R452,B1,2024-12-24 09:41,2024-12-24 20:53,,CityHospitalEHR,North America,1707
+1708,982,21,CCU,Coronary Care,R393,B2,2024-12-24 20:53,2024-12-27 11:55,Bed availability,CityHospitalEHR,North America,1708
+1709,982,5,Ward,Surgical Ward 4,R195,B2,2024-12-27 11:55,,Step-down after improvement,CityHospitalEHR,North America,1709
+1714,985,14,Ward,Cardiology Ward 1,R316,B3,2024-12-24 15:57,,,CityHospitalEHR,North America,1714
+1715,986,8,Ward,Surgical Ward 4,R457,B5,2024-12-24 18:53,,,CityHospitalEHR,North America,1715
+1716,987,8,Emergency Dept,Emergency Department,R317,B4,2024-12-25 06:34,2024-12-26 03:18,,CityHospitalEHR,North America,1716
+1717,987,10,ICU,Intensive Care,R237,B2,2024-12-26 03:18,,Specialist care required,CityHospitalEHR,North America,1717
+1718,988,1,Emergency Dept,Emergency Department,R494,B10,2024-12-25 12:45,2024-12-25 22:02,,CityHospitalEHR,North America,1718
+1719,988,23,ICU,Intensive Care,R354,B11,2024-12-25 22:02,2024-12-28 02:18,Escalation of care,CityHospitalEHR,North America,1719
+1720,988,9,Ward,Medical Ward 2,R391,B11,2024-12-28 02:18,,Escalation of care,CityHospitalEHR,North America,1720
+1723,990,11,Ward,Surgical Ward 4,R453,B12,2024-12-26 00:41,,,CityHospitalEHR,North America,1723
+1724,991,16,Emergency Dept,Emergency Department,R417,B6,2024-12-26 03:40,,,CityHospitalEHR,North America,1724
+1726,993,25,Ward,Cardiology Ward 1,R483,B12,2024-12-27 04:36,,,CityHospitalEHR,North America,1726
+1727,994,1,Emergency Dept,Emergency Department,R248,B4,2024-12-27 11:25,,,CityHospitalEHR,North America,1727
+1728,995,4,Emergency Dept,Emergency Department,R227,B2,2024-12-27 12:45,2024-12-27 22:32,,CityHospitalEHR,North America,1728
+1729,995,25,Ward,Medical Ward 2,R494,B1,2024-12-27 22:32,,Escalation of care,CityHospitalEHR,North America,1729
+1731,997,14,Ward,Cardiology Ward 1,R391,B12,2024-12-28 07:25,,,CityHospitalEHR,North America,1731
+1732,998,24,Emergency Dept,Emergency Department,R117,B6,2024-12-28 13:56,,,CityHospitalEHR,North America,1732
+1733,999,19,Ward,Cardiology Ward 1,R210,B12,2024-12-29 15:53,,,CityHospitalEHR,North America,1733
+1734,1000,5,Ward,Medical Ward 2,R225,B10,2024-12-29 21:53,,,CityHospitalEHR,North America,1734

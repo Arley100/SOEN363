@@ -1,0 +1,501 @@
+patient_no,given,surname,birth_date,sex,address,cell,kin_name,kin_cell,vital_status,source_id,source_system,continent
+1,Hendrik,Maluleke,1967-10-16,Male,"2589 Acacia Lane, Mamelodi, Johannesburg, 0122",+27 79 555 7877,Megan Maluleke,+27 76 555 4051,Alive,P0001,GautengProvincialHIS,Africa
+2,Brandon,Smith,1975-05-13,Male,"2401 Beyers Naude Drive, Thokoza, Johannesburg, 1426",+27 78 555 1031,Charlene Smith,+27 60 555 9372,Deceased,P0002,GautengProvincialHIS,Africa
+4,Xolani,Petersen,1986-09-18,Male,"2154 Jan Smuts Avenue, Germiston, Johannesburg, 1401",+27 71 555 1156,,,Alive,P0004,GautengProvincialHIS,Africa
+5,Gift,Adams,2006-01-13,Male,"771 Church Street, Lenasia, Johannesburg, 1827",+27 82 555 7672,Bongani Adams,+27 72 555 8006,Alive,P0005,GautengProvincialHIS,Africa
+6,Thandeka,Ndlovu,1987-04-01,Female,"1521 Louis Botha Avenue, Germiston, Johannesburg, 1401",+27 78 555 6519,Zodwa Ndlovu,+27 82 555 0200,Alive,P0006,GautengProvincialHIS,Africa
+7,Mercy,Chauke,1984-12-06,Female,"4199 Vilakazi Street, Thokoza, Johannesburg, 1426",+27 78 555 2090,Tshepo Chauke,+27 76 555 1675,Alive,P0007,GautengProvincialHIS,Africa
+8,Themba,Lekganyane,1975-11-17,Male,"3924 Mooi Street, Mamelodi, Johannesburg, 0122",+27 72 555 7968,Elizabeth Lekganyane,+27 72 555 7389,Alive,P0008,GautengProvincialHIS,Africa
+9,Busisiwe,Reddy,1947-07-22,Female,"2382 Church Street, Kempton Park, Johannesburg, 1619",+27 76 555 2471,Yusuf Reddy,+27 71 555 9183,Alive,P0009,GautengProvincialHIS,Africa
+10,Hendrik,Hendricks,1978-05-20,Male,"4702 Jan Smuts Avenue, Lenasia, Johannesburg, 1827",+27 79 555 5715,Lindiwe Hendricks,+27 72 555 2114,Alive,P0010,GautengProvincialHIS,Africa
+11,Yusuf,Hlongwane,1957-12-06,Male,"2325 Rivonia Road, Benoni, Johannesburg, 1501",+27 83 555 4842,Ravi Hlongwane,+27 72 555 0780,Alive,P0011,GautengProvincialHIS,Africa
+12,Megan,Mabaso,1991-06-24,Female,"4171 Church Street, Midrand, Johannesburg, 1685",+27 81 555 2237,Thabo Mabaso,+27 78 555 6493,Alive,P0012,GautengProvincialHIS,Africa
+13,Pravin,Jacobs,2010-02-09,Male,"4831 Chris Hani Road, Kempton Park, Johannesburg, 1619",+27 79 555 1012,,,Alive,P0013,GautengProvincialHIS,Africa
+14,Lebo,Phiri,1965-04-10,Male,"2568 Beyers Naude Drive, Boksburg, Johannesburg, 1459",+27 81 555 6009,Nandi Phiri,+27 81 555 2712,Alive,P0014,GautengProvincialHIS,Africa
+15,Michael,du Plessis,1972-09-20,Male,"4397 Jacaranda Crescent, Soweto, Johannesburg, 1804",,,,Alive,P0015,GautengProvincialHIS,Africa
+16,David,Mazibuko,1961-05-20,Male,"1683 Klipspruit Valley Road, Randburg, Johannesburg, 2194",+27 60 555 5389,Simon Mazibuko,+27 79 555 0852,Alive,P0016,GautengProvincialHIS,Africa
+18,Tariq,van der Merwe,1966-06-18,Male,"3762 Protea Street, Roodepoort, Johannesburg, 1724",+27 76 555 9245,Zodwa van der Merwe,+27 81 555 3384,Alive,P0018,GautengProvincialHIS,Africa
+19,Blessing,Hendricks,1963-01-02,Male,"1382 Mooi Street, Tembisa, Johannesburg, 1632",+27 81 555 4277,Zainab Hendricks,+27 83 555 6055,Alive,P0019,GautengProvincialHIS,Africa
+20,Tshepo,Cele,1972-01-12,Male,"2425 Vilakazi Street, Lenasia, Johannesburg, 1827",+27 78 555 8631,Ruth Cele,+27 73 555 3828,Alive,P0020,GautengProvincialHIS,Africa
+21,Craig,Kruger,2023-08-22,Male,"4178 Vilakazi Street, Midrand, Johannesburg, 1685",+27 78 555 0194,Siyabonga Kruger,+27 60 555 2253,Deceased,P0021,GautengProvincialHIS,Africa
+22,Lwazi,Zwane,1955-02-23,Male,"408 Protea Street, Kempton Park, Johannesburg, 1619",+27 82 555 8223,Mpho Zwane,+27 81 555 6782,Alive,P0022,GautengProvincialHIS,Africa
+23,Zodwa,Khumalo,1957-10-03,Female,"1082 Klipspruit Valley Road, Randburg, Johannesburg, 2194",+27 83 555 9958,Jacques Khumalo,+27 73 555 9720,Alive,P0023,GautengProvincialHIS,Africa
+24,Nandi,Moloi,1970-11-17,Female,"219 Church Street, Alexandra, Johannesburg, 2090",+27 76 555 8773,Neo Moloi,+27 72 555 7429,Alive,P0024,GautengProvincialHIS,Africa
+25,Lwazi,Shabalala,1960-12-21,Male,"1993 Louis Botha Avenue, Katlehong, Johannesburg, 1431",+27 71 555 4363,Kavitha Shabalala,+27 83 555 9118,Alive,P0025,GautengProvincialHIS,Africa
+26,Tumelo,Steyn,1952-01-21,Male,"875 Church Street, Kempton Park, Johannesburg, 1619",+27 82 555 0085,Mercy Steyn,+27 79 555 6128,Alive,P0026,GautengProvincialHIS,Africa
+27,Ruth,Ngwenya,1973-03-06,Female,"1802 Marula Close, Soweto, Johannesburg, 1804",+27 82 555 8718,Marike Ngwenya,+27 73 555 4460,Alive,P0027,GautengProvincialHIS,Africa
+28,Busisiwe,Govender,1956-12-07,Female,"4448 Commissioner Street, Mamelodi, Johannesburg, 0122",+27 71 555 5401,Willem Govender,+27 71 555 6263,Alive,P0028,GautengProvincialHIS,Africa
+29,Naledi,Petersen,1955-08-25,Female,"4109 Vilakazi Street, Mamelodi, Johannesburg, 0122",+27 83 555 9043,,,Alive,P0029,GautengProvincialHIS,Africa
+30,Musa,Pillay,1996-06-28,Male,"3329 Marula Close, Kempton Park, Johannesburg, 1619",+27 71 555 0172,Fatima Pillay,+27 78 555 9521,Alive,P0030,GautengProvincialHIS,Africa
+31,Nokuthula,Masilela,1973-01-21,Female,"1906 Jacaranda Crescent, Soweto, Johannesburg, 1804",+27 73 555 9043,Tsakani Masilela,+27 83 555 1943,Alive,P0031,GautengProvincialHIS,Africa
+32,Ruth,Williams,1965-04-29,Female,"4047 Mooi Street, Mamelodi, Johannesburg, 0122",+27 78 555 5411,,,Alive,P0032,GautengProvincialHIS,Africa
+33,Sipho,Phiri,2014-06-08,Male,"1679 Vilakazi Street, Kempton Park, Johannesburg, 1619",+27 81 555 1774,Michelle Phiri,,Alive,P0033,GautengProvincialHIS,Africa
+34,Vusi,Mokwena,1971-09-16,Male,"4934 Church Street, Kempton Park, Johannesburg, 1619",+27 78 555 4572,Nokuthula Mokwena,+27 82 555 0949,Alive,P0034,GautengProvincialHIS,Africa
+35,Ayanda,Mthembu,1951-05-21,Female,"4892 Chris Hani Road, Randburg, Johannesburg, 2194",+27 79 555 6205,Given Mthembu,+27 82 555 2523,Alive,P0035,GautengProvincialHIS,Africa
+36,Peter,Nel,1974-04-24,Male,"4337 Klipspruit Valley Road, Midrand, Johannesburg, 1685",+27 73 555 1996,Teboho Nel,+27 79 555 9506,Alive,P0036,GautengProvincialHIS,Africa
+37,Fatima,Kruger,1969-10-21,Female,"3684 Jacaranda Crescent, Benoni, Johannesburg, 1501",+27 82 555 4667,Nandi Kruger,+27 71 555 2088,Alive,P0037,GautengProvincialHIS,Africa
+38,Ruth,Hendricks,1946-06-16,Female,,+27 71 555 2690,Lindiwe Hendricks,+27 82 555 6384,Alive,P0038,GautengProvincialHIS,Africa
+39,Zola,Baloyi,1958-12-29,Male,"1977 Main Road, Tembisa, Johannesburg, 1632",+27 82 555 7082,Gift Baloyi,+27 78 555 4652,Alive,P0039,GautengProvincialHIS,Africa
+40,Ryan,Kruger,1989-07-18,Male,"3785 Mooi Street, Germiston, Johannesburg, 1401",+27 73 555 4879,Xolani Kruger,+27 71 555 1258,Alive,P0040,GautengProvincialHIS,Africa
+41,Lerato,Chauke,1992-10-21,Female,"4834 Church Street, Soweto, Johannesburg, 1804",+27 73 555 2480,,,Alive,P0041,GautengProvincialHIS,Africa
+42,Sipho,Khumalo,1990-10-30,Male,"11 Main Road, Thokoza, Johannesburg, 1426",+27 82 555 6004,Puleng Khumalo,+27 76 555 3142,Alive,P0042,GautengProvincialHIS,Africa
+43,Thabo,Essop,2000-12-12,Male,"2106 Chris Hani Road, Katlehong, Johannesburg, 1431",+27 81 555 4861,Mbali Essop,+27 76 555 9412,Alive,P0043,GautengProvincialHIS,Africa
+44,Xolani,Coetzee,1976-08-06,Male,"4919 Klipspruit Valley Road, Soweto, Johannesburg, 1804",+27 72 555 4584,Vusi Coetzee,+27 71 555 0944,Alive,P0044,GautengProvincialHIS,Africa
+45,Yusuf,Ngcobo,1964-11-27,Male,"1847 Beyers Naude Drive, Thokoza, Johannesburg, 1426",+27 73 555 6525,Joyce Ngcobo,+27 83 555 8107,Alive,P0045,GautengProvincialHIS,Africa
+46,Annelie,Coetzee,1946-06-17,Female,"684 Rivonia Road, Kempton Park, Johannesburg, 1619",+27 78 555 6174,Michelle Coetzee,+27 72 555 5423,Alive,P0046,GautengProvincialHIS,Africa
+47,Jacques,Joubert,1981-04-01,Male,"1917 Mooi Street, Katlehong, Johannesburg, 1431",+27 71 555 1179,Andile Joubert,+27 71 555 1177,Alive,P0047,GautengProvincialHIS,Africa
+48,Musa,Ngcobo,1956-07-05,Male,"3080 Marula Close, Midrand, Johannesburg, 1685",+27 73 555 8191,,,Alive,P0048,GautengProvincialHIS,Africa
+49,Lebo,Nxumalo,1949-06-17,Male,"3997 Chris Hani Road, Tembisa, Johannesburg, 1632",+27 76 555 6719,Ravi Nxumalo,+27 82 555 7962,Alive,P0049,GautengProvincialHIS,Africa
+50,Thandeka,Lekganyane,1971-04-10,Female,"4532 Church Street, Katlehong, Johannesburg, 1431",+27 72 555 0899,Johan Lekganyane,+27 81 555 8010,Alive,P0050,GautengProvincialHIS,Africa
+51,Musa,Phiri,1998-04-26,Male,"3153 Louis Botha Avenue, Boksburg, Johannesburg, 1459",+27 82 555 0507,Mpho Phiri,+27 60 555 7221,Alive,P0051,GautengProvincialHIS,Africa
+52,Ryan,Dlamini,1979-07-29,Male,"2950 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 82 555 4587,Lwazi Dlamini,+27 76 555 9241,Alive,P0052,GautengProvincialHIS,Africa
+53,Puleng,Mthembu,1966-07-03,Female,"606 Commissioner Street, Tembisa, Johannesburg, 1632",+27 73 555 0259,Nokuthula Mthembu,+27 83 555 4549,Alive,P0053,GautengProvincialHIS,Africa
+54,Kabelo,Hendricks,1946-10-19,Male,"2120 Commissioner Street, Diepsloot, Johannesburg, 2189",+27 83 555 5038,,,Alive,P0054,GautengProvincialHIS,Africa
+55,Tshepo,Nxumalo,1989-02-08,Male,,+27 78 555 5766,Neo Nxumalo,+27 81 555 6202,Alive,P0055,GautengProvincialHIS,Africa
+56,Craig,Pillay,1995-10-22,Male,"1470 Church Street, Katlehong, Johannesburg, 1431",+27 60 555 4452,Tariq Pillay,+27 81 555 9044,Alive,P0056,GautengProvincialHIS,Africa
+57,Karabo,Maluleke,2011-09-28,Female,"3847 Church Street, Boksburg, Johannesburg, 1459",+27 78 555 9153,Nomvula Maluleke,+27 79 555 8044,Alive,P0057,GautengProvincialHIS,Africa
+59,Nthabiseng,Botha,1960-02-18,Female,"171 Beyers Naude Drive, Midrand, Johannesburg, 1685",+27 81 555 0532,Shanthi Botha,+27 72 555 6893,Alive,P0059,GautengProvincialHIS,Africa
+60,Michelle,Shabalala,1967-12-23,Female,"1433 Jacaranda Crescent, Soweto, Johannesburg, 1804",+27 78 555 7710,Busisiwe Shabalala,+27 78 555 7519,Alive,P0060,GautengProvincialHIS,Africa
+61,Fatima,Mnisi,1966-08-03,Female,"4945 Acacia Lane, Boksburg, Johannesburg, 1459",+27 72 555 3939,Nthabiseng Mnisi,+27 76 555 6367,Alive,P0061,GautengProvincialHIS,Africa
+62,Hendrik,Mabaso,1983-03-28,Male,"3558 Chris Hani Road, Soweto, Johannesburg, 1804",+27 83 555 3013,Mbali Hendricks,+27 72 555 4993,Alive,P0062,GautengProvincialHIS,Africa
+63,Priya,Mnisi,1981-08-25,Female,"3480 Rivonia Road, Diepsloot, Johannesburg, 2189",+27 78 555 3125,Nthabiseng Mnisi,+27 79 555 5909,Alive,P0063,GautengProvincialHIS,Africa
+64,Sarah,Sibiya,1965-08-14,Female,"4957 Marula Close, Kempton Park, Johannesburg, 1619",+27 82 555 9938,Andile Sibiya,+27 83 555 8777,Alive,P0064,GautengProvincialHIS,Africa
+65,Ashwin,Mabaso,1961-11-21,Male,,+27 82 555 7868,Themba Mabaso,+27 83 555 7377,Alive,P0065,GautengProvincialHIS,Africa
+66,Karabo,Williams,1966-06-03,Female,"1561 Church Street, Thokoza, Johannesburg, 1426",+27 83 555 7744,,,Alive,P0066,GautengProvincialHIS,Africa
+67,Nthabiseng,Molefe,1982-10-26,Female,"1103 Main Road, Benoni, Johannesburg, 1501",+27 82 555 3797,Charlene Molefe,+27 73 555 4169,Alive,P0067,GautengProvincialHIS,Africa
+68,Tariq,Adams,1949-04-01,Male,"993 Vilakazi Street, Boksburg, Johannesburg, 1459",+27 81 555 9190,Yusuf Adams,+27 79 555 3449,Alive,P0068,GautengProvincialHIS,Africa
+69,Craig,Nxumalo,2002-08-22,Male,"90 Rivonia Road, Katlehong, Johannesburg, 1431",+27 83 555 1835,Musa Nxumalo,+27 79 555 5215,Alive,P0069,GautengProvincialHIS,Africa
+70,Blessing,Pretorius,1949-12-06,Male,"4468 Chris Hani Road, Thokoza, Johannesburg, 1426",+27 78 555 3199,Zainab Pretorius,+27 78 555 6663,Alive,P0070,GautengProvincialHIS,Africa
+71,Zanele,Nkosi,1965-04-11,Female,"881 Commissioner Street, Thokoza, Johannesburg, 1426",,Chantelle Nkosi,+27 60 555 2545,Alive,P0071,GautengProvincialHIS,Africa
+72,Patience,Nkosi,1957-11-08,Female,"3368 Jacaranda Crescent, Lenasia, Johannesburg, 1827",+27 71 555 1339,Boitumelo Nkosi,+27 76 555 4462,Alive,P0072,GautengProvincialHIS,Africa
+73,Ryan,Williams,1957-02-25,Male,"2756 Main Road, Katlehong, Johannesburg, 1431",,,,Alive,P0073,GautengProvincialHIS,Africa
+74,Busisiwe,Moloi,1953-03-10,Female,"2200 Rivonia Road, Benoni, Johannesburg, 1501",+27 78 555 5930,Pravin Moloi,+27 79 555 9901,Alive,P0074,GautengProvincialHIS,Africa
+75,Kagiso,Williams,1970-11-07,Male,"1113 Jan Smuts Avenue, Midrand, Johannesburg, 1685",+27 83 555 4169,Pravin Williams,+27 83 555 5371,Alive,P0075,GautengProvincialHIS,Africa
+76,Zanele,Hlongwane,1983-02-15,Female,"182 Klipspruit Valley Road, Benoni, Johannesburg, 1501",+27 78 555 1964,Patience Hlongwane,+27 78 555 1160,Alive,P0076,GautengProvincialHIS,Africa
+77,Bongani,Steyn,1970-01-06,Male,"2217 Louis Botha Avenue, Katlehong, Johannesburg, 1431",+27 71 555 3607,Yusuf Steyn,+27 82 555 3768,Alive,P0077,GautengProvincialHIS,Africa
+78,Grace,Cassim,1962-12-03,Female,"3776 Commissioner Street, Germiston, Johannesburg, 1401",+27 79 555 1898,Dineo Cassim,+27 71 555 1924,Alive,P0078,GautengProvincialHIS,Africa
+79,Given,Steyn,1966-08-14,Male,"4523 Vilakazi Street, Diepsloot, Johannesburg, 2189",+27 60 555 7003,Musa Steyn,+27 76 555 3033,Alive,P0079,GautengProvincialHIS,Africa
+80,Michael,Lekganyane,1984-10-16,Male,"375 Umthombo Street, Soweto, Johannesburg, 1804",+27 72 555 9643,Palesa Lekganyane,+27 72 555 7856,Alive,P0080,GautengProvincialHIS,Africa
+81,Zola,Lekganyane,1965-06-24,Male,"1061 Mooi Street, Lenasia, Johannesburg, 1827",+27 82 555 6364,Lebo Lekganyane,+27 78 555 6813,Alive,P0081,GautengProvincialHIS,Africa
+82,Busisiwe,Mokwena,1957-10-08,Female,"1261 Beyers Naude Drive, Randburg, Johannesburg, 2194",+27 81 555 8671,Elmarie Mokwena,+27 76 555 0442,Alive,P0082,GautengProvincialHIS,Africa
+83,Katlego,Mnisi,1956-06-29,Male,"4005 Louis Botha Avenue, Randburg, Johannesburg, 2194",+27 79 555 2678,Yusuf Mnisi,,Alive,P0083,GautengProvincialHIS,Africa
+84,Musa,Motaung,1950-08-18,Male,"3863 Commissioner Street, Diepsloot, Johannesburg, 2189",,Peter Motaung,+27 81 555 6744,Alive,P0084,GautengProvincialHIS,Africa
+85,Nthabiseng,Maseko,1956-06-11,Female,"4668 Mooi Street, Kempton Park, Johannesburg, 1619",+27 60 555 1956,Sibusiso Maseko,+27 76 555 7222,Alive,P0085,GautengProvincialHIS,Africa
+86,Kavitha,Williams,1986-12-06,Female,"3760 Louis Botha Avenue, Thokoza, Johannesburg, 1426",+27 79 555 1421,,,Alive,P0086,GautengProvincialHIS,Africa
+87,Lucky,Steyn,1988-02-21,Male,"2038 Klipspruit Valley Road, Soweto, Johannesburg, 1804",+27 81 555 1016,Nomvula Steyn,+27 79 555 5042,Alive,P0087,GautengProvincialHIS,Africa
+88,Lebo,Sibiya,1944-08-17,Male,"4064 Acacia Lane, Germiston, Johannesburg, 1401",+27 79 555 7862,Annelie Sibiya,+27 60 555 3011,Alive,P0088,GautengProvincialHIS,Africa
+89,Kabelo,Mathebula,1954-05-10,Male,"2792 Chris Hani Road, Tembisa, Johannesburg, 1632",+27 72 555 7349,,,Alive,P0089,GautengProvincialHIS,Africa
+90,Katlego,Dlamini,1987-03-19,Male,"4933 Church Street, Kempton Park, Johannesburg, 1619",,Zainab Dlamini,+27 60 555 2097,Alive,P0090,GautengProvincialHIS,Africa
+91,Ebrahim,Motaung,1981-09-20,Male,"979 Protea Street, Benoni, Johannesburg, 1501",+27 71 555 1184,,,Alive,P0091,GautengProvincialHIS,Africa
+92,Thandeka,Sibiya,1952-06-13,Female,,+27 78 555 8967,,,Alive,P0092,GautengProvincialHIS,Africa
+93,Chantelle,Motaung,1983-01-08,Female,"2122 Umthombo Street, Thokoza, Johannesburg, 1426",+27 76 555 0889,Musa Motaung,+27 79 555 0356,Alive,P0093,GautengProvincialHIS,Africa
+94,Zanele,Mthembu,1996-01-29,Female,"1832 Commissioner Street, Thokoza, Johannesburg, 1426",+27 79 555 9896,Themba Mthembu,+27 78 555 8850,Alive,P0094,GautengProvincialHIS,Africa
+95,Faith,van der Merwe,1993-02-26,Female,"4081 Vilakazi Street, Mamelodi, Johannesburg, 0122",+27 73 555 8128,Zodwa van der Merwe,+27 60 555 5367,Alive,P0095,GautengProvincialHIS,Africa
+96,Elmarie,Zwane,1989-10-27,Female,"3086 Jacaranda Crescent, Diepsloot, Johannesburg, 2189",+27 72 555 3901,Zodwa Zwane,+27 83 555 6284,Alive,P0096,GautengProvincialHIS,Africa
+97,Nthabiseng,Cele,1946-04-11,Female,"4896 Commissioner Street, Kempton Park, Johannesburg, 1619",+27 81 555 1911,Anna Cele,+27 60 555 1648,Alive,P0097,GautengProvincialHIS,Africa
+99,Chantelle,Masilela,1991-07-26,Female,"4544 Jacaranda Crescent, Katlehong, Johannesburg, 1431",+27 81 555 8449,,,Alive,P0099,GautengProvincialHIS,Africa
+100,Given,Maseko,1989-07-04,Male,"2943 Jacaranda Crescent, Soweto, Johannesburg, 1804",+27 78 555 8241,Jacques Maseko,+27 60 555 0231,Alive,P0100,GautengProvincialHIS,Africa
+101,Lindiwe,Mohamed,1999-10-10,Female,"3469 Protea Street, Germiston, Johannesburg, 1401",+27 71 555 5385,,,Alive,P0101,GautengProvincialHIS,Africa
+102,Tsakani,Sibiya,1963-06-30,Female,"3435 Mooi Street, Kempton Park, Johannesburg, 1619",+27 78 555 1552,Lebo Sibiya,+27 81 555 3853,Alive,P0102,GautengProvincialHIS,Africa
+103,Mandla,Mazibuko,1969-07-29,Male,,+27 78 555 7117,Fatima Mazibuko,+27 71 555 7178,Alive,P0103,GautengProvincialHIS,Africa
+104,Ayesha,Moloi,1979-03-04,Female,"825 Protea Street, Kempton Park, Johannesburg, 1619",+27 71 555 6590,,,Alive,P0104,GautengProvincialHIS,Africa
+106,Megan,Tshabalala,1948-03-27,Female,"4069 Jan Smuts Avenue, Midrand, Johannesburg, 1685",+27 60 555 8289,Ayanda Tshabalala,+27 76 555 0746,Alive,P0106,GautengProvincialHIS,Africa
+107,Ayanda,Phiri,1988-02-05,Female,"4127 Louis Botha Avenue, Diepsloot, Johannesburg, 2189",+27 60 555 2450,Gift Phiri,+27 60 555 4531,Alive,P0107,GautengProvincialHIS,Africa
+108,Precious,Govender,1988-09-24,Female,"4728 Umthombo Street, Soweto, Johannesburg, 1804",+27 82 555 8637,Boitumelo Govender,+27 72 555 8375,Alive,P0108,GautengProvincialHIS,Africa
+109,Neo,Zwane,1948-03-04,Male,"2314 Acacia Lane, Randburg, Johannesburg, 2194",+27 60 555 9698,,,Alive,P0109,GautengProvincialHIS,Africa
+110,Mpho,Adams,1957-06-20,Male,"1195 Commissioner Street, Roodepoort, Johannesburg, 1724",+27 72 555 8941,Ayesha Adams,+27 60 555 6839,Alive,P0110,GautengProvincialHIS,Africa
+111,David,Smith,1956-08-25,Male,"1187 Jan Smuts Avenue, Diepsloot, Johannesburg, 2189",+27 60 555 3048,Lindiwe Smith,+27 83 555 1900,Deceased,P0111,GautengProvincialHIS,Africa
+112,Shanthi,van der Merwe,1956-04-24,Female,"2899 Klipspruit Valley Road, Alexandra, Johannesburg, 2090",+27 79 555 7007,Nomvula van der Merwe,+27 60 555 0496,Alive,P0112,GautengProvincialHIS,Africa
+113,Ahmed,Botha,1966-11-26,Male,"3071 Vilakazi Street, Tembisa, Johannesburg, 1632",+27 60 555 5765,Charlene Botha,+27 81 555 0288,Alive,P0113,GautengProvincialHIS,Africa
+114,Zanele,Kruger,1967-04-26,Female,"12 Louis Botha Avenue, Katlehong, Johannesburg, 1431",+27 72 555 6399,,,Alive,P0114,GautengProvincialHIS,Africa
+115,Thandi,Mthembu,1957-10-22,Female,"1880 Protea Street, Diepsloot, Johannesburg, 2189",+27 82 555 6014,Dineo Mthembu,+27 82 555 8463,Alive,P0115,GautengProvincialHIS,Africa
+116,Willem,Ngcobo,1977-01-30,Male,"4220 Mooi Street, Randburg, Johannesburg, 2194",+27 76 555 0953,Elizabeth Ngcobo,+27 72 555 0822,Alive,P0116,GautengProvincialHIS,Africa
+117,Fatima,Nxumalo,1964-07-15,Female,"2238 Vilakazi Street, Alexandra, Johannesburg, 2090",,Nokuthula Nxumalo,+27 71 555 0754,Alive,P0117,GautengProvincialHIS,Africa
+118,Given,Tshabalala,1980-06-26,Male,"1469 Beyers Naude Drive, Germiston, Johannesburg, 1401",+27 79 555 1336,Elmarie Tshabalala,+27 82 555 3214,Alive,P0118,GautengProvincialHIS,Africa
+119,Zodwa,Coetzee,1967-06-30,Female,"1382 Church Street, Lenasia, Johannesburg, 1827",+27 78 555 3851,Tsakani Coetzee,+27 73 555 4234,Alive,P0119,GautengProvincialHIS,Africa
+120,Precious,Moodley,1967-01-12,Female,"601 Acacia Lane, Diepsloot, Johannesburg, 2189",+27 83 555 8827,Brandon Moodley,+27 83 555 9596,Alive,P0120,GautengProvincialHIS,Africa
+121,Ayesha,Moodley,1968-12-09,Female,"4325 Acacia Lane, Boksburg, Johannesburg, 1459",+27 81 555 9429,,,Deceased,P0121,GautengProvincialHIS,Africa
+122,Lungelo,Chauke,1973-09-11,Male,"1548 Protea Street, Germiston, Johannesburg, 1401",+27 72 555 7872,Lungelo Chauke,+27 79 555 7297,Alive,P0122,GautengProvincialHIS,Africa
+123,Busisiwe,Tshabalala,1959-01-08,Female,"730 Commissioner Street, Benoni, Johannesburg, 1501",,,,Alive,P0123,GautengProvincialHIS,Africa
+124,Gift,Dlamini,1972-12-30,Male,"3190 Jacaranda Crescent, Benoni, Johannesburg, 1501",,Naledi Dlamini,+27 73 555 1472,Alive,P0124,GautengProvincialHIS,Africa
+125,Elmarie,Sithole,1990-09-09,Female,"4507 Louis Botha Avenue, Benoni, Johannesburg, 1501",+27 73 555 1738,Brandon Sithole,+27 76 555 3217,Alive,P0125,GautengProvincialHIS,Africa
+126,Dineo,Masilela,1968-11-19,Female,"569 Klipspruit Valley Road, Lenasia, Johannesburg, 1827",+27 83 555 7810,Themba Masilela,+27 76 555 7123,Alive,P0126,GautengProvincialHIS,Africa
+127,Palesa,Adams,1944-07-19,Female,"1428 Marula Close, Alexandra, Johannesburg, 2090",+27 81 555 2904,Sanet Adams,+27 76 555 1401,Alive,P0127,GautengProvincialHIS,Africa
+128,Sipho,Moodley,1986-09-30,Male,"4907 Vilakazi Street, Midrand, Johannesburg, 1685",+27 76 555 0459,Pieter Moodley,+27 71 555 1574,Alive,P0128,GautengProvincialHIS,Africa
+129,Grace,Nel,1974-07-06,Female,"4490 Mooi Street, Midrand, Johannesburg, 1685",,Vusi Nel,+27 73 555 5967,Alive,P0129,GautengProvincialHIS,Africa
+130,Palesa,Coetzee,1956-08-11,Female,"4654 Mooi Street, Katlehong, Johannesburg, 1431",+27 81 555 5253,Marike Coetzee,+27 79 555 8576,Alive,P0130,GautengProvincialHIS,Africa
+131,Yusuf,Masilela,1970-07-09,Male,,,Busisiwe Masilela,+27 60 555 6894,Alive,P0131,GautengProvincialHIS,Africa
+132,Hendrik,Zwane,1944-12-06,Male,"4866 Mooi Street, Boksburg, Johannesburg, 1459",+27 82 555 1646,Ryan Zwane,+27 83 555 9200,Alive,P0132,GautengProvincialHIS,Africa
+133,Palesa,Lekganyane,1948-06-28,Female,"2343 Beyers Naude Drive, Midrand, Johannesburg, 1685",+27 76 555 4658,Sibusiso Lekganyane,+27 72 555 0514,Alive,P0133,GautengProvincialHIS,Africa
+134,Puleng,Khumalo,1961-06-15,Female,"1674 Klipspruit Valley Road, Soweto, Johannesburg, 1804",+27 82 555 0636,Teboho Khumalo,+27 73 555 9030,Alive,P0134,GautengProvincialHIS,Africa
+135,Musa,Nxumalo,1962-02-26,Male,"3944 Jacaranda Crescent, Tembisa, Johannesburg, 1632",+27 76 555 3797,Tsakani Nxumalo,+27 60 555 3220,Deceased,P0135,GautengProvincialHIS,Africa
+136,Andile,Govender,1967-12-01,Male,"3158 Beyers Naude Drive, Boksburg, Johannesburg, 1459",+27 79 555 9155,Fatima Govender,+27 71 555 7265,Alive,P0136,GautengProvincialHIS,Africa
+137,Lerato,Botha,1997-02-24,Female,"1344 Beyers Naude Drive, Tembisa, Johannesburg, 1632",+27 78 555 7827,Hendrik Botha,+27 82 555 3508,Alive,P0137,GautengProvincialHIS,Africa
+138,David,Masilela,1949-05-22,Male,"1277 Klipspruit Valley Road, Lenasia, Johannesburg, 1827",+27 60 555 4456,Khanyisile Masilela,+27 73 555 9764,Alive,P0138,GautengProvincialHIS,Africa
+139,Nomvula,Mnisi,1961-11-22,Female,,+27 81 555 5648,Mercy Mnisi,+27 78 555 2788,Alive,P0139,GautengProvincialHIS,Africa
+140,Lucky,Motaung,1974-04-24,Male,"1813 Marula Close, Diepsloot, Johannesburg, 2189",+27 71 555 0992,,,Alive,P0140,GautengProvincialHIS,Africa
+141,Kabelo,Botha,1982-08-30,Male,"4159 Protea Street, Benoni, Johannesburg, 1501",+27 83 555 2853,Siyabonga Botha,+27 83 555 6068,Deceased,P0141,GautengProvincialHIS,Africa
+143,Fatima,Masilela,1966-03-27,Female,"1262 Beyers Naude Drive, Midrand, Johannesburg, 1685",+27 60 555 8022,Jabulani Masilela,+27 83 555 2700,Alive,P0143,GautengProvincialHIS,Africa
+144,Ayesha,Mkhize,1981-04-27,Female,"496 Chris Hani Road, Midrand, Johannesburg, 1685",+27 71 555 0944,Sipho Mkhize,+27 72 555 6421,Alive,P0144,GautengProvincialHIS,Africa
+145,Bongani,Moodley,2007-11-20,Male,"1189 Jacaranda Crescent, Randburg, Johannesburg, 2194",+27 81 555 1882,Shanthi Moodley,+27 73 555 8118,Alive,P0145,GautengProvincialHIS,Africa
+146,Nokuthula,Motaung,1976-07-22,Female,"4068 Jan Smuts Avenue, Tembisa, Johannesburg, 1632",+27 82 555 6316,Khanyisile Motaung,+27 82 555 5606,Alive,P0146,GautengProvincialHIS,Africa
+148,Thandeka,Mazibuko,1969-01-05,Female,"149 Church Street, Kempton Park, Johannesburg, 1619",+27 81 555 3557,Kagiso Mazibuko,+27 78 555 5442,Alive,P0148,GautengProvincialHIS,Africa
+149,Pravin,Lekganyane,2024-05-17,Male,"130 Louis Botha Avenue, Diepsloot, Johannesburg, 2189",+27 76 555 1531,Joyce Lekganyane,+27 71 555 1425,Alive,P0149,GautengProvincialHIS,Africa
+150,Charlene,Sibiya,1987-06-15,Female,"3481 Jacaranda Crescent, Roodepoort, Johannesburg, 1724",,,,Alive,P0150,GautengProvincialHIS,Africa
+151,Chantelle,Nxumalo,1941-08-02,Female,"64 Marula Close, Benoni, Johannesburg, 1501",+27 83 555 0443,Anna Nxumalo,+27 79 555 3813,Alive,P0151,GautengProvincialHIS,Africa
+152,Joyce,Essop,1979-03-07,Female,"1632 Rivonia Road, Benoni, Johannesburg, 1501",+27 71 555 7892,Yusuf Essop,+27 71 555 6751,Alive,P0152,GautengProvincialHIS,Africa
+153,Lerato,Pretorius,1991-11-23,Female,"1867 Rivonia Road, Alexandra, Johannesburg, 2090",+27 72 555 1438,Johan Pretorius,+27 71 555 4372,Alive,P0153,GautengProvincialHIS,Africa
+154,Mpho,Moodley,2004-02-03,Male,"3003 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 82 555 3826,Priya Moodley,+27 81 555 1029,Alive,P0154,GautengProvincialHIS,Africa
+155,Shanthi,Naidoo,1953-07-30,Female,"179 Commissioner Street, Diepsloot, Johannesburg, 2189",+27 60 555 9657,Lerato Naidoo,+27 60 555 7492,Alive,P0155,GautengProvincialHIS,Africa
+156,Grace,Pillay,1984-05-31,Female,"2873 Louis Botha Avenue, Tembisa, Johannesburg, 1632",+27 71 555 8671,Riaan Pillay,+27 78 555 3263,Alive,P0156,GautengProvincialHIS,Africa
+157,Gift,Essop,2001-06-19,Male,"3484 Vilakazi Street, Katlehong, Johannesburg, 1431",+27 76 555 0412,Ravi Essop,+27 73 555 9242,Alive,P0157,GautengProvincialHIS,Africa
+158,Charlene,Mazibuko,1978-02-18,Female,"2646 Protea Street, Kempton Park, Johannesburg, 1619",+27 82 555 8911,,,Alive,P0158,GautengProvincialHIS,Africa
+159,Yusuf,Govender,1950-09-13,Male,,+27 73 555 1580,Ahmed Govender,+27 81 555 1296,Alive,P0159,GautengProvincialHIS,Africa
+160,Zainab,Williams,1991-12-23,Female,"3236 Main Road, Germiston, Johannesburg, 1401",+27 82 555 5101,Thandi Williams,+27 60 555 6974,Alive,P0160,GautengProvincialHIS,Africa
+161,Ayesha,Ndlovu,1992-09-04,Female,"1524 Main Road, Randburg, Johannesburg, 2194",+27 81 555 5068,Andile Ndlovu,+27 71 555 6248,Alive,P0161,GautengProvincialHIS,Africa
+162,Jabulani,Mnisi,1971-08-10,Male,"2478 Commissioner Street, Diepsloot, Johannesburg, 2189",+27 81 555 1030,Blessing Mnisi,+27 83 555 9334,Alive,P0162,GautengProvincialHIS,Africa
+163,Khanyisile,Adams,2004-06-16,Female,"4102 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 76 555 0982,Marike Adams,+27 83 555 2894,Alive,P0163,GautengProvincialHIS,Africa
+164,Johan,Mkhize,1986-10-13,Male,"2735 Vilakazi Street, Mamelodi, Johannesburg, 0122",+27 83 555 4318,,,Alive,P0164,GautengProvincialHIS,Africa
+165,Vusi,Mnisi,1985-06-25,Male,"4694 Mooi Street, Boksburg, Johannesburg, 1459",+27 76 555 6270,Naledi Mnisi,+27 60 555 4669,Alive,P0165,GautengProvincialHIS,Africa
+166,Megan,Reddy,1947-11-22,Female,"2404 Church Street, Alexandra, Johannesburg, 2090",,Lungelo Reddy,+27 78 555 7711,Alive,P0166,GautengProvincialHIS,Africa
+167,Yusuf,Moloi,1978-01-09,Male,"1245 Protea Street, Germiston, Johannesburg, 1401",+27 76 555 1119,Mandla Moloi,+27 78 555 1826,Alive,P0167,GautengProvincialHIS,Africa
+168,Neo,Ndlovu,1970-05-26,Male,,,Sibusiso Ndlovu,+27 78 555 6992,Alive,P0168,GautengProvincialHIS,Africa
+169,Marike,Cele,1982-03-08,Female,"4411 Rivonia Road, Midrand, Johannesburg, 1685",+27 72 555 6911,,,Alive,P0169,GautengProvincialHIS,Africa
+170,Nthabiseng,Pillay,1968-11-16,Female,,+27 73 555 1428,Charlene Pillay,+27 78 555 3420,Alive,P0170,GautengProvincialHIS,Africa
+171,Brandon,Jacobs,1964-08-30,Male,"177 Commissioner Street, Thokoza, Johannesburg, 1426",+27 79 555 3924,,,Alive,P0171,GautengProvincialHIS,Africa
+172,Zola,Chauke,1998-06-14,Male,"2878 Main Road, Alexandra, Johannesburg, 2090",,Palesa Chauke,+27 79 555 9750,Alive,P0172,GautengProvincialHIS,Africa
+173,Teboho,Reddy,1994-03-30,Male,"2359 Klipspruit Valley Road, Boksburg, Johannesburg, 1459",+27 78 555 8174,Chantelle Reddy,+27 83 555 9606,Alive,P0173,GautengProvincialHIS,Africa
+174,Sarah,Tshabalala,1962-01-23,Female,"3046 Main Road, Lenasia, Johannesburg, 1827",+27 73 555 1640,Faith Tshabalala,+27 82 555 6913,Alive,P0174,GautengProvincialHIS,Africa
+175,Hendrik,Govender,1972-01-30,Male,"4828 Jacaranda Crescent, Benoni, Johannesburg, 1501",+27 79 555 5296,,,Alive,P0175,GautengProvincialHIS,Africa
+176,Musa,Tshabalala,2023-08-31,Male,"725 Commissioner Street, Germiston, Johannesburg, 1401",+27 78 555 6653,Puleng Tshabalala,+27 73 555 6116,Alive,P0176,GautengProvincialHIS,Africa
+178,Zainab,Joubert,1960-11-15,Female,"4943 Jacaranda Crescent, Boksburg, Johannesburg, 1459",+27 82 555 4739,Gift Joubert,+27 60 555 1230,Alive,P0178,GautengProvincialHIS,Africa
+179,Gift,Mkhize,1970-05-21,Male,"2768 Beyers Naude Drive, Diepsloot, Johannesburg, 2189",+27 82 555 7351,Boitumelo Mkhize,+27 79 555 7274,Alive,P0179,GautengProvincialHIS,Africa
+180,Ayesha,Joubert,1957-01-23,Female,"4713 Jan Smuts Avenue, Diepsloot, Johannesburg, 2189",,Nandi Joubert,+27 81 555 5419,Alive,P0180,GautengProvincialHIS,Africa
+181,Faith,Ngcobo,1976-10-16,Female,"835 Umthombo Street, Boksburg, Johannesburg, 1459",,Fatima Ngcobo,+27 72 555 9924,Alive,P0181,GautengProvincialHIS,Africa
+182,Nokuthula,Steyn,1964-09-24,Female,"131 Church Street, Kempton Park, Johannesburg, 1619",+27 78 555 9511,Mpho Steyn,+27 83 555 8237,Alive,P0182,GautengProvincialHIS,Africa
+183,Thandi,Modise,1949-06-20,Female,"1236 Acacia Lane, Lenasia, Johannesburg, 1827",+27 79 555 0717,Ahmed Modise,+27 83 555 4283,Alive,P0183,GautengProvincialHIS,Africa
+184,Dineo,Maseko,1954-05-13,Female,"2675 Jacaranda Crescent, Mamelodi, Johannesburg, 0122",+27 81 555 5074,Given Maseko,+27 72 555 3087,Alive,P0184,GautengProvincialHIS,Africa
+185,Priya,Shabalala,1965-10-26,Female,"2870 Beyers Naude Drive, Thokoza, Johannesburg, 1426",+27 60 555 9711,Tumelo Shabalala,+27 79 555 5502,Alive,P0185,GautengProvincialHIS,Africa
+186,Lebo,Naidoo,1977-07-25,Male,"758 Jan Smuts Avenue, Alexandra, Johannesburg, 2090",+27 71 555 1743,,,Alive,P0186,GautengProvincialHIS,Africa
+187,Musa,Maluleke,2006-04-05,Male,"2578 Umthombo Street, Boksburg, Johannesburg, 1459",+27 76 555 1526,Bongani Maluleke,+27 82 555 0434,Alive,P0187,GautengProvincialHIS,Africa
+188,Grace,Mathebula,1972-06-21,Female,"1011 Jacaranda Crescent, Mamelodi, Johannesburg, 0122",+27 76 555 1222,Anna Mathebula,+27 82 555 2982,Alive,P0188,GautengProvincialHIS,Africa
+189,Tshepo,Nkosi,1960-02-25,Male,"2190 Protea Street, Lenasia, Johannesburg, 1827",+27 82 555 0873,Megan Nkosi,+27 73 555 8282,Alive,P0189,GautengProvincialHIS,Africa
+190,Precious,Mthembu,1948-03-17,Female,"1472 Rivonia Road, Randburg, Johannesburg, 2194",+27 72 555 0295,Boitumelo Mthembu,,Alive,P0190,GautengProvincialHIS,Africa
+191,Katlego,Williams,2024-06-03,Male,"746 Church Street, Katlehong, Johannesburg, 1431",+27 73 555 3822,Fatima Williams,+27 60 555 2238,Alive,P0191,GautengProvincialHIS,Africa
+192,Thandi,Coetzee,1972-10-06,Female,"4654 Jan Smuts Avenue, Roodepoort, Johannesburg, 1724",+27 79 555 6510,Zodwa Coetzee,+27 71 555 2417,Alive,P0192,GautengProvincialHIS,Africa
+193,Ravi,du Plessis,1966-07-24,Male,"2853 Klipspruit Valley Road, Tembisa, Johannesburg, 1632",+27 76 555 5806,Sibusiso du Plessis,+27 73 555 1525,Alive,P0193,GautengProvincialHIS,Africa
+194,Refilwe,Pillay,1965-01-21,Female,"3266 Chris Hani Road, Katlehong, Johannesburg, 1431",+27 60 555 1447,Thabo Pillay,+27 81 555 9852,Alive,P0194,GautengProvincialHIS,Africa
+195,Sibusiso,Joubert,1986-10-20,Male,"120 Commissioner Street, Tembisa, Johannesburg, 1632",+27 83 555 4193,Bongani Joubert,+27 76 555 6671,Alive,P0195,GautengProvincialHIS,Africa
+196,Patience,Maluleke,1987-07-09,Female,"416 Commissioner Street, Soweto, Johannesburg, 1804",+27 76 555 6269,Jacques Maluleke,+27 60 555 9950,Alive,P0196,GautengProvincialHIS,Africa
+197,Priya,du Plessis,1964-05-26,Female,"3402 Acacia Lane, Thokoza, Johannesburg, 1426",+27 60 555 2788,,,Alive,P0197,GautengProvincialHIS,Africa
+198,Andile,Coetzee,1963-02-27,Male,"789 Main Road, Benoni, Johannesburg, 1501",+27 79 555 3107,Ayanda Coetzee,+27 73 555 2495,Alive,P0198,GautengProvincialHIS,Africa
+199,Thabo,Mathebula,1959-04-16,Male,,+27 76 555 7396,,,Alive,P0199,GautengProvincialHIS,Africa
+200,Lebo,Govender,2002-06-03,Male,"917 Jacaranda Crescent, Roodepoort, Johannesburg, 1724",+27 82 555 3022,Tumelo Govender,+27 82 555 4820,Alive,P0200,GautengProvincialHIS,Africa
+201,Blessing,Cassim,1989-06-04,Male,"874 Jacaranda Crescent, Alexandra, Johannesburg, 2090",+27 82 555 9167,Lebo Cassim,+27 78 555 5337,Alive,P0201,GautengProvincialHIS,Africa
+202,Palesa,Dlamini,1962-04-30,Female,"1067 Louis Botha Avenue, Roodepoort, Johannesburg, 1724",+27 82 555 5630,Nandi Dlamini,+27 60 555 5645,Alive,P0202,GautengProvincialHIS,Africa
+203,Tsakani,Mthembu,1985-12-31,Female,"3853 Acacia Lane, Germiston, Johannesburg, 1401",,Thandeka Mthembu,+27 83 555 4077,Alive,P0203,GautengProvincialHIS,Africa
+204,Teboho,Williams,1959-03-04,Male,"2085 Jacaranda Crescent, Midrand, Johannesburg, 1685",,Bongani Williams,+27 78 555 5140,Alive,P0204,GautengProvincialHIS,Africa
+205,Sibusiso,Tshabalala,2022-06-19,Male,"736 Marula Close, Tembisa, Johannesburg, 1632",+27 76 555 8507,Michael Tshabalala,+27 73 555 7881,Alive,P0205,GautengProvincialHIS,Africa
+206,Tsakani,Radebe,1966-12-01,Female,"4593 Commissioner Street, Thokoza, Johannesburg, 1426",+27 79 555 6972,Hendrik Radebe,+27 76 555 1077,Alive,P0206,GautengProvincialHIS,Africa
+207,Thabo,Kruger,1987-12-14,Male,"1974 Main Road, Roodepoort, Johannesburg, 1724",+27 72 555 4890,Khanyisile Kruger,+27 72 555 5891,Alive,P0207,GautengProvincialHIS,Africa
+208,Sibusiso,van der Merwe,1961-08-13,Male,"2015 Klipspruit Valley Road, Benoni, Johannesburg, 1501",+27 82 555 4750,Simon van der Merwe,+27 83 555 9780,Alive,P0208,GautengProvincialHIS,Africa
+209,Thandi,Jacobs,1972-03-14,Female,"4079 Jan Smuts Avenue, Mamelodi, Johannesburg, 0122",+27 79 555 3183,,,Alive,P0209,GautengProvincialHIS,Africa
+210,Yusuf,Radebe,1975-06-25,Male,,+27 82 555 6173,Simon Radebe,+27 73 555 1789,Alive,P0210,GautengProvincialHIS,Africa
+211,Patience,Molefe,1980-11-05,Female,,+27 72 555 7487,,,Alive,P0211,GautengProvincialHIS,Africa
+212,Elizabeth,Smith,1953-12-30,Female,"322 Marula Close, Boksburg, Johannesburg, 1459",+27 82 555 9733,,,Alive,P0212,GautengProvincialHIS,Africa
+213,Grace,Tshabalala,1970-11-22,Female,"3568 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 76 555 6321,Naledi Tshabalala,+27 79 555 8616,Alive,P0213,GautengProvincialHIS,Africa
+214,Busisiwe,Maseko,1957-10-28,Female,"1846 Jacaranda Crescent, Kempton Park, Johannesburg, 1619",+27 83 555 6917,,,Alive,P0214,GautengProvincialHIS,Africa
+215,Michelle,Cele,1950-09-09,Female,"4077 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 81 555 1179,Zainab Cele,+27 72 555 6994,Alive,P0215,GautengProvincialHIS,Africa
+216,Neo,Cassim,1993-07-27,Male,"4584 Main Road, Germiston, Johannesburg, 1401",+27 60 555 9919,Thandi Cassim,+27 72 555 0627,Alive,P0216,GautengProvincialHIS,Africa
+217,Ashwin,Phiri,1994-09-25,Male,"4258 Commissioner Street, Kempton Park, Johannesburg, 1619",,Busisiwe Phiri,+27 60 555 9316,Alive,P0217,GautengProvincialHIS,Africa
+218,Lwazi,Govender,1965-07-02,Male,"3534 Protea Street, Diepsloot, Johannesburg, 2189",+27 71 555 5899,Karabo Govender,+27 60 555 2665,Alive,P0218,GautengProvincialHIS,Africa
+219,Priya,Maluleke,1942-04-22,Female,"4662 Louis Botha Avenue, Alexandra, Johannesburg, 2090",+27 60 555 5757,Jacques Maluleke,+27 79 555 9171,Alive,P0219,GautengProvincialHIS,Africa
+220,Sanet,Maseko,1965-05-28,Female,"4009 Chris Hani Road, Tembisa, Johannesburg, 1632",+27 78 555 9020,Tumelo Maseko,+27 71 555 5704,Alive,P0220,GautengProvincialHIS,Africa
+221,Hendrik,Masilela,1979-10-04,Male,"4130 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 83 555 7223,Ahmed Masilela,+27 72 555 4351,Alive,P0221,GautengProvincialHIS,Africa
+222,Thabo,Nkosi,2012-09-23,Male,"1238 Church Street, Roodepoort, Johannesburg, 1724",+27 81 555 4254,Ahmed Nkosi,+27 72 555 8463,Alive,P0222,GautengProvincialHIS,Africa
+223,Fatima,Cassim,1994-12-25,Female,"4794 Beyers Naude Drive, Katlehong, Johannesburg, 1431",+27 76 555 6275,,,Alive,P0223,GautengProvincialHIS,Africa
+224,Sanet,Nkosi,1953-12-03,Female,"2534 Vilakazi Street, Alexandra, Johannesburg, 2090",+27 79 555 1779,Siyabonga Nkosi,+27 76 555 4797,Alive,P0224,GautengProvincialHIS,Africa
+225,Charlene,Sithole,1987-10-16,Female,"4972 Marula Close, Lenasia, Johannesburg, 1827",+27 60 555 5062,Mandla Sithole,+27 82 555 1006,Alive,P0225,GautengProvincialHIS,Africa
+226,Nomvula,Mathebula,1959-01-14,Female,"4717 Church Street, Midrand, Johannesburg, 1685",+27 83 555 2619,Faith Mathebula,+27 78 555 3117,Alive,P0226,GautengProvincialHIS,Africa
+227,Chantelle,Hendricks,1967-03-24,Female,"4172 Acacia Lane, Boksburg, Johannesburg, 1459",+27 82 555 4671,Ahmed Hendricks,+27 71 555 6433,Alive,P0227,GautengProvincialHIS,Africa
+228,Brandon,Pillay,1969-10-16,Male,"2500 Church Street, Mamelodi, Johannesburg, 0122",+27 72 555 9843,Johan Pillay,+27 79 555 1110,Alive,P0228,GautengProvincialHIS,Africa
+229,Lungelo,Kruger,1960-10-07,Male,"3926 Mooi Street, Midrand, Johannesburg, 1685",+27 78 555 4573,Themba Kruger,+27 76 555 8393,Alive,P0229,GautengProvincialHIS,Africa
+230,Busisiwe,Phiri,1968-09-22,Female,"3146 Klipspruit Valley Road, Katlehong, Johannesburg, 1431",+27 83 555 7890,Simon Phiri,+27 82 555 1100,Alive,P0230,GautengProvincialHIS,Africa
+231,Ahmed,Ngcobo,1963-09-08,Male,"331 Mooi Street, Diepsloot, Johannesburg, 2189",,,,Alive,P0231,GautengProvincialHIS,Africa
+232,Elmarie,Essop,1959-06-05,Female,"4184 Main Road, Alexandra, Johannesburg, 2090",+27 60 555 7484,Ahmed Essop,+27 79 555 4342,Alive,P0232,GautengProvincialHIS,Africa
+233,Kabelo,Mthembu,1973-10-21,Male,"4630 Louis Botha Avenue, Thokoza, Johannesburg, 1426",+27 79 555 3024,Lebo Mthembu,+27 60 555 0496,Alive,P0233,GautengProvincialHIS,Africa
+234,Dineo,Mthembu,1957-07-28,Female,,,Tariq Mthembu,+27 60 555 7486,Alive,P0234,GautengProvincialHIS,Africa
+235,Ayanda,Botha,2006-08-10,Female,"34 Acacia Lane, Lenasia, Johannesburg, 1827",+27 82 555 6897,Musa Botha,+27 79 555 6069,Alive,P0235,GautengProvincialHIS,Africa
+236,Lucky,Cassim,1989-02-01,Male,"76 Umthombo Street, Germiston, Johannesburg, 1401",+27 83 555 2263,,,Alive,P0236,GautengProvincialHIS,Africa
+237,Given,Pillay,1983-05-02,Male,"1353 Commissioner Street, Lenasia, Johannesburg, 1827",+27 79 555 3556,Riaan Pillay,+27 83 555 1448,Alive,P0237,GautengProvincialHIS,Africa
+238,Tumelo,Mokwena,1970-11-21,Male,"3229 Klipspruit Valley Road, Randburg, Johannesburg, 2194",+27 76 555 1296,Ayanda Mokwena,+27 83 555 3585,Alive,P0238,GautengProvincialHIS,Africa
+239,Mercy,Cele,1950-03-06,Female,"2289 Jacaranda Crescent, Tembisa, Johannesburg, 1632",+27 83 555 1822,Anna Cele,+27 73 555 8434,Alive,P0239,GautengProvincialHIS,Africa
+240,Karabo,Mazibuko,1970-09-06,Female,"4719 Chris Hani Road, Randburg, Johannesburg, 2194",+27 76 555 0879,Simon Mazibuko,+27 81 555 4500,Alive,P0240,GautengProvincialHIS,Africa
+242,Sarah,Pillay,1967-06-22,Female,"4451 Church Street, Soweto, Johannesburg, 1804",+27 60 555 1791,Puleng Pillay,+27 81 555 0787,Alive,P0242,GautengProvincialHIS,Africa
+243,Musa,Lekganyane,1998-07-24,Male,"3685 Rivonia Road, Alexandra, Johannesburg, 2090",+27 72 555 2080,Priya Lekganyane,+27 76 555 8580,Alive,P0243,GautengProvincialHIS,Africa
+244,Puleng,Phiri,1961-07-08,Female,"4766 Jan Smuts Avenue, Mamelodi, Johannesburg, 0122",+27 79 555 5426,Tumelo Phiri,+27 78 555 2166,Alive,P0244,GautengProvincialHIS,Africa
+245,Ruth,Mazibuko,1954-03-24,Female,"1451 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 71 555 6385,Anna Mazibuko,+27 78 555 9738,Alive,P0245,GautengProvincialHIS,Africa
+246,Nomvula,Hendricks,1945-05-12,Female,"3584 Main Road, Alexandra, Johannesburg, 2090",+27 79 555 5302,,,Alive,P0246,GautengProvincialHIS,Africa
+247,Jabulani,Mthembu,1945-11-22,Male,"3055 Vilakazi Street, Katlehong, Johannesburg, 1431",+27 71 555 9903,Ryan Mthembu,+27 81 555 0425,Alive,P0247,GautengProvincialHIS,Africa
+249,Khanyisile,Chauke,1987-08-02,Female,"244 Protea Street, Roodepoort, Johannesburg, 1724",+27 83 555 6423,Nomvula Chauke,+27 82 555 9603,Alive,P0249,GautengProvincialHIS,Africa
+250,Sanet,Nxumalo,1967-02-15,Female,"606 Commissioner Street, Kempton Park, Johannesburg, 1619",+27 81 555 8646,,,Alive,P0250,GautengProvincialHIS,Africa
+251,David,Pretorius,1949-12-12,Male,"1334 Acacia Lane, Katlehong, Johannesburg, 1431",+27 72 555 6596,Kagiso Pretorius,+27 79 555 8424,Alive,P0251,GautengProvincialHIS,Africa
+252,Zola,Mahlangu,1964-12-18,Male,"1018 Beyers Naude Drive, Diepsloot, Johannesburg, 2189",+27 76 555 2867,Khanyisile Mahlangu,+27 81 555 9492,Alive,P0252,GautengProvincialHIS,Africa
+253,Palesa,Petersen,1970-03-28,Female,"1127 Vilakazi Street, Alexandra, Johannesburg, 2090",+27 81 555 9306,Vusi Petersen,+27 60 555 5738,Alive,P0253,GautengProvincialHIS,Africa
+254,Lungelo,Moodley,1941-05-24,Male,"1554 Mooi Street, Lenasia, Johannesburg, 1827",+27 83 555 3409,Nandi Moodley,+27 78 555 4172,Alive,P0254,GautengProvincialHIS,Africa
+255,Naledi,Mahlangu,1986-01-31,Female,"199 Main Road, Boksburg, Johannesburg, 1459",+27 81 555 9071,Peter Mahlangu,+27 60 555 3284,Alive,P0255,GautengProvincialHIS,Africa
+256,Sanet,Venter,1968-01-12,Female,"4888 Umthombo Street, Katlehong, Johannesburg, 1431",+27 60 555 1603,Fatima Venter,+27 78 555 6089,Alive,P0256,GautengProvincialHIS,Africa
+257,Ayesha,Mohamed,1966-12-08,Female,"4114 Protea Street, Midrand, Johannesburg, 1685",+27 76 555 7920,Gift Mohamed,+27 83 555 3444,Alive,P0257,GautengProvincialHIS,Africa
+258,Thabo,Reddy,1960-09-16,Male,"169 Umthombo Street, Kempton Park, Johannesburg, 1619",+27 76 555 0117,Xolani Maluleke,+27 60 555 8627,Alive,P0258,GautengProvincialHIS,Africa
+259,Themba,Molefe,1961-07-28,Male,"4556 Jacaranda Crescent, Germiston, Johannesburg, 1401",+27 73 555 3603,Lucky Molefe,+27 78 555 9074,Alive,P0259,GautengProvincialHIS,Africa
+260,Puleng,Mokwena,1978-09-30,Female,"3555 Mooi Street, Tembisa, Johannesburg, 1632",+27 82 555 0839,Nandi Mokwena,+27 83 555 1201,Deceased,P0260,GautengProvincialHIS,Africa
+261,Willem,Lekganyane,1942-06-20,Male,"287 Jan Smuts Avenue, Benoni, Johannesburg, 1501",+27 71 555 6972,Elizabeth Lekganyane,+27 81 555 7584,Alive,P0261,GautengProvincialHIS,Africa
+262,Vusi,Molefe,1974-11-22,Male,,+27 81 555 2200,Lebo Molefe,+27 79 555 8968,Alive,P0262,GautengProvincialHIS,Africa
+263,Hendrik,Nel,2009-05-20,Male,"2622 Marula Close, Midrand, Johannesburg, 1685",+27 76 555 3621,Ayesha Nel,+27 71 555 1795,Alive,P0263,GautengProvincialHIS,Africa
+264,Chantelle,du Plessis,1979-05-23,Female,"4496 Protea Street, Lenasia, Johannesburg, 1827",+27 82 555 5161,Xolani du Plessis,+27 72 555 3777,Alive,P0264,GautengProvincialHIS,Africa
+265,Ahmed,Mabaso,1952-05-28,Male,"3618 Protea Street, Lenasia, Johannesburg, 1827",+27 72 555 9816,,,Alive,P0265,GautengProvincialHIS,Africa
+266,Gift,Adams,2021-10-25,Male,"3982 Beyers Naude Drive, Tembisa, Johannesburg, 1632",+27 79 555 2479,Nthabiseng du Plessis,+27 81 555 3701,Alive,P0266,GautengProvincialHIS,Africa
+267,Jacques,Adams,1968-09-09,Male,"849 Church Street, Katlehong, Johannesburg, 1431",+27 81 555 7791,Tshepo Adams,+27 83 555 2318,Alive,P0267,GautengProvincialHIS,Africa
+268,Pravin,Mabaso,1954-01-19,Male,"422 Chris Hani Road, Kempton Park, Johannesburg, 1619",+27 73 555 2261,Vusi Mabaso,+27 60 555 5831,Alive,P0268,GautengProvincialHIS,Africa
+269,Zodwa,Motaung,1981-09-18,Female,"4657 Main Road, Soweto, Johannesburg, 1804",+27 83 555 5814,Tariq Motaung,+27 72 555 1161,Alive,P0269,GautengProvincialHIS,Africa
+270,Lerato,Reddy,1960-06-25,Female,"2457 Rivonia Road, Benoni, Johannesburg, 1501",,Zanele Reddy,+27 79 555 2007,Alive,P0270,GautengProvincialHIS,Africa
+271,Nomvula,Mthembu,1973-01-05,Female,"4881 Commissioner Street, Boksburg, Johannesburg, 1459",+27 60 555 8415,Zanele Mthembu,+27 60 555 9113,Alive,P0271,GautengProvincialHIS,Africa
+272,Kagiso,Venter,1965-09-26,Male,"1257 Vilakazi Street, Tembisa, Johannesburg, 1632",+27 72 555 5592,Fatima Venter,+27 72 555 0267,Alive,P0272,GautengProvincialHIS,Africa
+273,Pravin,Molefe,1948-11-13,Male,"3829 Jan Smuts Avenue, Tembisa, Johannesburg, 1632",+27 82 555 7108,Musa Molefe,+27 78 555 2182,Alive,P0273,GautengProvincialHIS,Africa
+274,Michael,Ngcobo,1968-12-29,Male,"162 Jacaranda Crescent, Diepsloot, Johannesburg, 2189",+27 76 555 8095,Bongani Ngcobo,+27 73 555 9141,Alive,P0274,GautengProvincialHIS,Africa
+275,Fatima,Venter,1960-04-09,Female,"692 Chris Hani Road, Mamelodi, Johannesburg, 0122",+27 76 555 5728,,,Alive,P0275,GautengProvincialHIS,Africa
+276,Naledi,Mokoena,1961-11-14,Female,"1732 Chris Hani Road, Soweto, Johannesburg, 1804",,Sanet Mokoena,+27 76 555 2072,Alive,P0276,GautengProvincialHIS,Africa
+277,Ravi,Mazibuko,1989-02-16,Male,"3021 Umthombo Street, Soweto, Johannesburg, 1804",+27 79 555 4285,Brandon Mazibuko,+27 81 555 9329,Alive,P0277,GautengProvincialHIS,Africa
+278,Given,Mnisi,1947-08-04,Male,"4749 Church Street, Germiston, Johannesburg, 1401",+27 82 555 0456,Riaan Mnisi,+27 60 555 1676,Alive,P0278,GautengProvincialHIS,Africa
+279,Zola,Dlamini,1967-06-06,Male,"1864 Acacia Lane, Tembisa, Johannesburg, 1632",+27 82 555 7753,Themba Dlamini,+27 73 555 6089,Alive,P0279,GautengProvincialHIS,Africa
+280,Precious,Shabalala,1983-09-03,Female,,+27 81 555 4025,Given Shabalala,+27 83 555 4526,Alive,P0280,GautengProvincialHIS,Africa
+282,Nokuthula,Jacobs,1984-09-17,Female,"1302 Klipspruit Valley Road, Germiston, Johannesburg, 1401",+27 73 555 5719,Blessing Jacobs,+27 78 555 8527,Alive,P0282,GautengProvincialHIS,Africa
+283,Lebo,Jacobs,1983-04-28,Male,"1784 Chris Hani Road, Tembisa, Johannesburg, 1632",+27 79 555 3586,Mercy Jacobs,+27 73 555 4989,Alive,P0283,GautengProvincialHIS,Africa
+284,Ashwin,Essop,2000-11-24,Male,"432 Louis Botha Avenue, Soweto, Johannesburg, 1804",+27 71 555 7496,Jabulani Essop,+27 76 555 4079,Alive,P0284,GautengProvincialHIS,Africa
+285,Ahmed,Moodley,1976-05-17,Male,"2448 Chris Hani Road, Germiston, Johannesburg, 1401",+27 76 555 2282,Nokuthula Moodley,+27 79 555 2111,Alive,P0285,GautengProvincialHIS,Africa
+286,Ayanda,Hendricks,1951-12-31,Female,"2958 Commissioner Street, Alexandra, Johannesburg, 2090",+27 73 555 3128,Tariq Hendricks,+27 73 555 3041,Alive,P0286,GautengProvincialHIS,Africa
+287,Nandi,Coetzee,1997-08-15,Female,"3758 Church Street, Katlehong, Johannesburg, 1431",+27 78 555 6409,Ryan Coetzee,+27 83 555 1760,Alive,P0287,GautengProvincialHIS,Africa
+288,Ahmed,Zulu,1980-01-05,Male,"4093 Louis Botha Avenue, Randburg, Johannesburg, 2194",+27 76 555 9078,Sibusiso Zulu,+27 73 555 4889,Alive,P0288,GautengProvincialHIS,Africa
+289,Pravin,Mnisi,1987-04-14,Male,"523 Beyers Naude Drive, Randburg, Johannesburg, 2194",+27 71 555 1073,Jacques Mnisi,+27 60 555 6069,Alive,P0289,GautengProvincialHIS,Africa
+290,Patience,Mohamed,1938-04-11,Female,"4316 Main Road, Randburg, Johannesburg, 2194",+27 82 555 0564,Puleng Mohamed,+27 78 555 7156,Alive,P0290,GautengProvincialHIS,Africa
+291,Vusi,Motaung,1965-04-06,Male,"186 Klipspruit Valley Road, Germiston, Johannesburg, 1401",+27 81 555 2049,Nomvula Motaung,+27 71 555 7736,Alive,P0291,GautengProvincialHIS,Africa
+292,Given,Ngwenya,1951-04-16,Male,"844 Marula Close, Boksburg, Johannesburg, 1459",+27 73 555 2515,Xolani Ngwenya,+27 71 555 7681,Alive,P0292,GautengProvincialHIS,Africa
+293,Anna,Mkhize,1966-12-13,Female,"1761 Marula Close, Thokoza, Johannesburg, 1426",+27 81 555 0560,Tshepo Mkhize,+27 83 555 4915,Alive,P0293,GautengProvincialHIS,Africa
+294,Ebrahim,Mokoena,2024-09-04,Male,"4878 Vilakazi Street, Boksburg, Johannesburg, 1459",+27 73 555 6276,Willem Mokoena,+27 76 555 0982,Alive,P0294,GautengProvincialHIS,Africa
+295,Boitumelo,Govender,1982-05-23,Female,"501 Louis Botha Avenue, Lenasia, Johannesburg, 1827",+27 73 555 0920,Thandi Govender,+27 78 555 0359,Alive,P0295,GautengProvincialHIS,Africa
+296,Faith,Pretorius,1988-03-03,Female,"4530 Klipspruit Valley Road, Alexandra, Johannesburg, 2090",+27 81 555 8627,Thabo Pretorius,+27 83 555 7346,Alive,P0296,GautengProvincialHIS,Africa
+297,Lebo,Mkhize,1953-07-23,Male,"4534 Chris Hani Road, Benoni, Johannesburg, 1501",+27 83 555 2245,Neo Mkhize,+27 78 555 4989,Alive,P0297,GautengProvincialHIS,Africa
+298,Vusi,Mahlangu,1997-12-23,Male,"4446 Marula Close, Germiston, Johannesburg, 1401",+27 72 555 5206,Themba Mahlangu,+27 71 555 8599,Alive,P0298,GautengProvincialHIS,Africa
+299,Fatima,Mohamed,1977-04-28,Female,"2726 Beyers Naude Drive, Boksburg, Johannesburg, 1459",+27 78 555 5887,Lerato Mohamed,+27 82 555 7717,Alive,P0299,GautengProvincialHIS,Africa
+300,Mercy,Cassim,2022-05-03,Female,"373 Beyers Naude Drive, Germiston, Johannesburg, 1401",+27 60 555 1516,Sanet Cassim,+27 83 555 8026,Alive,P0300,GautengProvincialHIS,Africa
+301,Nomvula,Mokoena,1984-05-21,Female,"3503 Marula Close, Benoni, Johannesburg, 1501",+27 73 555 9807,Mandla Mokoena,+27 78 555 9336,Alive,P0301,GautengProvincialHIS,Africa
+302,Sanet,Mnisi,1985-04-14,Female,,+27 76 555 5113,Pravin Mnisi,+27 83 555 0995,Alive,P0302,GautengProvincialHIS,Africa
+303,Jabulani,Botha,1968-08-10,Male,"2425 Commissioner Street, Tembisa, Johannesburg, 1632",,Elmarie Botha,+27 73 555 2556,Alive,P0303,GautengProvincialHIS,Africa
+304,Ahmed,Lekganyane,1968-12-20,Male,"3861 Vilakazi Street, Soweto, Johannesburg, 1804",+27 81 555 1470,Anna Lekganyane,+27 79 555 1955,Alive,P0304,GautengProvincialHIS,Africa
+305,Elmarie,Ndlovu,1965-12-13,Female,"961 Beyers Naude Drive, Tembisa, Johannesburg, 1632",+27 78 555 7460,Tumelo Ndlovu,+27 71 555 0611,Alive,P0305,GautengProvincialHIS,Africa
+306,Joyce,Lekganyane,1987-11-04,Female,"1203 Vilakazi Street, Tembisa, Johannesburg, 1632",+27 78 555 6188,Nokuthula Lekganyane,+27 76 555 7388,Alive,P0306,GautengProvincialHIS,Africa
+307,Teboho,Steyn,1987-09-20,Male,"1608 Rivonia Road, Kempton Park, Johannesburg, 1619",+27 73 555 6169,Andile Steyn,+27 60 555 4934,Alive,P0307,GautengProvincialHIS,Africa
+308,Busisiwe,Kruger,1988-12-24,Female,"3773 Jan Smuts Avenue, Germiston, Johannesburg, 1401",+27 83 555 9311,,,Alive,P0308,GautengProvincialHIS,Africa
+309,Michael,Maluleke,1984-12-08,Male,"4092 Rivonia Road, Tembisa, Johannesburg, 1632",+27 83 555 6461,Zanele Maluleke,+27 79 555 1964,Alive,P0309,GautengProvincialHIS,Africa
+310,Sanet,Coetzee,1969-02-12,Female,"1594 Klipspruit Valley Road, Boksburg, Johannesburg, 1459",+27 72 555 4844,Gift Coetzee,+27 79 555 1716,Alive,P0310,GautengProvincialHIS,Africa
+311,Johan,Mabaso,2003-04-11,Male,"1474 Marula Close, Boksburg, Johannesburg, 1459",+27 79 555 1735,,,Alive,P0311,GautengProvincialHIS,Africa
+312,Elmarie,Jacobs,1950-10-02,Female,"1426 Jacaranda Crescent, Soweto, Johannesburg, 1804",+27 71 555 1016,,,Alive,P0312,GautengProvincialHIS,Africa
+313,Nandi,Sithole,1982-11-10,Female,"1989 Chris Hani Road, Lenasia, Johannesburg, 1827",+27 83 555 2599,Megan Sithole,+27 72 555 4172,Alive,P0313,GautengProvincialHIS,Africa
+314,Pravin,Nel,1945-09-30,Male,,+27 82 555 7377,,,Alive,P0314,GautengProvincialHIS,Africa
+315,Nokuthula,Mahlangu,1966-06-07,Female,"739 Vilakazi Street, Thokoza, Johannesburg, 1426",+27 81 555 5434,Kabelo Mahlangu,+27 72 555 1855,Alive,P0315,GautengProvincialHIS,Africa
+316,Ryan,Coetzee,1987-08-23,Male,"4962 Church Street, Tembisa, Johannesburg, 1632",+27 79 555 0540,Puleng Coetzee,+27 78 555 9985,Alive,P0316,GautengProvincialHIS,Africa
+317,Elmarie,Khumalo,1982-07-08,Female,"3428 Chris Hani Road, Tembisa, Johannesburg, 1632",+27 71 555 3957,Dineo Khumalo,+27 71 555 9859,Alive,P0317,GautengProvincialHIS,Africa
+318,Nthabiseng,Mokwena,1986-12-04,Female,"1923 Jacaranda Crescent, Katlehong, Johannesburg, 1431",+27 71 555 9334,Vusi Mokwena,+27 73 555 8506,Alive,P0318,GautengProvincialHIS,Africa
+319,Precious,Cele,1963-12-08,Female,"3553 Jacaranda Crescent, Boksburg, Johannesburg, 1459",+27 81 555 2895,,,Alive,P0319,GautengProvincialHIS,Africa
+320,Refilwe,Nxumalo,1944-03-11,Female,"2602 Klipspruit Valley Road, Thokoza, Johannesburg, 1426",+27 79 555 6997,,,Alive,P0320,GautengProvincialHIS,Africa
+321,Nandi,Venter,1952-01-06,Female,"2182 Main Road, Roodepoort, Johannesburg, 1724",+27 71 555 4624,Siyabonga Venter,+27 76 555 1255,Alive,P0321,GautengProvincialHIS,Africa
+322,Siyabonga,Mazibuko,2024-02-04,Male,"157 Louis Botha Avenue, Lenasia, Johannesburg, 1827",+27 60 555 0136,Themba Mazibuko,+27 72 555 4369,Alive,P0322,GautengProvincialHIS,Africa
+323,Boitumelo,Hlongwane,1961-03-05,Female,,+27 78 555 8759,Michelle Hlongwane,+27 76 555 3231,Alive,P0323,GautengProvincialHIS,Africa
+324,Nthabiseng,Shabalala,1996-08-24,Female,"2050 Jacaranda Crescent, Katlehong, Johannesburg, 1431",+27 79 555 4231,Bongani Shabalala,+27 78 555 1630,Alive,P0324,GautengProvincialHIS,Africa
+325,Anna,Sithole,1991-03-04,Female,"3423 Beyers Naude Drive, Lenasia, Johannesburg, 1827",+27 76 555 4120,Jacques Sithole,+27 73 555 6642,Alive,P0325,GautengProvincialHIS,Africa
+326,Craig,Mkhize,1955-09-08,Male,"978 Rivonia Road, Soweto, Johannesburg, 1804",+27 82 555 1870,,,Alive,P0326,GautengProvincialHIS,Africa
+327,Thandi,Sibiya,1951-06-06,Female,"574 Louis Botha Avenue, Boksburg, Johannesburg, 1459",+27 82 555 8036,Ryan Sibiya,+27 73 555 5479,Alive,P0327,GautengProvincialHIS,Africa
+328,David,Mokoena,1984-12-01,Male,"4533 Main Road, Katlehong, Johannesburg, 1431",,Nokuthula Mokoena,+27 81 555 7281,Alive,P0328,GautengProvincialHIS,Africa
+329,Ayanda,Tshabalala,1974-06-12,Female,"3540 Marula Close, Thokoza, Johannesburg, 1426",+27 82 555 1160,Grace Tshabalala,+27 79 555 0741,Alive,P0329,GautengProvincialHIS,Africa
+330,Jabulani,Baloyi,1996-03-17,Male,"4969 Main Road, Katlehong, Johannesburg, 1431",+27 72 555 8116,Ebrahim Baloyi,+27 79 555 2087,Alive,P0330,GautengProvincialHIS,Africa
+331,Andile,Radebe,1989-10-07,Male,"4368 Church Street, Katlehong, Johannesburg, 1431",+27 83 555 2924,Simon Radebe,+27 78 555 4952,Alive,P0331,GautengProvincialHIS,Africa
+332,Charlene,Tshabalala,2002-02-07,Female,,+27 60 555 1625,Palesa Tshabalala,+27 71 555 3217,Alive,P0332,GautengProvincialHIS,Africa
+333,Refilwe,Govender,1981-04-28,Female,"1907 Main Road, Boksburg, Johannesburg, 1459",+27 73 555 3468,Annelie Govender,+27 60 555 0828,Alive,P0333,GautengProvincialHIS,Africa
+334,Refilwe,Kruger,1991-07-26,Female,"2011 Vilakazi Street, Soweto, Johannesburg, 1804",+27 78 555 1709,Thandi Kruger,+27 76 555 7007,Alive,P0334,GautengProvincialHIS,Africa
+335,Given,Joubert,1946-04-13,Male,"4328 Chris Hani Road, Diepsloot, Johannesburg, 2189",+27 83 555 6745,,,Alive,P0335,GautengProvincialHIS,Africa
+336,Annelie,Moloi,1984-04-29,Female,"4396 Klipspruit Valley Road, Lenasia, Johannesburg, 1827",+27 60 555 5900,Chantelle Moloi,+27 79 555 0566,Alive,P0336,GautengProvincialHIS,Africa
+337,Zainab,Reddy,2002-08-11,Female,"1693 Jacaranda Crescent, Mamelodi, Johannesburg, 0122",+27 82 555 3212,Ruth Reddy,+27 71 555 1302,Alive,P0337,GautengProvincialHIS,Africa
+338,Michelle,Sibiya,1975-03-19,Female,"3667 Church Street, Tembisa, Johannesburg, 1632",+27 83 555 0998,Jacques Sibiya,+27 82 555 5790,Alive,P0338,GautengProvincialHIS,Africa
+339,Priya,Mokwena,1975-08-27,Female,"4780 Umthombo Street, Benoni, Johannesburg, 1501",+27 71 555 5289,Elizabeth Mokwena,+27 72 555 4593,Alive,P0339,GautengProvincialHIS,Africa
+340,Mpho,Modise,1986-03-19,Male,"3247 Marula Close, Mamelodi, Johannesburg, 0122",,Lindiwe Modise,+27 79 555 8221,Alive,P0340,GautengProvincialHIS,Africa
+341,Priya,Steyn,1997-06-02,Female,"2463 Mooi Street, Midrand, Johannesburg, 1685",+27 76 555 1979,,,Alive,P0341,GautengProvincialHIS,Africa
+342,Nokuthula,Essop,1951-07-12,Female,"452 Main Road, Soweto, Johannesburg, 1804",+27 83 555 8220,,,Alive,P0342,GautengProvincialHIS,Africa
+343,Marike,Reddy,1944-11-30,Female,"3889 Rivonia Road, Tembisa, Johannesburg, 1632",+27 82 555 5824,,,Deceased,P0343,GautengProvincialHIS,Africa
+344,Faith,Ngwenya,1968-12-14,Female,,+27 72 555 3243,Zola Ngwenya,+27 83 555 4550,Alive,P0344,GautengProvincialHIS,Africa
+345,Kabelo,Mazibuko,2001-09-13,Male,"3934 Church Street, Roodepoort, Johannesburg, 1724",+27 76 555 6599,,,Alive,P0345,GautengProvincialHIS,Africa
+346,Refilwe,Mabaso,1965-07-26,Female,"135 Vilakazi Street, Mamelodi, Johannesburg, 0122",+27 81 555 7644,,,Alive,P0346,GautengProvincialHIS,Africa
+347,Precious,Sibiya,1979-09-13,Female,"1360 Mooi Street, Thokoza, Johannesburg, 1426",+27 72 555 4201,Mercy Sibiya,+27 83 555 8017,Alive,P0347,GautengProvincialHIS,Africa
+348,Neo,Essop,1966-05-17,Male,"1675 Jacaranda Crescent, Tembisa, Johannesburg, 1632",+27 60 555 8291,Michael Essop,+27 73 555 7029,Alive,P0348,GautengProvincialHIS,Africa
+349,Pravin,Steyn,1983-10-02,Male,"3921 Klipspruit Valley Road, Mamelodi, Johannesburg, 0122",+27 60 555 6774,Riaan Steyn,+27 82 555 6951,Alive,P0349,GautengProvincialHIS,Africa
+350,Puleng,Joubert,1985-09-30,Female,"1340 Church Street, Diepsloot, Johannesburg, 2189",+27 83 555 0302,Given Joubert,+27 82 555 2109,Alive,P0350,GautengProvincialHIS,Africa
+351,Kavitha,Ngcobo,1965-11-01,Female,"4457 Chris Hani Road, Diepsloot, Johannesburg, 2189",+27 60 555 8205,,,Alive,P0351,GautengProvincialHIS,Africa
+352,Simon,Adams,1943-10-12,Male,"1714 Louis Botha Avenue, Midrand, Johannesburg, 1685",+27 79 555 5862,Ruth Adams,+27 71 555 0692,Alive,P0352,GautengProvincialHIS,Africa
+353,Anna,Pillay,1978-10-04,Female,"394 Marula Close, Thokoza, Johannesburg, 1426",+27 79 555 0093,Refilwe Pillay,+27 83 555 6396,Alive,P0353,GautengProvincialHIS,Africa
+355,Precious,Jacobs,2015-03-04,Female,"1662 Beyers Naude Drive, Mamelodi, Johannesburg, 0122",+27 60 555 8099,Blessing Jacobs,+27 83 555 2213,Alive,P0355,GautengProvincialHIS,Africa
+356,Ruth,Smith,1942-09-17,Female,"1191 Vilakazi Street, Roodepoort, Johannesburg, 1724",+27 76 555 3074,Given Smith,+27 78 555 7040,Alive,P0356,GautengProvincialHIS,Africa
+357,Michelle,Nkosi,1947-09-10,Female,"3039 Acacia Lane, Roodepoort, Johannesburg, 1724",,Bongani Nkosi,+27 72 555 7601,Alive,P0357,GautengProvincialHIS,Africa
+358,Zodwa,Joubert,1959-11-27,Female,"2083 Louis Botha Avenue, Thokoza, Johannesburg, 1426",+27 82 555 4733,Palesa Joubert,+27 72 555 0214,Alive,P0358,GautengProvincialHIS,Africa
+359,Grace,Sithole,1959-01-08,Female,"115 Rivonia Road, Benoni, Johannesburg, 1501",+27 81 555 8777,Nokuthula Sithole,+27 81 555 1855,Alive,P0359,GautengProvincialHIS,Africa
+360,David,Ndlovu,1985-10-24,Male,"745 Beyers Naude Drive, Alexandra, Johannesburg, 2090",+27 81 555 8726,,,Deceased,P0360,GautengProvincialHIS,Africa
+361,Xolani,Masilela,1959-02-17,Male,"2744 Jan Smuts Avenue, Katlehong, Johannesburg, 1431",+27 73 555 7131,Ayesha Masilela,+27 83 555 0146,Alive,P0361,GautengProvincialHIS,Africa
+362,Andile,Cassim,1986-11-10,Male,"278 Vilakazi Street, Kempton Park, Johannesburg, 1619",+27 73 555 1284,Ruth Cassim,+27 72 555 4295,Alive,P0362,GautengProvincialHIS,Africa
+363,Johan,Maluleke,1968-01-23,Male,"2420 Mooi Street, Tembisa, Johannesburg, 1632",+27 78 555 6963,Khanyisile Maluleke,+27 81 555 4597,Alive,P0363,GautengProvincialHIS,Africa
+364,Blessing,Adams,1977-06-01,Male,"3275 Marula Close, Midrand, Johannesburg, 1685",+27 81 555 7693,Faith Adams,+27 72 555 5075,Alive,P0364,GautengProvincialHIS,Africa
+365,Mbali,Naidoo,1965-07-26,Female,"652 Umthombo Street, Soweto, Johannesburg, 1804",+27 76 555 1236,Lindiwe Naidoo,+27 76 555 6986,Alive,P0365,GautengProvincialHIS,Africa
+366,Sipho,Dlamini,1990-04-12,Male,"3541 Umthombo Street, Lenasia, Johannesburg, 1827",+27 82 555 5253,Joyce Dlamini,+27 76 555 3721,Alive,P0366,GautengProvincialHIS,Africa
+367,Ashwin,Mokwena,1987-06-24,Male,"3203 Acacia Lane, Boksburg, Johannesburg, 1459",,Thandeka Mokwena,+27 73 555 6573,Deceased,P0367,GautengProvincialHIS,Africa
+368,Zodwa,Moloi,1955-06-10,Female,"792 Beyers Naude Drive, Soweto, Johannesburg, 1804",+27 81 555 1480,Ayesha Moloi,+27 71 555 5082,Alive,P0368,GautengProvincialHIS,Africa
+369,Siyabonga,van der Merwe,1953-10-18,Male,"3990 Jan Smuts Avenue, Diepsloot, Johannesburg, 2189",+27 73 555 2536,Peter van der Merwe,+27 76 555 0142,Alive,P0369,GautengProvincialHIS,Africa
+370,Faith,Kruger,1962-11-13,Female,"3833 Umthombo Street, Roodepoort, Johannesburg, 1724",+27 79 555 2166,Elizabeth Kruger,+27 71 555 9831,Alive,P0370,GautengProvincialHIS,Africa
+371,Neo,Hendricks,1963-06-24,Male,"2578 Chris Hani Road, Katlehong, Johannesburg, 1431",+27 82 555 4474,Kabelo Hendricks,+27 78 555 0315,Alive,P0371,GautengProvincialHIS,Africa
+372,Lucky,Cassim,1974-05-13,Male,,+27 71 555 3260,Jabulani Cassim,+27 81 555 6503,Deceased,P0372,GautengProvincialHIS,Africa
+373,Ravi,Coetzee,1973-09-05,Male,"1631 Main Road, Benoni, Johannesburg, 1501",+27 79 555 6156,Sipho Coetzee,+27 73 555 1848,Alive,P0373,GautengProvincialHIS,Africa
+374,Andile,du Plessis,1942-08-10,Male,"3821 Umthombo Street, Katlehong, Johannesburg, 1431",+27 78 555 5651,Neo du Plessis,+27 81 555 4819,Alive,P0374,GautengProvincialHIS,Africa
+375,Gift,Khumalo,1996-05-25,Male,"4581 Church Street, Thokoza, Johannesburg, 1426",+27 76 555 4579,Yusuf Khumalo,+27 71 555 5361,Alive,P0375,GautengProvincialHIS,Africa
+376,Jabulani,Phiri,1981-11-13,Male,"593 Church Street, Randburg, Johannesburg, 2194",+27 82 555 1024,Craig Phiri,+27 76 555 3482,Alive,P0376,GautengProvincialHIS,Africa
+377,Teboho,Smith,1951-03-09,Male,"1035 Church Street, Mamelodi, Johannesburg, 0122",+27 72 555 4869,,,Alive,P0377,GautengProvincialHIS,Africa
+378,Dineo,Joubert,1978-11-15,Female,"1168 Mooi Street, Thokoza, Johannesburg, 1426",+27 72 555 0435,Elizabeth Joubert,+27 73 555 8995,Alive,P0378,GautengProvincialHIS,Africa
+379,Musa,van der Merwe,1975-12-08,Male,"2731 Commissioner Street, Mamelodi, Johannesburg, 0122",+27 83 555 0070,Craig van der Merwe,+27 72 555 6658,Alive,P0379,GautengProvincialHIS,Africa
+380,Zola,Steyn,1957-10-30,Male,"2043 Chris Hani Road, Roodepoort, Johannesburg, 1724",+27 73 555 4540,Lerato Steyn,+27 82 555 5416,Alive,P0380,GautengProvincialHIS,Africa
+381,Brandon,Mahlangu,1984-07-16,Male,"3831 Chris Hani Road, Roodepoort, Johannesburg, 1724",+27 71 555 4210,Bongani Mahlangu,+27 73 555 1350,Alive,P0381,GautengProvincialHIS,Africa
+382,Hendrik,Mabaso,1976-12-12,Male,"4789 Louis Botha Avenue, Soweto, Johannesburg, 1804",+27 72 555 7570,Joyce Mabaso,+27 82 555 7370,Alive,P0382,GautengProvincialHIS,Africa
+383,Ashwin,Moloi,1992-08-19,Male,"3386 Jan Smuts Avenue, Kempton Park, Johannesburg, 1619",+27 83 555 0459,Lucky Moloi,+27 79 555 5956,Alive,P0383,GautengProvincialHIS,Africa
+384,Michael,Maluleke,1964-12-29,Male,"4819 Louis Botha Avenue, Alexandra, Johannesburg, 2090",+27 71 555 8774,,,Deceased,P0384,GautengProvincialHIS,Africa
+385,Mbali,Kruger,1980-08-09,Female,"3136 Acacia Lane, Katlehong, Johannesburg, 1431",+27 78 555 3605,Joyce Kruger,+27 79 555 2812,Alive,P0385,GautengProvincialHIS,Africa
+386,Siyabonga,Moloi,1960-11-06,Male,"4923 Jacaranda Crescent, Mamelodi, Johannesburg, 0122",+27 83 555 0374,Musa Moloi,+27 71 555 8462,Alive,P0386,GautengProvincialHIS,Africa
+387,Vusi,Joubert,1971-11-22,Male,"3632 Acacia Lane, Randburg, Johannesburg, 2194",+27 79 555 7500,Grace Joubert,+27 72 555 7548,Alive,P0387,GautengProvincialHIS,Africa
+388,Lungelo,Williams,1982-06-04,Male,"3728 Mooi Street, Midrand, Johannesburg, 1685",+27 72 555 2836,Sipho Williams,+27 83 555 1792,Alive,P0388,GautengProvincialHIS,Africa
+389,Pieter,Masilela,1959-12-24,Male,"2613 Jacaranda Crescent, Boksburg, Johannesburg, 1459",,Ravi Masilela,+27 71 555 5456,Alive,P0389,GautengProvincialHIS,Africa
+390,Ayesha,Mazibuko,2002-05-17,Female,"4984 Church Street, Randburg, Johannesburg, 2194",+27 73 555 2288,Nandi Mazibuko,+27 71 555 3861,Alive,P0390,GautengProvincialHIS,Africa
+391,Bongani,Maluleke,1987-01-01,Male,"4561 Church Street, Tembisa, Johannesburg, 1632",+27 71 555 7638,Ayanda Maluleke,+27 83 555 4153,Alive,P0391,GautengProvincialHIS,Africa
+392,Mercy,Joubert,1996-03-08,Female,"4719 Acacia Lane, Boksburg, Johannesburg, 1459",+27 78 555 7716,Joyce Joubert,+27 76 555 6443,Alive,P0392,GautengProvincialHIS,Africa
+393,Chantelle,Sithole,1961-05-28,Female,"261 Klipspruit Valley Road, Diepsloot, Johannesburg, 2189",+27 79 555 8146,Willem Sithole,+27 72 555 8670,Alive,P0393,GautengProvincialHIS,Africa
+394,Lwazi,Chauke,1984-11-30,Male,"4394 Mooi Street, Soweto, Johannesburg, 1804",+27 76 555 5388,Pravin Chauke,+27 73 555 7541,Alive,P0394,GautengProvincialHIS,Africa
+395,Mpho,Mohamed,2006-06-29,Male,"2512 Jan Smuts Avenue, Soweto, Johannesburg, 1804",,Chantelle Mohamed,+27 79 555 2831,Deceased,P0395,GautengProvincialHIS,Africa
+396,Palesa,Khumalo,1979-04-30,Female,"4377 Umthombo Street, Mamelodi, Johannesburg, 0122",+27 60 555 8378,Musa Khumalo,+27 71 555 7676,Alive,P0396,GautengProvincialHIS,Africa
+397,Bongani,Mahlangu,1985-09-30,Male,"4064 Commissioner Street, Soweto, Johannesburg, 1804",+27 83 555 1927,Pravin Mahlangu,+27 60 555 2224,Alive,P0397,GautengProvincialHIS,Africa
+398,Chantelle,Moloi,1990-02-25,Female,"1518 Church Street, Lenasia, Johannesburg, 1827",+27 76 555 4020,Pieter Moloi,+27 83 555 4471,Alive,P0398,GautengProvincialHIS,Africa
+399,Kabelo,Chauke,1972-03-24,Male,"3387 Jacaranda Crescent, Kempton Park, Johannesburg, 1619",+27 81 555 9891,Fatima Chauke,+27 71 555 8889,Alive,P0399,GautengProvincialHIS,Africa
+400,Sarah,Maluleke,1994-01-29,Female,"1081 Church Street, Boksburg, Johannesburg, 1459",,Grace Maluleke,+27 83 555 1177,Alive,P0400,GautengProvincialHIS,Africa
+401,Dineo,Radebe,1942-03-02,Female,"3623 Mooi Street, Lenasia, Johannesburg, 1827",+27 73 555 0700,Themba Radebe,+27 60 555 9299,Alive,P0401,GautengProvincialHIS,Africa
+402,Thandi,Dlamini,1975-06-05,Female,"3414 Marula Close, Thokoza, Johannesburg, 1426",+27 71 555 6286,Kavitha Dlamini,+27 76 555 0464,Alive,P0402,GautengProvincialHIS,Africa
+403,Busisiwe,Venter,1969-12-01,Female,"3200 Marula Close, Tembisa, Johannesburg, 1632",+27 78 555 7167,,,Alive,P0403,GautengProvincialHIS,Africa
+404,Pravin,Radebe,1975-11-28,Male,"4972 Main Road, Katlehong, Johannesburg, 1431",+27 71 555 9901,Kavitha Radebe,+27 72 555 6319,Deceased,P0404,GautengProvincialHIS,Africa
+405,David,du Plessis,1977-06-15,Male,"638 Jacaranda Crescent, Kempton Park, Johannesburg, 1619",+27 72 555 0642,Siyabonga du Plessis,+27 81 555 8674,Alive,P0405,GautengProvincialHIS,Africa
+406,Palesa,Maseko,1966-03-12,Female,"91 Mooi Street, Boksburg, Johannesburg, 1459",+27 73 555 0287,Johan Maseko,+27 76 555 2259,Alive,P0406,GautengProvincialHIS,Africa
+408,Puleng,Ndlovu,1963-04-02,Female,"4452 Protea Street, Thokoza, Johannesburg, 1426",+27 82 555 0207,Kavitha Ndlovu,+27 76 555 8311,Alive,P0408,GautengProvincialHIS,Africa
+409,Ayesha,Nxumalo,1954-12-21,Female,"925 Beyers Naude Drive, Tembisa, Johannesburg, 1632",+27 79 555 1719,Nokuthula Nxumalo,+27 76 555 6981,Alive,P0409,GautengProvincialHIS,Africa
+410,Dineo,Jacobs,1939-06-02,Female,"2937 Rivonia Road, Mamelodi, Johannesburg, 0122",+27 72 555 1799,Jabulani Jacobs,+27 78 555 7638,Alive,P0410,GautengProvincialHIS,Africa
+411,Zanele,Phiri,1982-01-22,Female,"4119 Marula Close, Thokoza, Johannesburg, 1426",+27 78 555 4616,Charlene Phiri,+27 81 555 3199,Alive,P0411,GautengProvincialHIS,Africa
+412,Jacques,Petersen,1987-04-06,Male,"2055 Commissioner Street, Kempton Park, Johannesburg, 1619",+27 73 555 5928,Ravi Petersen,+27 73 555 1454,Alive,P0412,GautengProvincialHIS,Africa
+413,Kagiso,Botha,1975-04-29,Male,"4241 Acacia Lane, Midrand, Johannesburg, 1685",+27 83 555 1617,Kavitha Botha,+27 79 555 2951,Alive,P0413,GautengProvincialHIS,Africa
+414,Naledi,Jacobs,1957-05-29,Female,"1258 Mooi Street, Diepsloot, Johannesburg, 2189",+27 71 555 4824,Zola Jacobs,+27 78 555 5360,Alive,P0414,GautengProvincialHIS,Africa
+415,Faith,Mokoena,2004-10-03,Female,"3151 Jan Smuts Avenue, Kempton Park, Johannesburg, 1619",+27 78 555 0289,Nokuthula Mokoena,+27 76 555 5916,Alive,P0415,GautengProvincialHIS,Africa
+416,Gift,Radebe,1956-03-21,Male,"4411 Vilakazi Street, Soweto, Johannesburg, 1804",+27 60 555 4112,Themba Radebe,+27 76 555 2106,Alive,P0416,GautengProvincialHIS,Africa
+417,Simon,Joubert,1986-03-16,Male,"4065 Marula Close, Lenasia, Johannesburg, 1827",+27 73 555 0312,Thandi Joubert,,Alive,P0417,GautengProvincialHIS,Africa
+418,Mbali,Mokoena,2022-11-18,Female,"1438 Jan Smuts Avenue, Alexandra, Johannesburg, 2090",+27 81 555 5221,Lwazi Mokoena,+27 76 555 8245,Alive,P0418,GautengProvincialHIS,Africa
+419,Pravin,Zulu,2001-11-12,Male,"2235 Chris Hani Road, Roodepoort, Johannesburg, 1724",+27 82 555 5471,Fatima Zulu,+27 81 555 0899,Alive,P0419,GautengProvincialHIS,Africa
+420,Brandon,Mazibuko,2024-06-30,Male,"42 Beyers Naude Drive, Germiston, Johannesburg, 1401",+27 83 555 4297,,,Alive,P0420,GautengProvincialHIS,Africa
+421,Neo,Cele,1967-07-13,Male,"2121 Louis Botha Avenue, Kempton Park, Johannesburg, 1619",,Fatima Cele,+27 83 555 7594,Alive,P0421,GautengProvincialHIS,Africa
+422,Lindiwe,Ndlovu,1999-08-24,Female,"2460 Chris Hani Road, Katlehong, Johannesburg, 1431",+27 78 555 3392,Precious Ndlovu,+27 82 555 3207,Alive,P0422,GautengProvincialHIS,Africa
+423,Themba,Botha,1977-05-21,Male,"1615 Umthombo Street, Randburg, Johannesburg, 2194",+27 81 555 7812,Elmarie Botha,+27 83 555 0621,Alive,P0423,GautengProvincialHIS,Africa
+424,Ebrahim,Modise,2023-05-09,Male,"180 Jacaranda Crescent, Kempton Park, Johannesburg, 1619",,,,Alive,P0424,GautengProvincialHIS,Africa
+425,Zola,van der Merwe,1993-08-27,Male,"2154 Jan Smuts Avenue, Benoni, Johannesburg, 1501",+27 81 555 2355,Zanele van der Merwe,+27 81 555 7384,Alive,P0425,GautengProvincialHIS,Africa
+426,Zola,du Plessis,1971-11-02,Male,"35 Rivonia Road, Alexandra, Johannesburg, 2090",+27 72 555 8955,Musa du Plessis,+27 60 555 1035,Alive,P0426,GautengProvincialHIS,Africa
+427,Kavitha,Maseko,1970-12-31,Female,"1985 Marula Close, Mamelodi, Johannesburg, 0122",+27 72 555 3956,Simon Maseko,+27 81 555 5313,Alive,P0427,GautengProvincialHIS,Africa
+428,Zodwa,Kruger,1964-12-18,Female,,+27 73 555 7507,Thandi Kruger,+27 78 555 0996,Alive,P0428,GautengProvincialHIS,Africa
+429,Grace,Coetzee,1964-01-21,Female,"3241 Chris Hani Road, Diepsloot, Johannesburg, 2189",+27 71 555 5424,Ahmed Coetzee,+27 73 555 2730,Alive,P0429,GautengProvincialHIS,Africa
+430,Mbali,Williams,1952-01-04,Female,"583 Acacia Lane, Benoni, Johannesburg, 1501",+27 71 555 5890,Thandi Williams,+27 72 555 6180,Alive,P0430,GautengProvincialHIS,Africa
+431,Zanele,Pretorius,1955-10-18,Female,"4390 Louis Botha Avenue, Roodepoort, Johannesburg, 1724",+27 76 555 1682,Sibusiso Pretorius,+27 78 555 1632,Alive,P0431,GautengProvincialHIS,Africa
+432,David,Chauke,1958-01-07,Male,"3285 Church Street, Kempton Park, Johannesburg, 1619",+27 72 555 5740,Chantelle Chauke,+27 81 555 0840,Alive,P0432,GautengProvincialHIS,Africa
+433,Lwazi,Sibiya,1971-05-01,Male,"3142 Klipspruit Valley Road, Midrand, Johannesburg, 1685",+27 72 555 4099,Lungelo Sibiya,+27 72 555 5515,Alive,P0433,GautengProvincialHIS,Africa
+434,Sarah,Lekganyane,1957-04-20,Female,"4910 Louis Botha Avenue, Germiston, Johannesburg, 1401",+27 73 555 4268,,,Alive,P0434,GautengProvincialHIS,Africa
+435,Andile,Essop,1955-02-04,Male,"1906 Main Road, Tembisa, Johannesburg, 1632",+27 83 555 1511,Fatima Essop,+27 73 555 1870,Alive,P0435,GautengProvincialHIS,Africa
+436,Elizabeth,Kruger,1956-05-08,Female,"4648 Commissioner Street, Boksburg, Johannesburg, 1459",+27 83 555 0609,Lerato Kruger,+27 79 555 4892,Alive,P0436,GautengProvincialHIS,Africa
+437,Priya,Lekganyane,1964-08-06,Female,"1079 Louis Botha Avenue, Randburg, Johannesburg, 2194",+27 83 555 1328,Thabo Lekganyane,+27 82 555 4709,Alive,P0437,GautengProvincialHIS,Africa
+438,Zainab,Maluleke,1980-12-12,Female,"3825 Louis Botha Avenue, Germiston, Johannesburg, 1401",+27 82 555 3522,Thandi Maluleke,+27 76 555 0070,Alive,P0438,GautengProvincialHIS,Africa
+439,Blessing,Motaung,1988-10-09,Male,"3735 Vilakazi Street, Boksburg, Johannesburg, 1459",,Zanele Motaung,+27 72 555 6890,Alive,P0439,GautengProvincialHIS,Africa
+440,Sanet,Nxumalo,1964-08-01,Female,"4944 Umthombo Street, Alexandra, Johannesburg, 2090",+27 81 555 1394,Zodwa Nxumalo,+27 79 555 6701,Alive,P0440,GautengProvincialHIS,Africa
+441,Gift,Joubert,1976-08-17,Male,"4909 Umthombo Street, Midrand, Johannesburg, 1685",+27 76 555 5381,Ravi Joubert,+27 83 555 2812,Alive,P0441,GautengProvincialHIS,Africa
+442,Themba,Moloi,1989-10-13,Male,"4342 Vilakazi Street, Mamelodi, Johannesburg, 0122",+27 60 555 9583,Boitumelo Moloi,+27 79 555 4185,Alive,P0442,GautengProvincialHIS,Africa
+443,Andile,Mokwena,1973-01-08,Male,"2373 Louis Botha Avenue, Alexandra, Johannesburg, 2090",+27 78 555 1951,Siyabonga Mokwena,+27 72 555 8654,Alive,P0443,GautengProvincialHIS,Africa
+446,Mercy,Mahlangu,1947-09-19,Female,"452 Vilakazi Street, Benoni, Johannesburg, 1501",+27 71 555 4361,Hendrik Mahlangu,+27 81 555 4375,Alive,P0446,GautengProvincialHIS,Africa
+448,Anna,Shabalala,2003-12-01,Female,"3700 Commissioner Street, Diepsloot, Johannesburg, 2189",+27 82 555 1448,Xolani Shabalala,+27 71 555 8672,Alive,P0448,GautengProvincialHIS,Africa
+449,Chantelle,Williams,1972-05-07,Female,"4100 Jacaranda Crescent, Lenasia, Johannesburg, 1827",+27 71 555 2967,,,Alive,P0449,GautengProvincialHIS,Africa
+450,Thandeka,Venter,1986-11-24,Female,"1450 Vilakazi Street, Kempton Park, Johannesburg, 1619",+27 73 555 6973,Mercy Venter,+27 82 555 0149,Alive,P0450,GautengProvincialHIS,Africa
+451,Tshepo,Smith,1984-04-06,Male,,+27 79 555 9156,Pieter Smith,+27 78 555 4625,Alive,P0451,GautengProvincialHIS,Africa
+452,Brandon,Sithole,1948-08-06,Male,"551 Church Street, Roodepoort, Johannesburg, 1724",,Zola Sithole,+27 83 555 8418,Alive,P0452,GautengProvincialHIS,Africa
+453,Nomvula,Maseko,1944-01-17,Female,"745 Vilakazi Street, Midrand, Johannesburg, 1685",+27 71 555 0303,Lerato Maseko,+27 78 555 0293,Alive,P0453,GautengProvincialHIS,Africa
+454,Elmarie,Cele,1980-05-07,Female,"1471 Jacaranda Crescent, Kempton Park, Johannesburg, 1619",+27 79 555 2202,Sanet Cele,+27 71 555 6725,Alive,P0454,GautengProvincialHIS,Africa
+455,Thandeka,Moodley,1991-07-31,Female,"3486 Umthombo Street, Midrand, Johannesburg, 1685",+27 81 555 5894,Khanyisile Moodley,+27 78 555 6679,Alive,P0455,GautengProvincialHIS,Africa
+456,Peter,Smith,1966-10-27,Male,"3538 Church Street, Germiston, Johannesburg, 1401",+27 81 555 4750,David Smith,+27 83 555 6823,Alive,P0456,GautengProvincialHIS,Africa
+457,Hendrik,Kruger,1983-02-25,Male,"100 Beyers Naude Drive, Roodepoort, Johannesburg, 1724",+27 83 555 0406,,,Alive,P0457,GautengProvincialHIS,Africa
+458,Karabo,Baloyi,1964-12-25,Female,"3718 Umthombo Street, Boksburg, Johannesburg, 1459",+27 76 555 8751,Ashwin Baloyi,+27 83 555 7667,Alive,P0458,GautengProvincialHIS,Africa
+459,Zola,Coetzee,1993-03-28,Male,"1959 Protea Street, Mamelodi, Johannesburg, 0122",+27 81 555 5447,,,Alive,P0459,GautengProvincialHIS,Africa
+460,Pravin,Pretorius,1974-06-30,Male,"1322 Mooi Street, Tembisa, Johannesburg, 1632",+27 82 555 8383,Pravin Pretorius,+27 76 555 3307,Alive,P0460,GautengProvincialHIS,Africa
+461,Willem,Baloyi,1978-09-19,Male,"4178 Beyers Naude Drive, Tembisa, Johannesburg, 1632",+27 72 555 8197,Riaan Baloyi,+27 73 555 7392,Alive,P0461,GautengProvincialHIS,Africa
+463,Willem,Radebe,1965-04-27,Male,"956 Louis Botha Avenue, Thokoza, Johannesburg, 1426",+27 71 555 0937,Tariq Radebe,+27 83 555 2363,Alive,P0463,GautengProvincialHIS,Africa
+464,Sipho,Mahlangu,1962-06-09,Male,"2320 Protea Street, Germiston, Johannesburg, 1401",+27 82 555 9945,Tariq Mahlangu,+27 81 555 4899,Alive,P0464,GautengProvincialHIS,Africa
+465,Thandeka,Mabaso,1974-05-13,Female,"659 Marula Close, Lenasia, Johannesburg, 1827",+27 79 555 0083,Siyabonga Mabaso,+27 73 555 0662,Alive,P0465,GautengProvincialHIS,Africa
+466,Ryan,Sibiya,1981-11-09,Male,"2057 Rivonia Road, Roodepoort, Johannesburg, 1724",+27 78 555 8688,Megan Sibiya,+27 72 555 9192,Alive,P0466,GautengProvincialHIS,Africa
+467,Elmarie,Maluleke,1968-05-19,Female,,+27 73 555 1873,,,Alive,P0467,GautengProvincialHIS,Africa
+468,Vusi,Sibiya,1964-09-05,Male,"3624 Church Street, Diepsloot, Johannesburg, 2189",+27 79 555 6170,,,Alive,P0468,GautengProvincialHIS,Africa
+469,Joyce,Ngcobo,1962-03-27,Female,"2292 Umthombo Street, Thokoza, Johannesburg, 1426",,Blessing Ngcobo,+27 82 555 8962,Alive,P0469,GautengProvincialHIS,Africa
+470,Joyce,Maseko,1968-07-29,Female,"2297 Louis Botha Avenue, Soweto, Johannesburg, 1804",+27 78 555 3153,Mbali Maseko,+27 72 555 7589,Alive,P0470,GautengProvincialHIS,Africa
+471,Ryan,Jacobs,1966-01-22,Male,"2269 Chris Hani Road, Randburg, Johannesburg, 2194",+27 76 555 2128,Kagiso Jacobs,+27 73 555 7442,Alive,P0471,GautengProvincialHIS,Africa
+472,Karabo,du Plessis,1996-08-14,Female,"2120 Louis Botha Avenue, Kempton Park, Johannesburg, 1619",+27 76 555 7655,Puleng du Plessis,+27 76 555 2562,Alive,P0472,GautengProvincialHIS,Africa
+473,Busisiwe,Naidoo,1959-02-28,Female,"2411 Louis Botha Avenue, Alexandra, Johannesburg, 2090",+27 81 555 6346,Boitumelo Naidoo,+27 78 555 2359,Alive,P0473,GautengProvincialHIS,Africa
+474,Lucky,Zulu,1972-08-18,Male,"3325 Jacaranda Crescent, Soweto, Johannesburg, 1804",,Tariq Zulu,+27 83 555 3185,Alive,P0474,GautengProvincialHIS,Africa
+475,Teboho,Zulu,1977-08-13,Male,"34 Acacia Lane, Katlehong, Johannesburg, 1431",+27 76 555 8379,Khanyisile Zulu,+27 83 555 3582,Alive,P0475,GautengProvincialHIS,Africa
+476,Boitumelo,Mnisi,1992-01-16,Female,"2522 Chris Hani Road, Midrand, Johannesburg, 1685",,,,Alive,P0476,GautengProvincialHIS,Africa
+477,Fatima,Moloi,1946-12-15,Female,"1178 Jan Smuts Avenue, Diepsloot, Johannesburg, 2189",+27 71 555 6251,Johan Moloi,+27 76 555 2832,Alive,P0477,GautengProvincialHIS,Africa
+478,Chantelle,Shabalala,1989-09-19,Female,"4790 Umthombo Street, Boksburg, Johannesburg, 1459",+27 76 555 0963,Given Shabalala,+27 81 555 7351,Alive,P0478,GautengProvincialHIS,Africa
+479,Priya,Moodley,1982-10-08,Female,"1516 Jan Smuts Avenue, Alexandra, Johannesburg, 2090",+27 79 555 6031,,,Alive,P0479,GautengProvincialHIS,Africa
+480,Nthabiseng,Phiri,1961-07-13,Female,"3799 Klipspruit Valley Road, Thokoza, Johannesburg, 1426",+27 60 555 9020,Fatima Phiri,+27 79 555 6676,Alive,P0480,GautengProvincialHIS,Africa
+481,Precious,Botha,1958-03-14,Female,"2020 Acacia Lane, Lenasia, Johannesburg, 1827",+27 82 555 3684,,,Alive,P0481,GautengProvincialHIS,Africa
+482,Kabelo,Shabalala,1967-02-24,Male,"1558 Umthombo Street, Thokoza, Johannesburg, 1426",+27 76 555 1991,Bongani Shabalala,+27 78 555 0304,Alive,P0482,GautengProvincialHIS,Africa
+483,Tariq,Modise,1985-04-28,Male,"2791 Beyers Naude Drive, Mamelodi, Johannesburg, 0122",,Zainab Modise,+27 83 555 9505,Alive,P0483,GautengProvincialHIS,Africa
+485,Joyce,Joubert,1970-08-02,Female,"76 Chris Hani Road, Germiston, Johannesburg, 1401",+27 72 555 6459,Busisiwe Joubert,+27 72 555 6271,Alive,P0485,GautengProvincialHIS,Africa
+486,Teboho,Maluleke,1953-07-24,Male,"2185 Umthombo Street, Midrand, Johannesburg, 1685",+27 72 555 2748,Craig Maluleke,+27 78 555 1855,Alive,P0486,GautengProvincialHIS,Africa
+487,Boitumelo,Moodley,1987-10-28,Female,"3587 Jacaranda Crescent, Tembisa, Johannesburg, 1632",+27 72 555 8384,Tshepo Moodley,+27 60 555 2171,Alive,P0487,GautengProvincialHIS,Africa
+488,Brandon,Ngwenya,1964-01-01,Male,"4606 Main Road, Kempton Park, Johannesburg, 1619",+27 81 555 7916,Sibusiso Ngwenya,+27 82 555 4459,Alive,P0488,GautengProvincialHIS,Africa
+489,Ryan,Sithole,2005-10-24,Male,"689 Beyers Naude Drive, Germiston, Johannesburg, 1401",+27 82 555 3387,Nomvula Sithole,+27 72 555 1282,Alive,P0489,GautengProvincialHIS,Africa
+490,Tariq,Sithole,1943-11-07,Male,,+27 76 555 7906,Lungelo Sithole,+27 76 555 0119,Alive,P0490,GautengProvincialHIS,Africa
+491,Kabelo,Naidoo,1959-11-16,Male,,+27 73 555 5121,Willem Naidoo,+27 81 555 6147,Alive,P0491,GautengProvincialHIS,Africa
+492,Ayesha,Mahlangu,2015-01-07,Female,"4345 Beyers Naude Drive, Randburg, Johannesburg, 2194",+27 78 555 3356,Shanthi Mahlangu,+27 60 555 1129,Alive,P0492,GautengProvincialHIS,Africa
+493,Ebrahim,Ngwenya,1998-11-14,Male,"4861 Jan Smuts Avenue, Soweto, Johannesburg, 1804",+27 79 555 3069,Tariq Ngwenya,+27 71 555 6869,Alive,P0493,GautengProvincialHIS,Africa
+494,Jacques,Moodley,1962-09-11,Male,"2289 Louis Botha Avenue, Randburg, Johannesburg, 2194",+27 83 555 5142,Sanet Moodley,+27 76 555 9878,Alive,P0494,GautengProvincialHIS,Africa
+495,Ayanda,Mazibuko,1960-01-16,Female,"956 Vilakazi Street, Kempton Park, Johannesburg, 1619",+27 82 555 3864,Marike Mazibuko,+27 76 555 4874,Alive,P0495,GautengProvincialHIS,Africa
+497,Ryan,Venter,1960-08-02,Male,"3807 Klipspruit Valley Road, Thokoza, Johannesburg, 1426",,Elizabeth Venter,+27 78 555 6924,Alive,P0497,GautengProvincialHIS,Africa
+498,Puleng,Modise,1961-11-28,Female,"3381 Mooi Street, Thokoza, Johannesburg, 1426",+27 81 555 4600,Ravi Modise,+27 73 555 3713,Alive,P0498,GautengProvincialHIS,Africa
+499,Pieter,Govender,1976-05-13,Male,,+27 83 555 7630,Kagiso Govender,+27 81 555 2402,Alive,P0499,GautengProvincialHIS,Africa
+500,Naledi,Reddy,1953-05-26,Female,"2972 Acacia Lane, Boksburg, Johannesburg, 1459",+27 73 555 5524,Busisiwe Reddy,+27 83 555 4505,Deceased,P0500,GautengProvincialHIS,Africa
+501,Zola,Joubert,1977-07-26,Male,"2070 Mooi Street, Randburg, Johannesburg, 2194",+27 82 555 1507,Teboho Joubert,+27 72 555 7519,Alive,P0501,GautengProvincialHIS,Africa
+502,David,Tshabalala,1985-02-27,Male,"996 Jan Smuts Avenue, Boksburg, Johannesburg, 1459",+27 60 555 8777,Kabelo Tshabalala,+27 76 555 8969,Alive,P0502,GautengProvincialHIS,Africa
+503,Precious,Radebe,1941-05-27,Female,"712 Protea Street, Kempton Park, Johannesburg, 1619",+27 79 555 3644,Charlene Radebe,+27 83 555 9471,Alive,P0503,GautengProvincialHIS,Africa
+504,Lindiwe,Masilela,1984-06-01,Female,"4641 Mooi Street, Alexandra, Johannesburg, 2090",+27 82 555 5076,Naledi Masilela,+27 76 555 4883,Alive,P0504,GautengProvincialHIS,Africa
+505,Kagiso,Mnisi,1949-06-11,Male,"725 Acacia Lane, Boksburg, Johannesburg, 1459",+27 79 555 1111,Willem Mnisi,+27 79 555 1884,Alive,P0505,GautengProvincialHIS,Africa
+506,Nandi,Nel,1998-01-27,Female,"3784 Protea Street, Tembisa, Johannesburg, 1632",+27 72 555 4739,Siyabonga Nel,+27 72 555 9695,Alive,P0506,GautengProvincialHIS,Africa
+507,Musa,Coetzee,2021-02-02,Male,,,Musa Coetzee,+27 73 555 4142,Alive,P0507,GautengProvincialHIS,Africa
+508,Johan,Botha,1966-07-12,Male,"4700 Beyers Naude Drive, Katlehong, Johannesburg, 1431",,David Botha,+27 79 555 3222,Alive,P0508,GautengProvincialHIS,Africa
+509,Pieter,Mathebula,1975-06-14,Male,"2637 Klipspruit Valley Road, Lenasia, Johannesburg, 1827",,Michelle Mathebula,+27 83 555 8688,Alive,P0509,GautengProvincialHIS,Africa
+510,Sipho,Moodley,1954-03-18,Male,"1845 Marula Close, Katlehong, Johannesburg, 1431",+27 73 555 4583,Sipho Khumalo,+27 82 555 0494,Alive,P0510,GautengProvincialHIS,Africa
+511,Lwazi,Botha,2005-05-01,Male,"18 Klipspruit Valley Road, Kempton Park, Johannesburg, 1619",+27 60 555 6534,,,Alive,P0511,GautengProvincialHIS,Africa
+512,Puleng,Baloyi,1979-11-03,Female,"2828 Vilakazi Street, Lenasia, Johannesburg, 1827",+27 73 555 9340,,,Alive,P0512,GautengProvincialHIS,Africa
+513,Teboho,Sibiya,1958-12-13,Male,"1774 Chris Hani Road, Kempton Park, Johannesburg, 1619",+27 83 555 9215,Sarah Sibiya,+27 79 555 4690,Alive,P0513,GautengProvincialHIS,Africa
+514,Lindiwe,Nxumalo,2006-05-15,Female,"2962 Commissioner Street, Boksburg, Johannesburg, 1459",+27 81 555 4667,Nomvula Nxumalo,+27 81 555 8662,Alive,P0514,GautengProvincialHIS,Africa
+516,Naledi,Cele,2024-07-03,Female,,+27 82 555 1394,Neo Cele,+27 76 555 1539,Alive,P0516,GautengProvincialHIS,Africa
+517,Mbali,Steyn,1979-12-30,Female,"4277 Rivonia Road, Alexandra, Johannesburg, 2090",+27 83 555 4083,Grace Steyn,+27 73 555 2666,Alive,P0517,GautengProvincialHIS,Africa
+518,Ravi,Mabaso,1991-12-07,Male,"384 Umthombo Street, Katlehong, Johannesburg, 1431",+27 82 555 5575,,,Alive,P0518,GautengProvincialHIS,Africa
+519,Johan,Chauke,1957-12-03,Male,"1776 Main Road, Lenasia, Johannesburg, 1827",+27 71 555 8920,Katlego Chauke,+27 76 555 7766,Alive,P0519,GautengProvincialHIS,Africa
+520,Mbali,Nel,1988-12-19,Female,"2 Commissioner Street, Randburg, Johannesburg, 2194",+27 83 555 4257,Grace Nel,+27 81 555 0855,Alive,P0520,GautengProvincialHIS,Africa

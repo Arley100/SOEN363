@@ -1,0 +1,78 @@
+# Source A - Dublin Community Hospital (Europe / Ireland)
+# Delimiter: '|' ; first non-comment line is the header ; one record per line
+# Timestamps: MM/DD/YYYY hh:mm AM/PM, local time Europe/Dublin ; temperature in Fahrenheit
+STAFF_ID|LAST_NAME|FIRST_NAME|POSITION
+1|Roy|Mia|RN
+2|Gauthier|Hannah|RN
+3|Roy|Megan|RN
+4|Roy|Ava|RN
+5|MacDonald|Liam|RN
+6|Murphy|Hannah|RN
+7|Smith|Logan|RN
+8|Hughes|Chloe|RN
+9|Cote|Nathan|RN
+10|Thompson|Logan|RN
+11|Anderson|Abigail|RN
+12|Lavoie|Evan|RN
+13|Thompson|Ava|RN
+14|Gauthier|Leah|RN
+15|Fortin|Ryan|RN
+16|Tremblay|Megan|RN
+17|Thompson|Evan|RN
+18|MacDonald|Zoe|RN
+19|Gagnon|Nathan|RN
+20|Wilson|Caleb|RN
+21|Martin|Emma|RN
+22|White|Evan|RN
+23|Anderson|Mia|RN
+24|Cote|Leah|RN
+25|Roy|Claire|RN  
+26|Thompson|Logan|  RN 
+27|Cote|Emma|RN
+28|Cote|Nathan|RN
+29|Roy|Hannah|MD
+30|Cote|Jacob|MD
+31|Bouchard|Sophie|MD
+32|Brown|Megan|MD
+33|Fraser|Logan|MD
+34|Campbell|Caleb|MD
+35|Lavoie|Zoe|MD
+36|Tremblay|Evan|MD
+37|Wilson|Olivia|MD
+38|Roy|Noah|MD
+39|Morin|Emma|MD
+40|Lavoie|Jacob|MD
+41|Tremblay|Nathan|MD
+42|Roy|Nathan|MD
+43|MacDonald|Tyler|MD
+44|Thompson|Chloe|MD
+45|MacDonald|Grace|MD
+46|Tremblay|Olivia|MD
+47|MacDonald|Jacob|MD
+48|Kelly|Jacob|MD
+49|Murphy|Caleb|MD
+50|MacDonald|Nora|MD
+51|Lavoie|Dylan|MD
+52|Kelly|Olivia|MD
+53|Thompson  |Olivia|MD
+54|Murphy|Mia|MD  
+55|Gauthier|Noah|MD
+56|Kelly|Chloe|MD
+57|White|Nathan|SURG
+58|Brown|Megan|SURG
+59|Roy|Ava|SURG
+60|Walsh|Connor|SURG
+61|Lavoie|Nathan|SURG
+62|fraser|Emma|SURG
+63|Kelly|Owen|SURG
+64|Thompson|Grace|SURG
+65|White  |Abigail|SURG
+66|Walsh|Ava|SURG
+67|Fortin|Zoe|RAD TECH
+68|Campbell|Nathan|RAD TECH
+69|Taylor|Ethan|RAD TECH
+70|Cote|Megan|RAD TECH
+71|Fortin|Tyler|RAD TECH
+72|Taylor|Mia|RAD TECH
+73|White|Ethan|RAD TECH
+74|Fraser|Liam|RAD TECH

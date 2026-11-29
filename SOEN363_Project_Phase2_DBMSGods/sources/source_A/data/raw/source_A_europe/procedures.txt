@@ -1,0 +1,171 @@
+# Source A - Dublin Community Hospital (Europe / Ireland)
+# Delimiter: '|' ; first non-comment line is the header ; one record per line
+# Timestamps: MM/DD/YYYY hh:mm AM/PM, local time Europe/Dublin ; temperature in Fahrenheit
+PROC_ID|ADM_ID|PROC_NAME|PROC_DT
+4000|1001|Coronary artery bypass graft|12/22/2023 04:57 PM
+4001|1007|Video-assisted lobectomy|01/26/2023 04:58 PM
+4002|1010|Right hemicolectomy|02/28/2024 10:28 AM
+4003|1011|Video-assisted lobectomy|08/08/2024 08:13 AM
+4004|1013|Laparoscopic appendectomy|10/23/2023 05:16 PM
+4005|1015|Right hemicolectomy|01/13/2024 02:31 PM
+4006|1021|Aortic valve replacement|02/10/2024 12:57 AM
+4007|1023|Percutaneous coronary intervention|06/18/2023 06:47 AM
+4008|1025|Upper GI endoscopy with hemostasis|03/30/2023 09:22 PM
+4009|1026|Percutaneous coronary intervention|12/06/2023 08:01 PM
+4010|1031|Laparoscopic cholecystectomy|02/26/2024 11:54 AM
+4011|1039|Percutaneous coronary intervention|10/13/2025 06:42 AM
+4012|1041|Carotid endarterectomy|05/05/2023 06:07 AM
+4013|1042|Carotid endarterectomy|04/05/2023 04:33 AM
+4014|1058|Video-assisted lobectomy|01/28/2024 07:35 AM
+4015|1061|Carotid endarterectomy|10/11/2023 06:35 AM
+4016|1066|Total knee arthroplasty|01/31/2024 02:05 PM
+4017|1067|Video-assisted lobectomy|07/10/2024 10:13 AM
+4018|1073|Percutaneous coronary intervention|08/08/2024 04:41 PM
+4019|1077|Laparoscopic cholecystectomy|05/29/2023 03:10 PM
+4020|1082|Total knee arthroplasty|03/31/2024 03:19 PM
+4021|1083|Coronary artery bypass graft|07/24/2024 08:36 AM
+4022|1088|Aortic valve replacement|07/22/2024 01:35 PM
+4023|1090|Right hemicolectomy|04/29/2025 03:05 PM
+4024|1091|Right hemicolectomy|07/21/2025 12:57 AM
+4025|1096|Carotid endarterectomy|04/07/2024 03:44 AM
+4026|1098|Total knee arthroplasty|07/23/2024 11:12 AM
+4027|1107|Percutaneous coronary intervention|11/21/2023 06:57 PM
+4028|1110|Right hemicolectomy|07/05/2023 10:37 PM
+4029|1113|Laparoscopic appendectomy|10/26/2024 05:17 PM
+4030|1114|Carotid endarterectomy|01/20/2025 10:32 PM
+4031|1116|Percutaneous coronary intervention|05/17/2024 07:02 PM
+4032|1121|Percutaneous coronary intervention|11/09/2023 04:03 AM
+4033|1124|Carotid endarterectomy|05/07/2024 03:24 PM
+4034|1126|Right hemicolectomy|12/25/2024 11:42 PM
+4035|1128|Total knee arthroplasty|12/28/2023 04:58 AM
+4036|1132|Total knee arthroplasty|09/08/2024 01:39 AM
+4037|1133|Right hemicolectomy|11/07/2024 09:12 AM
+4038|1134|Percutaneous coronary intervention|06/08/2023 11:40 PM
+4039|1135|Percutaneous coronary intervention|10/30/2023 11:08 AM
+4040|1142|Carotid endarterectomy|01/01/2024 07:05 PM
+4041|1144|Carotid endarterectomy|06/07/2023 10:03 PM
+4042|1147|Carotid endarterectomy|08/23/2023 01:37 AM
+4043|1152|Laparoscopic cholecystectomy|11/26/2023 09:58 PM
+4044|1156|Laparoscopic cholecystectomy|01/12/2024 12:09 AM
+4045|1158|Coronary artery bypass graft|05/25/2024 05:09 AM
+4046|1161|Carotid endarterectomy|03/22/2024 10:14 AM
+4047|1170|Carotid endarterectomy|03/16/2025 01:15 AM
+4048|1178|Total knee arthroplasty|11/30/2023 12:41 PM
+4049|1185|Aortic valve replacement|06/16/2024 04:13 PM
+4050|1186|Video-assisted lobectomy|01/27/2023 02:28 PM
+4051|1187|Video-assisted lobectomy|12/19/2023 02:54 PM
+4052|1192|Total knee arthroplasty|07/28/2024 04:38 AM
+4053|1194|Video-assisted lobectomy|02/25/2025 08:52 AM
+4054|1195|Right hemicolectomy|04/15/2023 09:45 PM
+4055|1197|Aortic valve replacement|04/16/2023 10:09 AM
+4056|1198|Coronary artery bypass graft|03/09/2023 03:36 PM
+4057|1199|Right hemicolectomy|05/09/2024 10:47 AM
+4058|1202|Percutaneous coronary intervention|05/16/2024 02:31 AM
+4059|1204|Video-assisted lobectomy|11/21/2024 10:51 AM
+4060|1210|Aortic valve replacement|06/20/2024 10:42 PM
+4061|1211|Percutaneous coronary intervention|11/05/2024 05:34 PM
+4062|1212|Total knee arthroplasty|02/21/2023 03:28 PM
+4063|1213|Aortic valve replacement|06/28/2024 08:50 AM
+4064|1215|Video-assisted lobectomy|06/03/2024 05:07 AM
+4065|1219|Coronary artery bypass graft|05/08/2023 08:36 PM
+4066|1223|Percutaneous coronary intervention|11/13/2024 05:10 PM
+4067|1224|Total knee arthroplasty|02/11/2025 12:17 PM
+4068|1229|Laparoscopic cholecystectomy|12/31/2023 05:40 PM
+4069|1239|Carotid endarterectomy|06/26/2023 12:04 PM
+4070|1245|Total knee arthroplasty|05/03/2024 11:15 PM
+4071|1250|Aortic valve replacement|11/24/2023 01:44 AM
+4072|1253|Laparoscopic cholecystectomy|03/25/2024 08:12 PM
+4073|1258|Aortic valve replacement|07/04/2023 07:23 PM
+4074|1261|Percutaneous coronary intervention|01/26/2024 04:32 PM
+4075|1263|Hip hemiarthroplasty|10/04/2024 03:59 PM
+4076|1264|Laparoscopic cholecystectomy|11/26/2024 12:55 AM
+4077|1266|Carotid endarterectomy|03/03/2024 02:30 AM
+4078|1267|Laparoscopic cholecystectomy|04/24/2024 06:19 PM
+4079|1273|Total knee arthroplasty|04/09/2024 02:12 PM
+4080|1274|Laparoscopic appendectomy|07/05/2023 06:07 PM
+4081|1282|Percutaneous coronary intervention|11/07/2023 06:37 PM
+4082|1283|Laparoscopic cholecystectomy|12/06/2023 07:21 PM
+4083|1287|Percutaneous coronary intervention|06/05/2024 07:02 PM
+4084|1299|Laparoscopic cholecystectomy|08/15/2024 08:15 PM
+4085|1302|Right hemicolectomy|12/01/2024 01:23 PM
+4086|1304|Aortic valve replacement|04/20/2024 08:17 AM
+4087|1306|Laparoscopic cholecystectomy|09/14/2023 03:30 AM
+4088|1312|Carotid endarterectomy|10/11/2023 10:37 PM
+4089|1318|Right hemicolectomy|08/23/2024 12:54 AM
+4090|1322|Percutaneous coronary intervention|12/10/2023 02:26 AM
+4091|1328|Coronary artery bypass graft|01/23/2024 10:50 PM
+4092|1332|Right hemicolectomy|12/28/2024 04:09 PM
+4093|1336|Laparoscopic appendectomy|07/26/2023 05:44 AM
+4094|1337|Laparoscopic cholecystectomy|04/25/2023 10:20 AM
+4095|1342|Right hemicolectomy|10/23/2024 12:37 PM
+4096|1344|Percutaneous coronary intervention|02/17/2025 09:17 PM
+4097|1355|Total knee arthroplasty|08/29/2024 02:07 PM
+4098|1359|Carotid endarterectomy|07/08/2024 02:50 AM
+4099|1365|Video-assisted lobectomy|04/17/2023 10:05 AM
+4100|1374|Total knee arthroplasty|01/16/2024 01:26 PM
+4101|1378|Percutaneous coronary intervention|11/23/2023 11:37 AM
+4102|1381|Laparoscopic cholecystectomy|05/04/2023 08:53 PM
+4103|1390|Right hemicolectomy|07/23/2023 01:57 AM
+4104|1391|Carotid endarterectomy|01/27/2023 07:22 AM
+4105|1395|Total knee arthroplasty|12/07/2023 04:31 AM
+4106|1403|Hip hemiarthroplasty|04/06/2024 04:04 PM
+4107|1427|Total knee arthroplasty|04/19/2024 10:41 PM
+4108|1429|Total knee arthroplasty|10/12/2023 03:26 PM
+4109|1432|Laparoscopic cholecystectomy|04/13/2023 08:21 PM
+4110|1434|Right hemicolectomy|07/07/2024 06:25 AM
+4111|1436|Laparoscopic appendectomy|10/17/2025 01:00 AM
+4112|1441|Percutaneous coronary intervention|06/22/2024 06:26 PM
+4113|1444|Right hemicolectomy|06/29/2024 05:59 PM
+4114|1445|Hip hemiarthroplasty|09/11/2024 09:20 AM
+4115|1446|Carotid endarterectomy|11/27/2024 02:11 AM
+4116|1453|Laparoscopic cholecystectomy|02/11/2024 10:36 PM
+4117|1457|Laparoscopic cholecystectomy|02/23/2023 01:03 AM
+4118|1458|Right hemicolectomy|06/07/2024 04:44 PM
+4119|1460|Laparoscopic appendectomy|03/07/2024 05:13 AM
+4120|1463|Hip hemiarthroplasty|03/29/2023 03:33 AM
+4121|1464|Right hemicolectomy|08/20/2023 08:15 PM
+4122|1465|Total knee arthroplasty|09/17/2023 10:10 AM
+4123|1466|Percutaneous coronary intervention|11/04/2023 12:06 PM
+4124|1470|Right hemicolectomy|04/16/2024 12:47 PM
+4125|1474|Carotid endarterectomy|01/13/2023 06:09 PM
+4126|1477|Right hemicolectomy|06/03/2023 02:10 PM
+4127|1479|Video-assisted lobectomy|12/01/2023 11:11 PM
+4128|1485|Laparoscopic cholecystectomy|09/29/2024 07:31 PM
+4129|1488|Aortic valve replacement|04/30/2024 09:39 PM
+4130|1489|Total knee arthroplasty|08/13/2024 07:04 PM
+4131|1492|Video-assisted lobectomy|06/14/2024 09:18 AM
+4132|1493|Laparoscopic cholecystectomy|06/19/2023 11:48 PM
+4133|1494|Laparoscopic appendectomy|11/07/2023 03:48 PM
+4134|1499|Aortic valve replacement|01/20/2024 06:53 AM
+4135|1504|Coronary artery bypass graft|10/23/2024 07:36 PM
+4136|1505|Aortic valve replacement|11/17/2024 05:08 AM
+4137|1509|Right hemicolectomy|12/15/2023 01:57 AM
+4138|1510|Coronary artery bypass graft|05/07/2024 01:01 AM
+4139|1512|Aortic valve replacement|06/22/2024 05:49 PM
+4140|1513|Carotid endarterectomy|07/18/2024 07:35 AM
+4141|1515|Video-assisted lobectomy|01/21/2024 01:27 PM
+4142|1520|Right hemicolectomy|07/31/2023 12:24 AM
+4143|1521|Right hemicolectomy|08/19/2023 04:48 PM
+4144|1527|Video-assisted lobectomy|01/27/2023 09:47 AM
+4145|1529|Coronary artery bypass graft|05/20/2024 03:48 AM
+4146|1538|Video-assisted lobectomy|07/22/2024 05:21 PM
+4147|1542|Total knee arthroplasty|02/07/2023 10:00 AM
+4148|1544|Video-assisted lobectomy|04/11/2023 01:04 AM
+4149|1546|Right hemicolectomy|10/26/2023 06:28 PM
+4150|1552|Total knee arthroplasty|12/07/2023 05:37 PM
+4151|1558|Carotid endarterectomy|07/17/2023 12:38 AM
+4152|1559|Percutaneous coronary intervention|09/30/2023 02:36 PM
+4153|1560|Carotid endarterectomy|02/06/2024 10:13 AM
+4154|1561|Aortic valve replacement|02/28/2024 08:45 PM
+4155|1563|Coronary artery bypass graft|07/10/2024 01:53 PM
+4156|1568|Percutaneous coronary intervention|08/09/2023 04:14 PM
+4157|1580|Percutaneous coronary intervention|05/29/2023 01:07 PM
+4158|1581|Total knee arthroplasty|08/12/2023 02:08 AM
+4159|1584|Carotid endarterectomy|05/22/2024 06:40 PM
+4160|1601|Aortic valve replacement|11/02/2024 06:24 PM
+4161|1602|Total knee arthroplasty|04/22/2023 05:46 AM
+4162|1603|Total knee arthroplasty|05/18/2023 03:17 AM
+4163|1604|Total knee arthroplasty|06/06/2023 04:26 PM
+4164|1612|Aortic valve replacement|04/09/2023 02:16 AM
+4165|1614|Total knee arthroplasty|04/13/2023 09:31 PM
+4166|1618|Coronary artery bypass graft|09/11/2023 08:03 AM
