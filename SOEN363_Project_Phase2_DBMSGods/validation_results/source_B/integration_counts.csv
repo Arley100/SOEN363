@@ -1,0 +1,8 @@
+entity,input_records,accepted_records,quarantined_records,reconciled
+patients,679,679,0,True
+staff,60,60,0,True
+admissions,933,851,82,True
+triage,884,819,65,True
+unit_stays,1518,1405,113,True
+diagnoses,1635,1577,58,True
+discharges,858,826,32,True

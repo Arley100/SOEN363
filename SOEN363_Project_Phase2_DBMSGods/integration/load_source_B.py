@@ -1,15 +1,208 @@
+from pathlib import Path
 import json
 import os
 import sqlite3
 import pandas as pd
-from validate_source_A import validate_source_a
 
-# Run from this file's folder so paths also work from the repository root
-PROJECT_FOLDER = os.path.dirname(os.path.abspath(__file__))
+# Find the project folder from this script's location
+PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 
-# Each function loads one group of related tables
-# The main function controls one transaction for all groups
+FIELDS = {
+    'patients': {'pat_no':'patient_id','given_name':'first_name','family_name':'last_name','birth_date':'date_of_birth','sex':'gender','addr':'address','phone':'phone_number','kin_name':'emergency_contact_name','kin_phone':'emergency_contact_phone','life_flag':'life_status'},
+    'staff': {'staff_code':'staff_id','given_name':'first_name','family_name':'last_name'},
+    'admissions': {'adm_no':'admission_id','pat_no':'patient_id','adm_ts':'admission_datetime','adm_category':'admission_type','arrival_source':'admission_source','visit_reason':'reason_for_visit','insurer':'insurance_info','adm_state':'admission_status'},
+    'triage': {'triage_no':'triage_id','adm_no':'admission_id','nurse_code':'nurse_id','triage_ts':'assessment_datetime','bp':'blood_pressure','pulse':'heart_rate','resp_rate':'respiratory_rate','temp_c':'body_temperature','spo2':'oxygen_saturation','pain_0_10':'pain_level','symptoms':'reported_symptoms','allergies':'known_allergies','current_meds':'current_medications','priority':'triage_priority_level'},
+    'unit_stays': {'stay_no':'stay_id','adm_no':'admission_id','physician_code':'attending_staff_id','unit':'unit_type','ward':'ward_name','room':'room_number','bed':'bed_number','in_ts':'entry_datetime','out_ts':'exit_datetime','move_reason':'transfer_reason'},
+    'diagnoses': {'dx_no':'diagnosis_id','adm_no':'admission_id','icd9':'icd9_code','physician_code':'diagnosing_doctor_id','dx_ts':'diagnosis_datetime','dx_kind':'diagnosis_type'},
+    'discharges': {'dis_no':'discharge_id','adm_no':'admission_id','physician_code':'discharging_physician_id','dis_ts':'discharge_datetime','destination':'discharge_destination','condition_text':'condition_at_discharge','discharge_meds':'prescribed_medications','instructions':'followup_instructions','appointments':'followup_appointments'}
+}
 
+TIMES = {'admissions':['admission_datetime'],'triage':['assessment_datetime'],'unit_stays':['entry_datetime','exit_datetime'],'diagnoses':['diagnosis_datetime'],'discharges':['discharge_datetime']}
+
+CATEGORIES = {
+    ('patients','life_status'): {'ALIVE':'Alive','DECEASED':'Deceased'},
+    ('admissions','admission_type'): {'ER':'Emergency','Urgent Care':'Urgent','Planned':'Elective','Day Case':'Outpatient'},
+    ('admissions','admission_status'): {'Discharged':'Completed','Died':'Completed','Open':'Active'},
+    ('diagnoses','diagnosis_type'): {'Principal':'Primary','Secondary':'Secondary'},
+    ('unit_stays','unit_type'): {'Ward':'General Ward','Emergency Dept':'ED','ICU':'ICU','CCU':'CCU','MICU':'ICU','SICU':'ICU'},
+    ('triage','triage_priority_level'): {'GREEN':'Low','YELLOW':'Medium','ORANGE':'High','RED':'Emergency'}
+}
+def prepare_source_b():
+    folder = PROJECT_FOLDER / 'sources/source_B/out/clean'
+    results = PROJECT_FOLDER / 'validation_results/source_B'
+    results.mkdir(parents=True, exist_ok=True)
+    frames = {}
+    quarantine = []
+    input_counts = {}
+
+    # Preserve each rejected row and its original source ID with a reason
+    def reject(entity, mask, reason):
+        frame = frames[entity]
+        for row in frame.loc[mask].to_dict('records'):
+            quarantine.append({'entity':entity,'source_local_id':row['source_local_id'],'reason':reason,'record':json.dumps(row, default=str)})
+        frames[entity] = frame.loc[~mask].copy()
+
+    # Read identifiers as strings so numeric-looking codes retain their original form
+    for entity, columns in FIELDS.items():
+        frame = pd.read_csv(folder / (entity + '.csv'), dtype=str, keep_default_na=False)
+        input_counts[entity] = len(frame)
+        frame = frame.where(frame.ne(''), None).rename(columns=columns)
+        frame['source_local_id'] = frame['source_id']
+        frames[entity] = frame
+        if not frame['continent'].eq('North America').all():
+            raise ValueError('Unexpected continent in ' + entity)
+        reject(entity, frame['source_local_id'].isna(), 'Missing source identifier')
+        frame = frames[entity]
+        reject(entity, frame['source_local_id'].duplicated(keep=False), 'Conflicting source identifier')
+
+    # Map source categories to the common values and reject unknown labels
+    for (entity, column), mapping in CATEGORIES.items():
+        frame = frames[entity]
+        reject(entity, ~frame[column].isin(mapping), 'Unknown category in ' + column)
+        frames[entity][column] = frames[entity][column].map(mapping)
+
+    # The supplied cleaner documents fixed EST at UTC-5, including its stripped suffix assumption
+    # Add five hours exactly once and keep optional unit exit timestamps empty
+    for entity, columns in TIMES.items():
+        for column in columns:
+            frame = frames[entity]
+            parsed = pd.to_datetime(frame[column], format='%Y-%m-%d %H:%M', errors='coerce')
+            invalid = parsed.isna() & frame[column].notna()
+            if column != 'exit_datetime':
+                invalid = invalid | frame[column].isna()
+            reject(entity, invalid, 'Invalid or missing timestamp in ' + column)
+            parsed = pd.to_datetime(frames[entity][column], format='%Y-%m-%d %H:%M', errors='raise')
+            frames[entity][column] = (parsed + pd.Timedelta(hours=5)).dt.strftime('%Y-%m-%d %H:%M:%S')
+
+    # Preserve missing clinical facts rather than deriving them from unrelated fields
+    frames['patients']['date_of_death'] = None
+    frames['admissions']['admitting_professional_id'] = None
+    frames['admissions']['current_condition'] = None
+    frames['patients']['date_of_birth'] = pd.to_datetime(frames['patients']['date_of_birth'], format='%Y-%m-%d', errors='raise').dt.strftime('%Y-%m-%d')
+
+    # Convert vital signs to numeric values while retaining missing optional readings
+    for column in ['heart_rate','respiratory_rate','body_temperature','oxygen_saturation','pain_level']:
+        frame = frames['triage']
+        values = pd.to_numeric(frame[column], errors='coerce')
+        reject('triage', frame[column].notna() & values.isna(), 'Invalid numeric value in ' + column)
+        frames['triage'][column] = pd.to_numeric(frames['triage'][column], errors='raise')
+
+    # Read official dictionary titles from the CMS reference already supplied with Source C
+    reference = PROJECT_FOLDER / 'sources/source_C/reference/icd9_cms_v32'
+    titles = {}
+    for kind in ['SHORT','LONG']:
+        entries = {}
+        with open(reference / ('CMS32_DESC_' + kind + '_DX.txt'), encoding='cp1252') as file:
+            for line in file:
+                parts = line.strip().split(None, 1)
+                if len(parts) == 2:
+                    entries[parts[0]] = parts[1]
+        titles[kind] = entries
+    codes = frames['diagnoses']['icd9_code'].str.replace('.', '', regex=False)
+    reject('diagnoses', ~codes.isin(titles['LONG']) | ~codes.isin(titles['SHORT']), 'Code absent from CMS version 32')
+
+    # Keep the cleaner's explicit patient aliases for traceability
+    aliases = pd.read_csv(folder / 'entity_id_map.csv', dtype=str, keep_default_na=False)
+    survivors = dict(zip(aliases['original_pat_no'], aliases['surviving_pat_no']))
+    frames['admissions']['patient_id'] = frames['admissions']['patient_id'].map(lambda value: survivors.get(value, value))
+    reject('admissions', ~frames['admissions']['patient_id'].isin(frames['patients']['patient_id']), 'Patient not accepted')
+
+    # Reject child rows whose admission or staff reference cannot be resolved
+    staff_fields = {'triage':'nurse_id','unit_stays':'attending_staff_id','diagnoses':'diagnosing_doctor_id','discharges':'discharging_physician_id'}
+    for entity, staff_column in staff_fields.items():
+        frame = frames[entity]
+        reject(entity, ~frame['admission_id'].isin(frames['admissions']['admission_id']) | ~frame[staff_column].isin(frames['staff']['staff_id']), 'Missing accepted admission or staff')
+
+    # A discharge must occur after admission and agree with its completion status
+    starts = frames['admissions'].set_index('admission_id')['admission_datetime']
+    status = frames['admissions'].set_index('admission_id')['admission_status']
+    discharges = frames['discharges']
+    reject('discharges', (discharges['discharge_datetime'] <= discharges['admission_id'].map(starts)) | discharges['admission_id'].map(status).ne('Completed') | discharges['admission_id'].duplicated(keep=False), 'Invalid discharge chronology, status or duplicate admission')
+
+    # Quarantine incomplete completed admissions rather than inventing discharge or diagnosis data
+    admissions = frames['admissions']
+    primary_ids = frames['diagnoses'].loc[frames['diagnoses']['diagnosis_type'].eq('Primary'), 'admission_id']
+    missing = admissions['admission_status'].eq('Completed') & (~admissions['admission_id'].isin(primary_ids) | ~admissions['admission_id'].isin(frames['discharges']['admission_id']))
+    reject('admissions', missing, 'Completed admission lacks an accepted primary diagnosis or discharge')
+    for entity in staff_fields:
+        reject(entity, ~frames[entity]['admission_id'].isin(frames['admissions']['admission_id']), 'Admission quarantined during integration')
+
+    # Unit stays must fall within the retained admission period
+    stays = frames['unit_stays']
+    ends = frames['discharges'].set_index('admission_id')['discharge_datetime']
+    upper = stays['admission_id'].map(ends)
+    invalid = (stays['entry_datetime'] < stays['admission_id'].map(starts)) | (stays['exit_datetime'].notna() & (stays['exit_datetime'] <= stays['entry_datetime']))
+    invalid = invalid | (upper.notna() & ((stays['entry_datetime'] > upper) | (stays['exit_datetime'].notna() & (stays['exit_datetime'] > upper))))
+    reject('unit_stays', invalid, 'Unit stay outside admission period or exit not after entry')
+
+    # Add only the reference codes used by retained diagnoses
+    dictionary = []
+    for code in sorted(frames['diagnoses']['icd9_code'].unique()):
+        key = code.replace('.', '')
+        dictionary.append({'source_local_id':code,'icd9_code':code,'short_description':titles['SHORT'][key],'long_description':titles['LONG'][key],'disease_category':None})
+    entities = {}
+    for entity, frame in frames.items():
+        entities[entity] = frame.astype(object).where(pd.notna(frame), None).to_dict('records')
+    entities['icd9'] = dictionary
+    kept = set(frames['patients']['patient_id'])
+    aliases = aliases.loc[aliases['surviving_pat_no'].isin(kept) & aliases['original_pat_no'].ne(aliases['surviving_pat_no'])]
+    pd.DataFrame(quarantine, columns=['entity','source_local_id','reason','record']).to_csv(results / 'integration_quarantine.csv', index=False)
+    summary = []
+    for entity in FIELDS:
+        rejected = sum(row['entity'] == entity for row in quarantine)
+        summary.append({'entity':entity,'input_records':input_counts[entity],'accepted_records':len(entities[entity]),'quarantined_records':rejected,'reconciled':input_counts[entity] == len(entities[entity]) + rejected})
+    pd.DataFrame(summary).to_csv(results / 'integration_counts.csv', index=False)
+    return {'entities':entities}, aliases
+TABLES = [
+    ('patients','Patient','Patients','patient_id'),
+    ('staff','Staff','Staff','staff_id'),
+    ('icd9','ICD9_Dictionary','ICD9_Dictionary','icd9_code'),
+    ('admissions','Admission','Admission','admission_id'),
+    ('triage','TriageAssessments','TriageAssessments','triage_id'),
+    ('unit_stays','UnitStays','UnitStays','stay_id'),
+    ('diagnoses','Diagnosis','Diagnosis','diagnosis_id'),
+    ('discharges','DischargeRecords','DischargeRecords','discharge_id')
+]
+def validate_source_b(connection, source_data, aliases):
+    results = PROJECT_FOLDER / 'validation_results/source_B'
+    source_id = connection.execute("SELECT source_system_id FROM SourceSystem WHERE source_code='B'").fetchone()[0]
+    checks = []
+    passed = True
+    # Compare each accepted entity with its original IDs and actual stored records
+    for entity, label, table, key in TABLES:
+        expected = {str(row['source_local_id']) for row in source_data['entities'][entity]}
+        extra = set(aliases['original_pat_no']) if entity == 'patients' else set()
+        rows = connection.execute('SELECT source_local_id, integrated_id FROM IdentifierMap WHERE source_system_id=? AND entity_type=?', (source_id,label)).fetchall()
+        actual = {row[0] for row in rows}
+        count = connection.execute('SELECT COUNT(DISTINCT t.' + key + ') FROM ' + table + ' t JOIN IdentifierMap m ON CAST(t.' + key + ' AS TEXT)=m.integrated_id WHERE m.source_system_id=? AND m.entity_type=?', (source_id,label)).fetchone()[0]
+        ok = actual == expected | extra and count == len(expected) and len(rows) == len(expected | extra)
+        checks.append({'entity':entity,'accepted_records':len(expected),'alias_mappings':len(extra),'mapping_records':len(rows),'stored_records':count,'passed':ok})
+        passed = passed and ok
+    # Check that each duplicate identifier maps to the cleaner's stated survivor
+    patient_ids = dict(connection.execute("SELECT source_local_id, integrated_id FROM IdentifierMap WHERE source_system_id=? AND entity_type='Patient'",(source_id,)))
+    for row in aliases.to_dict('records'):
+        passed = passed and patient_ids.get(row['original_pat_no']) == patient_ids.get(row['surviving_pat_no'])
+    counts = pd.DataFrame(checks)
+    counts.to_csv(results / 'record_counts.csv',index=False)
+    print(counts.to_string(index=False))
+    foreign_keys = pd.read_sql_query('PRAGMA foreign_key_check',connection)
+    foreign_keys.to_csv(results / 'foreign_key_violations.csv',index=False)
+    passed = passed and foreign_keys.empty
+    passed = passed and connection.execute('PRAGMA integrity_check').fetchall() == [('ok',)]
+    # Run the common clinical queries against both sources together
+    statements = (PROJECT_FOLDER / 'validation/validation.sql').read_text().split(';')
+    clinical = []
+    for number, statement in enumerate(statements,1):
+        if not statement.strip():
+            continue
+        frame = pd.read_sql_query(statement,connection)
+        frame.to_csv(results / ('check_' + str(number) + '.csv'),index=False)
+        clinical.append({'check':number,'problem_rows':len(frame),'passed':frame.empty})
+        passed = passed and frame.empty
+    pd.DataFrame(clinical).to_csv(results / 'clinical_summary.csv',index=False)
+    passed = passed and len(clinical) == 10
+    print('Source B validation:', 'PASS' if passed else 'FAIL')
+    return passed
 def read_ids(connection, source_id, entity_type):
     # Read the original and integrated IDs for one parent entity
     rows = connection.execute("""
@@ -23,7 +216,6 @@ def read_ids(connection, source_id, entity_type):
         identifiers[local_id] = int(integrated_id)
     return identifiers
 
-
 def save_mapping(connection, source_id, entity_type, local_id, integrated_id, method):
     # Keep the source identifier beside the ID assigned in the shared database
     connection.execute("""
@@ -33,7 +225,6 @@ def save_mapping(connection, source_id, entity_type, local_id, integrated_id, me
         )
         VALUES (?, ?, ?, ?, ?);
     """, (entity_type, source_id, str(local_id), str(integrated_id), method))
-
 
 def load_parents(connection, source_id, source_data):
     patients = pd.DataFrame(source_data["entities"]["patients"])
@@ -72,6 +263,8 @@ def load_parents(connection, source_id, source_data):
         "life_status"
     ]
 
+    staff_columns = ["first_name", "last_name"]
+
     icd9_columns = [
         "icd9_code",
         "short_description",
@@ -81,7 +274,7 @@ def load_parents(connection, source_id, source_data):
 
     # Keep the selected columns and the original ID needed for mapping
     patients = patients[["source_local_id"] + patient_columns]
-    staff = staff[["source_local_id", "first_name", "last_name"]]
+    staff = staff[["source_local_id"] + staff_columns]
     icd9 = icd9[["source_local_id"] + icd9_columns]
 
     # Replace missing values with None so SQLite stores them as NULL
@@ -135,19 +328,22 @@ def load_parents(connection, source_id, source_data):
         values = [row[column] for column in icd9_columns]
 
         # Insert the entry using its standardized code as the primary key
-        connection.execute("""
-            INSERT INTO ICD9_Dictionary (
-                icd9_code, short_description,
-                long_description, disease_category
-            )
-            VALUES (?, ?, ?, ?);
-        """, values)
+        existing = connection.execute("""
+            SELECT short_description, long_description FROM ICD9_Dictionary
+            WHERE icd9_code = ?;
+        """, (row["icd9_code"],)).fetchone()
+        if existing is None:
+            connection.execute("""
+                INSERT INTO ICD9_Dictionary (
+                    icd9_code, short_description, long_description, disease_category
+                ) VALUES (?, ?, ?, ?);
+            """, values)
+        elif tuple(existing) != (row["short_description"], row["long_description"]):
+            raise ValueError("Conflicting ICD-9 titles for " + row["icd9_code"])
 
         # Link the original code to the standardized code
         save_mapping(connection, source_id, "ICD9_Dictionary",
                          row["source_local_id"], row["icd9_code"], "code_standardization")
-
-
 
 def load_admissions(connection, source_id, source_data):
     admissions = pd.DataFrame(source_data["entities"]["admissions"])
@@ -246,131 +442,6 @@ def load_admissions(connection, source_id, source_data):
         # Link the original admission ID to its new ID
         save_mapping(connection, source_id, "Admission",
                          row["source_local_id"], str(integrated_id), "new")
-
-
-def load_examinations(connection, source_id, source_data):
-    orders = pd.DataFrame(source_data["entities"]["orders"])
-    exams = pd.DataFrame(source_data["entities"]["exams"])
-
-    # Validate the timestamps already stored in UTC
-    orders["requested_date_time"] = pd.to_datetime(
-        orders["requested_date_time"],
-        format="%Y-%m-%d %H:%M:%S",
-        errors="raise"
-    ).dt.strftime("%Y-%m-%d %H:%M:%S")
-
-    exams["examined_datetime"] = pd.to_datetime(
-        exams["examined_datetime"],
-        format="%Y-%m-%d %H:%M:%S",
-        errors="raise"
-    ).dt.strftime("%Y-%m-%d %H:%M:%S")
-
-
-    admission_ids = read_ids(connection, source_id, "Admission")
-
-    staff_ids = read_ids(connection, source_id, "Staff")
-
-    # Replace the source references with integrated references
-    orders["admission_id"] = orders["admission_id"].map(admission_ids)
-    orders["ordering_doctor_id"] = orders["ordering_doctor_id"].map(
-        staff_ids
-    )
-    exams["technician_id"] = exams["technician_id"].map(staff_ids)
-
-    # All these references are required by our schema
-    if orders[["admission_id", "ordering_doctor_id"]].isna().any().any():
-        raise ValueError("An order has no admission or doctor mapping.")
-
-    if exams["technician_id"].isna().any():
-        raise ValueError("An examination has no technician mapping.")
-
-    # Replace missing optional values with None for SQL NULL
-    orders = orders.astype(object).where(pd.notna(orders), None)
-    exams = exams.astype(object).where(pd.notna(exams), None)
-    order_ids = {}
-
-    # Insert one order at a time using its mapped admission and doctor
-    for row in orders.to_dict("records"):
-        cursor = connection.execute("""
-            INSERT INTO DiagnosticOrder (
-                admission_id,
-                ordering_doctor_id,
-                requested_date_time,
-                reason_for_examination,
-                priority,
-                order_status
-            )
-            VALUES (?, ?, ?, ?, ?, ?);
-        """, (
-            int(row["admission_id"]),
-            int(row["ordering_doctor_id"]),
-            row["requested_date_time"],
-            row["reason_for_examination"],
-            row["priority"],
-            row["order_status"]
-        ))
-
-        integrated_id = cursor.lastrowid
-
-        # Keep the new order ID for the examinations loaded next
-        order_ids[row["order_id"]] = integrated_id
-
-        # Save the original order ID and its integrated ID
-        save_mapping(connection, source_id, "DiagnosticOrder",
-                         row["source_local_id"], str(integrated_id), "new")
-
-    # Replace each examination's source order ID with its new ID
-    exams["order_id"] = exams["order_id"].map(order_ids)
-
-    if exams["order_id"].isna().any():
-        raise ValueError("An examination has no diagnostic order mapping.")
-
-    # Insert each examination into its two related SQL tables
-    for row in exams.to_dict("records"):
-
-        # Create the general examination row linked to its order
-        cursor = connection.execute("""
-            INSERT INTO DiagnosticExamination (
-                examination_type,
-                order_id
-            )
-            VALUES (?, ?);
-        """, (
-            "RadiologyExamination",
-            int(row["order_id"])
-        ))
-
-        integrated_id = cursor.lastrowid
-
-        # Use the same ID for the radiology details
-        connection.execute("""
-            INSERT INTO RadiologyExamination (
-                exam_id,
-                technician_id,
-                examined_datetime,
-                examination_type,
-                body_area,
-                exam_status,
-                image_url,
-                report
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?);
-        """, (
-            integrated_id,
-            int(row["technician_id"]),
-            row["examined_datetime"],
-            row["examination_type"],
-            row["body_area"],
-            row["exam_status"],
-            row["image_url"],
-            row["report"]
-        ))
-
-        # Save one mapping for the source examination
-        # Its integrated ID is shared by both examination tables
-        save_mapping(connection, source_id, "RadiologyExamination",
-                         row["source_local_id"], str(integrated_id), "new")
-
 
 def load_diagnoses_discharges(connection, source_id, source_data):
     diagnoses = pd.DataFrame(source_data["entities"]["diagnoses"])
@@ -496,7 +567,6 @@ def load_diagnoses_discharges(connection, source_id, source_data):
         # Link the original discharge ID to its new ID
         save_mapping(connection, source_id, "DischargeRecords",
                          row["source_local_id"], str(integrated_id), "new")
-
 
 def load_triage_stays(connection, source_id, source_data):
     triage = pd.DataFrame(source_data["entities"]["triage"])
@@ -634,199 +704,37 @@ def load_triage_stays(connection, source_id, source_data):
         # Link the original unit stay ID to its new ID
         save_mapping(connection, source_id, "UnitStays",
                          row["source_local_id"], str(integrated_id), "new")
-
-
-def load_notes_procedures(connection, source_id, source_data):
-    notes = pd.DataFrame(source_data["entities"]["notes"])
-    procedures = pd.DataFrame(source_data["entities"]["procedures"])
-
-    # Validate each timestamp column while preserving UTC
-    for dataframe, column in [
-        (notes, "creation_datetime"),
-        (procedures, "procedure_date_time")
-    ]:
-        dataframe[column] = pd.to_datetime(
-            dataframe[column],
-            format="%Y-%m-%d %H:%M:%S",
-            errors="raise"
-        ).dt.strftime("%Y-%m-%d %H:%M:%S")
-
-
-    admission_ids = read_ids(connection, source_id, "Admission")
-
-    staff_ids = read_ids(connection, source_id, "Staff")
-
-    # Replace source references with integrated references
-    notes["admission_id"] = notes["admission_id"].map(admission_ids)
-    notes["author_staff_id"] = notes["author_staff_id"].map(staff_ids)
-
-    procedures["admission_id"] = procedures["admission_id"].map(
-        admission_ids
-    )
-
-    # Stop if a required reference has no mapping
-    if notes[
-        ["admission_id", "author_staff_id"]
-    ].isna().any().any():
-        raise ValueError("A clinical note has no admission or author mapping.")
-
-    if procedures["admission_id"].isna().any():
-        raise ValueError("A procedure has no admission mapping.")
-
-    # Select the columns required by our SQL tables
-    note_columns = [
-        "admission_id",
-        "author_staff_id",
-        "note_type",
-        "creation_datetime",
-        "note_content",
-        "symptoms",
-        "physical_examination",
-        "initial_findings",
-        "suspected_condition",
-        "initial_treatment_plan",
-        "planned_examinations"
-    ]
-
-    procedure_columns = [
-        "admission_id",
-        "procedure_name",
-        "procedure_date_time"
-    ]
-
-    notes = notes[["source_local_id"] + note_columns]
-    procedures = procedures[["source_local_id"] + procedure_columns]
-
-    # Replace missing optional values with None for SQL NULL
-    notes = notes.astype(object).where(pd.notna(notes), None)
-    procedures = procedures.astype(object).where(
-        pd.notna(procedures), None
-    )
-
-    # Insert one clinical note at a time
-    for row in notes.to_dict("records"):
-        row["admission_id"] = int(row["admission_id"])
-        row["author_staff_id"] = int(row["author_staff_id"])
-
-        # Collect the values in the same order as the SQL columns
-        values = [row[column] for column in note_columns]
-
-        cursor = connection.execute("""
-            INSERT INTO ClinicalNote (
-                admission_id,
-                author_staff_id,
-                note_type,
-                creation_datetime,
-                note_content,
-                symptoms,
-                physical_examination,
-                initial_findings,
-                suspected_condition,
-                initial_treatment_plan,
-                planned_examinations
-            )
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
-        """, values)
-
-        integrated_id = cursor.lastrowid
-
-        # Link the original note ID to its new ID
-        save_mapping(connection, source_id, "ClinicalNote",
-                         row["source_local_id"], str(integrated_id), "new")
-
-    # Insert one surgical procedure at a time
-    for row in procedures.to_dict("records"):
-        row["admission_id"] = int(row["admission_id"])
-
-        # Collect the values in the same order as the SQL columns
-        values = [row[column] for column in procedure_columns]
-
-        cursor = connection.execute("""
-            INSERT INTO SurgicalProcedures (
-                admission_id,
-                procedure_name,
-                procedure_date_time
-            )
-            VALUES (?, ?, ?);
-        """, values)
-
-        integrated_id = cursor.lastrowid
-
-        # Link the original procedure ID to its new ID
-        save_mapping(connection, source_id, "SurgicalProcedures",
-                         row["source_local_id"], str(integrated_id), "new")
-
-
 def main():
-    os.chdir(PROJECT_FOLDER)
-    if not os.path.isfile("hospital_integrated.db"):
-        raise SystemExit("Run setup_database.py first")
-
-    # Read the accepted records once for the entire import
-    with open("sources/source_A/cleaned/source_A.json", encoding="utf-8") as file:
-        source_data = json.load(file)
-
-    # The export is already standardized so do not convert UTC timestamps again
-    metadata = source_data["source"]
-    if (metadata["code"] != "A" or metadata["continent"] != "Europe"
-            or metadata["cleaned_timestamp_zone"] != "UTC"):
-        raise ValueError("Expected Source A from Europe with UTC timestamps")
-
-    connection = sqlite3.connect("hospital_integrated.db")
-    connection.execute("PRAGMA foreign_keys = ON;")
+    data, aliases = prepare_source_b()
+    database = PROJECT_FOLDER / 'hospital_integrated.db'
+    if not database.is_file():
+        raise SystemExit('Run setup_database.py first')
+    connection = sqlite3.connect(str(database))
+    connection.execute('PRAGMA foreign_keys = ON')
     try:
-        # Start before checking mappings so another writer cannot load the same source
-        connection.execute("BEGIN IMMEDIATE;")
-        source = connection.execute("""
-            SELECT source_system_id FROM SourceSystem WHERE source_code = ?;
-        """, ("A",)).fetchone()
-        if source is None:
-            raise ValueError("Source A is not registered")
-        source_id = source[0]
-
-        # Require a nonempty export and unique source IDs before inserting records
-        for entity, records in source_data["entities"].items():
-            frame = pd.DataFrame(records)
-            if frame.empty or "source_local_id" not in frame.columns:
-                raise ValueError("Missing records or source IDs for " + entity)
-            ids = frame["source_local_id"]
-            if ids.isna().any() or ids.astype(str).str.strip().eq("").any():
-                raise ValueError("Missing source IDs for " + entity)
-            if ids.astype(str).duplicated().any():
-                raise ValueError("Duplicate source IDs for " + entity)
-
-        existing = connection.execute("""
-            SELECT COUNT(*) FROM IdentifierMap WHERE source_system_id = ?;
-        """, (source_id,)).fetchone()[0]
-
-        if existing:
-            # Check the existing import without adding duplicate rows
-            if not validate_source_a(connection, source_data):
-                raise ValueError("Existing import is incomplete or invalid - review validation results")
-            print("Source A already exists - no records inserted")
-            print("Changed source values require a deliberate rebuild, not another append")
-        else:
-            # Load parents before the records that reference them
-            load_parents(connection, source_id, source_data)
-            load_admissions(connection, source_id, source_data)
-            load_examinations(connection, source_id, source_data)
-            load_diagnoses_discharges(connection, source_id, source_data)
-            load_triage_stays(connection, source_id, source_data)
-            load_notes_procedures(connection, source_id, source_data)
-
-            # Check counts and relationships before saving any part of the import
-            if not validate_source_a(connection, source_data):
-                raise ValueError("Validation failed - no Source A records were saved")
-            print("Source A import complete")
+        # Keep records, shared codes and mappings in one transaction
+        connection.execute('BEGIN IMMEDIATE')
+        source_id = connection.execute("SELECT source_system_id FROM SourceSystem WHERE source_code='B'").fetchone()[0]
+        existing = connection.execute('SELECT COUNT(*) FROM IdentifierMap WHERE source_system_id=?',(source_id,)).fetchone()[0]
+        if not existing:
+            load_parents(connection,source_id,data)
+            # Preserve the original identifiers merged by the supplied cleaner
+            patient_ids = read_ids(connection,source_id,'Patient')
+            for row in aliases.to_dict('records'):
+                save_mapping(connection,source_id,'Patient',row['original_pat_no'],patient_ids[row['surviving_pat_no']],'source_patient_merge')
+            load_admissions(connection,source_id,data)
+            load_diagnoses_discharges(connection,source_id,data)
+            load_triage_stays(connection,source_id,data)
+        if not validate_source_b(connection,data,aliases):
+            raise ValueError('Source B validation failed')
         connection.commit()
+        print('Source B already exists - no records inserted' if existing else 'Source B import complete')
     except Exception:
-        # Undo every insert from this attempt if any group fails
         connection.rollback()
-        print("Import stopped - this attempt was rolled back")
+        print('Import stopped - this attempt was rolled back')
         raise
     finally:
         connection.close()
 
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

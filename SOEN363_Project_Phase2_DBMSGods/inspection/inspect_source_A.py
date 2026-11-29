@@ -1,8 +1,10 @@
+from pathlib import Path
+PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 import os
 import json
 import pandas as pd
 
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(PROJECT_FOLDER)
 
 # 1. Read Source A's cleaned export.
 with open(

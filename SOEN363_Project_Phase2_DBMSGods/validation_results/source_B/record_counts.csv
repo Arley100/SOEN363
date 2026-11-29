@@ -1,0 +1,9 @@
+entity,accepted_records,alias_mappings,mapping_records,stored_records,passed
+patients,679,10,689,679,True
+staff,60,0,60,60,True
+icd9,19,0,19,19,True
+admissions,851,0,851,851,True
+triage,819,0,819,819,True
+unit_stays,1405,0,1405,1405,True
+diagnoses,1577,0,1577,1577,True
+discharges,826,0,826,826,True

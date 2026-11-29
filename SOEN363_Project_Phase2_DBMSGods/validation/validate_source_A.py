@@ -1,14 +1,15 @@
+from pathlib import Path
 import json
 import os
 import sqlite3
 import pandas as pd
 
-PROJECT_FOLDER = os.path.dirname(os.path.abspath(__file__))
-
+# Find the project folder from this script's location
+PROJECT_FOLDER = Path(__file__).resolve().parents[1]
 
 def validate_source_a(connection, source_data):
     # Read the SQL checks and keep the results as evidence
-    with open(os.path.join(PROJECT_FOLDER, "validation.sql"), encoding="utf-8") as file:
+    with open(os.path.join(PROJECT_FOLDER, "validation", "validation.sql"), encoding="utf-8") as file:
         validation_sql = file.read()
     result_folder = os.path.join(PROJECT_FOLDER, "validation_results", "source_A")
     os.makedirs(result_folder, exist_ok=True)
@@ -208,7 +209,6 @@ def validate_source_a(connection, source_data):
         print("\nSome checks failed. Review the saved results.")
     return all_passed
 
-
 def main():
     database = os.path.join(PROJECT_FOLDER, "hospital_integrated.db")
     if not os.path.isfile(database):
@@ -224,6 +224,5 @@ def main():
     if not passed:
         raise SystemExit(1)
 
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

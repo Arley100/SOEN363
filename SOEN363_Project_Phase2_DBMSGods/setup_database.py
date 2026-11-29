@@ -1,8 +1,10 @@
+from pathlib import Path
+PROJECT_FOLDER = Path(__file__).resolve().parent
 import sqlite3
 import os
 
 # 1. Check that we are creating a new database
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(PROJECT_FOLDER)
 database_name = "hospital_integrated.db"
 
 if os.path.exists(database_name):
