@@ -176,7 +176,7 @@ The six Task 6 queries are in `queries/demonstration.sql`. Their results are in 
 
 ### Phase 1 queries
 
-
+The 20 Phase 1 queries and their results on the integrated database are documented in Section 9 and Appendix A of our Phase 2 report.
 
 
 ## Submission
