@@ -24,7 +24,7 @@ CATEGORIES = {
     ('admissions','admission_type'): {'ER':'Emergency','Urgent Care':'Urgent','Planned':'Elective','Day Case':'Outpatient'},
     ('admissions','admission_status'): {'Discharged':'Completed','Died':'Completed','Open':'Active'},
     ('diagnoses','diagnosis_type'): {'Principal':'Primary','Secondary':'Secondary'},
-    ('unit_stays','unit_type'): {'Ward':'General Ward','Emergency Dept':'ED','ICU':'ICU','CCU':'CCU','MICU':'ICU','SICU':'ICU'},
+    ('unit_stays','unit_type'): {'Ward':'General Ward','Emergency Dept':'ED','ICU':'ICU','CCU':'CCU','MICU':'MICU','SICU':'SICU'},
     ('triage','triage_priority_level'): {'GREEN':'Low','YELLOW':'Medium','ORANGE':'High','RED':'Emergency'}
 }
 # Read and standardize the cleaned CSV exports

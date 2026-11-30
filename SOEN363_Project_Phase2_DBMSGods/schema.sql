@@ -77,7 +77,7 @@ CREATE TABLE UnitStays (
     admission_id INTEGER NOT NULL,
     attending_staff_id INTEGER NOT NULL,
     unit_type VARCHAR(20) NOT NULL CHECK (
-        unit_type IN ('ED', 'CCU', 'ICU', 'General Ward')
+        unit_type IN ('ED', 'CCU', 'ICU', 'General Ward', 'MICU', 'SICU')
     ),
     ward_name VARCHAR(50),
     room_number VARCHAR(20),
