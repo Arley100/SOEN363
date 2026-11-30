@@ -15,67 +15,68 @@
     },
     "admissions": {
       "raw_rows": 1015,
-      "clean_rows": 933,
-      "quarantine_rows": 82,
+      "clean_rows": 851,
+      "quarantine_rows": 164,
       "reconciliation_gap": 0,
       "by_rule": {
         "exact_duplicate": 15,
-        "clean": 933,
+        "clean": 851,
         "missing_required": 9,
         "cascade_parent_quarantined": 25,
         "broken_reference": 15,
-        "invalid_date": 18
+        "invalid_date": 18,
+        "incomplete_completed_admission": 82
       }
     },
     "triage": {
       "raw_rows": 1000,
-      "clean_rows": 884,
-      "quarantine_rows": 116,
+      "clean_rows": 819,
+      "quarantine_rows": 181,
       "reconciliation_gap": 0,
       "by_rule": {
         "broken_reference": 10,
-        "clean": 884,
+        "clean": 819,
         "FIELD_out_of_range_nulled": 24,
         "chronology_error": 15,
-        "cascade_parent_quarantined": 82,
+        "cascade_parent_quarantined": 147,
         "missing_required": 9
       }
     },
     "unit_stays": {
       "raw_rows": 1734,
-      "clean_rows": 1518,
-      "quarantine_rows": 216,
+      "clean_rows": 1405,
+      "quarantine_rows": 329,
       "reconciliation_gap": 0,
       "by_rule": {
-        "clean": 1518,
+        "clean": 1405,
         "chronology_error": 34,
-        "cascade_parent_quarantined": 150,
+        "cascade_parent_quarantined": 263,
         "missing_required": 15,
         "broken_reference": 17
       }
     },
     "diagnoses": {
       "raw_rows": 1867,
-      "clean_rows": 1635,
-      "quarantine_rows": 232,
+      "clean_rows": 1577,
+      "quarantine_rows": 290,
       "reconciliation_gap": 0,
       "by_rule": {
         "chronology_error": 19,
-        "cascade_parent_quarantined": 149,
+        "cascade_parent_quarantined": 207,
         "broken_reference": 19,
         "code_outside_dictionary": 1,
-        "clean": 1635,
+        "clean": 1577,
         "missing_primary_diagnosis": 44
       }
     },
     "discharges": {
       "raw_rows": 970,
-      "clean_rows": 858,
-      "quarantine_rows": 112,
+      "clean_rows": 826,
+      "quarantine_rows": 144,
       "reconciliation_gap": 0,
       "by_rule": {
-        "clean": 858,
-        "cascade_parent_quarantined": 77,
+        "clean": 826,
+        "cascade_parent_quarantined": 109,
         "chronology_error": 18,
         "missing_required": 7,
         "inconsistent_status": 10
@@ -93,11 +94,12 @@
   },
   "quarantine_by_rule": {
     "broken_reference": 61,
-    "cascade_parent_quarantined": 483,
+    "cascade_parent_quarantined": 751,
     "chronology_error": 86,
     "code_outside_dictionary": 1,
     "duplicate_entity": 10,
     "exact_duplicate": 22,
+    "incomplete_completed_admission": 82,
     "inconsistent_status": 10,
     "invalid_date": 25,
     "missing_primary_diagnosis": 44,

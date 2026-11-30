@@ -1,0 +1,7 @@
+continent,icd9_code,short_description,primary_diagnoses
+Africa,250.13,DMI ketoacd uncontrold,49
+Europe,427.31,Atrial fibrillation,41
+Europe,428.0,CHF NOS,41
+Europe,786.50,Chest pain NOS,41
+North America,410.90,"AMI NOS, unspecified",81
+South America,401.9,Hypertension NOS,55

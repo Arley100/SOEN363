@@ -75,8 +75,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 80,44,428.0,17,2019-03-28 19:03,Principal,CityHospitalEHR,North America,80
 81,44,585.9,21,2019-03-28 23:02,Secondary,CityHospitalEHR,North America,81
 82,44,272.4,5,2019-03-28 20:05,Secondary,CityHospitalEHR,North America,82
-84,46,486,15,2019-04-06 20:14,Principal,CityHospitalEHR,North America,84
-85,46,250.00,10,2019-04-06 23:53,Secondary,CityHospitalEHR,North America,85
 91,49,276.51,20,2019-04-19 08:42,Principal,CityHospitalEHR,North America,91
 92,50,486,25,2019-04-20 23:43,Principal,CityHospitalEHR,North America,92
 93,51,250.00,25,2019-04-21 23:34,Principal,CityHospitalEHR,North America,93
@@ -122,7 +120,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 140,77,428.0,19,2019-06-01 16:47,Principal,CityHospitalEHR,North America,140
 141,77,585.9,2,2019-06-01 20:01,Secondary,CityHospitalEHR,North America,141
 142,77,401.9,15,2019-06-01 20:30,Secondary,CityHospitalEHR,North America,142
-143,78,414.01,22,2019-06-05 23:53,Principal,CityHospitalEHR,North America,143
 144,79,250.00,16,2019-06-09 19:45,Principal,CityHospitalEHR,North America,144
 145,79,401.9,17,2019-06-09 22:40,Secondary,CityHospitalEHR,North America,145
 146,80,401.9,1,2019-06-11 00:47,Principal,CityHospitalEHR,North America,146
@@ -221,8 +218,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 254,135,427.31,17,2019-09-27 21:42,Secondary,CityHospitalEHR,North America,254
 256,137,410.90,17,2019-09-29 04:03,Principal,CityHospitalEHR,North America,256
 257,138,518.81,1,2019-10-01 06:47,Principal,CityHospitalEHR,North America,257
-258,139,599.0,7,2019-10-06 07:25,Principal,CityHospitalEHR,North America,258
-259,139,250.00,6,2019-10-06 07:57,Secondary,CityHospitalEHR,North America,259
 260,140,427.31,7,2019-10-08 02:42,Principal,CityHospitalEHR,North America,260
 263,142,250.00,16,2019-10-10 08:55,Principal,CityHospitalEHR,North America,263
 264,142,585.9,15,2019-10-10 11:56,Secondary,CityHospitalEHR,North America,264
@@ -261,8 +256,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 298,161,401.9,5,2019-11-22 15:30,Secondary,CityHospitalEHR,North America,298
 299,162,427.31,18,2019-11-23 08:17,Principal,CityHospitalEHR,North America,299
 300,162,401.9,23,2019-11-23 10:12,Secondary,CityHospitalEHR,North America,300
-301,163,414.01,6,2019-11-29 03:33,Principal,CityHospitalEHR,North America,301
-302,163,401.9,25,2019-11-29 05:43,Secondary,CityHospitalEHR,North America,302
 303,164,414.01,12,2019-11-29 09:24,Principal,CityHospitalEHR,North America,303
 304,165,276.51,21,2019-11-29 09:43,Principal,CityHospitalEHR,North America,304
 305,166,414.01,10,2019-11-30 08:03,Principal,CityHospitalEHR,North America,305
@@ -272,22 +265,18 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 310,169,585.9,17,2019-12-01 06:52,Secondary,CityHospitalEHR,North America,310
 311,170,486,8,2019-12-04 13:37,Principal,CityHospitalEHR,North America,311
 312,170,250.00,13,2019-12-04 14:47,Secondary,CityHospitalEHR,North America,312
-313,171,414.01,23,2019-12-06 00:11,Principal,CityHospitalEHR,North America,313
 314,172,250.00,1,2019-12-08 21:48,Principal,CityHospitalEHR,North America,314
 315,172,401.9,16,2019-12-08 23:41,Secondary,CityHospitalEHR,North America,315
 316,172,585.9,25,2019-12-08 23:45,Secondary,CityHospitalEHR,North America,316
 317,173,820.8,7,2019-12-12 01:59,Principal,CityHospitalEHR,North America,317
 318,174,715.96,9,2019-12-12 11:34,Principal,CityHospitalEHR,North America,318
 319,174,401.9,14,2019-12-12 12:27,Secondary,CityHospitalEHR,North America,319
-320,175,715.96,25,2019-12-16 03:21,Principal,CityHospitalEHR,North America,320
-321,175,401.9,18,2019-12-16 06:30,Secondary,CityHospitalEHR,North America,321
 322,176,401.9,1,2019-12-20 10:40,Principal,CityHospitalEHR,North America,322
 323,176,250.00,2,2019-12-20 14:00,Secondary,CityHospitalEHR,North America,323
 324,177,427.31,11,2019-12-22 22:18,Principal,CityHospitalEHR,North America,324
 325,177,401.9,26,2019-12-23 02:04,Secondary,CityHospitalEHR,North America,325
 326,177,428.0,22,2019-12-23 01:20,Secondary,CityHospitalEHR,North America,326
 335,181,250.00,8,2019-12-30 13:08,Principal,CityHospitalEHR,North America,335
-336,182,486,6,2020-01-05 09:05,Principal,CityHospitalEHR,North America,336
 337,183,585.9,10,2020-01-05 17:24,Principal,CityHospitalEHR,North America,337
 338,183,250.00,19,2020-01-05 21:08,Secondary,CityHospitalEHR,North America,338
 339,183,401.9,27,2020-01-05 17:57,Secondary,CityHospitalEHR,North America,339
@@ -346,13 +335,8 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 398,214,410.90,14,2020-03-05 10:10,Principal,CityHospitalEHR,North America,398
 399,215,414.01,3,2020-03-07 14:34,Principal,CityHospitalEHR,North America,399
 400,215,401.9,24,2020-03-07 17:22,Secondary,CityHospitalEHR,North America,400
-401,216,486,14,2020-03-10 23:44,Principal,CityHospitalEHR,North America,401
-402,216,401.9,23,2020-03-11 00:34,Secondary,CityHospitalEHR,North America,402
 403,217,820.8,21,2020-03-12 13:38,Principal,CityHospitalEHR,North America,403
 404,217,401.9,19,2020-03-12 16:50,Secondary,CityHospitalEHR,North America,404
-405,218,410.90,2,2020-03-13 10:16,Principal,CityHospitalEHR,North America,405
-406,218,427.31,25,2020-03-13 13:07,Secondary,CityHospitalEHR,North America,406
-407,218,401.9,12,2020-03-13 13:50,Secondary,CityHospitalEHR,North America,407
 408,219,038.9,25,2020-03-15 22:45,Principal,CityHospitalEHR,North America,408
 409,219,585.9,17,2020-03-15 23:29,Secondary,CityHospitalEHR,North America,409
 410,219,518.81,24,2020-03-15 23:31,Secondary,CityHospitalEHR,North America,410
@@ -416,10 +400,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 483,257,250.00,12,2020-06-20 18:48,Principal,CityHospitalEHR,North America,483
 484,257,401.9,25,2020-06-20 22:13,Secondary,CityHospitalEHR,North America,484
 485,257,585.9,10,2020-06-20 19:51,Secondary,CityHospitalEHR,North America,485
-486,258,486,17,2020-06-25 20:14,Principal,CityHospitalEHR,North America,486
-488,260,599.0,20,2020-07-05 06:06,Principal,CityHospitalEHR,North America,488
-489,261,585.9,22,2020-07-07 09:11,Principal,CityHospitalEHR,North America,489
-490,261,401.9,28,2020-07-07 09:55,Secondary,CityHospitalEHR,North America,490
 491,262,038.9,22,2020-07-10 22:24,Principal,CityHospitalEHR,North America,491
 492,263,820.8,25,2020-07-11 15:19,Principal,CityHospitalEHR,North America,492
 493,263,401.9,23,2020-07-11 19:13,Secondary,CityHospitalEHR,North America,493
@@ -436,8 +416,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 507,271,401.9,24,2020-07-24 07:25,Secondary,CityHospitalEHR,North America,507
 508,272,428.0,25,2020-07-24 19:46,Principal,CityHospitalEHR,North America,508
 509,272,585.9,23,2020-07-24 23:06,Secondary,CityHospitalEHR,North America,509
-510,273,401.9,22,2020-07-25 04:48,Principal,CityHospitalEHR,North America,510
-511,273,250.00,14,2020-07-25 06:49,Secondary,CityHospitalEHR,North America,511
 512,274,428.0,3,2020-07-25 14:20,Principal,CityHospitalEHR,North America,512
 513,274,401.9,7,2020-07-25 17:14,Secondary,CityHospitalEHR,North America,513
 514,275,491.21,18,2020-07-26 02:26,Principal,CityHospitalEHR,North America,514
@@ -454,14 +432,11 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 526,283,276.51,5,2020-08-03 23:01,Principal,CityHospitalEHR,North America,526
 527,283,599.0,6,2020-08-04 01:02,Secondary,CityHospitalEHR,North America,527
 532,286,038.9,11,2020-08-19 00:57,Principal,CityHospitalEHR,North America,532
-533,287,599.0,10,2020-08-20 05:50,Principal,CityHospitalEHR,North America,533
 534,288,410.90,22,2020-08-21 20:24,Principal,CityHospitalEHR,North America,534
 535,288,427.31,1,2020-08-21 22:09,Secondary,CityHospitalEHR,North America,535
 536,288,428.0,16,2020-08-21 21:53,Secondary,CityHospitalEHR,North America,536
 537,289,401.9,7,2020-08-26 07:33,Principal,CityHospitalEHR,North America,537
 538,289,250.00,10,2020-08-26 08:32,Secondary,CityHospitalEHR,North America,538
-539,290,038.9,9,2020-08-27 07:21,Principal,CityHospitalEHR,North America,539
-540,290,585.9,27,2020-08-27 09:04,Secondary,CityHospitalEHR,North America,540
 541,291,599.0,8,2020-08-28 19:27,Principal,CityHospitalEHR,North America,541
 542,291,250.00,23,2020-08-28 23:09,Secondary,CityHospitalEHR,North America,542
 543,292,428.0,5,2020-08-29 04:29,Principal,CityHospitalEHR,North America,543
@@ -471,9 +446,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 547,294,518.81,10,2020-08-30 06:29,Principal,CityHospitalEHR,North America,547
 550,296,486,17,2020-09-03 12:48,Principal,CityHospitalEHR,North America,550
 551,296,250.00,11,2020-09-03 15:29,Secondary,CityHospitalEHR,North America,551
-552,297,414.01,5,2020-09-13 06:25,Principal,CityHospitalEHR,North America,552
-553,297,401.9,17,2020-09-13 07:45,Secondary,CityHospitalEHR,North America,553
-554,298,486,14,2020-09-14 03:33,Principal,CityHospitalEHR,North America,554
 555,299,599.0,20,2020-09-14 06:30,Principal,CityHospitalEHR,North America,555
 556,299,250.00,15,2020-09-14 10:20,Secondary,CityHospitalEHR,North America,556
 557,300,428.0,20,2020-09-16 01:43,Principal,CityHospitalEHR,North America,557
@@ -533,7 +505,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 615,330,486,6,2020-12-17 21:07,Principal,CityHospitalEHR,North America,615
 616,330,250.00,24,2020-12-17 22:35,Secondary,CityHospitalEHR,North America,616
 617,330,401.9,16,2020-12-17 21:59,Secondary,CityHospitalEHR,North America,617
-618,331,427.31,19,2020-12-19 04:34,Principal,CityHospitalEHR,North America,618
 619,332,414.01,8,2020-12-20 18:50,Principal,CityHospitalEHR,North America,619
 620,333,276.51,23,2020-12-21 20:26,Principal,CityHospitalEHR,North America,620
 621,333,599.0,19,2020-12-21 23:26,Secondary,CityHospitalEHR,North America,621
@@ -618,8 +589,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 705,381,401.9,14,2021-04-11 15:25,Secondary,CityHospitalEHR,North America,705
 709,383,427.31,16,2021-04-18 07:06,Principal,CityHospitalEHR,North America,709
 710,383,401.9,28,2021-04-18 08:32,Secondary,CityHospitalEHR,North America,710
-711,384,410.90,18,2021-04-19 14:26,Principal,CityHospitalEHR,North America,711
-712,384,428.0,24,2021-04-19 17:23,Secondary,CityHospitalEHR,North America,712
 713,385,585.9,11,2021-04-23 00:07,Principal,CityHospitalEHR,North America,713
 714,386,486,26,2021-04-24 19:26,Principal,CityHospitalEHR,North America,714
 715,386,250.00,2,2021-04-24 23:26,Secondary,CityHospitalEHR,North America,715
@@ -658,15 +627,9 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 754,407,250.00,20,2021-05-30 03:51,Secondary,CityHospitalEHR,North America,754
 755,408,724.2,4,2021-05-31 06:50,Principal,CityHospitalEHR,North America,755
 756,408,585.9,28,2021-05-31 09:18,Secondary,CityHospitalEHR,North America,756
-757,409,491.21,1,2021-06-01 14:16,Principal,CityHospitalEHR,North America,757
-758,409,428.0,21,2021-06-01 14:47,Secondary,CityHospitalEHR,North America,758
-759,409,401.9,6,2021-06-01 16:31,Secondary,CityHospitalEHR,North America,759
 760,410,250.00,11,2021-06-03 17:55,Principal,CityHospitalEHR,North America,760
 761,410,585.9,20,2021-06-03 20:29,Secondary,CityHospitalEHR,North America,761
 762,411,427.31,22,2021-06-04 10:03,Principal,CityHospitalEHR,North America,762
-763,412,401.9,8,2021-06-05 02:04,Principal,CityHospitalEHR,North America,763
-764,412,250.00,16,2021-06-05 03:12,Secondary,CityHospitalEHR,North America,764
-765,413,486,7,2021-06-05 18:04,Principal,CityHospitalEHR,North America,765
 766,414,250.00,13,2021-06-06 15:02,Principal,CityHospitalEHR,North America,766
 767,414,585.9,18,2021-06-06 18:32,Secondary,CityHospitalEHR,North America,767
 768,415,038.9,18,2021-06-09 10:59,Principal,CityHospitalEHR,North America,768
@@ -685,8 +648,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 781,423,428.0,11,2021-06-18 20:55,Principal,CityHospitalEHR,North America,781
 782,423,585.9,3,2021-06-18 22:09,Secondary,CityHospitalEHR,North America,782
 783,424,427.31,16,2021-06-21 14:59,Principal,CityHospitalEHR,North America,783
-784,425,427.31,19,2021-06-23 03:32,Principal,CityHospitalEHR,North America,784
-785,425,428.0,5,2021-06-23 05:01,Secondary,CityHospitalEHR,North America,785
 786,426,401.9,16,2021-06-25 13:50,Principal,CityHospitalEHR,North America,786
 787,426,250.00,1,2021-06-25 14:54,Secondary,CityHospitalEHR,North America,787
 789,428,518.81,6,2021-06-28 23:52,Principal,CityHospitalEHR,North America,789
@@ -777,8 +738,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 892,484,414.01,25,2021-11-07 12:02,Principal,CityHospitalEHR,North America,892
 893,484,401.9,2,2021-11-07 12:38,Secondary,CityHospitalEHR,North America,893
 894,485,276.51,24,2021-11-10 09:29,Principal,CityHospitalEHR,North America,894
-895,486,410.90,2,2021-11-11 23:49,Principal,CityHospitalEHR,North America,895
-896,486,428.0,8,2021-11-12 02:22,Secondary,CityHospitalEHR,North America,896
 897,487,491.21,6,2021-11-13 00:07,Principal,CityHospitalEHR,North America,897
 898,488,491.21,18,2021-11-15 14:54,Principal,CityHospitalEHR,North America,898
 899,488,401.9,21,2021-11-15 16:46,Secondary,CityHospitalEHR,North America,899
@@ -883,7 +842,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1010,544,428.0,9,2022-04-21 13:37,Principal,CityHospitalEHR,North America,1010
 1011,544,401.9,1,2022-04-21 15:37,Secondary,CityHospitalEHR,North America,1011
 1012,545,410.90,7,2022-04-21 17:43,Principal,CityHospitalEHR,North America,1012
-1015,547,410.90,23,2022-04-24 14:43,Principal,CityHospitalEHR,North America,1015
 1016,548,276.51,11,2022-04-26 00:56,Principal,CityHospitalEHR,North America,1016
 1017,548,599.0,15,2022-04-26 04:02,Secondary,CityHospitalEHR,North America,1017
 1018,549,820.8,23,2022-04-27 06:25,Principal,CityHospitalEHR,North America,1018
@@ -983,9 +941,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1127,602,401.9,28,2022-08-22 07:51,Secondary,CityHospitalEHR,North America,1127
 1128,603,038.9,25,2022-08-23 06:41,Principal,CityHospitalEHR,North America,1128
 1129,603,585.9,28,2022-08-23 08:20,Secondary,CityHospitalEHR,North America,1129
-1130,604,486,16,2022-08-23 20:30,Principal,CityHospitalEHR,North America,1130
-1131,604,401.9,7,2022-08-23 23:26,Secondary,CityHospitalEHR,North America,1131
-1132,604,250.00,21,2022-08-23 23:28,Secondary,CityHospitalEHR,North America,1132
 1133,605,410.90,3,2022-08-24 02:26,Principal,CityHospitalEHR,North America,1133
 1134,605,428.0,19,2022-08-24 06:09,Secondary,CityHospitalEHR,North America,1134
 1135,606,414.01,8,2022-08-24 18:55,Principal,CityHospitalEHR,North America,1135
@@ -994,8 +949,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1138,607,428.0,26,2022-08-28 14:57,Secondary,CityHospitalEHR,North America,1138
 1139,608,715.96,27,2022-08-30 03:15,Principal,CityHospitalEHR,North America,1139
 1140,608,401.9,3,2022-08-30 07:04,Secondary,CityHospitalEHR,North America,1140
-1141,609,414.01,10,2022-08-30 07:16,Principal,CityHospitalEHR,North America,1141
-1142,609,401.9,21,2022-08-30 09:44,Secondary,CityHospitalEHR,North America,1142
 1145,611,486,21,2022-09-04 00:58,Principal,CityHospitalEHR,North America,1145
 1146,611,401.9,27,2022-09-04 01:50,Secondary,CityHospitalEHR,North America,1146
 1147,611,250.00,12,2022-09-04 04:25,Secondary,CityHospitalEHR,North America,1147
@@ -1073,7 +1026,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1229,660,414.01,28,2023-01-08 01:09,Principal,CityHospitalEHR,North America,1229
 1230,660,401.9,9,2023-01-08 02:38,Secondary,CityHospitalEHR,North America,1230
 1231,661,585.9,7,2023-01-10 03:34,Principal,CityHospitalEHR,North America,1231
-1232,662,427.31,15,2023-01-12 19:28,Principal,CityHospitalEHR,North America,1232
 1233,663,414.01,25,2023-01-13 17:16,Principal,CityHospitalEHR,North America,1233
 1234,663,401.9,4,2023-01-13 19:42,Secondary,CityHospitalEHR,North America,1234
 1235,664,428.0,4,2023-01-15 08:55,Principal,CityHospitalEHR,North America,1235
@@ -1154,8 +1106,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1317,713,820.8,19,2023-05-04 13:27,Principal,CityHospitalEHR,North America,1317
 1318,714,401.9,15,2023-05-05 02:09,Principal,CityHospitalEHR,North America,1318
 1319,714,250.00,1,2023-05-05 05:52,Secondary,CityHospitalEHR,North America,1319
-1320,715,715.96,11,2023-05-05 15:55,Principal,CityHospitalEHR,North America,1320
-1321,715,401.9,6,2023-05-05 17:43,Secondary,CityHospitalEHR,North America,1321
 1322,716,789.00,15,2023-05-06 03:54,Principal,CityHospitalEHR,North America,1322
 1323,717,410.90,10,2023-05-11 02:24,Principal,CityHospitalEHR,North America,1323
 1324,717,427.31,18,2023-05-11 05:45,Secondary,CityHospitalEHR,North America,1324
@@ -1204,7 +1154,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1372,742,250.00,8,2023-07-10 13:33,Secondary,CityHospitalEHR,North America,1372
 1373,743,486,2,2023-07-15 09:10,Principal,CityHospitalEHR,North America,1373
 1374,743,401.9,9,2023-07-15 12:11,Secondary,CityHospitalEHR,North America,1374
-1375,744,789.00,2,2023-07-16 14:23,Principal,CityHospitalEHR,North America,1375
 1376,745,401.9,19,2023-07-23 15:10,Principal,CityHospitalEHR,North America,1376
 1377,745,250.00,5,2023-07-23 17:45,Secondary,CityHospitalEHR,North America,1377
 1379,747,518.81,9,2023-07-28 08:02,Principal,CityHospitalEHR,North America,1379
@@ -1220,7 +1169,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1392,754,715.96,18,2023-08-15 09:07,Secondary,CityHospitalEHR,North America,1392
 1395,756,038.9,19,2023-08-19 05:33,Principal,CityHospitalEHR,North America,1395
 1397,758,401.9,19,2023-08-28 05:20,Principal,CityHospitalEHR,North America,1397
-1398,759,599.0,23,2023-08-29 00:22,Principal,CityHospitalEHR,North America,1398
 1399,760,518.81,5,2023-08-30 08:08,Principal,CityHospitalEHR,North America,1399
 1400,760,491.21,7,2023-08-30 09:46,Secondary,CityHospitalEHR,North America,1400
 1402,762,715.96,4,2023-09-05 07:50,Principal,CityHospitalEHR,North America,1402
@@ -1231,9 +1179,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1407,764,410.90,1,2023-09-07 22:50,Principal,CityHospitalEHR,North America,1407
 1408,764,427.31,1,2023-09-08 00:59,Secondary,CityHospitalEHR,North America,1408
 1409,764,401.9,19,2023-09-08 02:34,Secondary,CityHospitalEHR,North America,1409
-1410,765,518.81,8,2023-09-10 22:59,Principal,CityHospitalEHR,North America,1410
-1411,765,491.21,11,2023-09-11 00:20,Secondary,CityHospitalEHR,North America,1411
-1412,765,428.0,21,2023-09-11 01:11,Secondary,CityHospitalEHR,North America,1412
 1413,766,491.21,2,2023-09-11 00:29,Principal,CityHospitalEHR,North America,1413
 1414,766,401.9,26,2023-09-11 03:39,Secondary,CityHospitalEHR,North America,1414
 1415,766,428.0,18,2023-09-11 03:36,Secondary,CityHospitalEHR,North America,1415
@@ -1479,7 +1424,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1684,912,038.9,25,2024-07-15 03:52,Principal,CityHospitalEHR,North America,1684
 1685,913,414.01,28,2024-07-21 12:28,Principal,CityHospitalEHR,North America,1685
 1686,913,401.9,9,2024-07-21 15:40,Secondary,CityHospitalEHR,North America,1686
-1690,915,585.9,14,2024-07-24 03:52,Principal,CityHospitalEHR,North America,1690
 1691,916,599.0,5,2024-07-25 10:12,Principal,CityHospitalEHR,North America,1691
 1692,916,250.00,7,2024-07-25 11:30,Secondary,CityHospitalEHR,North America,1692
 1693,917,585.9,2,2024-07-27 09:18,Principal,CityHospitalEHR,North America,1693
@@ -1521,8 +1465,6 @@ dx_no,adm_no,icd9,physician_code,dx_ts,dx_kind,source_system,continent,source_id
 1733,934,585.9,1,2024-09-08 08:32,Secondary,CityHospitalEHR,North America,1733
 1734,934,401.9,10,2024-09-08 07:40,Secondary,CityHospitalEHR,North America,1734
 1735,935,428.0,19,2024-09-08 16:46,Principal,CityHospitalEHR,North America,1735
-1736,936,428.0,14,2024-09-09 01:41,Principal,CityHospitalEHR,North America,1736
-1737,936,585.9,11,2024-09-09 05:23,Secondary,CityHospitalEHR,North America,1737
 1738,937,715.96,22,2024-09-11 05:03,Principal,CityHospitalEHR,North America,1738
 1739,937,401.9,1,2024-09-11 07:02,Secondary,CityHospitalEHR,North America,1739
 1742,939,414.01,11,2024-09-14 18:21,Principal,CityHospitalEHR,North America,1742

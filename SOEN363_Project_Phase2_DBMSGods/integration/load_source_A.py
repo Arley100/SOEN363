@@ -833,7 +833,7 @@ def validate_source_a(connection, source_data):
             SELECT COUNT(DISTINCT t.{}) AS stored_records
             FROM IdentifierMap m
             INNER JOIN {} t
-                ON CAST(t.{} AS TEXT) = m.integrated_id
+                ON t.{} = m.integrated_id
             WHERE m.source_system_id = ?
               AND m.entity_type = ?;
         """.format(primary_key, table, primary_key)
@@ -855,7 +855,8 @@ def validate_source_a(connection, source_data):
 
         count_results.append({
             "entity": entity,
-            "expected_records": expected_count,
+            "accepted_records": expected_count,
+            "alias_mappings": 0,
             "mapping_records": len(mappings),
             "stored_records": stored_count,
             "missing_source_ids": len(missing_ids),
@@ -956,10 +957,9 @@ def validate_source_a(connection, source_data):
     )
 
     # 6. Display the overall result
-    if all_passed:
-        print("\nAll implemented Source A checks passed.")
-    else:
-        print("\nSome checks failed. Review the saved results.")
+    print("\nSource A validation:", "PASS" if all_passed else "FAIL")
+    if not all_passed:
+        print("Some checks failed. Review the saved results.")
     return all_passed
 # Run the script and handle database errors
 def main():

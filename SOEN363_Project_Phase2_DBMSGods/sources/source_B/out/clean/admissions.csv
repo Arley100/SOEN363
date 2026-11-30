@@ -8,12 +8,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 7,2,2019-01-13 00:39,Urgent Care,Physician Referral,Vomiting and dizziness,Meridian Care,Discharged,CityHospitalEHR,North America,7
 8,196,2019-01-14 21:04,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,8
 9,653,2019-01-15 14:05,ER,Transfer,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,9
-112,204,2019-08-09 21:08,ER,Transfer,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,112
 10,402,2019-01-15 17:11,ER,Transfer,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,10
 11,247,2019-01-17 02:26,Urgent Care,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,11
 12,70,2019-01-18 03:25,ER,Transfer,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,12
 13,263,2019-01-18 09:02,Day Case,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,13
-14,538,2019-01-18 10:27,Planned,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,14
 15,501,2019-01-21 13:28,ER,Walk-in,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,15
 16,560,2019-01-23 04:42,Urgent Care,Physician Referral,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,16
 17,227,2019-01-23 19:30,Urgent Care,Walk-in,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,17
@@ -23,7 +21,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 21,530,2019-02-01 01:39,Planned,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,21
 22,65,2019-02-05 12:25,ER,Walk-in,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,22
 23,472,2019-02-12 01:41,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,23
-24,371,2019-02-12 22:24,Urgent Care,Walk-in,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,24
 25,422,2019-02-13 05:23,ER,Transfer,Severe breathing difficulty,Public Scheme,Died,CityHospitalEHR,North America,25
 26,648,2019-02-14 14:13,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,26
 27,77,2019-02-16 13:07,ER,Transfer,Hip pain after a fall,Public Scheme,Discharged,CityHospitalEHR,North America,27
@@ -43,8 +40,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 41,492,2019-03-21 03:12,ER,Ambulance,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,41
 43,544,2019-03-27 05:49,Day Case,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,43
 44,419,2019-03-28 16:05,ER,Transfer,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,44
-46,268,2019-04-06 15:15,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,46
-47,406,2019-04-09 00:49,ER,Ambulance,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,47
 49,152,2019-04-19 02:43,Urgent Care,Walk-in,Vomiting and dizziness,Meridian Care,Discharged,CityHospitalEHR,North America,49
 50,370,2019-04-20 21:10,Urgent Care,Physician Referral,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,50
 51,380,2019-04-21 19:25,Urgent Care,Walk-in,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,51
@@ -60,7 +55,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 63,655,2019-05-06 07:16,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Died,CityHospitalEHR,North America,63
 64,34,2019-05-08 12:32,ER,Walk-in,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,64
 65,364,2019-05-10 11:25,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,65
-66,308,2019-05-11 01:43,Urgent Care,Physician Referral,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,66
 68,244,2019-05-13 12:36,Urgent Care,Physician Referral,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,68
 69,573,2019-05-13 23:59,Urgent Care,Physician Referral,Vomiting and dizziness,Meridian Care,Discharged,CityHospitalEHR,North America,69
 70,41,2019-05-20 09:21,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,70
@@ -71,7 +65,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 75,31,2019-05-31 11:50,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,75
 76,662,2019-05-31 19:41,Day Case,Physician Referral,Chronic knee pain,Aurora Health,Discharged,CityHospitalEHR,North America,76
 77,243,2019-06-01 14:31,ER,Transfer,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,77
-78,522,2019-06-05 21:09,ER,Transfer,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,78
 79,429,2019-06-09 18:24,Planned,Physician Referral,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,79
 80,176,2019-06-10 22:37,Urgent Care,Walk-in,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,80
 81,430,2019-06-12 23:05,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,81
@@ -86,7 +79,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 90,584,2019-07-06 22:37,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,90
 91,634,2019-07-12 10:27,ER,Walk-in,Palpitations and irregular pulse,Northstar Plan,Discharged,CityHospitalEHR,North America,91
 92,357,2019-07-13 02:10,Urgent Care,Walk-in,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,92
-615,134,2022-09-17 22:44,ER,Ambulance,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,615
 93,260,2019-07-14 23:17,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,93
 94,636,2019-07-15 09:47,Urgent Care,Walk-in,Palpitations and irregular pulse,Northstar Plan,Discharged,CityHospitalEHR,North America,94
 95,54,2019-07-15 21:03,ER,Transfer,Vomiting and dizziness,Northstar Plan,Discharged,CityHospitalEHR,North America,95
@@ -99,7 +91,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 103,279,2019-07-26 17:11,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,103
 104,23,2019-07-29 11:41,Urgent Care,Physician Referral,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,104
 105,528,2019-07-31 03:55,ER,Ambulance,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,105
-206,636,2020-02-21 12:58,ER,Ambulance,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,206
 106,202,2019-08-01 05:32,ER,Transfer,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,106
 107,38,2019-08-02 16:03,ER,Ambulance,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,107
 108,64,2019-08-02 23:33,Planned,Physician Referral,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,108
@@ -111,8 +102,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 115,354,2019-08-20 02:57,ER,Walk-in,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,115
 116,340,2019-08-21 01:37,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,116
 117,300,2019-08-22 06:48,Urgent Care,Physician Referral,Palpitations and irregular pulse,Meridian Care,Discharged,CityHospitalEHR,North America,117
-118,171,2019-08-22 19:21,ER,Transfer,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,118
-119,139,2019-08-24 17:59,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,119
 120,432,2019-08-25 21:16,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,120
 121,261,2019-08-28 11:54,Urgent Care,Walk-in,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,121
 122,403,2019-08-29 07:53,ER,Ambulance,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,122
@@ -127,13 +116,9 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 133,549,2019-09-20 02:10,Urgent Care,Physician Referral,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,133
 134,21,2019-09-25 18:42,ER,Ambulance,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,134
 135,12,2019-09-27 15:35,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,135
-136,550,2019-09-28 19:58,Planned,Physician Referral,Reduced urine output and swelling,Public Scheme,Discharged,CityHospitalEHR,North America,136
 137,685,2019-09-28 23:33,ER,Transfer,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,137
 138,390,2019-10-01 02:42,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,138
-874,461,2024-04-08 18:53,ER,Walk-in,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,874
-139,604,2019-10-06 05:30,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,139
 140,490,2019-10-08 00:37,Urgent Care,Physician Referral,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,140
-141,282,2019-10-09 09:02,ER,Ambulance,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,141
 142,591,2019-10-10 03:16,Planned,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,142
 143,665,2019-10-10 13:06,Urgent Care,Physician Referral,Vomiting and dizziness,Aurora Health,Discharged,CityHospitalEHR,North America,143
 144,321,2019-10-11 15:13,ER,Transfer,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,144
@@ -146,7 +131,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 151,589,2019-11-07 15:45,ER,Transfer,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,151
 152,530,2019-11-09 07:04,ER,Ambulance,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,152
 153,98,2019-11-09 07:41,ER,Transfer,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,153
-154,281,2019-11-09 14:01,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,154
 155,651,2019-11-11 12:32,ER,Ambulance,Hip pain after a fall,Aurora Health,Discharged,CityHospitalEHR,North America,155
 156,384,2019-11-12 15:46,Urgent Care,Walk-in,Palpitations and irregular pulse,Meridian Care,Discharged,CityHospitalEHR,North America,156
 157,198,2019-11-12 22:57,Day Case,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,157
@@ -155,24 +139,18 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 160,590,2019-11-22 02:59,ER,Ambulance,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,160
 161,93,2019-11-22 11:05,Day Case,Physician Referral,Chronic knee pain,Aurora Health,Discharged,CityHospitalEHR,North America,161
 162,149,2019-11-23 06:48,Urgent Care,Walk-in,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,162
-163,269,2019-11-28 22:31,ER,Transfer,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,163
 164,80,2019-11-29 04:24,ER,Transfer,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,164
 165,659,2019-11-29 07:28,Urgent Care,Walk-in,Vomiting and dizziness,Aurora Health,Discharged,CityHospitalEHR,North America,165
 166,309,2019-11-30 04:05,ER,Walk-in,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,166
 168,164,2019-11-30 12:04,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,168
 169,75,2019-11-30 21:36,Planned,Physician Referral,Poor glucose control,Northstar Plan,Discharged,CityHospitalEHR,North America,169
 170,559,2019-12-04 09:46,Urgent Care,Physician Referral,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,170
-171,601,2019-12-05 22:47,ER,Ambulance,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,171
 172,197,2019-12-08 16:35,Planned,Physician Referral,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,172
 173,177,2019-12-11 22:20,ER,Transfer,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,173
 174,297,2019-12-12 07:05,Planned,Physician Referral,Chronic knee pain,Aurora Health,Discharged,CityHospitalEHR,North America,174
-175,674,2019-12-15 21:58,Day Case,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,175
 176,227,2019-12-20 06:15,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,176
 177,299,2019-12-22 19:03,Urgent Care,Walk-in,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,177
-178,608,2019-12-23 09:53,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,178
-180,599,2019-12-25 23:57,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,180
 181,257,2019-12-30 07:50,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,181
-182,298,2020-01-05 03:05,ER,Ambulance,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,182
 183,147,2020-01-05 11:51,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,183
 184,85,2020-01-05 16:11,Urgent Care,Physician Referral,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,184
 185,10,2020-01-06 19:18,Urgent Care,Physician Referral,Reduced urine output and swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,185
@@ -191,7 +169,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 199,345,2020-02-09 02:24,ER,Transfer,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,199
 200,187,2020-02-11 15:03,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,200
 201,476,2020-02-12 03:04,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,201
-202,474,2020-02-13 21:27,Urgent Care,Walk-in,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,202
 203,541,2020-02-15 14:17,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,203
 204,154,2020-02-16 01:39,ER,Ambulance,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,204
 205,296,2020-02-20 18:17,ER,Transfer,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,205
@@ -204,9 +181,7 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 213,73,2020-03-04 12:56,ER,Walk-in,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,213
 214,202,2020-03-05 04:25,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,214
 215,34,2020-03-07 11:40,ER,Ambulance,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,215
-216,487,2020-03-10 18:17,ER,Ambulance,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,216
 217,553,2020-03-12 09:26,ER,Walk-in,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,217
-218,485,2020-03-13 07:51,ER,Walk-in,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,218
 219,627,2020-03-15 17:41,ER,Walk-in,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,219
 221,100,2020-03-18 17:10,Day Case,Physician Referral,Chronic knee pain,Aurora Health,Discharged,CityHospitalEHR,North America,221
 222,438,2020-03-22 04:36,ER,Walk-in,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,222
@@ -214,7 +189,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 224,457,2020-03-25 10:37,Urgent Care,Walk-in,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,224
 225,443,2020-03-25 15:08,Urgent Care,Walk-in,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,225
 226,113,2020-04-01 10:40,Planned,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,226
-228,94,2020-04-10 13:57,ER,Transfer,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,228
 229,295,2020-04-11 09:39,Planned,Physician Referral,Reduced urine output and swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,229
 230,383,2020-04-12 20:59,Day Case,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,230
 231,555,2020-04-18 15:13,Urgent Care,Physician Referral,Headache and high blood pressure,Northstar Plan,Discharged,CityHospitalEHR,North America,231
@@ -224,13 +198,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 235,320,2020-04-27 06:12,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,235
 236,321,2020-05-06 04:39,Urgent Care,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,236
 237,237,2020-05-11 14:02,Urgent Care,Physician Referral,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,237
-238,226,2020-12-05 18:47,ER,Ambulance,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,238
 239,397,2020-05-13 10:26,ER,Walk-in,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,239
 240,523,2020-05-14 10:08,Urgent Care,Walk-in,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,240
 241,390,2020-05-16 21:57,ER,Ambulance,Hip pain after a fall,Northstar Plan,Discharged,CityHospitalEHR,North America,241
 242,275,2020-05-17 16:43,ER,Ambulance,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,242
-243,245,2020-05-22 21:54,ER,Transfer,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,243
-244,632,2020-05-23 20:07,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,244
 245,139,2020-05-27 01:28,ER,Walk-in,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,245
 247,63,2020-06-03 18:34,ER,Walk-in,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,247
 248,494,2020-06-06 12:36,ER,Transfer,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,248
@@ -243,10 +214,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 255,431,2020-06-18 16:39,Planned,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,255
 256,219,2020-06-19 15:48,Planned,Physician Referral,Chronic knee pain,Aurora Health,Discharged,CityHospitalEHR,North America,256
 257,24,2020-06-20 16:49,Planned,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,257
-258,18,2020-06-25 16:11,ER,Ambulance,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,258
-259,508,2020-06-30 00:14,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,259
-260,427,2020-07-05 00:44,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,260
-261,560,2020-07-07 04:03,Planned,Physician Referral,Reduced urine output and swelling,Public Scheme,Discharged,CityHospitalEHR,North America,261
 262,385,2020-07-10 19:15,ER,Transfer,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,262
 263,199,2020-07-11 12:45,ER,Transfer,Hip pain after a fall,Northstar Plan,Discharged,CityHospitalEHR,North America,263
 264,652,2020-07-11 23:22,Urgent Care,Physician Referral,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,264
@@ -257,29 +224,23 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 270,461,2020-07-23 13:21,Urgent Care,Walk-in,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,270
 271,126,2020-07-23 22:16,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,271
 272,128,2020-07-24 14:12,ER,Ambulance,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,272
-273,418,2020-07-25 02:57,Planned,Physician Referral,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,273
 274,30,2020-07-25 08:32,ER,Ambulance,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,274
 275,371,2020-07-26 00:43,ER,Walk-in,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,275
 276,415,2020-07-26 00:44,Urgent Care,Walk-in,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,276
 277,548,2020-07-27 22:35,ER,Transfer,Hip pain after a fall,Public Scheme,Discharged,CityHospitalEHR,North America,277
 278,160,2020-07-30 14:16,ER,Walk-in,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,278
-279,202,2020-07-30 16:05,ER,Transfer,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,279
 280,440,2020-07-30 19:58,Urgent Care,Physician Referral,Poor glucose control,Northstar Plan,Discharged,CityHospitalEHR,North America,280
 281,434,2020-07-31 15:57,Day Case,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,281
 282,171,2020-08-03 18:33,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,282
 283,338,2020-08-03 20:51,ER,Walk-in,Vomiting and dizziness,Aurora Health,Discharged,CityHospitalEHR,North America,283
 286,350,2020-08-18 19:28,ER,Walk-in,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,286
-287,149,2020-08-20 01:16,Urgent Care,Walk-in,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,287
 288,602,2020-08-21 18:55,ER,Transfer,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,288
 289,600,2020-08-26 05:14,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,289
-290,503,2020-08-27 04:37,ER,Walk-in,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,290
 291,185,2020-08-28 14:32,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,291
 292,378,2020-08-28 23:37,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,292
 293,527,2020-08-29 12:55,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,293
 294,585,2020-08-30 00:31,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,294
 296,452,2020-09-03 10:27,ER,Transfer,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,296
-297,271,2020-09-13 04:42,Urgent Care,Physician Referral,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,297
-298,228,2020-09-13 22:07,Urgent Care,Physician Referral,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,298
 299,631,2020-09-14 04:02,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,299
 300,463,2020-09-15 23:24,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,300
 301,263,2020-09-18 18:36,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,301
@@ -307,11 +268,9 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 324,17,2020-11-24 16:02,Urgent Care,Walk-in,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,324
 325,161,2020-11-26 07:51,ER,Walk-in,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,325
 326,144,2020-11-28 01:17,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,326
-327,151,2020-11-30 04:15,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,327
 328,82,2020-12-11 10:28,Urgent Care,Walk-in,Vomiting and dizziness,Meridian Care,Discharged,CityHospitalEHR,North America,328
 329,586,2020-12-16 20:20,Urgent Care,Physician Referral,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,329
 330,500,2020-12-17 16:02,Urgent Care,Physician Referral,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,330
-331,419,2020-12-19 03:22,Urgent Care,Physician Referral,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,331
 332,574,2020-12-20 16:19,ER,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,332
 333,662,2020-12-21 16:48,Urgent Care,Physician Referral,Vomiting and dizziness,Northstar Plan,Discharged,CityHospitalEHR,North America,333
 334,297,2020-12-23 02:17,ER,Walk-in,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,334
@@ -347,7 +306,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 365,91,2021-03-02 08:59,Urgent Care,Physician Referral,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,365
 366,63,2021-03-08 15:28,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,366
 367,374,2021-03-09 01:35,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,367
-368,57,2021-03-11 13:39,Urgent Care,Physician Referral,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,368
 369,145,2021-03-13 21:54,ER,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,369
 370,316,2021-03-18 06:27,ER,Walk-in,Hip pain after a fall,Northstar Plan,Discharged,CityHospitalEHR,North America,370
 371,51,2021-03-19 15:26,Urgent Care,Physician Referral,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,371
@@ -355,14 +313,12 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 373,263,2021-03-20 14:21,ER,Transfer,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,373
 374,52,2021-03-22 22:48,Urgent Care,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,374
 375,254,2021-03-23 00:50,ER,Ambulance,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,375
-376,156,2021-04-01 23:21,Planned,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,376
 377,354,2021-04-03 18:48,ER,Transfer,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,377
 378,323,2021-04-04 09:49,Urgent Care,Physician Referral,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,378
 379,603,2021-04-08 08:39,ER,Walk-in,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,379
 380,573,2021-04-11 03:40,Urgent Care,Walk-in,Vomiting and dizziness,Public Scheme,Discharged,CityHospitalEHR,North America,380
 381,43,2021-04-11 05:50,ER,Transfer,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,381
 383,349,2021-04-18 03:25,Urgent Care,Physician Referral,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,383
-384,106,2021-04-19 09:44,ER,Ambulance,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,384
 385,564,2021-04-22 21:56,Urgent Care,Physician Referral,Reduced urine output and swelling,Public Scheme,Discharged,CityHospitalEHR,North America,385
 386,559,2021-04-24 17:30,ER,Ambulance,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,386
 387,118,2021-04-27 01:20,ER,Transfer,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,387
@@ -384,11 +340,8 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 406,682,2021-05-29 19:01,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,406
 407,93,2021-05-29 20:38,Urgent Care,Physician Referral,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,407
 408,396,2021-05-31 04:59,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,408
-409,623,2021-06-01 08:17,ER,Ambulance,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,409
 410,153,2021-06-03 12:05,Planned,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,410
 411,119,2021-06-04 07:22,Urgent Care,Walk-in,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,411
-412,161,2021-06-04 20:11,Planned,Physician Referral,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,412
-413,380,2021-06-05 16:26,ER,Transfer,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,413
 414,490,2021-06-06 13:22,Urgent Care,Walk-in,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,414
 415,610,2021-06-09 09:46,ER,Ambulance,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,415
 416,65,2021-06-10 03:57,ER,Transfer,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,416
@@ -400,12 +353,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 422,158,2021-06-13 13:57,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,422
 423,128,2021-06-18 19:38,ER,Transfer,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,423
 424,211,2021-06-21 13:36,Urgent Care,Walk-in,Palpitations and irregular pulse,Northstar Plan,Discharged,CityHospitalEHR,North America,424
-425,445,2021-06-22 21:34,ER,Ambulance,Palpitations and irregular pulse,Meridian Care,Discharged,CityHospitalEHR,North America,425
 426,29,2021-06-25 12:01,Urgent Care,Physician Referral,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,426
 428,512,2021-06-28 18:43,ER,Walk-in,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,428
 429,103,2021-07-03 05:40,ER,Ambulance,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,429
 430,329,2021-07-03 15:49,ER,Walk-in,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,430
-431,601,2021-07-05 13:59,ER,Ambulance,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,431
 432,204,2021-07-18 12:10,Urgent Care,Walk-in,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,432
 433,84,2021-07-23 07:39,Urgent Care,Walk-in,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,433
 434,661,2021-07-25 23:55,Urgent Care,Physician Referral,Reduced urine output and swelling,Aurora Health,Discharged,CityHospitalEHR,North America,434
@@ -418,7 +369,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 442,101,2021-08-19 18:34,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,442
 443,599,2021-08-19 21:18,ER,Transfer,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,443
 444,109,2021-08-22 05:44,Planned,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,444
-446,80,2021-08-24 17:55,ER,Ambulance,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,446
 447,581,2021-08-25 10:18,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,447
 448,536,2021-08-30 00:53,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,448
 449,251,2021-08-30 01:05,Urgent Care,Walk-in,Reduced urine output and swelling,Aurora Health,Discharged,CityHospitalEHR,North America,449
@@ -446,17 +396,14 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 472,171,2021-10-04 04:11,ER,Transfer,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,472
 473,604,2021-10-04 12:31,Urgent Care,Walk-in,Vomiting and dizziness,Public Scheme,Discharged,CityHospitalEHR,North America,473
 475,344,2021-10-23 12:50,ER,Transfer,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,475
-476,640,2021-10-25 03:34,Urgent Care,Physician Referral,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,476
 477,389,2021-10-27 05:39,Urgent Care,Physician Referral,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,477
 478,388,2021-10-30 23:25,ER,Ambulance,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,478
-479,588,2021-11-03 00:24,ER,Walk-in,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,479
 480,305,2021-11-04 16:49,Day Case,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,480
 481,88,2021-11-04 23:19,Urgent Care,Physician Referral,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,481
 482,404,2021-11-05 02:37,Urgent Care,Walk-in,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,482
 483,487,2021-11-06 06:38,Urgent Care,Walk-in,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,483
 484,370,2021-11-07 08:43,Urgent Care,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,484
 485,469,2021-11-10 07:02,Urgent Care,Walk-in,Vomiting and dizziness,Aurora Health,Discharged,CityHospitalEHR,North America,485
-486,297,2021-11-11 21:27,ER,Transfer,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,486
 487,385,2021-11-12 18:38,ER,Ambulance,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,487
 488,544,2021-11-15 11:24,ER,Transfer,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,488
 489,34,2021-11-18 01:50,ER,Walk-in,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,489
@@ -470,7 +417,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 498,384,2021-12-05 14:01,ER,Walk-in,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,498
 499,307,2021-12-08 04:07,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,499
 500,371,2021-12-11 07:38,Urgent Care,Walk-in,Palpitations and irregular pulse,Meridian Care,Discharged,CityHospitalEHR,North America,500
-501,541,2021-12-15 19:09,ER,Transfer,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,501
 502,530,2021-12-17 14:36,ER,Transfer,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,502
 503,144,2021-12-21 03:29,Urgent Care,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,503
 504,568,2021-12-30 17:18,Planned,Physician Referral,Headache and high blood pressure,Northstar Plan,Discharged,CityHospitalEHR,North America,504
@@ -506,14 +452,12 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 535,263,2022-03-29 21:41,ER,Ambulance,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,535
 536,588,2022-03-30 12:41,ER,Walk-in,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,536
 537,306,2022-03-30 13:33,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,537
-538,197,2022-04-01 00:44,Planned,Physician Referral,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,538
 539,631,2022-04-07 23:22,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,539
 540,202,2022-04-10 19:47,ER,Walk-in,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,540
 541,154,2022-04-13 01:05,ER,Ambulance,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,541
 542,171,2022-04-17 04:57,Urgent Care,Walk-in,Headache and high blood pressure,Northstar Plan,Discharged,CityHospitalEHR,North America,542
 544,295,2022-04-21 09:26,ER,Ambulance,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,544
 545,646,2022-04-21 16:26,ER,Ambulance,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,545
-547,95,2022-04-24 09:01,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,547
 548,515,2022-04-25 22:00,Urgent Care,Walk-in,Vomiting and dizziness,Meridian Care,Discharged,CityHospitalEHR,North America,548
 549,196,2022-04-27 02:52,ER,Ambulance,Hip pain after a fall,Public Scheme,Discharged,CityHospitalEHR,North America,549
 550,24,2022-04-29 00:27,Urgent Care,Physician Referral,Vomiting and dizziness,Public Scheme,Discharged,CityHospitalEHR,North America,550
@@ -525,13 +469,11 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 557,19,2022-05-11 05:16,Urgent Care,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,557
 558,681,2022-05-11 20:49,ER,Transfer,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,558
 559,94,2022-05-14 06:38,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,559
-560,490,2022-05-14 18:49,Planned,Physician Referral,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,560
 561,627,2022-05-15 01:41,Urgent Care,Walk-in,Poor glucose control,Meridian Care,Discharged,CityHospitalEHR,North America,561
 563,149,2022-05-18 15:23,ER,Ambulance,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,563
 564,541,2022-05-26 09:10,ER,Ambulance,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,564
 565,344,2022-05-29 14:07,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,565
 566,665,2022-05-31 06:16,ER,Ambulance,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,566
-567,603,2022-06-04 20:30,Urgent Care,Physician Referral,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,567
 568,509,2022-06-06 22:54,ER,Transfer,Hip pain after a fall,Northstar Plan,Discharged,CityHospitalEHR,North America,568
 569,619,2022-06-15 03:03,ER,Ambulance,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,569
 570,372,2022-06-15 15:10,ER,Transfer,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,570
@@ -551,13 +493,11 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 584,484,2022-07-25 09:49,Urgent Care,Walk-in,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,584
 585,365,2022-07-25 14:26,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,585
 586,595,2022-07-26 08:23,ER,Walk-in,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,586
-587,340,2022-07-30 14:32,ER,Transfer,"High fever, rigors and low blood pressure",Meridian Care,Discharged,CityHospitalEHR,North America,587
 588,105,2022-07-30 16:06,ER,Ambulance,Palpitations and irregular pulse,Public Scheme,Discharged,CityHospitalEHR,North America,588
 589,367,2022-08-02 22:47,ER,Transfer,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,589
 590,472,2022-08-04 07:20,ER,Ambulance,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,590
 592,430,2022-08-04 18:17,ER,Ambulance,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,592
 593,498,2022-08-07 13:27,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,593
-594,362,2022-08-09 08:10,Urgent Care,Walk-in,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,594
 595,437,2022-08-10 17:13,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,595
 596,548,2022-08-12 19:45,Urgent Care,Physician Referral,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,596
 597,12,2022-08-13 01:40,ER,Ambulance,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,597
@@ -567,12 +507,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 601,177,2022-08-20 16:23,Urgent Care,Walk-in,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,601
 602,525,2022-08-21 23:56,ER,Walk-in,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,602
 603,302,2022-08-23 02:37,ER,Ambulance,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,603
-604,85,2022-08-23 14:40,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,604
 605,530,2022-08-23 20:28,ER,Ambulance,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,605
 606,403,2022-08-24 14:56,Urgent Care,Physician Referral,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,606
 607,482,2022-08-28 10:09,ER,Walk-in,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,607
 608,406,2022-08-29 23:30,Planned,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,608
-609,378,2022-08-30 01:55,Urgent Care,Physician Referral,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,609
 611,463,2022-09-03 20:49,ER,Walk-in,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,611
 612,416,2022-09-04 07:18,ER,Walk-in,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,612
 613,617,2022-09-08 00:02,ER,Transfer,Fever and productive cough,Northstar Plan,Discharged,CityHospitalEHR,North America,613
@@ -585,12 +523,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 621,245,2022-09-27 03:42,ER,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,621
 622,146,2022-09-27 04:23,Day Case,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,622
 623,506,2022-09-28 13:49,Urgent Care,Walk-in,Fever and productive cough,Aurora Health,Discharged,CityHospitalEHR,North America,623
-761,84,2023-09-04 00:40,Urgent Care,Walk-in,Palpitations and irregular pulse,Meridian Care,Discharged,CityHospitalEHR,North America,761
 624,5,2022-09-28 18:52,ER,Ambulance,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,624
 625,308,2022-10-01 15:33,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,625
 626,235,2022-10-05 04:24,ER,Ambulance,Exertional chest tightness,Aurora Health,Discharged,CityHospitalEHR,North America,626
 628,419,2022-10-15 18:16,Urgent Care,Physician Referral,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,628
-653,559,2022-12-15 08:33,ER,Walk-in,Vomiting and dizziness,Aurora Health,Discharged,CityHospitalEHR,North America,653
 629,226,2022-10-16 20:58,Urgent Care,Physician Referral,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,629
 630,139,2022-10-22 22:31,Planned,Physician Referral,Headache and high blood pressure,Public Scheme,Discharged,CityHospitalEHR,North America,630
 631,398,2022-10-25 17:24,ER,Transfer,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,631
@@ -616,12 +552,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 654,633,2022-12-15 22:19,ER,Walk-in,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,654
 655,467,2022-12-18 06:07,ER,Transfer,"High fever, rigors and low blood pressure",Northstar Plan,Died,CityHospitalEHR,North America,655
 656,544,2022-12-22 18:11,ER,Ambulance,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,656
-657,634,2022-12-27 04:34,Urgent Care,Physician Referral,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,657
 658,349,2022-12-31 00:29,Planned,Physician Referral,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,658
 659,171,2023-01-01 19:42,ER,Ambulance,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,659
 660,636,2023-01-07 23:05,Urgent Care,Physician Referral,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,660
 661,380,2023-01-10 01:00,Planned,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,661
-662,202,2023-01-12 17:33,Urgent Care,Physician Referral,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,662
 663,617,2023-01-13 15:42,ER,Ambulance,Exertional chest tightness,Northstar Plan,Discharged,CityHospitalEHR,North America,663
 664,534,2023-01-15 07:16,ER,Transfer,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,664
 665,274,2023-01-21 13:16,Urgent Care,Physician Referral,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,665
@@ -633,7 +567,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 672,573,2023-02-11 02:49,ER,Transfer,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,672
 673,198,2023-02-12 04:33,ER,Ambulance,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,673
 675,173,2023-02-13 16:49,ER,Ambulance,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,675
-676,335,2023-02-17 02:46,Urgent Care,Physician Referral,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,676
 677,88,2023-02-17 13:25,ER,Ambulance,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,677
 678,118,2023-02-19 09:22,Urgent Care,Walk-in,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,678
 679,34,2023-02-21 04:26,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,679
@@ -671,7 +604,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 712,48,2023-05-03 22:35,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,712
 713,669,2023-05-04 10:59,ER,Ambulance,Hip pain after a fall,Meridian Care,Discharged,CityHospitalEHR,North America,713
 714,61,2023-05-04 20:25,Urgent Care,Physician Referral,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,714
-715,670,2023-05-05 14:43,Day Case,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,715
 716,560,2023-05-05 22:59,ER,Walk-in,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,716
 717,300,2023-05-10 21:05,ER,Ambulance,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,717
 718,396,2023-05-10 22:10,ER,Ambulance,Shortness of breath and leg swelling,Meridian Care,Discharged,CityHospitalEHR,North America,718
@@ -698,9 +630,7 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 741,118,2023-07-10 06:02,Urgent Care,Physician Referral,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,741
 742,14,2023-07-10 08:58,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,742
 743,586,2023-07-15 08:00,Urgent Care,Walk-in,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,743
-744,681,2023-07-16 09:42,ER,Transfer,Hip pain after a fall,Public Scheme,Discharged,CityHospitalEHR,North America,744
 745,354,2023-07-23 13:54,Urgent Care,Physician Referral,Headache and high blood pressure,Public Scheme,Discharged,CityHospitalEHR,North America,745
-746,70,2023-07-24 19:38,ER,Ambulance,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,746
 747,615,2023-07-28 06:23,ER,Ambulance,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,747
 748,89,2023-07-29 06:28,ER,Ambulance,Severe breathing difficulty,Public Scheme,Discharged,CityHospitalEHR,North America,748
 749,383,2023-08-08 09:58,ER,Transfer,Shortness of breath and leg swelling,Public Scheme,Discharged,CityHospitalEHR,North America,749
@@ -710,12 +640,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 754,202,2023-08-15 01:50,ER,Walk-in,Hip pain after a fall,Northstar Plan,Discharged,CityHospitalEHR,North America,754
 756,87,2023-08-19 04:30,ER,Walk-in,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,756
 758,420,2023-08-28 02:04,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,758
-759,95,2023-08-28 18:53,Urgent Care,Physician Referral,Burning on urination and fever,Meridian Care,Discharged,CityHospitalEHR,North America,759
 760,145,2023-08-30 03:56,ER,Walk-in,Severe breathing difficulty,Aurora Health,Died,CityHospitalEHR,North America,760
 762,495,2023-09-05 05:09,Planned,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,762
 763,371,2023-09-07 09:24,ER,Walk-in,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,763
 764,384,2023-09-07 21:35,ER,Transfer,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,764
-765,441,2023-09-10 20:22,ER,Transfer,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,765
 766,34,2023-09-10 20:23,ER,Walk-in,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,766
 767,630,2023-09-10 23:44,Urgent Care,Physician Referral,Burning on urination and fever,Northstar Plan,Discharged,CityHospitalEHR,North America,767
 768,415,2023-09-17 05:34,Urgent Care,Physician Referral,Burning on urination and fever,Public Scheme,Discharged,CityHospitalEHR,North America,768
@@ -749,7 +677,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 797,238,2023-11-10 05:46,ER,Walk-in,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,797
 798,530,2023-11-10 12:34,ER,Transfer,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,798
 799,513,2023-11-10 23:07,Urgent Care,Walk-in,Headache and high blood pressure,Meridian Care,Discharged,CityHospitalEHR,North America,799
-800,541,2023-11-12 06:20,ER,Transfer,Severe breathing difficulty,Meridian Care,Discharged,CityHospitalEHR,North America,800
 801,385,2023-11-17 06:21,ER,Transfer,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,801
 802,403,2023-11-17 12:17,Urgent Care,Walk-in,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,802
 803,39,2023-11-19 13:43,Planned,Physician Referral,Headache and high blood pressure,Aurora Health,Discharged,CityHospitalEHR,North America,803
@@ -771,7 +698,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 819,227,2023-12-17 23:10,ER,Ambulance,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,819
 820,115,2023-12-18 00:49,ER,Transfer,Chest pain with ST elevation,Northstar Plan,Discharged,CityHospitalEHR,North America,820
 821,149,2023-12-19 07:30,ER,Walk-in,Chest pain with ST elevation,Public Scheme,Discharged,CityHospitalEHR,North America,821
-822,5,2023-12-24 23:05,Day Case,Physician Referral,Chronic knee pain,Meridian Care,Discharged,CityHospitalEHR,North America,822
 823,11,2023-12-26 05:15,Day Case,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,823
 824,194,2023-12-28 09:52,Urgent Care,Walk-in,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,824
 825,646,2023-12-28 22:47,ER,Walk-in,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,825
@@ -786,14 +712,12 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 834,171,2024-01-18 23:01,Urgent Care,Walk-in,Palpitations and irregular pulse,Northstar Plan,Discharged,CityHospitalEHR,North America,834
 835,606,2024-01-21 22:09,ER,Transfer,"High fever, rigors and low blood pressure",Public Scheme,Discharged,CityHospitalEHR,North America,835
 836,585,2024-01-21 23:37,Planned,Physician Referral,Reduced urine output and swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,836
-837,537,2024-01-23 02:51,ER,Walk-in,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,837
 839,206,2024-01-25 19:10,Planned,Physician Referral,Headache and high blood pressure,Public Scheme,Discharged,CityHospitalEHR,North America,839
 840,496,2024-01-26 09:02,ER,Transfer,Shortness of breath and leg swelling,Northstar Plan,Died,CityHospitalEHR,North America,840
 841,128,2024-01-27 03:45,ER,Walk-in,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,841
 842,216,2024-01-30 01:38,ER,Transfer,Severe breathing difficulty,Northstar Plan,Discharged,CityHospitalEHR,North America,842
 843,474,2024-02-03 17:27,ER,Walk-in,"High fever, rigors and low blood pressure",Northstar Plan,Discharged,CityHospitalEHR,North America,843
 844,642,2024-02-04 20:28,Urgent Care,Physician Referral,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,844
-845,473,2024-02-08 11:38,Urgent Care,Physician Referral,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,845
 846,530,2024-02-15 16:20,Day Case,Physician Referral,Chronic knee pain,Public Scheme,Discharged,CityHospitalEHR,North America,846
 847,386,2024-02-16 03:42,ER,Ambulance,Hip pain after a fall,Aurora Health,Discharged,CityHospitalEHR,North America,847
 848,651,2024-02-20 10:43,ER,Ambulance,Chest pain with ST elevation,Meridian Care,Discharged,CityHospitalEHR,North America,848
@@ -854,8 +778,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 911,364,2024-07-08 19:23,ER,Walk-in,Worsening breathlessness and wheeze,Northstar Plan,Discharged,CityHospitalEHR,North America,911
 912,243,2024-07-14 22:36,ER,Transfer,"High fever, rigors and low blood pressure",Aurora Health,Discharged,CityHospitalEHR,North America,912
 913,373,2024-07-21 10:22,Urgent Care,Walk-in,Exertional chest tightness,Public Scheme,Discharged,CityHospitalEHR,North America,913
-914,635,2024-07-21 15:02,ER,Ambulance,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,914
-915,288,2024-07-24 01:39,Urgent Care,Walk-in,Reduced urine output and swelling,Public Scheme,Discharged,CityHospitalEHR,North America,915
 916,93,2024-07-25 06:11,Urgent Care,Physician Referral,Burning on urination and fever,Aurora Health,Discharged,CityHospitalEHR,North America,916
 917,608,2024-07-27 04:18,Urgent Care,Walk-in,Reduced urine output and swelling,Meridian Care,Discharged,CityHospitalEHR,North America,917
 918,533,2024-07-29 07:31,Urgent Care,Physician Referral,Fever and productive cough,Public Scheme,Discharged,CityHospitalEHR,North America,918
@@ -865,7 +787,6 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 922,159,2024-08-04 19:52,Urgent Care,Walk-in,Poor glucose control,Public Scheme,Discharged,CityHospitalEHR,North America,922
 923,265,2024-08-06 13:39,ER,Walk-in,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,923
 924,98,2024-08-11 16:52,ER,Transfer,Palpitations and irregular pulse,Northstar Plan,Discharged,CityHospitalEHR,North America,924
-925,245,2024-08-13 19:54,Urgent Care,Walk-in,Reduced urine output and swelling,Aurora Health,Discharged,CityHospitalEHR,North America,925
 926,581,2024-08-14 17:37,Urgent Care,Walk-in,Poor glucose control,Aurora Health,Discharged,CityHospitalEHR,North America,926
 927,387,2024-08-19 10:40,ER,Ambulance,Palpitations and irregular pulse,Aurora Health,Discharged,CityHospitalEHR,North America,927
 928,225,2024-08-23 19:11,Planned,Physician Referral,Poor glucose control,Northstar Plan,Discharged,CityHospitalEHR,North America,928
@@ -876,13 +797,10 @@ adm_no,pat_no,adm_ts,adm_category,arrival_source,visit_reason,insurer,adm_state,
 933,674,2024-09-05 12:54,ER,Transfer,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,933
 934,343,2024-09-08 02:47,ER,Walk-in,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,934
 935,204,2024-09-08 11:42,ER,Walk-in,Shortness of breath and leg swelling,Aurora Health,Discharged,CityHospitalEHR,North America,935
-936,536,2024-09-08 21:30,ER,Ambulance,Shortness of breath and leg swelling,Northstar Plan,Discharged,CityHospitalEHR,North America,936
 937,10,2024-09-11 01:12,Day Case,Physician Referral,Chronic knee pain,Northstar Plan,Discharged,CityHospitalEHR,North America,937
 939,334,2024-09-14 15:58,ER,Ambulance,Exertional chest tightness,Meridian Care,Discharged,CityHospitalEHR,North America,939
 940,357,2024-09-17 17:18,ER,Ambulance,Worsening breathlessness and wheeze,Public Scheme,Discharged,CityHospitalEHR,North America,940
-941,396,2024-09-18 08:11,ER,Walk-in,Chest pain with ST elevation,Aurora Health,Discharged,CityHospitalEHR,North America,941
 942,490,2024-09-19 21:57,Urgent Care,Walk-in,Fever and productive cough,Meridian Care,Discharged,CityHospitalEHR,North America,942
-943,217,2024-09-22 07:29,ER,Walk-in,Worsening breathlessness and wheeze,Aurora Health,Discharged,CityHospitalEHR,North America,943
 944,475,2024-09-23 20:35,ER,Ambulance,Severe breathing difficulty,Aurora Health,Discharged,CityHospitalEHR,North America,944
 945,610,2024-09-25 22:19,Planned,Physician Referral,Reduced urine output and swelling,Public Scheme,Discharged,CityHospitalEHR,North America,945
 946,184,2024-09-27 03:54,Urgent Care,Physician Referral,Reduced urine output and swelling,Aurora Health,Discharged,CityHospitalEHR,North America,946

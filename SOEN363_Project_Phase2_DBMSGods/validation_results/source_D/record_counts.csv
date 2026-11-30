@@ -1,0 +1,13 @@
+entity,accepted_records,alias_mappings,mapping_records,stored_records,missing_source_ids,unexpected_source_ids,passed
+patients,600,0,600,600,0,0,True
+staff,50,0,50,50,0,0,True
+icd9,15,0,15,15,0,0,True
+admissions,600,0,600,600,0,0,True
+triage,600,0,600,600,0,0,True
+unit_stays,600,0,600,600,0,0,True
+orders,600,0,600,600,0,0,True
+exams,600,0,600,600,0,0,True
+procedures,600,0,600,600,0,0,True
+diagnoses,1200,0,1200,1200,0,0,True
+notes,600,0,600,600,0,0,True
+discharges,600,0,600,600,0,0,True

@@ -1143,6 +1143,41 @@ def main():
 
     print("Cleaning staff …")
     clean_stf = clean_staff(raw_staff)
+    
+    # ── G. Completed admissions need a primary diagnosis and discharge ──
+    primary_adm_nos = {
+        r["adm_no"] for r in clean_dx if r["dx_kind"] == "Principal"
+    }
+    discharged_adm_nos = {r["adm_no"] for r in clean_dis}
+    incomplete_adm_nos = {
+        r["adm_no"] for r in clean_adm
+        if r["adm_state"] != "Open"
+        and (r["adm_no"] not in primary_adm_nos
+             or r["adm_no"] not in discharged_adm_nos)
+    }
+
+    # Remove incomplete admissions and their children before writing exports
+    for table, pk, rows in (
+        ("admissions", "adm_no", clean_adm),
+        ("triage", "triage_no", clean_tri),
+        ("unit_stays", "stay_no", clean_us),
+        ("diagnoses", "dx_no", clean_dx),
+        ("discharges", "dis_no", clean_dis),
+    ):
+        retained = []
+        for row in rows:
+            if row["adm_no"] in incomplete_adm_nos:
+                if table == "admissions":
+                    rule = "incomplete_completed_admission"
+                    reason = "Closed admission has no accepted Principal diagnosis or discharge"
+                else:
+                    rule = "cascade_parent_quarantined"
+                    reason = f"adm_no={row['adm_no']} was excluded as an incomplete closed admission"
+                _quarantine(table, row[pk], rule, reason, dict(row))
+                _summary[table]["clean"] -= 1
+            else:
+                retained.append(row)
+        rows[:] = retained
 
     # ── Write cleaned CSVs ────────────────────────────────────────────────
     print("Writing clean CSVs …")

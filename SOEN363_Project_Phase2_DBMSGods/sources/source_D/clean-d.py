@@ -1,704 +1,323 @@
-# %% [markdown]
-"""
-# continent-d.json import script cleaner to sql files.
-
-This script imports, cleans and creates insert sql scripts for the continent-d.json data
-"""
-
-
-# %% [markdown]
-
-"""
-# Import the data
-"""
-
-# %%
-
+# Read, clean and standardize Source D before integration
+from pathlib import Path
 import json
-
-from pydantic import BaseModel, ValidationError
-
-from d_types import (
-    Admission,
-    ClinicalNote,
-    ContinentDRecords,
-    Diagnosis,
-    DiagnosticExamination,
-    DiagnosticOrder,
-    Discharge,
-    ICD9Dictionary,
-    Patient,
-    RadiologyExamination,
-    Staff,
-    SurgicalProcedure,
-    TriageAssessment,
-    UnitStay,
-)
-
-with open("continent-d.json", "r") as file:
-    json_data = json.load(file)
-
-# %% [markdown]
-"""
-# Create a type parser for all the types.
-
-The types define the minimum validity of a record to be considered to be imported in the new
-database system.
-
-If the record type doens't match it will be discarded.
-
-Here are the type assumptions:
-    1. Any record with a missing id will be discarded since it cannot be mapped back to a value of the old record
-    2. Date time fields need to be in a valid format or the record will be discarded.
-    3. ICD-9 Codes must be in the format XXX.X or will be discarded.
-
-Records have little assumptions but some records have sensible defaults for when values matter less.
-
-They are:
-    1. When gender is missing it is set as an "undefined" gender type
-    2. When admission_type is missing, it is set as "Elective"
-    3. If the pain level isn't between 0 and 10 it is set to null
-"""
-
-# %%
-
-
-def parse_types[T: BaseModel](
-    records: list, record_type: type[T]
-) -> tuple[list[T], list]:
-    parsed: list[T] = []
-    invalid_records = []
-    for record in records:
-        try:
-            parsed_record = record_type.model_validate(record, by_name=True)
-            parsed.append(parsed_record)
-        except ValidationError:
-            invalid_records.append(record)
-            continue
-
-    return parsed, invalid_records
-
-
-def parse_all_records(json_data) -> ContinentDRecords:
-    print("parsing all records for type validation")
-    print(f"patients before: {len(json_data['patients'])}")
-    patients, invalid_patients = parse_types(json_data["patients"], Patient)
-    print(f"patients after: invalid {len(invalid_patients)}, valid {len(patients)}")
-    print(f"staff before: {len(json_data['staff'])}")
-    staff, invalid_staff = parse_types(json_data["staff"], Staff)
-    print(f"staff after: invalid {len(invalid_staff)}, valid {len(staff)}")
-    print(f"icd9_dictionary before: {len(json_data['icd9_dictionary'])}")
-    icd9_dictionary, invalid_icd9_dictionary = parse_types(
-        json_data["icd9_dictionary"], ICD9Dictionary
-    )
-    print(
-        f"icd9_dictionary after: invalid {len(invalid_icd9_dictionary)}, valid {len(icd9_dictionary)}"
-    )
-    print(f"admissions before: {len(json_data['admissions'])}")
-    admissions, invalid_admissions = parse_types(json_data["admissions"], Admission)
-    print(
-        f"admissions after: invalid {len(invalid_admissions)}, valid {len(admissions)}"
-    )
-    print(f"triage_assessments before: {len(json_data['triage_assessments'])}")
-    triage_assessments, invalid_triage_assessments = parse_types(
-        json_data["triage_assessments"], TriageAssessment
-    )
-    print(
-        f"triage_assessments after: invalid {len(invalid_triage_assessments)}, valid {len(triage_assessments)}"
-    )
-    print(f"unit_stays before: {len(json_data['unit_stays'])}")
-    unit_stays, invalid_unit_stays = parse_types(json_data["unit_stays"], UnitStay)
-    print(
-        f"unit_stays after: invalid {len(invalid_unit_stays)}, valid {len(unit_stays)}"
-    )
-    print(
-        f"diagnostic_examinations before: {len(json_data['diagnostic_examinations'])}"
-    )
-    diagnostic_examinations, invalid_diagnostic_examinations = parse_types(
-        json_data["diagnostic_examinations"], DiagnosticExamination
-    )
-    print(
-        f"diagnostic_examinations after: invalid {len(invalid_diagnostic_examinations)}, valid {len(diagnostic_examinations)}"
-    )
-    print(f"diagnostic_orders before: {len(json_data['diagnostic_orders'])}")
-    diagnostic_orders, invalid_diagnostic_orders = parse_types(
-        json_data["diagnostic_orders"], DiagnosticOrder
-    )
-    print(
-        f"diagnostic_orders after: invalid {len(invalid_diagnostic_orders)}, valid {len(diagnostic_orders)}"
-    )
-    print(f"radiology_examinations before: {len(json_data['radiology_examinations'])}")
-    radiology_examinations, invalid_radiology_examinations = parse_types(
-        json_data["radiology_examinations"], RadiologyExamination
-    )
-    print(
-        f"radiology_examinations after: invalid {len(invalid_radiology_examinations)}, valid {len(radiology_examinations)}"
-    )
-    print(f"surgical_procedures before: {len(json_data['surgical_procedures'])}")
-    surgical_procedures, invalid_surgical_procedures = parse_types(
-        json_data["surgical_procedures"], SurgicalProcedure
-    )
-    print(
-        f"surgical_procedures after: invalid {len(invalid_surgical_procedures)}, valid {len(surgical_procedures)}"
-    )
-    print(f"diagnoses before: {len(json_data['diagnoses'])}")
-    diagnoses, invalid_diagnoses = parse_types(json_data["diagnoses"], Diagnosis)
-    print(f"diagnoses after: invalid {len(invalid_diagnoses)}, valid {len(diagnoses)}")
-    print(f"clinical_notes before: {len(json_data['clinical_notes'])}")
-    clinical_notes, invalid_clinical_notes = parse_types(
-        json_data["clinical_notes"], ClinicalNote
-    )
-    print(
-        f"clinical_notes after: invalid {len(invalid_clinical_notes)}, valid {len(clinical_notes)}"
-    )
-    print(f"discharge_records before: {len(json_data['discharge_records'])}")
-    discharge_records, invalid_discharge_records = parse_types(
-        json_data["discharge_records"], Discharge
-    )
-    print(
-        f"discharge_records after: invalid {len(invalid_discharge_records)}, valid {len(discharge_records)}"
-    )
-
-    return ContinentDRecords(
-        patients=patients,
-        staff=staff,
-        icd9_dictionary=icd9_dictionary,
-        admissions=admissions,
-        triage_assessments=triage_assessments,
-        unit_stays=unit_stays,
-        diagnostic_examinations=diagnostic_examinations,
-        diagnostic_orders=diagnostic_orders,
-        radiology_examinations=radiology_examinations,
-        surgical_procedures=surgical_procedures,
-        diagnoses=diagnoses,
-        clinical_notes=clinical_notes,
-        discharge_records=discharge_records,
-    )
-
-
-parsed_records = parse_all_records(json_data)
-# %% [markdown]
-"""
-# Converting to dataframes and verifying the consitency of the data
-"""
-
-# %%
 import pandas as pd
 
-patients = pd.DataFrame([r.model_dump() for r in parsed_records.patients])
-staff = pd.DataFrame([r.model_dump() for r in parsed_records.staff])
-icd9_dictionary = pd.DataFrame([r.model_dump() for r in parsed_records.icd9_dictionary])
-admissions = pd.DataFrame([r.model_dump() for r in parsed_records.admissions])
-triage_assessments = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.triage_assessments]
-)
-unit_stays = pd.DataFrame([r.model_dump() for r in parsed_records.unit_stays])
-diagnostic_examinations = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.diagnostic_examinations]
-)
-diagnostic_orders = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.diagnostic_orders]
-)
-radiology_examinations = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.radiology_examinations]
-)
-surgical_procedures = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.surgical_procedures]
-)
-diagnoses = pd.DataFrame([r.model_dump() for r in parsed_records.diagnoses])
-clinical_notes = pd.DataFrame([r.model_dump() for r in parsed_records.clinical_notes])
-discharge_records = pd.DataFrame(
-    [r.model_dump() for r in parsed_records.discharge_records]
-)
+SOURCE_FOLDER = Path(__file__).resolve().parent
+
+# Columns and required fields from our common schema
+FIELDS = {'patients': ['patient_id',
+              'first_name',
+              'last_name',
+              'date_of_birth',
+              'date_of_death',
+              'gender',
+              'address',
+              'phone_number',
+              'emergency_contact_name',
+              'emergency_contact_phone',
+              'life_status'],
+ 'staff': ['staff_id', 'first_name', 'last_name'],
+ 'icd9_dictionary': ['icd9_code', 'short_description', 'long_description', 'disease_category'],
+ 'admissions': ['admission_id',
+                'patient_id',
+                'admitting_professional_id',
+                'admission_datetime',
+                'admission_type',
+                'admission_source',
+                'reason_for_visit',
+                'current_condition',
+                'insurance_info',
+                'admission_status'],
+ 'triage_assessments': ['triage_id',
+                        'admission_id',
+                        'nurse_id',
+                        'assessment_datetime',
+                        'blood_pressure',
+                        'heart_rate',
+                        'respiratory_rate',
+                        'body_temperature',
+                        'oxygen_saturation',
+                        'pain_level',
+                        'reported_symptoms',
+                        'known_allergies',
+                        'current_medications',
+                        'triage_priority_level'],
+ 'unit_stays': ['stay_id',
+                'admission_id',
+                'attending_staff_id',
+                'unit_type',
+                'ward_name',
+                'room_number',
+                'bed_number',
+                'entry_datetime',
+                'exit_datetime',
+                'transfer_reason'],
+ 'diagnostic_orders': ['order_id',
+                       'admission_id',
+                       'ordering_doctor_id',
+                       'requested_date_time',
+                       'reason_for_examination',
+                       'priority',
+                       'order_status'],
+ 'diagnostic_examinations': ['examination_id', 'examination_type', 'order_id'],
+ 'radiology_examinations': ['exam_id',
+                            'technician_id',
+                            'examined_datetime',
+                            'examination_type',
+                            'body_area',
+                            'exam_status',
+                            'image_url',
+                            'report'],
+ 'surgical_procedures': ['procedure_id', 'admission_id', 'procedure_name', 'procedure_date_time'],
+ 'diagnoses': ['diagnosis_id',
+               'admission_id',
+               'icd9_code',
+               'diagnosing_doctor_id',
+               'diagnosis_datetime',
+               'diagnosis_type'],
+ 'clinical_notes': ['note_id',
+                    'admission_id',
+                    'author_staff_id',
+                    'note_type',
+                    'creation_datetime',
+                    'note_content',
+                    'symptoms',
+                    'physical_examination',
+                    'initial_findings',
+                    'suspected_condition',
+                    'initial_treatment_plan',
+                    'planned_examinations'],
+ 'discharge_records': ['discharge_id',
+                       'admission_id',
+                       'discharging_physician_id',
+                       'discharge_datetime',
+                       'discharge_destination',
+                       'condition_at_discharge',
+                       'prescribed_medications',
+                       'followup_instructions',
+                       'followup_appointments']}
+REQUIRED = {'patients': ['patient_id', 'first_name', 'last_name', 'date_of_birth', 'gender', 'life_status'],
+ 'staff': ['staff_id', 'first_name', 'last_name'],
+ 'icd9_dictionary': ['icd9_code', 'short_description'],
+ 'admissions': ['admission_id',
+                'patient_id',
+                'admission_datetime',
+                'admission_type',
+                'admission_status'],
+ 'triage_assessments': ['triage_id',
+                        'admission_id',
+                        'nurse_id',
+                        'assessment_datetime',
+                        'triage_priority_level'],
+ 'unit_stays': ['stay_id', 'admission_id', 'attending_staff_id', 'unit_type', 'entry_datetime'],
+ 'diagnostic_orders': ['order_id', 'admission_id', 'ordering_doctor_id', 'requested_date_time'],
+ 'diagnostic_examinations': ['examination_id', 'examination_type', 'order_id'],
+ 'radiology_examinations': ['exam_id', 'technician_id', 'examined_datetime', 'examination_type'],
+ 'surgical_procedures': ['procedure_id', 'admission_id', 'procedure_name', 'procedure_date_time'],
+ 'diagnoses': ['diagnosis_id',
+               'admission_id',
+               'icd9_code',
+               'diagnosing_doctor_id',
+               'diagnosis_datetime',
+               'diagnosis_type'],
+ 'clinical_notes': ['note_id', 'admission_id', 'author_staff_id', 'note_type', 'creation_datetime'],
+ 'discharge_records': ['discharge_id',
+                       'admission_id',
+                       'discharging_physician_id',
+                       'discharge_datetime',
+                       'discharge_destination']}
+REFERENCES = {'patients': [],
+ 'staff': [],
+ 'icd9_dictionary': [],
+ 'admissions': [('admitting_professional_id', 'staff', 'staff_id'),
+                ('patient_id', 'patients', 'patient_id')],
+ 'triage_assessments': [('nurse_id', 'staff', 'staff_id'),
+                        ('admission_id', 'admissions', 'admission_id')],
+ 'unit_stays': [('attending_staff_id', 'staff', 'staff_id'),
+                ('admission_id', 'admissions', 'admission_id')],
+ 'diagnostic_orders': [('ordering_doctor_id', 'staff', 'staff_id'),
+                       ('admission_id', 'admissions', 'admission_id')],
+ 'diagnostic_examinations': [('order_id', 'diagnostic_orders', 'order_id')],
+ 'radiology_examinations': [('technician_id', 'staff', 'staff_id'),
+                            ('exam_id', 'diagnostic_examinations', 'examination_id')],
+ 'surgical_procedures': [('admission_id', 'admissions', 'admission_id')],
+ 'diagnoses': [('diagnosing_doctor_id', 'staff', 'staff_id'),
+               ('icd9_code', 'icd9_dictionary', 'icd9_code'),
+               ('admission_id', 'admissions', 'admission_id')],
+ 'clinical_notes': [('author_staff_id', 'staff', 'staff_id'),
+                    ('admission_id', 'admissions', 'admission_id')],
+ 'discharge_records': [('discharging_physician_id', 'staff', 'staff_id'),
+                       ('admission_id', 'admissions', 'admission_id')]}
+
+# Standardize the labels used by the other three sources
+LABELS = {
+    "gender": {"male": "Male", "female": "Female", "other": "Other", "undefined": "Other"},
+    "life_status": {"alive": "Alive", "deceased": "Deceased"},
+    "admission_type": {v.lower(): v for v in ["Emergency", "Urgent", "Elective", "Outpatient", "Newborn"]},
+    "admission_status": {"completed": "Completed", "active": "Active"},
+    "unit_type": {v.lower(): v for v in ["ED", "CCU", "ICU", "General Ward"]},
+    "diagnosis_type": {"primary": "Primary", "secondary": "Secondary"},
+    "triage_priority_level": {"emergency": "Critical", "high": "High", "medium": "Medium", "low": "Low", "non-urgent": "Non-urgent"},
+    "priority": {"emergency": "STAT", "routine": "Routine", "urgent": "Urgent"},
+    "examination_type": {"radiologyexamination": "RadiologyExamination", "chest x-ray": "X-Ray", "ct scan": "CT", "ultrasound": "Ultrasound"}
+}
 
 
-def keep_valid_foreign_keys(records, foreign_key, parent, parent_key, relationship):
-    before = len(records)
-    records = records[records[foreign_key].isin(parent[parent_key])]
-    print(f"{relationship}: {before} before, {len(records)} after")
-    return records
+def main():
+    raw = json.loads((SOURCE_FOLDER / "continent-d.json").read_text(encoding="utf-8"))
+    data = {}
+    quarantine = []
+    changes = []
+
+    def reject(entity, index, reason):
+        quarantine.append({"entity": entity, "raw_index": index, "reason": reason,
+                           "raw_record": raw[entity][index]})
+
+    # Standardize each entity without replacing original identifiers
+    for entity, columns in FIELDS.items():
+        accepted = []
+        seen = {}
+        key = columns[0]
+        for index, original in enumerate(raw[entity]):
+            row = {column: original.get(column) for column in columns}
+            try:
+                for column, value in row.items():
+                    if isinstance(value, str):
+                        value = value.strip()
+                        if not value:
+                            value = None
+                    if value is not None and column.endswith("_id"):
+                        number = float(value)
+                        if not number.is_integer() or number < 0:
+                            raise ValueError("Invalid identifier " + column)
+                        value = str(int(number))
+                    if value is not None and column in LABELS:
+                        value = LABELS[column].get(str(value).lower())
+                        if value is None:
+                            raise ValueError("Unknown label " + column)
+                    if value is not None and column in ("date_of_birth", "date_of_death"):
+                        value = pd.Timestamp(value).strftime("%Y-%m-%d")
+                    elif value is not None and ("datetime" in column or "date_time" in column):
+                        timestamp = pd.Timestamp(value)
+                        if timestamp.tzinfo is None:
+                            timestamp = timestamp.tz_localize("Brazil/West", ambiguous="raise", nonexistent="raise")
+                        value = timestamp.tz_convert("UTC").strftime("%Y-%m-%d %H:%M:%S")
+                    row[column] = value
+                for column in REQUIRED[entity]:
+                    if row[column] is None:
+                        raise ValueError("Missing required field " + column)
+                if key == "icd9_code":
+                    row[key] = str(row[key])
+                if row[key] in seen:
+                    reason = "Exact duplicate identifier" if row == seen[row[key]] else "Conflicting duplicate identifier"
+                    raise ValueError(reason)
+                if entity == "patients":
+                    if row["date_of_death"] and row["date_of_death"] < row["date_of_birth"]:
+                        raise ValueError("Death before birth")
+                    if row["life_status"] == "Alive" and row["date_of_death"]:
+                        raise ValueError("Living patient has a death date")
+                if entity == "triage_assessments":
+                    for column, limits in {"pain_level": (0,10), "heart_rate": (20,250), "respiratory_rate": (4,60), "oxygen_saturation": (50,100), "body_temperature": (30,45)}.items():
+                        if row[column] is not None:
+                            try:
+                                value = float(row[column])
+                                if not limits[0] <= value <= limits[1]:
+                                    raise ValueError()
+                                row[column] = value if column == "body_temperature" else int(value)
+                            except (TypeError, ValueError):
+                                changes.append({"entity": entity, "source_local_id": row[key], "field": column, "reason": "Invalid optional measurement set to NULL", "original": row[column]})
+                                row[column] = None
+                seen[row[key]] = row.copy()
+                row["source_local_id"] = row[key]
+                row["raw_index"] = index
+                accepted.append(row)
+            except (ValueError, TypeError, OverflowError) as error:
+                reject(entity, index, str(error))
+        data[entity] = accepted
+
+    # Resolve invalid parent references and chronology until no more records are removed
+    changed = True
+    while changed:
+        changed = False
+        lookups = {entity: {row[FIELDS[entity][0]]: row for row in rows} for entity, rows in data.items()}
+        discharges = {r["admission_id"]: r for r in data["discharge_records"]}
+        primary = {r["admission_id"] for r in data["diagnoses"] if r["diagnosis_type"] == "Primary"}
+        for entity, rows in data.items():
+            accepted = []
+            discharge_seen = set()
+            for row in rows:
+                reason = None
+                for column, parent, parent_key in REFERENCES[entity]:
+                    if row[column] is not None and row[column] not in lookups[parent]:
+                        reason = "Missing parent for " + column
+                        break
+                admission = lookups["admissions"].get(row.get("admission_id"))
+                if entity == "radiology_examinations":
+                    examination = lookups["diagnostic_examinations"].get(row["exam_id"], {})
+                    order = lookups["diagnostic_orders"].get(examination.get("order_id"), {})
+                    admission = lookups["admissions"].get(order.get("admission_id"))
+                    if order and row["examined_datetime"] < order["requested_date_time"]:
+                        reason = "Examination before its order"
+                if entity == "diagnostic_examinations" and row["examination_id"] not in lookups["radiology_examinations"]:
+                    reason = "Missing radiology detail"
+                if admission:
+                    start = admission["admission_datetime"]
+                    discharge = discharges.get(admission["admission_id"])
+                    end = discharge["discharge_datetime"] if discharge else None
+                    for column in [c for c in row if "datetime" in c or "date_time" in c]:
+                        value = row[column]
+                        if value and (value < start or (end and value > end)):
+                            reason = "Event outside admission period: " + column
+                    if entity == "unit_stays" and row["exit_datetime"] and row["exit_datetime"] <= row["entry_datetime"]:
+                        reason = "Unit exit must follow entry"
+                    if entity == "discharge_records":
+                        if row["discharge_datetime"] <= start:
+                            reason = "Discharge must follow admission"
+                        if row["admission_id"] in discharge_seen:
+                            reason = "Multiple discharges for one admission"
+                        discharge_seen.add(row["admission_id"])
+                    if entity == "admissions":
+                        if row["admission_status"] == "Completed" and (not discharge or row["admission_id"] not in primary):
+                            reason = "Completed admission missing discharge or primary diagnosis"
+                        if row["admission_status"] == "Active" and discharge:
+                            reason = "Active admission has a discharge"
+                if reason:
+                    reject(entity, row["raw_index"], reason)
+                    changed = True
+                else:
+                    accepted.append(row)
+            data[entity] = accepted
+
+    # Reuse official ICD-9 descriptions so shared codes have consistent titles
+    reference = pd.read_csv(SOURCE_FOLDER.parent / "source_A/reference/icd9cm_reference.csv", dtype=str).fillna("").set_index("icd9_code").to_dict("index")
+    for row in data["icd9_dictionary"]:
+        code = row["icd9_code"]
+        if code not in reference:
+            raise ValueError("ICD-9 code missing from the reference: " + code)
+        for column in ["short_description", "long_description"]:
+            value = reference[code][column] or None
+            if value != row[column]:
+                changes.append({"entity": "icd9_dictionary", "source_local_id": code, "field": column, "reason": "Use official ICD-9 description", "original": row[column]})
+                row[column] = value
+
+    # Combine each radiology record with its general examination record for our loader
+    examinations = {r["examination_id"]: r for r in data["diagnostic_examinations"]}
+    for row in data["radiology_examinations"]:
+        row["order_id"] = examinations[row["exam_id"]]["order_id"]
+    names = {"icd9_dictionary": "icd9", "triage_assessments": "triage", "diagnostic_orders": "orders", "radiology_examinations": "exams", "surgical_procedures": "procedures", "clinical_notes": "notes", "discharge_records": "discharges"}
+    entities = {names.get(k,k): v for k,v in data.items() if k != "diagnostic_examinations"}
+    export = {"source": {"code": "D", "continent": "South America", "raw_format": "JSON", "cleaned_timestamp_zone": "UTC", "naive_timestamp_zone": "Brazil/West"}, "entities": entities}
+    output = SOURCE_FOLDER / "cleaned"
+    output.mkdir(exist_ok=True)
+    (output / "source_D.json").write_text(json.dumps(export, ensure_ascii=False, indent=2), encoding="utf-8")
+    (output / "quarantine.json").write_text(json.dumps(quarantine, ensure_ascii=False, indent=2), encoding="utf-8")
+    pd.DataFrame(changes).to_csv(output / "standardization.csv", index=False)
+    counts = [{"entity": k, "raw_records": len(raw[k]), "accepted_records": len(data[k]), "quarantined_records": sum(r["entity"] == k for r in quarantine)} for k in FIELDS]
+    pd.DataFrame(counts).to_csv(output / "cleaning_counts.csv", index=False)
+    print(pd.DataFrame(counts).to_string(index=False))
+    print("Source D cleaned JSON exported with original IDs")
 
 
-def remove_duplicate_keys(record, primary_key: str, relationship: str):
-    before = len(record)
-    after = record.drop_duplicates(subset=[primary_key])
-    print(
-        f"Removing duplicate keys from {relationship}. Before: {before}, after: {len(after)}"
-    )
-    return after
-
-
-def remove_foreign_invalid_keys():
-    global admissions
-    global triage_assessments
-    global unit_stays
-    global diagnostic_examinations
-    global diagnostic_orders
-    global radiology_examinations
-    global surgical_procedures
-    global diagnoses
-    global clinical_notes
-    global discharge_records
-    print("removing foreign keys")
-    admissions = keep_valid_foreign_keys(
-        admissions, "patient_id", patients, "patient_id", "Admissions -> patients"
-    )
-    admissions = keep_valid_foreign_keys(
-        admissions,
-        "admitting_professional_id",
-        staff,
-        "staff_id",
-        "Admissions -> admitting staff",
-    )
-
-    triage_assessments = keep_valid_foreign_keys(
-        triage_assessments,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Triage -> admissions",
-    )
-    triage_assessments = keep_valid_foreign_keys(
-        triage_assessments, "nurse_id", staff, "staff_id", "Triage -> staff"
-    )
-
-    unit_stays = keep_valid_foreign_keys(
-        unit_stays,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Unit stays -> admissions",
-    )
-    unit_stays = keep_valid_foreign_keys(
-        unit_stays, "attending_staff_id", staff, "staff_id", "Unit stays -> staff"
-    )
-
-    diagnostic_orders = keep_valid_foreign_keys(
-        diagnostic_orders,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Diagnostic orders -> admissions",
-    )
-    diagnostic_orders = keep_valid_foreign_keys(
-        diagnostic_orders,
-        "ordering_doctor_id",
-        staff,
-        "staff_id",
-        "Diagnostic orders -> staff",
-    )
-
-    diagnostic_examinations = keep_valid_foreign_keys(
-        diagnostic_examinations,
-        "order_id",
-        diagnostic_orders,
-        "order_id",
-        "Diagnostic examinations -> orders",
-    )
-    radiology_examinations = keep_valid_foreign_keys(
-        radiology_examinations,
-        "exam_id",
-        diagnostic_examinations,
-        "examination_id",
-        "Radiology examinations -> diagnostic examinations",
-    )
-    radiology_examinations = keep_valid_foreign_keys(
-        radiology_examinations,
-        "technician_id",
-        staff,
-        "staff_id",
-        "Radiology examinations -> staff",
-    )
-
-    surgical_procedures = keep_valid_foreign_keys(
-        surgical_procedures,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Surgical procedures -> admissions",
-    )
-
-    diagnoses = keep_valid_foreign_keys(
-        diagnoses, "admission_id", admissions, "admission_id", "Diagnoses -> admissions"
-    )
-    diagnoses = keep_valid_foreign_keys(
-        diagnoses,
-        "icd9_code",
-        icd9_dictionary,
-        "icd9_code",
-        "Diagnoses -> ICD-9 dictionary",
-    )
-    diagnoses = keep_valid_foreign_keys(
-        diagnoses,
-        "diagnosing_doctor_id",
-        staff,
-        "staff_id",
-        "Diagnoses -> staff",
-    )
-
-    clinical_notes = keep_valid_foreign_keys(
-        clinical_notes,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Clinical notes -> admissions",
-    )
-    clinical_notes = keep_valid_foreign_keys(
-        clinical_notes,
-        "author_staff_id",
-        staff,
-        "staff_id",
-        "Clinical notes -> staff",
-    )
-
-    discharge_records = keep_valid_foreign_keys(
-        discharge_records,
-        "admission_id",
-        admissions,
-        "admission_id",
-        "Discharge records -> admissions",
-    )
-    discharge_records = keep_valid_foreign_keys(
-        discharge_records,
-        "discharging_physician_id",
-        staff,
-        "staff_id",
-        "Discharge records -> staff",
-    )
-
-
-# Removing duplicates
-
-patients = remove_duplicate_keys(patients, "patient_id", "patients")
-staff = remove_duplicate_keys(staff, "staff_id", "staff")
-icd9_dictionary = remove_duplicate_keys(icd9_dictionary, "icd9_code", "icd9_dictionary")
-admissions = remove_duplicate_keys(admissions, "admission_id", "admissions")
-triage_assessments = remove_duplicate_keys(
-    triage_assessments, "triage_id", "triage_assessments"
-)
-unit_stays = remove_duplicate_keys(unit_stays, "stay_id", "unit_stays")
-diagnostic_examinations = remove_duplicate_keys(
-    diagnostic_examinations, "examination_id", "diagnostic_examinations"
-)
-diagnostic_orders = remove_duplicate_keys(
-    diagnostic_orders, "order_id", "diagnostic_orders"
-)
-radiology_examinations = remove_duplicate_keys(
-    radiology_examinations, "exam_id", "radiology_examinations"
-)
-surgical_procedures = remove_duplicate_keys(
-    surgical_procedures, "procedure_id", "surgical_procedures"
-)
-diagnoses = remove_duplicate_keys(diagnoses, "diagnosis_id", "diagnoses")
-clinical_notes = remove_duplicate_keys(clinical_notes, "note_id", "clinical_notes")
-discharge_records = remove_duplicate_keys(
-    discharge_records, "discharge_id", "discharge_records"
-)
-
-
-remove_foreign_invalid_keys()
-
-
-# %% [markdown]
-"""
-# Validate that the chronological realtionships are held
-"""
-
-
-# %%
-def keep_after_related_time(
-    records,
-    records_fk: str,
-    record_date_time: str,
-    related,
-    related_key: str,
-    related_date_time: str,
-    relationship: str,
-):
-    joined = records[[records_fk, record_date_time]].merge(
-        related[[related_key, related_date_time]],
-        how="left",
-        left_on=records_fk,
-        right_on=related_key,
-    )
-    valid_rows = pd.to_datetime(joined[record_date_time]) >= pd.to_datetime(
-        joined[related_date_time]
-    )
-    joined = joined[valid_rows]
-    before = len(records)
-    after = records[records[records_fk].isin(joined[records_fk])]
-    print(f"{relationship} before: {before}, after: {len(after)}")
-    return after
-
-def keep_before_related_time(
-    records,
-    records_fk: str,
-    record_date_time: str,
-    related,
-    related_key: str,
-    related_date_time: str,
-    relationship: str,
-):
-    joined = records[[records_fk, record_date_time]].merge(
-        related[[related_key, related_date_time]],
-        how="left",
-        left_on=records_fk,
-        right_on=related_key,
-    )
-    valid_rows = pd.to_datetime(joined[record_date_time]) <= pd.to_datetime(
-        joined[related_date_time]
-    )
-    joined = joined[valid_rows]
-    before = len(records)
-    after = records[records[records_fk].isin(joined[records_fk])]
-    print(f"{relationship} before: {before}, after: {len(after)}")
-    return after
-
-
-triage_assessments = keep_after_related_time(
-    triage_assessments,
-    "admission_id",
-    "assessment_datetime",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "The triage must be done after a patient is admitted",
-)
-unit_stays = keep_after_related_time(
-    unit_stays,
-    "admission_id",
-    "entry_datetime",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "unit_stays entry must come admissions entry",
-)
-
-diagnoses = keep_after_related_time(
-    diagnoses,
-    "admission_id",
-    "diagnosis_datetime",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "diagnoses time must come admissions entry",
-)
-diagnostic_orders = keep_after_related_time(
-    diagnostic_orders,
-    "admission_id",
-    "requested_date_time",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "diagnostic order time must come after admissions entry",
-)
-surgical_procedures = keep_after_related_time(
-    surgical_procedures,
-    "admission_id",
-    "procedure_date_time",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "surgical procedure time must come after admissions entry",
-)
-clinical_notes = keep_after_related_time(
-    clinical_notes,
-    "admission_id",
-    "creation_datetime",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "clinical note creation time must come after admissions entry",
-)
-
-discharge_records = keep_after_related_time(
-    discharge_records,
-    "admission_id",
-    "discharge_datetime",
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    "discharge time must come after admissions entry",
-)
-
-admissions = keep_before_related_time(
-    admissions,
-    "admission_id",
-    "admission_datetime",
-    discharge_records,
-    "admission_id",
-    "discharge_datetime",
-    "admissions must come before discharge"
-)
-
-remove_foreign_invalid_keys()
-
-# %% [markdown]
-"""
-# Create insert script into the db
-"""
-
-# %%
-
-continent_id = 4
-integrated_id_offset = 40_000
-
-
-def format_sql_value(val):
-    if val is None:
-        return "NULL"
-    elif isinstance(val, bool):
-        return "TRUE" if val else "FALSE"
-    elif isinstance(val, (int, float)):
-        return str(val)
-    else:
-        return f"'{val!s}'"
-
-
-def base_model_to_insert_row(instance: BaseModel) -> str:
-    field_values: list = []
-    for _, field_value in instance:
-        field_values.append(field_value)
-
-    return f"({', '.join(format_sql_value(v) for v in field_values)})"
-
-
-def add_offset_to_key(records, key: str):
-    records[key] += integrated_id_offset
-    return records
-
-
-def create_insert_statement[T: BaseModel](
-    records, id_key: str, cls: type[T], table_name: str
-) -> str:
-    field_names: list[str] = list(cls.model_fields.keys())
-    formatted_names = ", ".join(field_names)
-    formatted_values = ",\n".join(
-        base_model_to_insert_row(cls.model_construct(**pd_row))
-        for i, pd_row in enumerate(records.to_dict(orient="records"))
-    )
-
-    formatted_identifier_mapping = ",\n".join(
-        f"('{table_name}', {continent_id}, {pd_row[id_key]}, {pd_row[id_key] - integrated_id_offset})"
-        for pd_row in records.to_dict(orient="records")
-    )
-
-    return f"""INSERT INTO {table_name} ({formatted_names}) VALUES
-{formatted_values}
-;
-
-INSERT INTO IdentifierMap (entity_type, source_system_id, source_local_id, integrated_id) VALUES
-{formatted_identifier_mapping}
-;
-"""
-
-
-def create_insert_statement_without_conflict[T: BaseModel](
-    records, id_key: str, cls: type[T], table_name: str
-) -> str:
-    field_names: list[str] = list(cls.model_fields.keys())
-    formatted_names = ", ".join(field_names)
-    formatted_values = ",\n".join(
-        base_model_to_insert_row(cls.model_construct(**pd_row))
-        for pd_row in records.to_dict(orient="records")
-    )
-
-    return f"""INSERT INTO {table_name} ({formatted_names}) VALUES
-{formatted_values}
-
-ON CONFLICT ({id_key}) DO NOTHING;
-"""
-
-
-print(
-    f"Off setting all the primary and fk by {integrated_id_offset} before creating statements"
-)
-patients = add_offset_to_key(patients, "patient_id")
-staff = add_offset_to_key(staff, "staff_id")
-admissions = add_offset_to_key(admissions, "admission_id")
-admissions = add_offset_to_key(admissions, "patient_id")
-admissions = add_offset_to_key(admissions, "admitting_professional_id")
-triage_assessments = add_offset_to_key(triage_assessments, "triage_id")
-triage_assessments = add_offset_to_key(triage_assessments, "admission_id")
-triage_assessments = add_offset_to_key(triage_assessments, "nurse_id")
-unit_stays = add_offset_to_key(unit_stays, "stay_id")
-unit_stays = add_offset_to_key(unit_stays, "admission_id")
-unit_stays = add_offset_to_key(unit_stays, "attending_staff_id")
-diagnostic_examinations = add_offset_to_key(diagnostic_examinations, "examination_id")
-diagnostic_examinations = add_offset_to_key(diagnostic_examinations, "order_id")
-diagnostic_orders = add_offset_to_key(diagnostic_orders, "order_id")
-diagnostic_orders = add_offset_to_key(diagnostic_orders, "admission_id")
-diagnostic_orders = add_offset_to_key(diagnostic_orders, "ordering_doctor_id")
-radiology_examinations = add_offset_to_key(radiology_examinations, "exam_id")
-radiology_examinations = add_offset_to_key(radiology_examinations, "technician_id")
-surgical_procedures = add_offset_to_key(surgical_procedures, "procedure_id")
-surgical_procedures = add_offset_to_key(surgical_procedures, "admission_id")
-diagnoses = add_offset_to_key(diagnoses, "diagnosis_id")
-diagnoses = add_offset_to_key(diagnoses, "admission_id")
-diagnoses = add_offset_to_key(diagnoses, "diagnosing_doctor_id")
-clinical_notes = add_offset_to_key(clinical_notes, "note_id")
-clinical_notes = add_offset_to_key(clinical_notes, "admission_id")
-clinical_notes = add_offset_to_key(clinical_notes, "author_staff_id")
-discharge_records = add_offset_to_key(discharge_records, "discharge_id")
-discharge_records = add_offset_to_key(discharge_records, "admission_id")
-discharge_records = add_offset_to_key(discharge_records, "discharging_physician_id")
-
-patients_insert_statement = create_insert_statement(
-    patients, "patient_id", Patient, "Patients"
-)
-staff_insert_statement = create_insert_statement(staff, "staff_id", Staff, "Staff")
-icd9_dictionary_insert_statement = create_insert_statement_without_conflict(
-    icd9_dictionary, "icd9_code", ICD9Dictionary, "ICD9_Dictionary"
-)
-admissions_insert_statement = create_insert_statement(
-    admissions, "admission_id", Admission, "Admission"
-)
-triage_assessments_insert_statement = create_insert_statement(
-    triage_assessments, "triage_id", TriageAssessment, "TriageAssessments"
-)
-unit_stays_insert_statement = create_insert_statement(
-    unit_stays, "stay_id", UnitStay, "UnitStays"
-)
-diagnostic_examinations_insert_statement = create_insert_statement(
-    diagnostic_examinations,
-    "examination_id",
-    DiagnosticExamination,
-    "DiagnosticExamination",
-)
-diagnostic_orders_insert_statement = create_insert_statement(
-    diagnostic_orders, "order_id", DiagnosticOrder, "DiagnosticOrder"
-)
-radiology_examinations_insert_statement = create_insert_statement(
-    radiology_examinations, "exam_id", RadiologyExamination, "RadiologyExamination"
-)
-surgical_procedures_insert_statement = create_insert_statement(
-    surgical_procedures, "procedure_id", SurgicalProcedure, "SurgicalProcedures"
-)
-diagnoses_insert_statement = create_insert_statement(
-    diagnoses, "diagnosis_id", Diagnosis, "Diagnosis"
-)
-clinical_notes_insert_statement = create_insert_statement(
-    clinical_notes, "note_id", ClinicalNote, "ClinicalNote"
-)
-discharge_records_insert_statement = create_insert_statement(
-    discharge_records, "discharge_id", Discharge, "DischargeRecords"
-)
-
-
-with open("populate_d.sql", "w") as file:
-    file.write(f"""INSERT INTO SourceSystem (source_system_id, source_code, continent, file_format) VALUES
-({continent_id}, 'D', 'South America', 'JSON');
-""")
-    file.write(patients_insert_statement)
-    file.write(staff_insert_statement)
-    file.write(icd9_dictionary_insert_statement)
-    file.write(admissions_insert_statement)
-    file.write(triage_assessments_insert_statement)
-    file.write(unit_stays_insert_statement)
-    file.write(diagnostic_orders_insert_statement)
-    file.write(diagnostic_examinations_insert_statement)
-    file.write(radiology_examinations_insert_statement)
-    file.write(surgical_procedures_insert_statement)
-    file.write(diagnoses_insert_statement)
-    file.write(clinical_notes_insert_statement)
-    file.write(discharge_records_insert_statement)
+if __name__ == "__main__":
+    main()

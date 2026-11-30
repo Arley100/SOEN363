@@ -272,7 +272,7 @@ def validate_source_c(connection, source_data, aliases):
         actual = {row[0] for row in rows}
         count = connection.execute('SELECT COUNT(DISTINCT t.' + key + ') FROM ' + table + ' t JOIN IdentifierMap m ON CAST(t.' + key + ' AS TEXT)=m.integrated_id WHERE m.source_system_id=? AND m.entity_type=?', (source_id,label)).fetchone()[0]
         ok = actual == expected | extra and count == len(expected) and len(rows) == len(expected | extra)
-        checks.append({'entity':entity,'accepted_records':len(expected),'alias_mappings':len(extra),'mapping_records':len(rows),'stored_records':count,'passed':ok})
+        checks.append({'entity':entity,'accepted_records':len(expected),'alias_mappings':len(extra),'mapping_records':len(rows),'stored_records':count,'missing_source_ids':len((expected | extra) - actual),'unexpected_source_ids':len(actual - (expected | extra)),'passed':ok})
         passed = passed and ok
     # Check that each duplicate identifier maps to the cleaner's stated survivor
     patient_ids = dict(connection.execute("SELECT source_local_id, integrated_id FROM IdentifierMap WHERE source_system_id=? AND entity_type='Patient'",(source_id,)))
@@ -280,13 +280,18 @@ def validate_source_c(connection, source_data, aliases):
         passed = passed and patient_ids.get(row['original_pat_no']) == patient_ids.get(row['surviving_pat_no'])
     counts = pd.DataFrame(checks)
     counts.to_csv(results / 'record_counts.csv',index=False)
+    print("\nSource C record counts:")
     print(counts.to_string(index=False))
     foreign_keys = pd.read_sql_query('PRAGMA foreign_key_check',connection)
     foreign_keys.to_csv(results / 'foreign_key_violations.csv',index=False)
     passed = passed and foreign_keys.empty
+    print("\nForeign key violations:", len(foreign_keys))
+    # Display and save the SQLite integrity result for every source
     integrity = pd.read_sql_query('PRAGMA integrity_check', connection)
     integrity.to_csv(results / 'database_integrity.csv', index=False)
-    passed = passed and integrity.iloc[:, 0].tolist() == ['ok']
+    integrity_passed = integrity.iloc[:, 0].tolist() == ['ok']
+    print("Database integrity:", "PASS" if integrity_passed else "FAIL")
+    passed = passed and integrity_passed
     # Run the common clinical queries against all imported sources together
     statements = (PROJECT_FOLDER / 'validation/validation.sql').read_text().split(';')
     clinical = []
@@ -296,10 +301,16 @@ def validate_source_c(connection, source_data, aliases):
         frame = pd.read_sql_query(statement,connection)
         frame.to_csv(results / ('check_' + str(number) + '.csv'),index=False)
         clinical.append({'check':number,'problem_rows':len(frame),'passed':frame.empty})
+        print("Clinical check", number, "| problem rows:", len(frame),
+              "|", "PASS" if frame.empty else "FAIL")
         passed = passed and frame.empty
     pd.DataFrame(clinical).to_csv(results / 'clinical_summary.csv',index=False)
     passed = passed and len(clinical) == 10
-    print('Source C validation:', 'PASS' if passed else 'FAIL')
+    if len(clinical) != 10:
+        print("Expected exactly ten validation queries in validation.sql")
+    print('\nSource C validation:', 'PASS' if passed else 'FAIL')
+    if not passed:
+        print("Some checks failed. Review the saved results.")
     return passed
 # 4. Validate the existing database without inserting records
 def main():

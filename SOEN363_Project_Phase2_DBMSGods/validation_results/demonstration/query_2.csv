@@ -1,0 +1,20 @@
+continent,admission_type,admissions
+Africa,Emergency,528
+Africa,Urgent,92
+Africa,Elective,74
+Africa,Outpatient,34
+Africa,Newborn,13
+Europe,Emergency,252
+Europe,Elective,166
+Europe,Urgent,131
+Europe,Outpatient,52
+Europe,Newborn,10
+North America,Emergency,462
+North America,Urgent,266
+North America,Elective,101
+North America,Outpatient,22
+South America,Urgent,137
+South America,Elective,122
+South America,Outpatient,116
+South America,Emergency,115
+South America,Newborn,110

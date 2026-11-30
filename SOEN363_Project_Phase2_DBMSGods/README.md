@@ -1,97 +1,185 @@
-# Hospital Project Phase 2
+# Hospital Database Integration — Phase 2
 
-The project currently integrates Source A (TXT, Europe), Source B (CSV, North America) and Source C (XML, Africa). Source D has not been supplied.
+## Overview
 
-## Folders
+This project combines hospital data from four sources into one SQLite database, using the schema developed in Phase 1.
 
-| Folder | Contents |
+The work follows the ETL process:
+
+1. Extract — read the source data
+2. Transform — clean the records and match their fields to our common schema
+3. Load — insert the accepted records into the database
+
+Each source starts with a different format. Its cleaned output is then used by its integration script.
+
+
+
+
+## Sources and results
+
+| Source | Continent | Original format | Raw records | Accepted records |
+| --- | --- | --- | ---: | ---: |
+| A | Europe | TXT | 8,022 | 7,753 |
+| B | North America | CSV | 7,363 | 6,217 |
+| C | Africa | XML | 8,463 | 7,167 |
+| D | South America | JSON | 7,271 | 7,265 |
+| **Total** | | | **31,119** | **28,402** |
+
+The difference includes invalid records and duplicate occurrences removed or merged during cleaning and integration.
+
+These are source-record counts, not SQL row counts. Some examinations populate two related tables, and shared ICD-9 dictionary entries are stored only once.
+
+The integrated database contains **2,098 patients and 2,803 admissions**.
+
+
+## Cleaning and standardization
+
+Pandas DataFrames let us work with each group of records as a table in Python. We use them to inspect columns, count missing values and duplicates, select or rename fields, convert dates, and map original IDs to integrated IDs.
+
+The integration scripts match each source’s structure to the common database schema. Different labels are also standardized so they can be queried together. For example, an admission labelled `ER` is represented as `Emergency` afterwards.
+
+Dates and times when something happens at the hospital are stored in UTC:
+
+| Source | Time conversion |
 | --- | --- |
-| sources | Teammates' raw files, cleaned exports, cleaners and existing evidence |
-| inspection | Profiles of the accepted source exports |
-| integration | One self-contained loader for each source |
-| validation | Checks for each source and the combined database |
-| validation_results | Inspection, integration quarantine, counts and validation evidence by source |
+| A | Its cleaner converts Dublin local time to UTC |
+| B | Integration converts the cleaner’s fixed UTC−5 times to UTC |
+| C | Integration converts SAST, UTC+2, to UTC |
+| D | The cleaner uses each timestamp’s offset; missing offsets use Brazil/West |
 
-hospital_integrated.db is generated locally in the project root and ignored by Git. No database is included in this working ZIP. Python and pandas are required; the scripts use Python 3.7-compatible syntax and pandas 1.3.5-compatible operations.
+Optional missing information remains `NULL`. Records with unresolved required values, references or chronological problems are excluded and recorded with a reason.
 
-## Run from the Phase 2 folder
+Previously, Source B excluded 796 records during cleaning and another 350 during integration. The cleaner was missing a final check for completed admissions without an accepted primary diagnosis or discharge. We added this check using its existing quarantine log and counters. It excludes the 82 incomplete admissions and their 268 related records before exporting the cleaned CSVs. Source B now excludes all 1,146 records during one cleaning run and keeps the same 6,217 accepted records. For the supplied datasets, no further exclusions are needed during integration. The loaders still check the data before inserting it into the database.
+
+
+## Handling IDs from different sources
+
+Different hospitals can use the same ID for different people. For example, patient `1` in Source A is not automatically the same person as patient `1` in Source B.
+
+We added two tables to keep these records separate and traceable.
+
+### SourceSystem
+
+This table identifies each source by its code, continent and original format.
+
+For example, source system `2` represents Source B, from North America, using CSV files.
+
+### IdentifierMap
+
+This table records the connection between:
+
+- The source system
+- The entity type, such as Patient or Admission
+- The original ID in that source
+- The ID used in the integrated database
+
+When inserting a patient, we leave out `patient_id`. Since it is an `INTEGER PRIMARY KEY`, SQLite assigns a new ID. Python reads that ID immediately afterward using `cursor.lastrowid`.
+
+For example:
+
+| Source | Entity | Original ID | Integrated ID |
+| --- | --- | ---: | ---: |
+| B | Patient | 1 | 320 |
+
+This means Source B’s patient `1` is stored as patient `320` in our database.
+
+When loading an admission belonging to that patient, we look up the mapping and use `320` as its patient reference. The admission receives its own new ID, which is then used by its diagnoses, notes and other related records.
+
+This is why we load parent records before their dependent records.
+
+No patients are merged across sources. When the B and C cleaners merge duplicate patient registrations, their additional original IDs are retained as alias mappings to the surviving patient.
+
+
+## Loading and validation
+
+The integration scripts use SQL `INSERT` statements with parameters to pass record values to SQLite.
+
+Each source is loaded within one transaction:
+
+1. Begin the transaction
+2. Insert records and their ID mappings
+3. Run validation
+4. Commit if the checks pass, or roll back if an error occurs
+
+Foreign keys connect the related tables. Validation also checks record counts, ID mappings, database integrity and clinical rules, including:
+
+- Discharge occurs after admission
+- Unit exit occurs after unit entry
+- Examinations and procedures occur within the admission period
+- Completed admissions have a primary diagnosis and discharge record
+- Admission status agrees with discharge information
+
+All four sources pass the implemented checks. Results are saved in `validation_results/`.
+
+
+## Project organization
+
+| Location | Contents |
+| --- | --- |
+| `schema.sql` | Database tables and constraints |
+| `setup_database.py` | Database creation |
+| `populate.sql` | Phase 1 sample data |
+| `sources/` | Raw data, cleaners and cleaned outputs |
+| `inspection/` | Source inspection scripts |
+| `integration/` | Source loading scripts |
+| `validation/` | Validation scripts and SQL checks |
+| `validation_results/` | Saved counts and validation results |
+| `queries/` | Demonstration queries |
+
+
+## Running the project
+
+Python and pandas are required then open a terminal in the Phase 2 folder.
+
+The project includes cleaned outputs for all four sources. 
+
+To create and populate the database, run:
 
 ```powershell
 python setup_database.py
-python inspection/inspect_source_A.py
 python integration/load_source_A.py
-python inspection/inspect_source_B.py
 python integration/load_source_B.py
-python inspection/inspect_source_C.py
 python integration/load_source_C.py
+python integration/load_source_D.py
+```
+
+Then validate the integrated database:
+
+```powershell
 python validation/validate_source_A.py
 python validation/validate_source_B.py
 python validation/validate_source_C.py
+python validation/validate_source_D.py
 ```
 
-Run the commands separately and stop if one fails. Do not run populate.sql on this database: it contains the earlier Phase 1 sample records.
+Run each command separately and stop if one fails. Do not run `populate.sql` on the integrated database.
 
-Each loader uses one transaction for its source. Validation must succeed before committing. Each self-contained loader inserts parent records first and replaces dependent references using IdentifierMap. SourceSystem preserves origin. Matching dictionary entries are reused; conflicting titles stop the import rather than overwrite another source.
+Cleaning instructions are kept with each source. Cleaners only need to be rerun when reproducing the cleaning stage or changing its input or rules.
 
-## Reruns and rebuilding
-
-Setup leaves an existing database alone. A loader validates an already mapped source and does not append it again. This is not an update mechanism: edited source values are not copied into existing database rows. Counts and clinical checks are not a field-by-field synchronization check.
-
-For a complete rebuild, close the database viewer and move hospital_integrated.db outside the project as a backup. Run the entire sequence above to recreate all three sources. Keep a backup outside the Git repository before replacing files. If A and B already run from the inspection, integration and validation folders, copy this package's contents into that existing Phase 2 folder and replace matching files. Keep hospital_integrated.db for adding C to the existing database.
-
-## Evidence and outstanding work
-
-Source B integration reads Sudhansu's cleaned CSVs without modifying his files. Additional integration exclusions are recorded separately in validation_results/source_B/integration_quarantine.csv. integration_counts.csv reconciles every cleaned input row as accepted or quarantined. Upstream raw-to-clean rejections remain in sources/source_B/out/clean/quarantine.csv and must not be counted twice.
-
-All three importers preserve missing clinical facts as NULL. The decisions below document the transformations required for integration.
-
-The missing Source A TXT-to-JSON cleaning script is still needed for end-to-end reproducibility. Source D integration, combined analytics, the Phase 1 queries and the final report remain to be completed. This working ZIP includes source files for development; prepare the submission separately using the handout's submission exclusions.
-
-## Dates, categories and missing values
-
-The supplied cleaner and cleaning_summary.json document fixed Eastern Standard Time (UTC-5), not UTC. Integration adds five hours to each nonempty timestamp and writes seconds in the same format as Source A. This follows a fixed-offset source assumption, not a claim that all North American clocks use EST year-round. The cleaner assumes Z/UTC suffixes in the raw data were erroneous and strips them; this uncertainty is inherited and documented, not resolved by the importer. Birth dates remain calendar dates and temperatures already in Celsius are not converted again.
-
-ER maps to Emergency, Urgent Care to Urgent, Planned to Elective and Day Case to Outpatient. Discharged and Died both describe completed admissions, while Open maps to Active. The original Died label and discharge destination remain recoverable in the source files. Ward maps to General Ward, Emergency Dept to ED, and MICU/SICU to ICU. Triage GREEN/YELLOW/ORANGE/RED maps to Low/Medium/High/Emergency. Principal diagnoses map to Primary.
-
-Source B does not supply date_of_death, current_condition or admitting_professional_id. These remain NULL; the discharging doctor is not substituted for the admitting doctor, and discharge time is not invented as death time.
-
-## Identity and ICD-9
-
-Every imported patient receives an integrated ID independently of Source A. No cross-source person matching is attempted. The upstream cleaner merges records by normalized first name, last name and birth date; it keeps same-name uncertain cases separately. Integration preserves that supplied decision and adds mappings for ten non-surviving original IDs whose survivor was accepted. Thus 679 stored B patients have 689 patient mappings. This matching rule is documented rather than presented as proof that demographic matches always identify one person.
-
-The 19 retained B diagnosis codes are checked against CMS version 32 short and long diagnosis title files already supplied under Source C's reference folder. This requires those reference files but does not import Source C. Eighteen codes are shared with A; 780.60 is added with its CMS titles. Leading zeros remain intact and absent disease categories stay NULL. Dictionary reference rows and alias mappings are counted separately from CSV clinical records.
-
-## Integration quarantine
-
-The additional pass detects unresolved parents, invalid categories or timestamps, incomplete completed admissions and unit stays outside their admission periods. A completed admission lacking an accepted primary diagnosis or discharge is quarantined. Its dependent records are also quarantined with a parent reason. No diagnosis or discharge is invented to retain it. A unit stay that fails chronology is quarantined independently when its admission is otherwise usable.
-
-The cleaned inputs contain 6,567 records. Integration retains 6,217 and quarantines 350. See integration_counts.csv for the entity breakdown and integration_quarantine.csv for the exact row and reason. These are additional exclusions after the teammate's cleaning, not replacements for his original quarantine. The importer does not recover records already excluded by that cleaner or resolve its ambiguous date assumptions.
+Repeating a loader checks the existing import without adding it again. It does not update previously loaded values. To rebuild after changing the data, close the database viewer, move `hospital_integrated.db` outside the repository as a backup, and repeat the creation and loading commands.
 
 
-## Files at the project root
+## Assumptions and limitations
 
-setup_database.py creates the database from schema.sql. populate.sql retains the earlier sample records. README.md contains the run instructions and required integration decisions. The database and Python cache files are ignored by .gitignore.
+- **Timezones:** When a date and time had no timezone, we used the source’s documented assumption. Source B uses EST (UTC−5), and Source D uses Brazil/West. Some dates and times in Source B were labelled UTC, but its cleaner assumes those labels were added by mistake and treats the times as EST instead
 
-## Source A decisions
+- **Ambiguous dates:** In Source B, when both the first and second numbers are 12 or less, the cleaner assumes day/month/year. For example, 03/04/2007 becomes April 3, 2007. When one number is greater than 12, it must be the day, so the order is clear: 25/04/2007 is day/month/year, while 04/25/2007 is month/day/year. Both become April 25, 2007
 
-Source A already provides UTC timestamps and Celsius temperatures, so they are not converted again. Date of death is stored as the UTC calendar date to match the existing DATE column. Missing disease categories remain NULL. Patient identities remain separate; no matching based on names is performed. Its 380 radiology records each populate the general examination table and the radiology detail table with the same integrated ID.
+- **Missing information:** The sources contain different levels of detail, reflecting how hospitals may record and export information differently in a realistic simulation. Not every source provides every field in the shared schema, so missing optional information remains NULL rather than being invented
 
-## Source C decisions
+- **Patient matching:** Patients from different hospitals remain separate unless there is enough evidence to identify them as the same person. We did not merge patients across sources just because they shared a name
 
-Source C reads Joseph's cleaned CSV exports from the original XML source. Its source format remains XML in SourceSystem. The 7,167 cleaned clinical and staff records are imported without additional exclusions. The 42 ICD-9 dictionary entries and ten patient alias mappings are reported separately. Its original raw-to-clean rejection evidence remains under sources/source_C/source_xml/out/clean.
 
-The cleaner writes SAST (UTC+02:00). Integration subtracts two hours exactly once from event timestamps and leaves calendar birth dates unchanged. Categories are already standardized by the cleaner and are checked rather than remapped. Temperatures are already Celsius. Date of death, admitting professional, admission current condition and the five separate ClinicalNote fields are not supplied, so they remain NULL. Complete note text and planned investigations are retained in their existing schema columns. Source-only details such as staff role and procedure code remain in the source exports; the Phase 1 schema is not expanded for them.
+## Demonstration queries
 
-Numeric references in the cleaned CSVs are resolved through each table's source_id column. IdentifierMap retains original identifiers such as P0001, A00001 and S001. The cleaner merges ten duplicate patient registrations by normalized name, birth date and sex; the importer preserves these supplied alias mappings and performs no cross-source person matching. Five hundred stored C patients therefore have 510 patient mappings.
+The six Task 6 queries are in `queries/demonstration.sql`. Their results are in `validation_results/demonstration/`.
 
-Dictionary titles must match the supplied CMS reference. Existing codes shared with A or B are reused without changing their rows. New codes retain C's disease category. When a shared row has no disease category, it stays unchanged; C's category is still available in its source dictionary.
+### Phase 1 queries
 
-All Source C inserts and mappings use one transaction. Unexpected input or a failed validation stops the import rather than silently dropping records. The existing ten SQL checks now check admission status consistency across all imported sources. Count checks include alias targets, foreign keys and database integrity. Existing imports are checked without appending them again; the same rebuild policy used by A and B applies.
 
-## Python compatibility
 
-The integration and validation sequence was executed with Python 3.7.16 and pandas 1.3.5 on Linux. This tests the same Python minor version and pandas version used in the Windows project; it is not a Windows execution test. All A, B and C imports, inspection scripts, standalone validators and reruns passed. A forced late SQL error during C loading rolled back the whole C transaction while preserving A and B.
 
-No new package is needed to integrate C if pandas 1.3.5 is already installed. To rerun Joseph's cleaner and Markdown reports, the Source C requirements now use numpy 1.21.6, pandas 1.3.5 and tabulate 0.9.0, compatible with Python 3.7. The cleaner was also tested on these versions. His generator remains unchanged and requires Python 3.9+ for XML indentation; do not run it as part of integration. Use the supplied raw XML for cleaning reproducibility.
+## Submission
 
-To add C to an existing A+B database, run its inspection and loader, then run all three standalone validators. No database reset is needed for this addition.
+The final report describes the method, results, schema changes, assumptions, team contributions and AI use.
+We keep the source datasets and database for the demonstration. Exclude them from the submitted files.

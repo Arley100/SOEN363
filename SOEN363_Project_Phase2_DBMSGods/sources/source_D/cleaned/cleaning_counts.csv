@@ -1,0 +1,14 @@
+entity,raw_records,accepted_records,quarantined_records
+patients,601,600,1
+staff,50,50,0
+icd9_dictionary,15,15,0
+admissions,603,600,3
+triage_assessments,600,600,0
+unit_stays,600,600,0
+diagnostic_orders,600,600,0
+diagnostic_examinations,600,600,0
+radiology_examinations,600,600,0
+surgical_procedures,600,600,0
+diagnoses,1201,1200,1
+clinical_notes,600,600,0
+discharge_records,601,600,1

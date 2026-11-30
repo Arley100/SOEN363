@@ -1,0 +1,100 @@
+[
+  {
+    "entity": "patients",
+    "raw_index": 600,
+    "reason": "Exact duplicate identifier",
+    "raw_record": {
+      "patient_id": 1,
+      "first_name": "Sofia",
+      "last_name": "Mendes",
+      "date_of_birth": "2005-06-09",
+      "gender": "Female",
+      "address": "490 Calle Norte, Bogota",
+      "phone_number": "+55 11 59530-5805",
+      "emergency_contact_name": "Elena Souza",
+      "emergency_contact_phone": "+55 11 21248-2012",
+      "life_status": "Alive",
+      "date_of_death": null
+    }
+  },
+  {
+    "entity": "admissions",
+    "raw_index": 600,
+    "reason": "Missing required field patient_id",
+    "raw_record": {
+      "admission_id": 5001,
+      "patient_id": null,
+      "admission_datetime": "2026-03-21T01:00:00-03:00",
+      "admission_type": "Emergency",
+      "admission_source": "Transfer",
+      "reason_for_visit": "Validation test: missing patient",
+      "insurance_info": "South America Health Plan A",
+      "admission_status": "Completed",
+      "admitting_professional_id": 50,
+      "current_condition": null
+    }
+  },
+  {
+    "entity": "admissions",
+    "raw_index": 601,
+    "reason": "Completed admission missing discharge or primary diagnosis",
+    "raw_record": {
+      "admission_id": 5002,
+      "patient_id": 1,
+      "admission_datetime": "2026-03T01:00:00-03:00",
+      "admission_type": "Urgent",
+      "admission_source": "Clinic",
+      "reason_for_visit": "Validation test: malformed timestamp",
+      "insurance_info": "South America Health Plan A",
+      "admission_status": "Completed",
+      "admitting_professional_id": 1,
+      "current_condition": null
+    }
+  },
+  {
+    "entity": "admissions",
+    "raw_index": 602,
+    "reason": "Completed admission missing discharge or primary diagnosis",
+    "raw_record": {
+      "admission_id": 5003,
+      "patient_id": 1,
+      "admission_datetime": "2026-04-10T10:00:00-03:00",
+      "admission_type": "Elective",
+      "admission_source": "Physician Referral",
+      "reason_for_visit": "Validation test: discharge chronology",
+      "insurance_info": "South America Health Plan A",
+      "admission_status": "Completed",
+      "admitting_professional_id": 2,
+      "current_condition": null
+    }
+  },
+  {
+    "entity": "diagnoses",
+    "raw_index": 1200,
+    "reason": "Missing parent for icd9_code",
+    "raw_record": {
+      "diagnosis_id": 10001,
+      "admission_id": 1,
+      "icd9_code": "INVALID-CODE",
+      "diagnosing_doctor_id": 1,
+      "diagnosis_datetime": "2026-03-21T03:05:00-03:00",
+      "diagnosis_type": "Primary"
+    }
+  },
+  {
+    "entity": "discharge_records",
+    "raw_index": 600,
+    "reason": "Discharge must follow admission",
+    "raw_record": {
+      "discharge_id": 5001,
+      "admission_id": 5003,
+      "discharging_physician_id": 1,
+      "discharge_datetime": "2026-04-09T10:00:00-03:00",
+      "discharge_destination": "Home",
+      "condition_at_discharge": "Stable",
+      "prescribed_medications": "None",
+      "followup_instructions": "Validation test record",
+      "followup_appointments": "None"
+    }
+  }
+]

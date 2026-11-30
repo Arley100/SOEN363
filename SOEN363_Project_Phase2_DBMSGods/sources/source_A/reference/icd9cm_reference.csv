@@ -1,0 +1,52 @@
+icd9_code,short_description,long_description,disease_category
+008.45,Int inf clstrdium dfcile,Intestinal infection due to Clostridium difficile,Infectious and parasitic
+038.9,Septicemia NOS,Unspecified septicemia,Infectious and parasitic
+070.54,Chrnc hpt C wo hpat coma,Chronic hepatitis C without mention of hepatic coma,Infectious and parasitic
+153.9,Malignant neo colon NOS,"Malignant neoplasm of colon, unspecified site",Neoplasms
+162.9,Mal neo bronch/lung NOS,"Malignant neoplasm of bronchus and lung, unspecified",Neoplasms
+244.9,Hypothyroidism NOS,Unspecified acquired hypothyroidism,"Endocrine, nutritional and metabolic"
+250.00,DMII wo cmp nt st uncntr,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled","Endocrine, nutritional and metabolic"
+272.4,Hyperlipidemia NEC/NOS,Other and unspecified hyperlipidemia,"Endocrine, nutritional and metabolic"
+276.1,Hyposmolality,Hyposmolality and/or hyponatremia,"Endocrine, nutritional and metabolic"
+276.51,Dehydration,Dehydration,"Endocrine, nutritional and metabolic"
+285.9,Anemia NOS,"Anemia, unspecified",Blood and blood-forming organs
+296.30,Recurr depr psychos-unsp,"Major depressive affective disorder, recurrent episode, unspecified",Mental disorders
+303.90,Alcoh dep NEC/NOS-unspec,"Other and unspecified alcohol dependence, unspecified",Mental disorders
+401.9,Hypertension NOS,Unspecified essential hypertension,Circulatory system
+410.71,"Subendo infarct, initial","Subendocardial infarction, initial episode of care",Circulatory system
+410.90,"AMI NOS, unspecified","Acute myocardial infarction of unspecified site, episode of care unspecified",Circulatory system
+414.01,Crnry athrscl natve vssl,Coronary atherosclerosis of native coronary artery,Circulatory system
+415.19,Pulm embol/infarct NEC,Other pulmonary embolism and infarction,Circulatory system
+424.1,Aortic valve disorder,Aortic valve disorders,Circulatory system
+427.1,Parox ventric tachycard,Paroxysmal ventricular tachycardia,Circulatory system
+427.31,Atrial fibrillation,Atrial fibrillation,Circulatory system
+428.0,CHF NOS,"Congestive heart failure, unspecified",Circulatory system
+431,Intracerebral hemorrhage,Intracerebral hemorrhage,Circulatory system
+433.10,Ocl crtd art wo infrct,Occlusion and stenosis of carotid artery without mention of cerebral infarction,Circulatory system
+434.91,Crbl art ocl NOS w infrc,"Cerebral artery occlusion, unspecified with cerebral infarction",Circulatory system
+453.40,Ac DVT/embl low ext NOS,Acute venous embolism and thrombosis of unspecified deep vessels of lower extremity,Circulatory system
+486,"Pneumonia, organism NOS","Pneumonia, organism unspecified",Respiratory system
+491.21,Obs chr bronc w(ac) exac,Obstructive chronic bronchitis with (acute) exacerbation,Respiratory system
+493.92,Asthma NOS w (ac) exac,"Asthma, unspecified type, with (acute) exacerbation",Respiratory system
+507.0,Food/vomit pneumonitis,Pneumonitis due to inhalation of food or vomitus,Respiratory system
+518.0,Pulmonary collapse,Pulmonary collapse,Respiratory system
+518.81,Acute respiratry failure,Acute respiratory failure,Respiratory system
+540.9,Acute appendicitis NOS,Acute appendicitis without mention of peritonitis,Digestive system
+571.2,Alcohol cirrhosis liver,Alcoholic cirrhosis of liver,Digestive system
+574.00,Cholelith w ac cholecyst,"Calculus of gallbladder with acute cholecystitis, without mention of obstruction",Digestive system
+577.0,Acute pancreatitis,Acute pancreatitis,Digestive system
+578.9,Gastrointest hemorr NOS,"Hemorrhage of gastrointestinal tract, unspecified",Digestive system
+584.9,Acute kidney failure NOS,"Acute kidney failure, unspecified",Genitourinary system
+585.9,Chronic kidney dis NOS,"Chronic kidney disease, unspecified",Genitourinary system
+599.0,Urin tract infection NOS,"Urinary tract infection, site not specified",Genitourinary system
+682.6,Cellulitis of leg,"Cellulitis and abscess of leg, except foot",Skin and subcutaneous tissue
+715.96,Osteoarthros NOS-l/leg,"Osteoarthrosis, unspecified whether generalized or localized, lower leg",Musculoskeletal system
+780.2,Syncope and collapse,Syncope and collapse,"Symptoms, signs and ill-defined conditions"
+785.52,Septic shock,Septic shock,"Symptoms, signs and ill-defined conditions"
+786.50,Chest pain NOS,"Chest pain, unspecified","Symptoms, signs and ill-defined conditions"
+789.00,Abdmnal pain unspcf site,"Abdominal pain, unspecified site","Symptoms, signs and ill-defined conditions"
+820.8,Fx neck of femur NOS-cl,Closed fracture of unspecified part of neck of femur,Injury and poisoning
+995.92,Severe sepsis,Severe sepsis,Injury and poisoning
+V30.00,Single lb in-hosp w/o cs,"Single liveborn, born in hospital, delivered without mention of cesarean section",Supplementary (V codes)
+V30.01,Single lb in-hosp w cs,"Single liveborn, born in hospital, delivered by cesarean section",Supplementary (V codes)
+V58.61,Long-term use anticoagul,Long-term (current) use of anticoagulants,Supplementary (V codes)

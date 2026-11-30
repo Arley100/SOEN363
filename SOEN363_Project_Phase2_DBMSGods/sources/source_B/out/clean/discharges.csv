@@ -12,7 +12,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 11,11,17,2019-01-20 09:09,Home,Improved,Aspirin 75mg OD,,GP in 1 week,CityHospitalEHR,North America,11
 12,12,1,2019-01-21 17:27,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,12
 13,13,2,2019-01-19 19:49,Home,Improved,Aspirin 75mg OD,,GP in 1 week,CityHospitalEHR,North America,13
-14,14,10,2019-01-21 23:14,Home,Recovered,Furosemide 40mg OD,Return if symptoms worsen,,CityHospitalEHR,North America,14
 15,15,24,2019-01-28 22:45,Home,"Stable, follow-up required",Furosemide 40mg OD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,15
 16,16,15,2019-01-25 06:25,Transfer,Stable,,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,16
 17,17,8,2019-01-26 04:10,Home,"Stable, follow-up required",,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,17
@@ -22,7 +21,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 21,21,21,2019-02-03 00:56,Home,Stable,Aspirin 75mg OD,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,21
 22,22,22,2019-02-14 23:46,Home,Recovered,Metformin 500mg BD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,22
 23,23,9,2019-02-21 08:33,Home,Recovered,,Low-salt diet,,CityHospitalEHR,North America,23
-24,24,20,2019-02-18 13:20,Home,Improved,Furosemide 40mg OD,,Clinic in 2 weeks,CityHospitalEHR,North America,24
 25,25,23,2019-02-21 22:03,Deceased,Deceased,,,,CityHospitalEHR,North America,25
 26,26,11,2019-02-20 03:49,Transfer,"Stable, follow-up required",Furosemide 40mg OD,Low-salt diet,,CityHospitalEHR,North America,26
 27,27,8,2019-02-25 19:26,Home,Recovered,Furosemide 40mg OD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,27
@@ -57,7 +55,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 63,63,17,2019-05-16 17:23,Deceased,Deceased,,,,CityHospitalEHR,North America,63
 64,64,13,2019-05-12 23:46,Home,Improved,Furosemide 40mg OD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,64
 65,65,9,2019-05-13 08:57,Home,Improved,Metformin 500mg BD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,65
-66,66,19,2019-05-15 17:20,Home,"Stable, follow-up required",,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,66
 68,68,24,2019-05-16 16:20,Transfer,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Daily weight check,,CityHospitalEHR,North America,68
 69,69,8,2019-05-15 06:12,Home,Recovered,Furosemide 40mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,69
 70,70,9,2019-05-24 15:29,Home,Stable,,,Specialist in 4 weeks,CityHospitalEHR,North America,70
@@ -105,7 +102,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 115,115,2,2019-08-23 22:13,Home,"Stable, follow-up required",Metformin 500mg BD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,115
 116,116,3,2019-08-24 10:29,Home,Stable,Furosemide 40mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,116
 117,117,15,2019-08-26 07:41,Home,Recovered,Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,117
-119,119,10,2019-09-06 17:01,Home,Recovered,Metformin 500mg BD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,119
 120,120,10,2019-09-05 15:57,Home,Recovered,Metformin 500mg BD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,120
 121,121,21,2019-08-30 12:58,Home,Stable,Furosemide 40mg OD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,121
 122,122,12,2019-09-04 06:54,Home,Improved,Metformin 500mg BD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,122
@@ -123,7 +119,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 137,137,17,2019-10-07 04:31,Home,Improved,Aspirin 75mg OD,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,137
 138,138,18,2019-10-10 06:23,Transfer,Recovered,Metformin 500mg BD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,138
 140,140,22,2019-10-12 02:15,Home,Improved,Aspirin 75mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,140
-141,141,3,2019-10-22 02:09,Home,Recovered,Furosemide 40mg OD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,141
 142,142,13,2019-10-15 06:51,Home,Recovered,Furosemide 40mg OD,,Clinic in 2 weeks,CityHospitalEHR,North America,142
 143,143,5,2019-10-12 07:02,Home,Stable,Aspirin 75mg OD,Return if symptoms worsen,,CityHospitalEHR,North America,143
 144,144,14,2019-10-18 08:07,Home,Improved,Furosemide 40mg OD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,144
@@ -136,7 +131,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 151,151,4,2019-11-15 02:11,Home,Improved,Metformin 500mg BD,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,151
 152,152,10,2019-11-14 16:58,Home,Improved,,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,152
 153,153,28,2019-11-18 09:47,Home,Stable,,,,CityHospitalEHR,North America,153
-154,154,12,2019-11-12 15:32,Rehab,Stable,Metformin 500mg BD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,154
 155,155,22,2019-11-20 09:50,Home,"Stable, follow-up required",Metformin 500mg BD,Low-salt diet,,CityHospitalEHR,North America,155
 156,156,20,2019-11-16 21:40,Transfer,Stable,Furosemide 40mg OD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,156
 157,157,9,2019-11-15 18:55,Transfer,Improved,Amoxicillin 500mg TDS x5d,Daily weight check,,CityHospitalEHR,North America,157
@@ -156,8 +150,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 174,174,2,2019-12-13 17:49,Home,Improved,,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,174
 176,176,14,2019-12-21 07:16,Home,Stable,Aspirin 75mg OD,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,176
 177,177,11,2019-12-26 19:27,Rehab,"Stable, follow-up required",,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,177
-178,178,22,2020-01-08 12:55,Home,Improved,,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,178
-180,180,17,2019-12-29 01:48,Home,Improved,Furosemide 40mg OD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,180
 181,181,10,2020-01-03 12:30,Rehab,"Stable, follow-up required",Metformin 500mg BD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,181
 183,183,23,2020-01-09 09:38,Home,Improved,Aspirin 75mg OD,Daily weight check,,CityHospitalEHR,North America,183
 184,184,10,2020-01-07 03:36,Home,Improved,,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,184
@@ -177,7 +169,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 199,199,28,2020-02-13 22:44,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,199
 200,200,5,2020-02-15 04:10,Home,Improved,Furosemide 40mg OD,Daily weight check,,CityHospitalEHR,North America,200
 201,201,23,2020-02-19 01:00,Home,"Stable, follow-up required",,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,201
-202,202,12,2020-02-19 08:51,Home,"Stable, follow-up required",,Low-salt diet,,CityHospitalEHR,North America,202
 203,203,22,2020-02-20 05:37,Home,Recovered,Metformin 500mg BD,Daily weight check,,CityHospitalEHR,North America,203
 204,204,24,2020-02-26 10:45,Home,"Stable, follow-up required",Furosemide 40mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,204
 205,205,8,2020-02-23 23:40,Home,Recovered,,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,205
@@ -198,7 +189,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 224,224,4,2020-03-29 18:51,Home,Stable,Metformin 500mg BD,Return if symptoms worsen,,CityHospitalEHR,North America,224
 225,225,15,2020-03-28 21:09,Transfer,Stable,Furosemide 40mg OD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,225
 226,226,18,2020-04-04 00:37,Transfer,Recovered,,Rest and hydration,,CityHospitalEHR,North America,226
-228,228,11,2020-04-24 19:30,Home,Stable,Aspirin 75mg OD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,228
 229,229,15,2020-04-18 03:02,Home,"Stable, follow-up required",Metformin 500mg BD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,229
 230,230,21,2020-04-15 13:55,Home,Stable,,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,230
 231,231,19,2020-04-20 17:34,Home,Stable,Furosemide 40mg OD,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,231
@@ -224,7 +214,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 255,255,5,2020-06-19 18:48,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,255
 256,256,5,2020-06-20 21:37,Home,Recovered,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,256
 257,257,15,2020-06-24 03:05,Home,Recovered,Amoxicillin 500mg TDS x5d,Daily weight check,,CityHospitalEHR,North America,257
-259,259,10,2020-07-03 15:04,Home,Recovered,,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,259
 262,262,9,2020-07-30 15:35,Transfer,Stable,,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,262
 263,263,25,2020-07-19 03:15,Home,Improved,Furosemide 40mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,263
 264,264,7,2020-07-14 18:21,Transfer,"Stable, follow-up required",Aspirin 75mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,264
@@ -240,7 +229,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 276,276,22,2020-07-29 09:33,Home,Recovered,Metformin 500mg BD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,276
 277,277,27,2020-08-06 08:34,Home,Recovered,,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,277
 278,278,13,2020-08-04 03:40,Home,Improved,,Low-salt diet,,CityHospitalEHR,North America,278
-279,279,3,2020-08-16 01:19,Transfer,Recovered,,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,279
 280,280,26,2020-08-02 05:53,Home,"Stable, follow-up required",,,GP in 1 week,CityHospitalEHR,North America,280
 281,281,28,2020-08-02 08:00,Transfer,Recovered,Metformin 500mg BD,Daily weight check,GP in 1 week,CityHospitalEHR,North America,281
 282,282,2,2020-08-15 19:09,Transfer,Stable,Amoxicillin 500mg TDS x5d,Daily weight check,,CityHospitalEHR,North America,282
@@ -325,7 +313,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 373,373,27,2021-03-24 01:59,Home,Recovered,Aspirin 75mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,373
 374,374,21,2021-03-28 02:03,Home,Improved,Amoxicillin 500mg TDS x5d,,Clinic in 2 weeks,CityHospitalEHR,North America,374
 375,375,18,2021-03-30 07:06,Transfer,Improved,Aspirin 75mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,375
-376,376,24,2021-04-04 05:11,Transfer,Stable,Furosemide 40mg OD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,376
 377,377,18,2021-04-17 09:43,Transfer,Stable,Furosemide 40mg OD,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,377
 378,378,14,2021-04-06 23:04,Home,Stable,Aspirin 75mg OD,Low-salt diet,,CityHospitalEHR,North America,378
 379,379,24,2021-04-19 12:24,Home,Stable,Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,379
@@ -370,7 +357,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 428,428,9,2021-07-06 03:10,Home,Recovered,Amoxicillin 500mg TDS x5d,Daily weight check,GP in 1 week,CityHospitalEHR,North America,428
 429,429,17,2021-07-06 22:12,Transfer,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,429
 430,430,6,2021-07-17 17:17,Transfer,Recovered,,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,430
-431,431,27,2021-07-22 19:47,Home,Stable,Furosemide 40mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,431
 432,432,8,2021-07-22 01:56,Home,"Stable, follow-up required",,Daily weight check,,CityHospitalEHR,North America,432
 433,433,27,2021-07-26 02:55,Home,"Stable, follow-up required",Metformin 500mg BD,Return if symptoms worsen,,CityHospitalEHR,North America,433
 434,434,23,2021-08-01 16:35,Home,Stable,Aspirin 75mg OD,,,CityHospitalEHR,North America,434
@@ -383,7 +369,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 442,442,12,2021-08-27 17:03,Home,Recovered,Amoxicillin 500mg TDS x5d,Rest and hydration,,CityHospitalEHR,North America,442
 443,443,22,2021-09-01 10:43,Transfer,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Low-salt diet,,CityHospitalEHR,North America,443
 444,444,8,2021-08-24 17:31,Home,Stable,,,,CityHospitalEHR,North America,444
-446,446,23,2021-08-31 15:05,Home,Stable,Metformin 500mg BD,,GP in 1 week,CityHospitalEHR,North America,446
 447,447,8,2021-08-29 22:59,Rehab,Recovered,,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,447
 448,448,6,2021-09-03 20:37,Home,Improved,,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,448
 449,449,1,2021-09-05 15:47,Home,Improved,Metformin 500mg BD,,Clinic in 2 weeks,CityHospitalEHR,North America,449
@@ -411,10 +396,8 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 472,472,1,2021-10-15 13:14,Home,Recovered,Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,472
 473,473,10,2021-10-06 20:58,Home,"Stable, follow-up required",,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,473
 475,475,14,2021-10-28 03:16,Home,Improved,Furosemide 40mg OD,Daily weight check,GP in 1 week,CityHospitalEHR,North America,475
-476,476,13,2021-10-29 18:10,Rehab,Stable,Furosemide 40mg OD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,476
 477,477,21,2021-10-31 17:51,Rehab,Improved,Amoxicillin 500mg TDS x5d,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,477
 478,478,16,2021-11-09 23:03,Rehab,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,478
-479,479,21,2021-11-16 13:00,Home,Stable,Aspirin 75mg OD,Daily weight check,,CityHospitalEHR,North America,479
 480,480,1,2021-11-06 09:30,Home,"Stable, follow-up required",Metformin 500mg BD,Daily weight check,,CityHospitalEHR,North America,480
 481,481,2,2021-11-08 00:33,Home,Stable,Aspirin 75mg OD,,GP in 1 week,CityHospitalEHR,North America,481
 482,482,11,2021-11-11 02:03,Home,Recovered,Amoxicillin 500mg TDS x5d,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,482
@@ -469,7 +452,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 535,535,19,2022-04-12 07:08,Rehab,"Stable, follow-up required",,,GP in 1 week,CityHospitalEHR,North America,535
 536,536,7,2022-04-03 14:22,Home,Recovered,Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,536
 537,537,1,2022-04-03 09:23,Transfer,Stable,Aspirin 75mg OD,,GP in 1 week,CityHospitalEHR,North America,537
-538,538,26,2022-04-05 00:44,Home,Recovered,Metformin 500mg BD,Daily weight check,GP in 1 week,CityHospitalEHR,North America,538
 539,539,12,2022-04-13 03:49,Home,Recovered,Furosemide 40mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,539
 540,540,17,2022-04-20 04:58,Home,Stable,,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,540
 541,541,12,2022-04-27 07:06,Home,Recovered,Aspirin 75mg OD,Return if symptoms worsen,,CityHospitalEHR,North America,541
@@ -487,13 +469,11 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 557,557,19,2022-05-18 02:13,Home,Recovered,Amoxicillin 500mg TDS x5d,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,557
 558,558,20,2022-05-20 11:45,Home,Recovered,,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,558
 559,559,18,2022-06-01 01:25,Home,Stable,Aspirin 75mg OD,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,559
-560,560,22,2022-05-18 19:31,Home,"Stable, follow-up required",Aspirin 75mg OD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,560
 561,561,27,2022-05-19 20:39,Home,Recovered,,Daily weight check,,CityHospitalEHR,North America,561
 563,563,22,2022-05-24 18:51,Home,Stable,Metformin 500mg BD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,563
 564,564,16,2022-06-02 08:15,Home,"Stable, follow-up required",,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,564
 565,565,6,2022-06-01 22:01,Home,"Stable, follow-up required",Metformin 500mg BD,,Clinic in 2 weeks,CityHospitalEHR,North America,565
 566,566,12,2022-06-10 13:50,Home,Stable,,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,566
-567,567,2,2022-06-11 05:10,Transfer,"Stable, follow-up required",Aspirin 75mg OD,,Specialist in 4 weeks,CityHospitalEHR,North America,567
 568,568,13,2022-06-13 00:07,Home,Recovered,Furosemide 40mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,568
 569,569,6,2022-06-19 05:11,Home,Recovered,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,569
 570,570,22,2022-06-28 00:19,Home,Stable,Amoxicillin 500mg TDS x5d,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,570
@@ -513,13 +493,11 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 584,584,5,2022-07-30 04:21,Home,Recovered,Metformin 500mg BD,Rest and hydration,,CityHospitalEHR,North America,584
 585,585,14,2022-07-31 20:04,Home,Improved,Furosemide 40mg OD,Daily weight check,,CityHospitalEHR,North America,585
 586,586,26,2022-08-08 05:15,Rehab,Improved,Metformin 500mg BD,Low-salt diet,,CityHospitalEHR,North America,586
-587,587,5,2022-08-19 06:33,Home,"Stable, follow-up required",Furosemide 40mg OD,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,587
 588,588,25,2022-08-04 02:29,Home,Recovered,Furosemide 40mg OD,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,588
 589,589,2,2022-08-10 13:00,Home,Improved,Furosemide 40mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,589
 590,590,24,2022-08-08 17:06,Home,Stable,Aspirin 75mg OD,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,590
 592,592,7,2022-08-18 15:44,Home,Stable,Amoxicillin 500mg TDS x5d,,GP in 1 week,CityHospitalEHR,North America,592
 593,593,12,2022-08-14 09:17,Home,Improved,,Daily weight check,,CityHospitalEHR,North America,593
-594,594,21,2022-08-12 08:37,Home,Stable,,,Clinic in 2 weeks,CityHospitalEHR,North America,594
 595,595,17,2022-08-22 21:06,Home,Stable,Metformin 500mg BD,Daily weight check,GP in 1 week,CityHospitalEHR,North America,595
 596,596,8,2022-08-16 17:40,Home,Improved,Furosemide 40mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,596
 597,597,24,2022-08-20 12:24,Home,Stable,,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,597
@@ -574,7 +552,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 654,654,1,2022-12-19 23:06,Home,Improved,Furosemide 40mg OD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,654
 655,655,11,2022-12-31 01:29,Deceased,Deceased,,,,CityHospitalEHR,North America,655
 656,656,2,2022-12-30 20:27,Transfer,Recovered,,Rest and hydration,,CityHospitalEHR,North America,656
-657,657,20,2022-12-31 11:31,Home,Recovered,Metformin 500mg BD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,657
 658,658,3,2023-01-02 06:58,Rehab,Improved,Metformin 500mg BD,Low-salt diet,,CityHospitalEHR,North America,658
 659,659,12,2023-01-12 05:12,Home,"Stable, follow-up required",Metformin 500mg BD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,659
 660,660,10,2023-01-12 20:23,Home,Recovered,,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,660
@@ -590,7 +567,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 672,672,26,2023-02-25 04:15,Home,Improved,Aspirin 75mg OD,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,672
 673,673,9,2023-02-15 15:57,Home,Stable,Furosemide 40mg OD,,GP in 1 week,CityHospitalEHR,North America,673
 675,675,10,2023-02-26 20:39,Transfer,Improved,Aspirin 75mg OD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,675
-676,676,10,2023-02-21 14:41,Home,Stable,Furosemide 40mg OD,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,676
 677,677,4,2023-02-26 08:07,Home,Recovered,Furosemide 40mg OD,Low-salt diet,,CityHospitalEHR,North America,677
 678,678,7,2023-02-23 07:56,Home,Recovered,Amoxicillin 500mg TDS x5d,Low-salt diet,,CityHospitalEHR,North America,678
 679,679,23,2023-03-09 21:12,Rehab,Stable,,,Clinic in 2 weeks,CityHospitalEHR,North America,679
@@ -701,7 +677,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 797,797,11,2023-11-23 05:54,Home,Stable,Aspirin 75mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,797
 798,798,5,2023-11-19 02:08,Home,Recovered,,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,798
 799,799,2,2023-11-12 21:06,Home,Improved,,Daily weight check,,CityHospitalEHR,North America,799
-800,800,19,2023-11-21 11:03,Home,Recovered,Aspirin 75mg OD,Rest and hydration,,CityHospitalEHR,North America,800
 801,801,3,2023-11-23 11:06,Home,"Stable, follow-up required",Aspirin 75mg OD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,801
 802,802,27,2023-11-22 06:52,Home,Stable,Amoxicillin 500mg TDS x5d,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,802
 803,803,10,2023-11-22 03:35,Home,Recovered,Metformin 500mg BD,,,CityHospitalEHR,North America,803
@@ -723,7 +698,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 819,819,17,2023-12-26 15:49,Home,Recovered,Metformin 500mg BD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,819
 820,820,6,2023-12-31 05:07,Home,Stable,Aspirin 75mg OD,,,CityHospitalEHR,North America,820
 821,821,1,2023-12-27 04:13,Rehab,Stable,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,821
-822,822,22,2023-12-26 00:06,Home,Recovered,Amoxicillin 500mg TDS x5d,Low-salt diet,,CityHospitalEHR,North America,822
 823,823,17,2023-12-28 02:54,Home,"Stable, follow-up required",,Daily weight check,GP in 1 week,CityHospitalEHR,North America,823
 824,824,19,2024-01-01 09:55,Home,Stable,Amoxicillin 500mg TDS x5d,Low-salt diet,,CityHospitalEHR,North America,824
 825,825,12,2024-01-03 14:52,Home,Stable,,,,CityHospitalEHR,North America,825
@@ -738,14 +712,12 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 834,834,3,2024-01-21 01:05,Home,Improved,Metformin 500mg BD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,834
 835,835,6,2024-01-31 11:55,Rehab,Improved,Amoxicillin 500mg TDS x5d,Low-salt diet,Clinic in 2 weeks,CityHospitalEHR,North America,835
 836,836,19,2024-01-25 11:17,Home,"Stable, follow-up required",Furosemide 40mg OD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,836
-837,837,14,2024-01-30 07:15,Home,Improved,,Low-salt diet,,CityHospitalEHR,North America,837
 839,839,23,2024-01-28 00:09,Home,Improved,Furosemide 40mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,839
 840,840,11,2024-01-30 15:51,Deceased,Deceased,,,,CityHospitalEHR,North America,840
 841,841,22,2024-02-01 02:27,Rehab,Improved,,Return if symptoms worsen,,CityHospitalEHR,North America,841
 842,842,8,2024-02-14 18:25,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,842
 843,843,8,2024-02-21 11:04,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,,,CityHospitalEHR,North America,843
 844,844,14,2024-02-08 12:21,Rehab,Improved,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,Clinic in 2 weeks,CityHospitalEHR,North America,844
-845,845,16,2024-02-12 06:18,Home,Recovered,Metformin 500mg BD,Rest and hydration,GP in 1 week,CityHospitalEHR,North America,845
 846,846,15,2024-02-18 03:10,Home,Recovered,Furosemide 40mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,846
 847,847,27,2024-02-27 02:31,Home,"Stable, follow-up required",Aspirin 75mg OD,Rest and hydration,,CityHospitalEHR,North America,847
 848,848,6,2024-02-28 18:12,Home,Recovered,Metformin 500mg BD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,848
@@ -806,7 +778,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 911,911,6,2024-07-16 19:40,Transfer,Stable,Furosemide 40mg OD,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,911
 912,912,13,2024-07-27 11:48,Home,"Stable, follow-up required",Amoxicillin 500mg TDS x5d,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,912
 913,913,28,2024-07-25 00:09,Home,Stable,Metformin 500mg BD,Rest and hydration,Clinic in 2 weeks,CityHospitalEHR,North America,913
-914,914,13,2024-07-24 23:26,Home,Improved,Metformin 500mg BD,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,914
 916,916,28,2024-07-28 02:16,Home,Recovered,Metformin 500mg BD,,Clinic in 2 weeks,CityHospitalEHR,North America,916
 917,917,22,2024-07-30 05:19,Home,"Stable, follow-up required",Metformin 500mg BD,Daily weight check,GP in 1 week,CityHospitalEHR,North America,917
 918,918,22,2024-08-02 04:16,Transfer,Stable,,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,918
@@ -816,7 +787,6 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 922,922,28,2024-08-07 10:55,Rehab,Stable,Metformin 500mg BD,,Specialist in 4 weeks,CityHospitalEHR,North America,922
 923,923,17,2024-08-10 19:32,Home,Improved,,Low-salt diet,,CityHospitalEHR,North America,923
 924,924,14,2024-08-16 15:07,Home,Stable,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,,CityHospitalEHR,North America,924
-925,925,14,2024-08-19 14:54,Home,Stable,Aspirin 75mg OD,Return if symptoms worsen,GP in 1 week,CityHospitalEHR,North America,925
 926,926,13,2024-08-19 06:23,Home,Recovered,,Low-salt diet,Specialist in 4 weeks,CityHospitalEHR,North America,926
 927,927,4,2024-08-24 08:44,Rehab,Stable,Metformin 500mg BD,,Specialist in 4 weeks,CityHospitalEHR,North America,927
 928,928,11,2024-08-26 09:46,Home,"Stable, follow-up required",,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,928
@@ -830,9 +800,7 @@ dis_no,adm_no,physician_code,dis_ts,destination,condition_text,discharge_meds,in
 937,937,17,2024-09-13 22:37,Home,Recovered,,Daily weight check,Specialist in 4 weeks,CityHospitalEHR,North America,937
 939,939,23,2024-09-16 18:22,Home,Recovered,Amoxicillin 500mg TDS x5d,Low-salt diet,GP in 1 week,CityHospitalEHR,North America,939
 940,940,11,2024-09-24 04:46,Home,Improved,Metformin 500mg BD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,940
-941,941,14,2024-09-25 17:06,Home,Stable,Amoxicillin 500mg TDS x5d,Return if symptoms worsen,Specialist in 4 weeks,CityHospitalEHR,North America,941
 942,942,20,2024-09-27 05:57,Home,Stable,Metformin 500mg BD,Low-salt diet,,CityHospitalEHR,North America,942
-943,943,18,2024-09-26 19:23,Rehab,Stable,Furosemide 40mg OD,Daily weight check,Clinic in 2 weeks,CityHospitalEHR,North America,943
 944,944,12,2024-10-03 20:08,Home,"Stable, follow-up required",Aspirin 75mg OD,Rest and hydration,Specialist in 4 weeks,CityHospitalEHR,North America,944
 945,945,9,2024-09-29 21:16,Rehab,"Stable, follow-up required",Metformin 500mg BD,Rest and hydration,,CityHospitalEHR,North America,945
 946,946,20,2024-10-03 20:13,Transfer,Improved,Aspirin 75mg OD,Low-salt diet,,CityHospitalEHR,North America,946

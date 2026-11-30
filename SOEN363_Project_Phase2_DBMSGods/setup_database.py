@@ -23,11 +23,12 @@ else:
 
         connection.executescript("BEGIN;\n" + schema)
 
-        # 4. Insert the three available sources
+        # 4. Insert the four available sources
         sources = [
             (1, "A", "Europe", "TXT"),
             (2, "B", "North America", "CSV"),
-            (3, "C", "Africa", "XML")
+            (3, "C", "Africa", "XML"),
+            (4, "D", "South America", "JSON")
         ]
 
         connection.executemany("""

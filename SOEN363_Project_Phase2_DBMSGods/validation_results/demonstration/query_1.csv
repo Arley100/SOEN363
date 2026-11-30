@@ -1,0 +1,5 @@
+source_code,continent,patient_source_ids,integrated_patients,admission_source_ids,integrated_admissions
+A,Europe,319,319,611,611
+B,North America,689,679,851,851
+C,Africa,510,500,741,741
+D,South America,600,600,600,600

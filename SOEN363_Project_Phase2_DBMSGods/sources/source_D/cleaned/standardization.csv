@@ -1,0 +1,29 @@
+entity,source_local_id,field,reason,original
+icd9_dictionary,518.81,short_description,Use official ICD-9 description,Acute respiratory failure
+icd9_dictionary,518.81,long_description,Use official ICD-9 description,
+icd9_dictionary,599.0,short_description,Use official ICD-9 description,Urinary tract infection
+icd9_dictionary,599.0,long_description,Use official ICD-9 description,
+icd9_dictionary,038.9,short_description,Use official ICD-9 description,"Septicemia, unspecified"
+icd9_dictionary,038.9,long_description,Use official ICD-9 description,
+icd9_dictionary,276.51,long_description,Use official ICD-9 description,
+icd9_dictionary,585.9,short_description,Use official ICD-9 description,Chronic kidney disease
+icd9_dictionary,585.9,long_description,Use official ICD-9 description,
+icd9_dictionary,820.8,short_description,Use official ICD-9 description,Femoral neck fracture
+icd9_dictionary,820.8,long_description,Use official ICD-9 description,
+icd9_dictionary,410.90,short_description,Use official ICD-9 description,Acute myocardial infarction
+icd9_dictionary,410.90,long_description,Use official ICD-9 description,
+icd9_dictionary,427.31,long_description,Use official ICD-9 description,
+icd9_dictionary,715.96,short_description,Use official ICD-9 description,"Osteoarthritis, knee"
+icd9_dictionary,715.96,long_description,Use official ICD-9 description,
+icd9_dictionary,250.00,short_description,Use official ICD-9 description,Diabetes mellitus type 2
+icd9_dictionary,250.00,long_description,Use official ICD-9 description,
+icd9_dictionary,401.9,short_description,Use official ICD-9 description,Essential hypertension
+icd9_dictionary,401.9,long_description,Use official ICD-9 description,
+icd9_dictionary,414.01,short_description,Use official ICD-9 description,Coronary artery disease
+icd9_dictionary,414.01,long_description,Use official ICD-9 description,
+icd9_dictionary,491.21,short_description,Use official ICD-9 description,COPD with acute exacerbation
+icd9_dictionary,491.21,long_description,Use official ICD-9 description,
+icd9_dictionary,428.0,short_description,Use official ICD-9 description,Congestive heart failure
+icd9_dictionary,428.0,long_description,Use official ICD-9 description,
+icd9_dictionary,486,short_description,Use official ICD-9 description,"Pneumonia, unspecified"
+icd9_dictionary,486,long_description,Use official ICD-9 description,
