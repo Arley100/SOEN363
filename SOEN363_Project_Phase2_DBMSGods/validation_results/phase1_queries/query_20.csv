@@ -1,0 +1,510 @@
+﻿patient_name,admission_id,procedure_type,radiology_examination_type,common_date
+Abigail Lavoie,2,Coronary artery bypass graft,X-Ray,2023-12-22
+Dylan Wilson,11,Right hemicolectomy,X-Ray,2024-02-28
+Leah White,12,Video-assisted lobectomy,X-Ray,2024-08-08
+Olivia Hughes,13,Laparoscopic appendectomy,Ultrasound,2023-10-23
+Olivia Hughes,13,Laparoscopic appendectomy,X-Ray,2023-10-23
+Dylan Smith,21,Aortic valve replacement,X-Ray,2024-02-10
+Liam Gauthier,24,Upper GI endoscopy with hemostasis,X-Ray,2023-03-30
+Nora Anderson,25,Percutaneous coronary intervention,X-Ray,2023-12-06
+Zoe White,30,Laparoscopic cholecystectomy,X-Ray,2024-02-26
+Nathan Tremblay,56,Video-assisted lobectomy,X-Ray,2024-01-28
+Noah White,59,Carotid endarterectomy,X-Ray,2023-10-11
+Tyler Morin,71,Percutaneous coronary intervention,X-Ray,2024-08-08
+Caleb Campbell,75,Laparoscopic cholecystectomy,X-Ray,2023-05-29
+Mia Smith,79,Total knee arthroplasty,X-Ray,2024-03-31
+Dylan MacDonald,87,Right hemicolectomy,X-Ray,2025-04-29
+Liam Roy,93,Carotid endarterectomy,X-Ray,2024-04-07
+Evan Murphy,104,Percutaneous coronary intervention,X-Ray,2023-11-21
+Megan Fraser,110,Laparoscopic appendectomy,Ultrasound,2024-10-26
+Megan Fraser,110,Laparoscopic appendectomy,X-Ray,2024-10-26
+Ryan Wilson,113,Percutaneous coronary intervention,X-Ray,2024-05-17
+Ryan Wilson,113,Percutaneous coronary intervention,X-Ray,2024-05-17
+Mia Murphy,118,Percutaneous coronary intervention,X-Ray,2023-11-09
+Emma Brown,121,Carotid endarterectomy,X-Ray,2024-05-07
+Mia Lavoie,152,Laparoscopic cholecystectomy,X-Ray,2024-01-12
+Ethan White,154,Coronary artery bypass graft,X-Ray,2024-05-25
+Lucas Morin,157,Carotid endarterectomy,X-Ray,2024-03-22
+Sophie Martin,174,Total knee arthroplasty,X-Ray,2023-11-30
+Abigail Hughes,190,Video-assisted lobectomy,X-Ray,2025-02-25
+Lucas Fraser,194,Coronary artery bypass graft,X-Ray,2023-03-09
+Nora Kelly,199,Video-assisted lobectomy,X-Ray,2024-11-21
+Nora Roy,207,Total knee arthroplasty,X-Ray,2023-02-21
+Nora Anderson,218,Total knee arthroplasty,X-Ray,2025-02-11
+Abigail Taylor,223,Laparoscopic cholecystectomy,X-Ray,2023-12-31
+Caleb White,254,Percutaneous coronary intervention,X-Ray,2024-01-26
+Caleb White,256,Hip hemiarthroplasty,X-Ray,2024-10-04
+Caleb White,256,Hip hemiarthroplasty,X-Ray,2024-10-04
+Caleb White,257,Laparoscopic cholecystectomy,X-Ray,2024-11-26
+Leah Fraser,259,Carotid endarterectomy,X-Ray,2024-03-03
+Leah Fraser,260,Laparoscopic cholecystectomy,X-Ray,2024-04-24
+Connor Murphy,275,Percutaneous coronary intervention,X-Ray,2023-11-07
+Jacob Cote,280,Percutaneous coronary intervention,X-Ray,2024-06-05
+Jacob Cote,280,Percutaneous coronary intervention,X-Ray,2024-06-05
+Owen Murphy,295,Right hemicolectomy,X-Ray,2024-12-01
+Jacob Fraser,315,Percutaneous coronary intervention,X-Ray,2023-12-10
+Lucas Smith,325,Right hemicolectomy,X-Ray,2024-12-28
+Megan Anderson,330,Laparoscopic cholecystectomy,X-Ray,2023-04-25
+Nathan Martin,357,Video-assisted lobectomy,X-Ray,2023-04-17
+Evan Tremblay,366,Total knee arthroplasty,X-Ray,2024-01-16
+Lucas Kelly,370,Percutaneous coronary intervention,X-Ray,2023-11-23
+Lucas Kelly,370,Percutaneous coronary intervention,X-Ray,2023-11-23
+Liam Bouchard,373,Laparoscopic cholecystectomy,X-Ray,2023-05-04
+Mia Wilson,383,Carotid endarterectomy,X-Ray,2023-01-27
+Ryan Gagnon,395,Hip hemiarthroplasty,X-Ray,2024-04-06
+Olivia Wilson,428,Laparoscopic appendectomy,X-Ray,2025-10-17
+Sophie Tremblay,433,Percutaneous coronary intervention,X-Ray,2024-06-22
+Emma Cote,436,Right hemicolectomy,X-Ray,2024-06-29
+Emma Cote,437,Hip hemiarthroplasty,X-Ray,2024-09-11
+Emma Cote,437,Hip hemiarthroplasty,X-Ray,2024-09-11
+Ava Taylor,448,Laparoscopic cholecystectomy,X-Ray,2023-02-23
+Owen MacDonald,454,Hip hemiarthroplasty,X-Ray,2023-03-29
+Owen MacDonald,457,Percutaneous coronary intervention,X-Ray,2023-11-04
+Owen MacDonald,457,Percutaneous coronary intervention,X-Ray,2023-11-04
+Evan Murphy,476,Laparoscopic cholecystectomy,X-Ray,2024-09-29
+Ryan Smith,485,Laparoscopic appendectomy,Ultrasound,2023-11-07
+Ryan Smith,485,Laparoscopic appendectomy,X-Ray,2023-11-07
+Lucas Fraser,495,Coronary artery bypass graft,X-Ray,2024-10-23
+Megan Martin,500,Right hemicolectomy,X-Ray,2023-12-15
+Lucas White,506,Video-assisted lobectomy,X-Ray,2024-01-21
+Mia Gauthier,517,Video-assisted lobectomy,X-Ray,2023-01-27
+Sophie Anderson,519,Coronary artery bypass graft,X-Ray,2024-05-20
+Liam Thompson,528,Video-assisted lobectomy,X-Ray,2024-07-22
+Jacob Kelly,536,Right hemicolectomy,X-Ray,2023-10-26
+Emma Lavoie,549,Percutaneous coronary intervention,X-Ray,2023-09-30
+Emma Lavoie,550,Carotid endarterectomy,X-Ray,2024-02-06
+Owen Roy,558,Percutaneous coronary intervention,X-Ray,2023-08-09
+Owen Roy,558,Percutaneous coronary intervention,X-Ray,2023-08-09
+Jacob Gagnon,570,Percutaneous coronary intervention,X-Ray,2023-05-29
+Jacob Gagnon,570,Percutaneous coronary intervention,X-Ray,2023-05-29
+Emma Thompson,574,Carotid endarterectomy,X-Ray,2024-05-22
+Mia Gauthier,591,Aortic valve replacement,X-Ray,2024-11-02
+Logan Gauthier,592,Total knee arthroplasty,X-Ray,2023-04-22
+Nathan Thompson,593,Total knee arthroplasty,X-Ray,2023-05-18
+Michael du Plessis,1482,Percutaneous transluminal coronary angioplasty [PTCA],CT Coronary Angiography,2022-10-22
+Blessing Hendricks,1486,Laparoscopic appendectomy,Abdominal Ultrasound,2021-03-15
+Tumelo Steyn,1496,Total knee replacement,X-Ray Knee,2022-01-24
+Sipho Phiri,1511,Percutaneous abdominal drainage,Chest X-Ray,2021-11-26
+Lerato Chauke,1530,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2023-10-13
+Thandeka Lekganyane,1542,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2024-07-11
+Thandeka Lekganyane,1543,Total hip replacement,X-Ray Pelvis,2024-11-19
+Tshepo Nxumalo,1548,Laparoscopic appendectomy,Abdominal Ultrasound,2024-05-15
+Nthabiseng Botha,1551,Percutaneous transluminal coronary angioplasty [PTCA],Chest X-Ray,2021-11-23
+Ashwin Mabaso,1563,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2022-12-01
+Katlego Mnisi,1588,Laparoscopic appendectomy,Abdominal Ultrasound,2024-05-03
+Nthabiseng Maseko,1593,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2023-09-16
+Thandeka Sibiya,1602,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2022-03-20
+Faith van der Merwe,1604,"Open reduction of fracture with internal fixation, femur",X-Ray Pelvis,2024-11-16
+Faith van der Merwe,1604,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2024-11-16
+Nthabiseng Cele,1605,Total knee replacement,X-Ray Knee,2021-02-03
+Given Maseko,1610,Laparoscopic appendectomy,Abdominal Ultrasound,2022-10-30
+Ayesha Moodley,1636,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2023-04-15
+Dineo Masilela,1646,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2021-08-29
+Sipho Moodley,1651,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2025-01-22
+Puleng Khumalo,1658,Laparoscopic appendectomy,Abdominal Ultrasound,2023-09-17
+David Masilela,1663,Total knee replacement,X-Ray Knee,2023-11-30
+Ayesha Ndlovu,1692,Total hip replacement,X-Ray Pelvis,2024-04-25
+Marike Cele,1703,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-04-09
+Zainab Joubert,1713,Percutaneous abdominal drainage,Portable Chest X-Ray,2022-03-25
+Zainab Joubert,1713,Percutaneous abdominal drainage,Chest X-Ray,2022-03-25
+Gift Mkhize,1715,Laparoscopic appendectomy,Abdominal Ultrasound,2021-08-26
+Nokuthula Steyn,1718,Laparoscopic cholecystectomy,Abdominal Ultrasound,2023-12-06
+Thabo Mathebula,1743,Total knee replacement,X-Ray Knee,2021-11-02
+Thabo Mathebula,1743,Total knee replacement,X-Ray Knee,2021-11-02
+Yusuf Radebe,1755,Total knee replacement,X-Ray Knee,2023-04-18
+Michelle Cele,1760,Single internal mammary-coronary artery bypass,CT Coronary Angiography,2022-08-28
+Michelle Cele,1760,Single internal mammary-coronary artery bypass,Chest X-Ray,2022-08-28
+Hendrik Masilela,1769,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2025-01-27
+Brandon Pillay,1787,Laparoscopic cholecystectomy,Abdominal Ultrasound,2023-07-02
+Elmarie Essop,1794,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2024-03-06
+Sarah Pillay,1806,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2021-11-16
+Puleng Phiri,1807,Total hip replacement,X-Ray Pelvis,2021-09-09
+Jabulani Mthembu,1814,Total hip replacement,X-Ray Pelvis,2021-03-21
+Vusi Molefe,1837,Laparoscopic appendectomy,Abdominal Ultrasound,2024-06-04
+Chantelle du Plessis,1843,Percutaneous transluminal coronary angioplasty [PTCA],Chest X-Ray,2024-06-23
+Ahmed Mabaso,1844,Total knee replacement,X-Ray Knee,2021-05-30
+Nomvula Mthembu,1851,Laparoscopic appendectomy,Abdominal Ultrasound,2023-01-14
+Ahmed Zulu,1876,Laparoscopic cholecystectomy,Abdominal Ultrasound,2024-09-27
+Boitumelo Govender,1886,Total knee replacement,X-Ray Knee,2024-09-09
+Lebo Mkhize,1888,Laparoscopic cholecystectomy,Abdominal Ultrasound,2024-08-30
+Nandi Sithole,1904,Total hip replacement,X-Ray Pelvis,2023-08-14
+Nandi Sithole,1904,Total hip replacement,X-Ray Pelvis,2023-08-14
+Nokuthula Mahlangu,1906,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-11-17
+Ryan Coetzee,1909,Percutaneous transluminal coronary angioplasty [PTCA],Chest X-Ray,2024-10-06
+Nandi Venter,1916,Laparoscopic appendectomy,Abdominal Ultrasound,2022-10-08
+Nandi Venter,1916,Laparoscopic appendectomy,CT Abdomen,2022-10-08
+Nokuthula Essop,1945,Laparoscopic cholecystectomy,Abdominal Ultrasound,2022-12-30
+Kabelo Mazibuko,1948,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2021-05-02
+Puleng Joubert,1956,Single internal mammary-coronary artery bypass,Chest X-Ray,2021-03-04
+Ruth Smith,1971,Laparoscopic appendectomy,Abdominal Ultrasound,2023-07-30
+Lucky Cassim,1991,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-07-27
+Andile du Plessis,1994,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2022-09-27
+Siyabonga Moloi,2013,"Open reduction of fracture with internal fixation, femur",CT Head,2022-08-28
+Lungelo Williams,2017,Laparoscopic appendectomy,Abdominal Ultrasound,2023-04-29
+Lungelo Williams,2017,Laparoscopic appendectomy,Abdominal Ultrasound,2023-04-29
+Dineo Radebe,2038,"Open reduction of fracture with internal fixation, femur",X-Ray Pelvis,2022-11-16
+Dineo Radebe,2038,"Open reduction of fracture with internal fixation, femur",X-Ray Pelvis,2022-11-16
+Dineo Radebe,2038,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-11-16
+Puleng Ndlovu,2043,Laparoscopic appendectomy,Abdominal Ultrasound,2023-05-23
+Ayesha Nxumalo,2045,Total knee replacement,X-Ray Knee,2022-03-03
+Ayesha Nxumalo,2045,Total knee replacement,X-Ray Knee,2022-03-03
+Naledi Jacobs,2051,"Open reduction of fracture with internal fixation, femur",X-Ray Pelvis,2022-08-22
+Naledi Jacobs,2051,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-08-22
+Zola du Plessis,2066,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2023-03-17
+Zanele Pretorius,2074,Laparoscopic appendectomy,Abdominal Ultrasound,2023-07-26
+Lwazi Sibiya,2075,Total hip replacement,X-Ray Pelvis,2024-02-17
+Sarah Lekganyane,2077,Laparoscopic appendectomy,CT Abdomen,2023-10-21
+Themba Moloi,2089,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2021-05-30
+Nomvula Maseko,2103,Laparoscopic cholecystectomy,Abdominal Ultrasound,2022-02-20
+Willem Baloyi,2114,Laparoscopic appendectomy,Abdominal Ultrasound,2025-01-23
+Willem Radebe,2116,Laparoscopic cholecystectomy,Abdominal Ultrasound,2025-01-13
+Nthabiseng Phiri,2138,Closed [endoscopic] biopsy of bronchus,Chest X-Ray,2021-11-21
+Brandon Ngwenya,2149,Percutaneous transluminal coronary angioplasty [PTCA],Chest X-Ray,2024-09-04
+Kagiso Mnisi,2173,"Open reduction of fracture with internal fixation, femur",X-Ray Femur,2022-09-16
+Nandi Nel,2174,Laparoscopic cholecystectomy,Abdominal Ultrasound,2023-09-25
+Naledi Cele,2185,Laparoscopic cholecystectomy,Abdominal Ultrasound,2025-01-14
+Johan Chauke,2192,Laparoscopic cholecystectomy,Abdominal Ultrasound,2022-09-24
+Sofia Mendes,2204,Incision and drainage,Ultrasound,2026-03-22
+Elena Oliveira,2207,Orthopedic debridement,Ultrasound,2026-07-10
+Mateus Rodrigues,2213,Fracture fixation,CT,2026-11-04
+Helena Cardoso,2215,Incision and drainage,X-Ray,2024-09-21
+Camila Barros,2216,Incision and drainage,CT,2023-03-20
+Natalia Lima,2220,Orthopedic debridement,X-Ray,2023-04-03
+Elena Monteiro,2221,Diagnostic endoscopy,CT,2024-06-11
+Valentina Lima,2223,Incision and drainage,Ultrasound,2025-04-25
+Mariana Oliveira,2224,Chest tube placement,CT,2025-10-14
+Mariana Barros,2227,Fracture fixation,X-Ray,2025-09-23
+Pedro Mendes,2229,Incision and drainage,CT,2026-08-14
+Sofia Nascimento,2231,Chest tube placement,Ultrasound,2025-08-26
+Thiago Freitas,2232,Orthopedic debridement,CT,2025-02-09
+Sofia Souza,2233,Chest tube placement,X-Ray,2025-09-04
+Joao Mendes,2234,Diagnostic endoscopy,Ultrasound,2025-01-08
+Ana Nascimento,2235,Fracture fixation,X-Ray,2023-10-09
+Valentina Cardoso,2237,Diagnostic endoscopy,CT,2024-11-14
+Pedro Ribeiro,2238,Incision and drainage,CT,2023-03-27
+Camila Santana,2240,Chest tube placement,CT,2025-04-08
+Fernanda Silva,2242,Diagnostic endoscopy,X-Ray,2026-01-20
+Thiago Castro,2243,Incision and drainage,Ultrasound,2026-11-13
+Ines Freitas,2244,Chest tube placement,Ultrasound,2023-10-18
+Mariana Rodrigues,2246,Diagnostic endoscopy,X-Ray,2023-09-27
+Vicente Lima,2247,Fracture fixation,CT,2025-07-31
+Elena Souza,2248,Incision and drainage,CT,2025-12-14
+Ana Ribeiro,2249,Diagnostic endoscopy,X-Ray,2025-08-04
+Elena Ribeiro,2250,Incision and drainage,CT,2024-06-25
+Gabriel Gomes,2252,Diagnostic endoscopy,Ultrasound,2024-02-09
+Ana Araujo,2253,Chest tube placement,Ultrasound,2025-11-28
+Sofia Souza,2255,Chest tube placement,Ultrasound,2023-09-24
+Natalia Cardoso,2256,Chest tube placement,CT,2024-12-01
+Ana Santana,2258,Orthopedic debridement,X-Ray,2024-09-28
+Vicente Lima,2262,Diagnostic endoscopy,X-Ray,2025-03-01
+Fernanda Almeida,2263,Chest tube placement,X-Ray,2023-03-08
+Ines Rodrigues,2264,Diagnostic endoscopy,CT,2024-09-01
+Helena Ribeiro,2265,Chest tube placement,X-Ray,2025-11-05
+Elena Monteiro,2267,Incision and drainage,Ultrasound,2026-12-15
+Lucas Souza,2268,Fracture fixation,CT,2026-05-29
+Natalia Costa,2271,Chest tube placement,X-Ray,2023-07-27
+Vicente Pereira,2272,Chest tube placement,X-Ray,2024-08-30
+Joao Freitas,2276,Orthopedic debridement,Ultrasound,2024-06-04
+Gabriel Castro,2278,Orthopedic debridement,Ultrasound,2025-07-22
+Valentina Almeida,2279,Diagnostic endoscopy,X-Ray,2024-12-07
+Mariana Freitas,2280,Diagnostic endoscopy,X-Ray,2025-01-27
+Camila Santana,2281,Orthopedic debridement,X-Ray,2024-09-22
+Joao Ferreira,2282,Incision and drainage,X-Ray,2023-05-07
+Joao Cardoso,2283,Fracture fixation,Ultrasound,2026-09-15
+Lucas Freitas,2284,Incision and drainage,X-Ray,2023-10-12
+Valentina Monteiro,2285,Chest tube placement,X-Ray,2023-10-26
+Joao Pereira,2289,Orthopedic debridement,Ultrasound,2026-12-13
+Daniela Gomes,2290,Incision and drainage,X-Ray,2025-12-05
+Lucas Pereira,2293,Orthopedic debridement,CT,2024-05-03
+Mariana Nascimento,2294,Diagnostic endoscopy,Ultrasound,2025-09-19
+Thiago Ribeiro,2295,Diagnostic endoscopy,Ultrasound,2024-05-31
+Lucas Cardoso,2298,Orthopedic debridement,Ultrasound,2024-07-31
+Gabriel Pereira,2299,Fracture fixation,CT,2026-03-28
+Natalia Silva,2300,Incision and drainage,X-Ray,2024-03-30
+Vicente Rodrigues,2304,Chest tube placement,CT,2024-03-17
+Joao Ferreira,2305,Diagnostic endoscopy,X-Ray,2023-10-28
+Natalia Rodrigues,2310,Orthopedic debridement,CT,2026-02-23
+Lucas Freitas,2311,Chest tube placement,Ultrasound,2025-02-04
+Thiago Lima,2315,Incision and drainage,X-Ray,2023-10-24
+Daniela Araujo,2317,Incision and drainage,Ultrasound,2023-08-12
+Joao Freitas,2318,Chest tube placement,X-Ray,2024-01-21
+Sofia Ribeiro,2320,Fracture fixation,Ultrasound,2026-03-05
+Helena Rodrigues,2323,Incision and drainage,X-Ray,2026-03-27
+Mateus Santana,2324,Fracture fixation,CT,2025-05-28
+Beatriz Gomes,2325,Orthopedic debridement,Ultrasound,2024-03-29
+Natalia Silva,2326,Fracture fixation,X-Ray,2023-07-23
+Rafael Freitas,2327,Chest tube placement,X-Ray,2025-11-30
+Helena Santana,2328,Incision and drainage,X-Ray,2025-11-14
+Daniela Lima,2329,Incision and drainage,X-Ray,2023-10-07
+Mariana Lima,2330,Orthopedic debridement,Ultrasound,2026-12-06
+Gabriel Cardoso,2331,Chest tube placement,CT,2026-02-26
+Natalia Barros,2332,Incision and drainage,Ultrasound,2025-10-31
+Rafael Monteiro,2334,Fracture fixation,X-Ray,2026-06-05
+Fernanda Almeida,2337,Incision and drainage,CT,2025-03-31
+Helena Barros,2340,Diagnostic endoscopy,X-Ray,2024-04-23
+Beatriz Ferreira,2343,Diagnostic endoscopy,Ultrasound,2024-04-21
+Vicente Santana,2344,Diagnostic endoscopy,X-Ray,2026-08-07
+Camila Pereira,2345,Chest tube placement,X-Ray,2025-06-22
+Gabriel Costa,2349,Chest tube placement,Ultrasound,2025-03-05
+Vicente Ribeiro,2350,Fracture fixation,Ultrasound,2025-08-25
+Rafael Castro,2351,Orthopedic debridement,Ultrasound,2025-07-19
+Helena Mendes,2355,Diagnostic endoscopy,Ultrasound,2026-07-31
+Camila Araujo,2356,Incision and drainage,CT,2023-03-07
+Mariana Ribeiro,2361,Incision and drainage,CT,2025-01-16
+Ines Lima,2362,Chest tube placement,X-Ray,2024-01-23
+Pedro Barros,2363,Chest tube placement,X-Ray,2026-10-31
+Elena Araujo,2364,Chest tube placement,CT,2025-02-06
+Thiago Silva,2365,Incision and drainage,CT,2026-03-20
+Mateus Santana,2366,Incision and drainage,X-Ray,2024-02-04
+Gabriel Lima,2367,Fracture fixation,X-Ray,2024-07-01
+Valentina Silva,2368,Diagnostic endoscopy,X-Ray,2024-05-24
+Mariana Mendes,2369,Fracture fixation,CT,2026-11-20
+Valentina Cardoso,2370,Orthopedic debridement,Ultrasound,2023-03-01
+Lucas Monteiro,2376,Diagnostic endoscopy,X-Ray,2024-07-14
+Daniela Lima,2378,Fracture fixation,Ultrasound,2023-03-04
+Vicente Ferreira,2381,Incision and drainage,X-Ray,2023-10-29
+Daniela Mendes,2383,Chest tube placement,X-Ray,2025-02-28
+Thiago Monteiro,2385,Incision and drainage,Ultrasound,2024-09-22
+Ana Cardoso,2387,Incision and drainage,CT,2025-03-28
+Daniela Almeida,2388,Fracture fixation,Ultrasound,2026-06-11
+Fernanda Oliveira,2389,Fracture fixation,CT,2023-04-05
+Valentina Costa,2390,Incision and drainage,Ultrasound,2025-07-05
+Natalia Araujo,2392,Incision and drainage,CT,2024-11-14
+Mariana Barros,2393,Orthopedic debridement,Ultrasound,2023-05-20
+Pedro Mendes,2394,Incision and drainage,Ultrasound,2025-11-10
+Natalia Freitas,2395,Diagnostic endoscopy,CT,2023-06-23
+Vicente Freitas,2397,Orthopedic debridement,CT,2025-08-01
+Valentina Lima,2398,Chest tube placement,X-Ray,2026-08-23
+Lucas Silva,2400,Incision and drainage,X-Ray,2026-03-14
+Lucas Castro,2403,Diagnostic endoscopy,X-Ray,2026-10-11
+Joao Freitas,2407,Diagnostic endoscopy,Ultrasound,2026-06-18
+Fernanda Oliveira,2409,Orthopedic debridement,CT,2026-09-22
+Mateus Costa,2410,Orthopedic debridement,Ultrasound,2026-10-14
+Gabriel Santana,2411,Fracture fixation,X-Ray,2023-08-21
+Valentina Barros,2412,Diagnostic endoscopy,X-Ray,2024-12-20
+Thiago Nascimento,2413,Orthopedic debridement,Ultrasound,2023-06-29
+Ines Nascimento,2414,Chest tube placement,Ultrasound,2024-08-30
+Sofia Rodrigues,2418,Chest tube placement,Ultrasound,2023-10-18
+Vicente Souza,2420,Orthopedic debridement,X-Ray,2026-04-07
+Daniela Costa,2421,Fracture fixation,CT,2023-01-03
+Mariana Almeida,2422,Diagnostic endoscopy,X-Ray,2023-03-28
+Daniela Santana,2423,Diagnostic endoscopy,X-Ray,2025-10-24
+Valentina Pereira,2424,Incision and drainage,CT,2025-05-27
+Thiago Costa,2425,Diagnostic endoscopy,CT,2023-09-25
+Vicente Barros,2427,Chest tube placement,X-Ray,2023-07-19
+Elena Cardoso,2429,Orthopedic debridement,Ultrasound,2025-11-18
+Mariana Gomes,2430,Fracture fixation,X-Ray,2023-09-07
+Beatriz Silva,2432,Fracture fixation,Ultrasound,2025-04-12
+Thiago Ferreira,2433,Incision and drainage,X-Ray,2024-09-23
+Camila Oliveira,2435,Fracture fixation,X-Ray,2026-10-03
+Elena Freitas,2436,Orthopedic debridement,CT,2026-08-28
+Helena Cardoso,2437,Diagnostic endoscopy,CT,2026-08-15
+Mateus Ribeiro,2440,Fracture fixation,Ultrasound,2023-10-14
+Elena Ferreira,2441,Diagnostic endoscopy,CT,2025-07-25
+Lucas Almeida,2445,Incision and drainage,CT,2024-02-29
+Rafael Souza,2446,Incision and drainage,X-Ray,2026-04-21
+Ana Cardoso,2447,Orthopedic debridement,Ultrasound,2024-06-20
+Joao Rodrigues,2448,Chest tube placement,CT,2025-01-20
+Natalia Barros,2449,Incision and drainage,CT,2024-12-05
+Ines Ferreira,2450,Orthopedic debridement,Ultrasound,2026-01-23
+Mateus Gomes,2451,Fracture fixation,CT,2024-05-24
+Camila Ferreira,2455,Fracture fixation,CT,2025-04-09
+Mateus Lima,2456,Orthopedic debridement,CT,2024-06-12
+Thiago Costa,2457,Orthopedic debridement,CT,2026-10-07
+Fernanda Santana,2458,Chest tube placement,CT,2023-10-18
+Valentina Pereira,2459,Chest tube placement,CT,2024-10-26
+Mariana Mendes,2462,Diagnostic endoscopy,CT,2025-01-17
+Valentina Monteiro,2463,Incision and drainage,X-Ray,2024-03-16
+Sofia Nascimento,2464,Fracture fixation,CT,2026-11-01
+Mateus Araujo,2468,Orthopedic debridement,X-Ray,2025-02-27
+Fernanda Araujo,2470,Fracture fixation,CT,2026-03-04
+Mateus Gomes,2472,Chest tube placement,Ultrasound,2023-05-14
+Mateus Ferreira,2473,Fracture fixation,CT,2025-02-25
+Sofia Nascimento,2475,Fracture fixation,Ultrasound,2025-04-21
+Vicente Ferreira,2476,Fracture fixation,Ultrasound,2026-02-09
+Ana Castro,2477,Orthopedic debridement,X-Ray,2024-05-10
+Pedro Souza,2478,Incision and drainage,X-Ray,2023-10-17
+Rafael Souza,2479,Fracture fixation,Ultrasound,2025-03-31
+Mateus Pereira,2480,Diagnostic endoscopy,X-Ray,2026-03-27
+Helena Souza,2481,Orthopedic debridement,CT,2026-07-22
+Lucas Santana,2485,Diagnostic endoscopy,CT,2025-12-20
+Ines Gomes,2486,Fracture fixation,Ultrasound,2025-11-18
+Joao Monteiro,2491,Orthopedic debridement,X-Ray,2025-01-26
+Sofia Silva,2492,Diagnostic endoscopy,Ultrasound,2024-04-20
+Sofia Cardoso,2494,Diagnostic endoscopy,CT,2023-01-14
+Camila Oliveira,2495,Chest tube placement,CT,2023-09-16
+Daniela Cardoso,2496,Orthopedic debridement,Ultrasound,2024-12-29
+Rafael Cardoso,2499,Fracture fixation,CT,2024-12-27
+Lucas Lima,2506,Orthopedic debridement,X-Ray,2023-09-28
+Thiago Gomes,2507,Diagnostic endoscopy,Ultrasound,2024-10-03
+Thiago Freitas,2509,Incision and drainage,Ultrasound,2024-06-19
+Mateus Rodrigues,2511,Fracture fixation,Ultrasound,2024-11-06
+Rafael Ribeiro,2513,Orthopedic debridement,Ultrasound,2023-07-17
+Rafael Silva,2515,Orthopedic debridement,Ultrasound,2025-10-18
+Daniela Rodrigues,2516,Fracture fixation,CT,2026-02-26
+Lucas Barros,2518,Diagnostic endoscopy,Ultrasound,2023-03-29
+Vicente Souza,2519,Fracture fixation,X-Ray,2026-05-11
+Fernanda Souza,2521,Chest tube placement,Ultrasound,2024-12-14
+Camila Almeida,2522,Fracture fixation,X-Ray,2024-08-12
+Camila Almeida,2523,Chest tube placement,Ultrasound,2023-10-16
+Valentina Almeida,2524,Orthopedic debridement,CT,2023-11-09
+Camila Ferreira,2526,Incision and drainage,CT,2023-01-26
+Pedro Ferreira,2527,Chest tube placement,CT,2024-01-11
+Pedro Souza,2530,Fracture fixation,Ultrasound,2025-06-21
+Elena Castro,2531,Orthopedic debridement,CT,2026-09-18
+Mariana Ribeiro,2532,Fracture fixation,Ultrasound,2026-09-19
+Helena Monteiro,2533,Diagnostic endoscopy,CT,2026-12-11
+Camila Mendes,2535,Fracture fixation,CT,2026-07-20
+Helena Mendes,2537,Diagnostic endoscopy,X-Ray,2023-05-25
+Camila Ferreira,2539,Chest tube placement,X-Ray,2025-01-11
+Camila Santana,2541,Fracture fixation,Ultrasound,2026-05-17
+Mateus Gomes,2547,Orthopedic debridement,Ultrasound,2023-08-18
+Sofia Ribeiro,2548,Incision and drainage,CT,2024-10-07
+Fernanda Araujo,2550,Chest tube placement,CT,2023-12-20
+Vicente Almeida,2552,Orthopedic debridement,CT,2025-10-07
+Vicente Pereira,2554,Fracture fixation,Ultrasound,2026-01-05
+Mariana Almeida,2555,Diagnostic endoscopy,Ultrasound,2023-06-15
+Mateus Nascimento,2556,Fracture fixation,CT,2024-11-21
+Sofia Silva,2559,Fracture fixation,Ultrasound,2025-05-05
+Rafael Mendes,2561,Fracture fixation,Ultrasound,2023-09-19
+Gabriel Castro,2562,Incision and drainage,Ultrasound,2026-03-13
+Ana Cardoso,2565,Diagnostic endoscopy,CT,2025-04-30
+Gabriel Silva,2567,Chest tube placement,Ultrasound,2024-07-04
+Beatriz Pereira,2568,Diagnostic endoscopy,CT,2025-09-12
+Camila Mendes,2571,Fracture fixation,Ultrasound,2023-12-31
+Ines Mendes,2573,Fracture fixation,X-Ray,2023-03-31
+Natalia Santana,2575,Orthopedic debridement,X-Ray,2024-09-09
+Valentina Nascimento,2576,Diagnostic endoscopy,CT,2025-04-26
+Elena Lima,2577,Incision and drainage,CT,2024-08-27
+Thiago Monteiro,2582,Incision and drainage,CT,2024-04-24
+Pedro Mendes,2583,Diagnostic endoscopy,CT,2025-07-22
+Pedro Silva,2584,Chest tube placement,Ultrasound,2025-04-03
+Ines Pereira,2585,Orthopedic debridement,Ultrasound,2023-10-03
+Camila Freitas,2586,Incision and drainage,Ultrasound,2024-10-28
+Ana Pereira,2587,Fracture fixation,X-Ray,2023-06-14
+Mateus Pereira,2589,Chest tube placement,CT,2025-12-02
+Fernanda Silva,2591,Fracture fixation,CT,2024-07-16
+Gabriel Oliveira,2593,Incision and drainage,CT,2025-06-13
+Mateus Castro,2594,Fracture fixation,CT,2024-11-04
+Fernanda Ribeiro,2595,Chest tube placement,X-Ray,2024-03-12
+Daniela Silva,2598,Incision and drainage,Ultrasound,2024-03-06
+Ana Barros,2603,Incision and drainage,CT,2024-02-23
+Elena Freitas,2604,Chest tube placement,Ultrasound,2024-04-03
+Beatriz Nascimento,2605,Orthopedic debridement,CT,2026-07-28
+Natalia Araujo,2607,Incision and drainage,CT,2025-08-15
+Vicente Monteiro,2608,Orthopedic debridement,CT,2023-03-29
+Mateus Almeida,2610,Chest tube placement,CT,2026-01-10
+Gabriel Freitas,2611,Diagnostic endoscopy,Ultrasound,2023-03-16
+Valentina Castro,2613,Fracture fixation,Ultrasound,2025-01-25
+Mateus Almeida,2614,Orthopedic debridement,X-Ray,2023-09-11
+Daniela Mendes,2615,Orthopedic debridement,CT,2023-08-14
+Rafael Pereira,2616,Orthopedic debridement,X-Ray,2026-04-19
+Gabriel Souza,2617,Chest tube placement,X-Ray,2023-01-09
+Mateus Monteiro,2619,Diagnostic endoscopy,CT,2023-02-07
+Mateus Castro,2620,Incision and drainage,Ultrasound,2024-03-24
+Mariana Castro,2622,Chest tube placement,X-Ray,2023-08-12
+Mariana Pereira,2624,Diagnostic endoscopy,CT,2023-08-28
+Beatriz Gomes,2626,Chest tube placement,Ultrasound,2023-05-26
+Joao Pereira,2627,Fracture fixation,Ultrasound,2026-02-15
+Helena Araujo,2628,Chest tube placement,X-Ray,2025-09-07
+Thiago Mendes,2635,Diagnostic endoscopy,CT,2023-09-08
+Pedro Pereira,2636,Orthopedic debridement,CT,2025-06-25
+Helena Souza,2637,Fracture fixation,CT,2025-02-13
+Gabriel Nascimento,2639,Fracture fixation,CT,2026-03-28
+Helena Monteiro,2641,Chest tube placement,Ultrasound,2025-07-22
+Beatriz Freitas,2643,Chest tube placement,Ultrasound,2025-04-01
+Joao Nascimento,2644,Incision and drainage,X-Ray,2024-11-12
+Lucas Freitas,2647,Incision and drainage,CT,2023-08-12
+Elena Rodrigues,2648,Chest tube placement,CT,2023-07-03
+Natalia Souza,2650,Incision and drainage,CT,2023-08-24
+Natalia Oliveira,2651,Chest tube placement,X-Ray,2023-01-15
+Thiago Silva,2653,Chest tube placement,CT,2026-04-26
+Vicente Gomes,2654,Diagnostic endoscopy,Ultrasound,2023-02-17
+Valentina Costa,2656,Incision and drainage,X-Ray,2026-09-29
+Lucas Rodrigues,2659,Chest tube placement,Ultrasound,2023-05-02
+Pedro Monteiro,2662,Fracture fixation,Ultrasound,2025-12-28
+Sofia Pereira,2665,Chest tube placement,X-Ray,2025-12-17
+Mateus Santana,2667,Orthopedic debridement,X-Ray,2023-12-28
+Valentina Castro,2671,Chest tube placement,CT,2023-02-23
+Camila Castro,2672,Diagnostic endoscopy,Ultrasound,2023-06-23
+Mariana Souza,2673,Fracture fixation,Ultrasound,2024-08-02
+Thiago Pereira,2674,Incision and drainage,CT,2024-02-27
+Vicente Monteiro,2676,Incision and drainage,CT,2024-02-23
+Fernanda Lima,2679,Incision and drainage,X-Ray,2026-08-24
+Helena Costa,2681,Chest tube placement,X-Ray,2025-09-25
+Helena Castro,2682,Fracture fixation,CT,2025-06-04
+Elena Pereira,2683,Orthopedic debridement,Ultrasound,2026-03-19
+Vicente Almeida,2686,Orthopedic debridement,CT,2023-07-15
+Camila Ferreira,2687,Fracture fixation,Ultrasound,2026-08-26
+Sofia Monteiro,2689,Orthopedic debridement,CT,2026-06-23
+Elena Pereira,2690,Fracture fixation,X-Ray,2026-07-08
+Rafael Freitas,2691,Chest tube placement,Ultrasound,2024-12-23
+Valentina Nascimento,2693,Chest tube placement,CT,2026-03-06
+Mariana Almeida,2694,Incision and drainage,X-Ray,2024-01-06
+Elena Oliveira,2695,Fracture fixation,X-Ray,2023-05-21
+Rafael Nascimento,2696,Chest tube placement,X-Ray,2025-04-07
+Elena Almeida,2697,Orthopedic debridement,X-Ray,2024-10-16
+Beatriz Lima,2700,Fracture fixation,Ultrasound,2026-07-22
+Lucas Ferreira,2702,Incision and drainage,Ultrasound,2024-02-25
+Pedro Monteiro,2703,Chest tube placement,CT,2024-03-27
+Beatriz Almeida,2704,Orthopedic debridement,CT,2023-03-01
+Vicente Almeida,2705,Chest tube placement,X-Ray,2023-03-17
+Beatriz Lima,2706,Diagnostic endoscopy,CT,2023-11-29
+Gabriel Rodrigues,2708,Incision and drainage,CT,2025-02-18
+Mateus Freitas,2709,Fracture fixation,Ultrasound,2024-10-27
+Pedro Barros,2711,Fracture fixation,CT,2026-12-21
+Gabriel Cardoso,2712,Chest tube placement,X-Ray,2024-02-08
+Vicente Santana,2713,Incision and drainage,X-Ray,2024-09-30
+Natalia Pereira,2715,Diagnostic endoscopy,CT,2024-12-21
+Lucas Almeida,2716,Fracture fixation,CT,2023-03-28
+Ana Gomes,2717,Fracture fixation,X-Ray,2026-06-04
+Thiago Ferreira,2718,Diagnostic endoscopy,CT,2024-03-27
+Thiago Gomes,2720,Chest tube placement,X-Ray,2025-08-12
+Daniela Freitas,2722,Fracture fixation,CT,2023-01-15
+Thiago Freitas,2723,Incision and drainage,CT,2025-04-28
+Thiago Freitas,2724,Incision and drainage,X-Ray,2026-02-28
+Gabriel Gomes,2728,Fracture fixation,X-Ray,2026-07-11
+Joao Rodrigues,2729,Chest tube placement,CT,2025-10-14
+Rafael Araujo,2731,Chest tube placement,CT,2025-06-04
+Fernanda Santana,2734,Fracture fixation,X-Ray,2024-04-04
+Mateus Castro,2735,Fracture fixation,Ultrasound,2026-05-13
+Camila Santana,2740,Incision and drainage,CT,2023-12-25
+Helena Mendes,2741,Chest tube placement,X-Ray,2023-10-02
+Joao Araujo,2742,Orthopedic debridement,CT,2024-03-30
+Camila Almeida,2743,Incision and drainage,Ultrasound,2024-07-24
+Ines Almeida,2744,Diagnostic endoscopy,Ultrasound,2025-04-19
+Lucas Rodrigues,2745,Orthopedic debridement,CT,2026-05-03
+Gabriel Araujo,2746,Diagnostic endoscopy,X-Ray,2024-03-24
+Rafael Cardoso,2747,Chest tube placement,CT,2023-05-29
+Vicente Araujo,2748,Diagnostic endoscopy,Ultrasound,2024-01-14
+Rafael Lima,2749,Incision and drainage,CT,2026-01-04
+Ines Oliveira,2750,Chest tube placement,CT,2025-12-16
+Pedro Ferreira,2753,Fracture fixation,Ultrasound,2024-11-04
+Sofia Souza,2756,Diagnostic endoscopy,Ultrasound,2023-09-15
+Lucas Ribeiro,2759,Incision and drainage,CT,2026-08-06
+Vicente Almeida,2760,Orthopedic debridement,Ultrasound,2024-06-20
+Mateus Oliveira,2763,Incision and drainage,CT,2024-09-06
+Helena Ferreira,2767,Fracture fixation,CT,2025-03-17
+Ana Monteiro,2770,Diagnostic endoscopy,X-Ray,2025-03-04
+Thiago Ribeiro,2771,Fracture fixation,Ultrasound,2026-04-15
+Vicente Araujo,2772,Incision and drainage,CT,2024-01-09
+Mariana Barros,2773,Incision and drainage,X-Ray,2026-11-08
+Gabriel Barros,2774,Chest tube placement,Ultrasound,2023-06-29
+Joao Rodrigues,2775,Incision and drainage,X-Ray,2025-02-24
+Elena Almeida,2776,Diagnostic endoscopy,X-Ray,2026-04-10
+Rafael Gomes,2778,Diagnostic endoscopy,CT,2023-11-26
+Natalia Nascimento,2779,Orthopedic debridement,CT,2023-06-23
+Ana Monteiro,2780,Orthopedic debridement,CT,2025-12-12
+Daniela Barros,2781,Incision and drainage,CT,2026-02-03
+Natalia Nascimento,2782,Diagnostic endoscopy,Ultrasound,2024-05-29
+Thiago Monteiro,2785,Incision and drainage,X-Ray,2026-08-29
+Elena Oliveira,2786,Diagnostic endoscopy,Ultrasound,2023-03-17
+Mariana Almeida,2789,Fracture fixation,X-Ray,2025-01-18
+Ines Silva,2790,Incision and drainage,X-Ray,2025-09-30
+Rafael Freitas,2791,Orthopedic debridement,X-Ray,2025-12-14
+Camila Oliveira,2792,Incision and drainage,X-Ray,2024-04-27
+Gabriel Ferreira,2794,Diagnostic endoscopy,Ultrasound,2025-06-24
+Lucas Silva,2795,Incision and drainage,CT,2026-04-16
+Vicente Ribeiro,2798,Incision and drainage,CT,2023-01-23
+Camila Silva,2801,Chest tube placement,Ultrasound,2023-07-29
+Thiago Oliveira,2802,Chest tube placement,CT,2023-03-05

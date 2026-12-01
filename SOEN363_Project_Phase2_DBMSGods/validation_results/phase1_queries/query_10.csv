@@ -1,0 +1,113 @@
+﻿patient_name,procedure_name,procedure_date_time,critical_care_unit_type,unit_entry_time
+Zainab Maluleke,Total knee replacement,2021-04-05 04:04:00,ICU,2021-04-05 06:46:00
+Grace Sithole,Single internal mammary-coronary artery bypass,2021-05-09 10:24:00,ICU,2021-05-09 13:58:00
+Grace Sithole,Single internal mammary-coronary artery bypass,2021-05-09 10:24:00,CCU,2021-05-22 08:03:00
+Dineo Jacobs,Percutaneous transluminal coronary angioplasty [PTCA],2021-05-13 05:00:00,ICU,2021-05-13 07:45:00
+Mbali Williams,Total knee replacement,2021-05-20 02:57:00,ICU,2021-05-20 06:43:00
+Ahmed Mabaso,Total knee replacement,2021-05-30 17:05:00,ICU,2021-05-30 19:05:00
+Refilwe Nxumalo,"Open reduction of fracture with internal fixation, femur",2021-09-16 20:41:00,ICU,2021-09-16 23:25:00
+Ashwin Moloi,"Open reduction of fracture with internal fixation, femur",2021-10-15 02:44:00,ICU,2021-10-15 04:57:00
+Sarah Pillay,"Open reduction of fracture with internal fixation, femur",2021-11-16 06:18:00,ICU,2021-11-16 08:25:00
+Zola Chauke,Single internal mammary-coronary artery bypass,2022-04-22 01:28:00,ICU,2022-04-22 04:58:00
+Zola Chauke,Single internal mammary-coronary artery bypass,2022-04-22 01:28:00,CCU,2022-04-24 22:36:00
+Lucky Cassim,"Open reduction of fracture with internal fixation, femur",2022-07-27 05:20:00,ICU,2022-07-27 09:07:00
+Neo Cassim,"Open reduction of fracture with internal fixation, femur",2022-08-09 00:17:00,ICU,2022-08-09 04:01:00
+Dineo Radebe,"Open reduction of fracture with internal fixation, femur",2022-11-16 03:09:00,ICU,2022-11-16 06:06:00
+Liam White,Carotid endarterectomy,2023-01-13 18:09:00,ICU,2023-01-13 18:39:00
+Mia Gauthier,Video-assisted lobectomy,2023-01-27 09:47:00,ICU,2023-01-27 10:36:00
+Ava Taylor,Laparoscopic cholecystectomy,2023-02-23 01:03:00,ICU,2023-02-23 01:34:00
+Lucas Fraser,Coronary artery bypass graft,2023-03-09 15:36:00,CCU,2023-03-09 16:16:00
+Lucas Fraser,Coronary artery bypass graft,2023-03-09 15:36:00,ICU,2023-03-13 17:21:00
+Owen MacDonald,Hip hemiarthroplasty,2023-03-29 02:33:00,ICU,2023-03-29 03:28:00
+Olivia White,Carotid endarterectomy,2023-04-05 03:33:00,ICU,2023-04-05 04:22:00
+Ayesha Moodley,"Open reduction of fracture with internal fixation, femur",2023-04-15 10:52:00,ICU,2023-04-15 13:10:00
+Nathan Martin,Video-assisted lobectomy,2023-04-17 09:05:00,ICU,2023-04-17 09:56:00
+Nathan Thompson,Total knee arthroplasty,2023-05-18 02:17:00,ICU,2023-05-18 03:06:00
+Chantelle Nxumalo,"Open reduction of fracture with internal fixation, femur",2023-05-25 21:13:00,ICU,2023-05-26 00:19:00
+Jacob Gagnon,Percutaneous coronary intervention,2023-05-29 12:07:00,CCU,2023-05-29 13:04:00
+Caleb Campbell,Laparoscopic cholecystectomy,2023-05-29 14:10:00,ICU,2023-05-29 14:54:00
+Megan Fortin,Right hemicolectomy,2023-06-03 13:10:00,ICU,2023-06-03 14:05:00
+Liam Anderson,Carotid endarterectomy,2023-06-07 21:03:00,ICU,2023-06-07 21:39:00
+Noah MacDonald,Percutaneous coronary intervention,2023-06-08 22:40:00,CCU,2023-06-08 23:36:00
+Teboho Reddy,Total hip replacement,2023-06-11 22:42:00,ICU,2023-06-12 01:12:00
+Caleb Campbell,Laparoscopic appendectomy,2023-07-05 17:07:00,ICU,2023-07-05 17:45:00
+Ryan Murphy,Right hemicolectomy,2023-07-05 21:37:00,ICU,2023-07-05 22:07:00
+Owen Roy,Percutaneous coronary intervention,2023-08-09 15:14:00,CCU,2023-08-09 15:32:00
+Owen Roy,Percutaneous coronary intervention,2023-08-09 15:14:00,ICU,2023-08-13 18:22:00
+Nathan Martin,Total knee arthroplasty,2023-08-12 01:08:00,ICU,2023-08-12 02:07:00
+Ava Roy,Right hemicolectomy,2023-08-19 15:48:00,ICU,2023-08-19 16:00:00
+Ava Roy,Right hemicolectomy,2023-08-19 15:48:00,CCU,2023-08-24 05:50:00
+Nthabiseng Maseko,"Open reduction of fracture with internal fixation, femur",2023-09-16 09:45:00,ICU,2023-09-16 12:52:00
+Owen MacDonald,Total knee arthroplasty,2023-09-17 09:10:00,ICU,2023-09-17 09:46:00
+Emma Lavoie,Percutaneous coronary intervention,2023-09-30 13:36:00,CCU,2023-09-30 14:15:00
+Emma Lavoie,Percutaneous coronary intervention,2023-09-30 13:36:00,ICU,2023-10-12 16:47:00
+Noah White,Carotid endarterectomy,2023-10-11 05:35:00,ICU,2023-10-11 06:12:00
+Claire Fortin,Carotid endarterectomy,2023-10-11 21:37:00,ICU,2023-10-11 21:55:00
+Olivia Hughes,Laparoscopic appendectomy,2023-10-23 16:16:00,ICU,2023-10-23 17:14:00
+Jacob Kelly,Right hemicolectomy,2023-10-26 17:28:00,ICU,2023-10-26 18:13:00
+Noah MacDonald,Percutaneous coronary intervention,2023-10-30 11:08:00,CCU,2023-10-30 12:05:00
+Owen MacDonald,Percutaneous coronary intervention,2023-11-04 12:06:00,CCU,2023-11-04 12:58:00
+Ryan Smith,Laparoscopic appendectomy,2023-11-07 15:48:00,ICU,2023-11-07 16:26:00
+Connor Murphy,Percutaneous coronary intervention,2023-11-07 18:37:00,CCU,2023-11-07 19:21:00
+Connor Murphy,Percutaneous coronary intervention,2023-11-07 18:37:00,ICU,2023-11-09 03:17:00
+Mia Murphy,Percutaneous coronary intervention,2023-11-09 04:03:00,CCU,2023-11-09 04:19:00
+Evan Murphy,Percutaneous coronary intervention,2023-11-21 18:57:00,CCU,2023-11-21 19:53:00
+Lucas Kelly,Percutaneous coronary intervention,2023-11-23 11:37:00,CCU,2023-11-23 12:02:00
+Jacob Gagnon,Laparoscopic cholecystectomy,2023-11-26 21:58:00,ICU,2023-11-26 22:51:00
+Sophie Martin,Total knee arthroplasty,2023-11-30 12:41:00,ICU,2023-11-30 13:31:00
+Ryan MacDonald,Video-assisted lobectomy,2023-12-01 23:11:00,ICU,2023-12-01 23:57:00
+Nora Anderson,Percutaneous coronary intervention,2023-12-06 20:01:00,CCU,2023-12-06 20:45:00
+Caleb Walsh,Video-assisted lobectomy,2023-12-19 14:54:00,ICU,2023-12-19 15:10:00
+Abigail Lavoie,Coronary artery bypass graft,2023-12-22 16:57:00,CCU,2023-12-22 17:13:00
+Abigail Lavoie,Coronary artery bypass graft,2023-12-22 16:57:00,ICU,2024-01-02 03:54:00
+Ethan Walsh,Total knee arthroplasty,2023-12-28 04:58:00,ICU,2023-12-28 05:54:00
+Abigail Taylor,Laparoscopic cholecystectomy,2023-12-31 17:40:00,ICU,2023-12-31 18:35:00
+Abigail Taylor,Laparoscopic cholecystectomy,2023-12-31 17:40:00,CCU,2024-01-03 19:48:00
+Leah White,Carotid endarterectomy,2024-01-01 19:05:00,ICU,2024-01-01 19:19:00
+Jacob Fortin,Right hemicolectomy,2024-01-13 14:31:00,ICU,2024-01-13 15:27:00
+Lucas White,Video-assisted lobectomy,2024-01-21 13:27:00,ICU,2024-01-21 14:13:00
+Nathan Tremblay,Video-assisted lobectomy,2024-01-28 07:35:00,ICU,2024-01-28 07:57:00
+Dylan Smith,Aortic valve replacement,2024-02-10 00:57:00,CCU,2024-02-10 01:24:00
+Emma Lavoie,Aortic valve replacement,2024-02-28 20:45:00,CCU,2024-02-28 20:58:00
+Leah Fraser,Carotid endarterectomy,2024-03-03 02:30:00,ICU,2024-03-03 03:26:00
+Logan Murphy,Laparoscopic appendectomy,2024-03-07 05:13:00,ICU,2024-03-07 06:02:00
+Lucas Morin,Carotid endarterectomy,2024-03-22 10:14:00,ICU,2024-03-22 11:00:00
+Lucas Morin,Carotid endarterectomy,2024-03-22 10:14:00,CCU,2024-03-27 14:12:00
+Nora Walsh,Laparoscopic cholecystectomy,2024-03-25 20:12:00,ICU,2024-03-25 20:43:00
+Nora Walsh,Laparoscopic cholecystectomy,2024-03-25 20:12:00,CCU,2024-03-26 23:30:00
+Tshepo Smith,Total knee replacement,2024-04-03 20:22:00,ICU,2024-04-03 23:14:00
+Hannah Morin,Right hemicolectomy,2024-04-16 11:47:00,ICU,2024-04-16 12:47:00
+Ava Wilson,Total knee arthroplasty,2024-05-03 22:15:00,ICU,2024-05-03 23:11:00
+Emma Brown,Carotid endarterectomy,2024-05-07 14:24:00,ICU,2024-05-07 15:06:00
+Nora Kelly,Percutaneous coronary intervention,2024-05-16 01:31:00,CCU,2024-05-16 02:18:00
+Ryan Wilson,Percutaneous coronary intervention,2024-05-17 18:02:00,CCU,2024-05-17 18:26:00
+Sophie Anderson,Coronary artery bypass graft,2024-05-20 02:48:00,CCU,2024-05-20 03:24:00
+Emma Thompson,Carotid endarterectomy,2024-05-22 17:40:00,ICU,2024-05-22 18:30:00
+Sophie Tremblay,Percutaneous coronary intervention,2024-06-22 17:26:00,CCU,2024-06-22 18:14:00
+Chantelle du Plessis,Percutaneous transluminal coronary angioplasty [PTCA],2024-06-23 14:56:00,ICU,2024-06-23 17:39:00
+Chantelle du Plessis,Percutaneous transluminal coronary angioplasty [PTCA],2024-06-23 14:56:00,CCU,2024-07-04 22:48:00
+Dylan MacDonald,Aortic valve replacement,2024-07-22 12:35:00,CCU,2024-07-22 12:55:00
+Dylan MacDonald,Aortic valve replacement,2024-07-22 12:35:00,ICU,2024-07-27 23:30:00
+Liam Thompson,Video-assisted lobectomy,2024-07-22 16:21:00,ICU,2024-07-22 17:10:00
+Musa Ngcobo,Single internal mammary-coronary artery bypass,2024-07-27 06:49:00,ICU,2024-07-27 10:07:00
+Musa Ngcobo,Single internal mammary-coronary artery bypass,2024-07-27 06:49:00,CCU,2024-08-08 05:49:00
+Leah White,Video-assisted lobectomy,2024-08-08 07:13:00,ICU,2024-08-08 08:10:00
+Tyler Morin,Percutaneous coronary intervention,2024-08-08 15:41:00,CCU,2024-08-08 16:22:00
+Logan Tremblay,Right hemicolectomy,2024-08-22 23:54:00,ICU,2024-08-23 00:45:00
+Evan Murphy,Laparoscopic cholecystectomy,2024-09-29 18:31:00,ICU,2024-09-29 19:23:00
+Ryan Coetzee,Percutaneous transluminal coronary angioplasty [PTCA],2024-10-06 11:25:00,ICU,2024-10-06 15:13:00
+Ryan Coetzee,Percutaneous transluminal coronary angioplasty [PTCA],2024-10-06 11:25:00,CCU,2024-10-15 10:37:00
+Claire Murphy,Right hemicolectomy,2024-10-23 11:37:00,ICU,2024-10-23 12:36:00
+Leah Anderson,Percutaneous coronary intervention,2024-11-05 17:34:00,CCU,2024-11-05 18:04:00
+Connor Taylor,Right hemicolectomy,2024-11-07 09:12:00,ICU,2024-11-07 09:45:00
+Nora Anderson,Percutaneous coronary intervention,2024-11-13 17:10:00,CCU,2024-11-13 17:44:00
+Lucas Fraser,Aortic valve replacement,2024-11-17 05:08:00,CCU,2024-11-17 05:35:00
+Thandeka Lekganyane,Total hip replacement,2024-11-19 21:44:00,ICU,2024-11-20 00:46:00
+Lucas Smith,Right hemicolectomy,2024-12-28 16:09:00,ICU,2024-12-28 16:21:00
+Nthabiseng Mokwena,"Open reduction of fracture with internal fixation, femur",2025-01-07 00:11:00,ICU,2025-01-07 03:04:00
+Megan Fraser,Carotid endarterectomy,2025-01-20 22:32:00,ICU,2025-01-20 23:29:00
+Nora Anderson,Total knee arthroplasty,2025-02-11 12:17:00,ICU,2025-02-11 12:57:00
+Nora Anderson,Total knee arthroplasty,2025-02-11 12:17:00,CCU,2025-02-15 18:23:00
+Claire Murphy,Percutaneous coronary intervention,2025-02-17 21:17:00,CCU,2025-02-17 21:41:00
+Dylan MacDonald,Right hemicolectomy,2025-07-20 23:57:00,ICU,2025-07-21 00:50:00
+Olivia Wilson,Laparoscopic appendectomy,2025-10-17 00:00:00,ICU,2025-10-17 00:33:00
